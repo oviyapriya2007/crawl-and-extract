@@ -1,0 +1,79 @@
+URL        : https://www.bbc.com/sport/swimming
+TITLE      : Swimming - Latest news, highlights &amp; results - BBC Sport
+SCRAPED    : 2026-06-11T15:45:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (197 words, 44 lines)
+MEDIA      : 26 images
+────────────────────────────────────────────────────────────
+
+Swimming
+Nowacki heads Jersey's 2026 Commonwealth Games team
+World Junior breaststroke champion Filip Nowacki leads a 21-strong Jersey squad for the 2026 Commonwealth Games in Glasgow.
+- Attribution
+- Posted29 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted27 May
+- Attribution
+- Posted22 May
+- Attribution
+- Posted13 May
+Scots pick three more Olympians for Glasgow 2026 swimming
+Team Scotland have named their full swimming team for this summer's Commonwealth Games in Glasgow, with Olympians Katie Shanahan, Keanna MacInnes and Lucy Hope joining the pre-selected Duncan Scott and Angharad Evans.
+- Attribution
+- Posted22 May
+- Posted29 April
+- Attribution
+- Posted29 April
+- Attribution
+- Posted22 April
+- Attribution
+- Posted20 April
+- Attribution
+- Posted19 April
+- Attribution
+- Posted18 April
+GB's Ellard breaks S14 100m freestyle world record
+Paralympic champion William Ellard sets a new world record time to take gold in the S14 mixed class 100m freestyle final at the Aquatics GB Swimming Championships in London.
+- Attribution
+- Posted16 April
+- Attribution
+- Posted15 April
+- Attribution
+- Posted18 April
+- Attribution
+- Posted15 April
+- Attribution
+- Posted14 April
+- Attribution
+- Posted14 April
+- Attribution
+- Posted13 April
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b4cc/live/82302c40-5a98-11f1-883b-75d248b8f01f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d4c8/live/bf6fdb20-3903-11f1-8479-370d2e0a1223.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0754/live/f64cbf60-42fd-11f1-b538-f34ed0c59bce.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6cfd/live/086e8110-55b4-11f1-b056-a558b41349e8.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c691/live/289d64c0-4334-11f1-b41f-6d23471e6e69.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2f76/live/f78589e0-373e-11f1-b3bd-89f011397f28.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/76d5/live/c9110540-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/78e3/live/6b0a6380-3853-11f1-8606-05fe34b06e1b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1e17/live/1fc0b1b0-39d7-11f1-a1b6-b76b3bf64711.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/40f2/live/c60beaf0-5451-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/74b5/live/724ad130-4ee1-11f1-88a2-2b60a3feece0.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fde8/live/6a0f28f0-3c98-11f1-bfee-83c7643042f8.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4d5b/live/16368b10-55de-11f1-947c-0dd8001fb995.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a5b6/live/a5274ef0-5b64-11f1-b988-6f2916478bf9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cca9/live/995c9ad0-3ae9-11f1-ad04-132e94cad7a3.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0f7a/live/2bf35a20-5807-11f1-b48e-5df011d5772e.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/678a/live/d13c3cd0-e13b-11ee-8bf3-195418ba9285.png
+  ... and 6 more

@@ -1,0 +1,124 @@
+URL        : https://www.bbc.com/portuguese/topics/cxnyknxvp53t
+TITLE      : Reino Unido - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (498 words, 89 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Reino Unido
+A onda de protestos violentos na Irlanda do Norte após homem estrangeiro ser acusado de ataque com faca
+10 junho 2026
+'Prisioneira dentro da própria casa': como casas de britânicos estão sendo tomadas por criminosos e usadas por traficantes
+9 junho 2026
+A operação secreta que tirou 13 kg de urânio enriquecido da Venezuela e levou aos EUA
+7 junho 2026
+A revolta provocada pelo caso de jovem esfaqueado que morreu algemado por engano pela polícia no Reino Unido
+4 junho 2026
+'Tinha me esquecido da sensação de estar ao ar livre': como é a primeira UTI instalada no terraço de um hospital
+3 junho 2026
+Como crime cometido por madrasta foi desmascarado quase 50 anos depois com revelação de segredo
+2 junho 2026
+O acidente que levou farmacêutico a inventar os palitos de fósforo
+29 maio 2026
+O 'vendedor de venenos' que forneceu substâncias tóxicas para pessoas em todo o mundo
+29 maio 2026
+'Foco doentio no sexo': a cultura tóxica de reality show da TV britânica
+28 maio 2026
+'Foi como uma pedrada no rosto': adolescente estuprada fala à BBC sobre decisão de juiz que poupou agressores da prisão
+24 maio 2026
+Em busca do soldado Tom: a solução do mistério do prisioneiro de guerra soviético da 2ª Guerra Mundial
+23 maio 2026
+Vacina britânica contra Ebola pode ficar pronta para testes em meses
+22 maio 2026
+'Saía de casa pensando que podia ser atacado por uma feminista': como jovem escapou da machosfera
+22 maio 2026
+Reality sobre casais já era visto como 'tragédia anunciada' antes de denúncias de estupro?
+20 maio 2026
+As denúncias de estupro que fizeram reality show sobre casais virar caso de polícia
+20 maio 2026
+Robôs x robôs: o que operação na Ucrânia revela sobre a guerra do futuro
+17 maio 2026
+Os 'icebergs de gordura' que estão se espalhando pelos esgotos das cidades e preocupando os cientistas
+16 maio 2026
+1:04
+Vídeo,
+O dia em que a BBC entrevistou o 'cara errado' e criou um meme eterno
+, Duration 1,04
+12 maio 2026
+A crise que coloca em risco o cargo do primeiro-ministro britânico
+12 maio 2026
+Beatles vão abrir museu em Londres em 2027 com acesso ao lendário telhado do último show
+11 maio 2026
+A história extraordinária de Hércules, o urso que um casal adotou e criou como parte da família
+3 maio 2026
+'Somos milagres': as gêmeas que nasceram com minutos de diferença, mas são filhas de pais diferentes
+3 maio 2026
+'Copacabana coroou Shakira': o que a imprensa internacional disse sobre show no RJ
+3 maio 2026
+A série de ataques que fez Reino Unido classificar antissemitismo como 'emergência de segurança nacional'
+30 abril 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89a2/live/e282c9f0-54fc-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/83e8/live/ee2cd010-453a-11f1-a613-4794dd5170f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b874/live/0b7dddf0-5385-11f1-b17f-2b9f9e9ed95d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8961/live/22088430-5736-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a2ca/live/20841970-5e0d-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5973/live/ff036cb0-5b28-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67d2/live/38648570-5b4c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c461/live/8d8310e0-4d77-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cdc/live/66ed2b40-4af8-11f1-9c75-d37955007435.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/24d0/live/5b477b00-53a0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cbf0/live/6edadbc0-5397-11f1-a6d5-ff84d685a95b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/761c/live/422c92b0-552e-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c4c/live/731c4150-4e39-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/61c5/live/41f2fd20-55d3-11f1-9a5f-8f70d4bfa4fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f7a6/live/54df40b0-46dd-11f1-bfea-256a0d3b8301.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/203a/live/052444b0-48a6-11f1-90e6-350a323e11ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df9d/live/5e5eaa60-4d2f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2010/live/c1f712d0-5ec1-11f1-b588-45cc931ea6f1.jpg.webp
+  ... and 5 more

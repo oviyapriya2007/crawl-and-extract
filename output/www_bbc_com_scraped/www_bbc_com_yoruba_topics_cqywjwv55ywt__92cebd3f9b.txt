@@ -1,0 +1,135 @@
+URL        : https://www.bbc.com/yoruba/topics/cqywjwv55ywt
+TITLE      : Ipinlẹ Ekiti - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (609 words, 100 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ìròyìn
+Wò
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Ipinlẹ Ekiti
+Ìgbákejì alága ìjọba ìbílẹ̀ l'Ekiti tí ọlọ́pàá ló jí ara rẹ̀ gbé dèrò àtìmọ́lé
+5 Òkùdu 2026
+3:52
+Fídíò,
+Eku ò ké bí eku mọ́ ní Ekiti, 'èmi ló kàn' láti dá nǹkan padà bọ̀ sípò – Oluwadare Abejide, Olùdíje ADC fún ìbò gómìnà
+, Duration 3,52
+5 Òkùdu 2026
+'Rògbòdìyàn ìdìbò 1983 kó wàhálà tó pọ̀ bá ẹbí mi nítorí bàbá mi díje, ṣùgbọ́n ìfẹ́ àráàlú ló mú mifẹ́ di gómìnà Ekiti'
+22 Èbibi 2026
+Wo àwọn ìpínlẹ́ àti ìlú tí àwọn agbébọn ti kọlù nílẹ̀ẹ Yorùbá
+20 Èbibi 2026
+Kí ló fa òórùn àbaadì tó kó aráàlú lọ́kàn sókè l'Ado Ekiti? Àlàyé rèé
+9 Èbibi 2026
+3:25
+Fídíò,
+Wọ́n pe pásítọ̀ kó wá ṣe ìṣọ́ òru ní ṣọ́ọ̀ṣì ni káwọn agbébọ̀n tó yìnbọn paá – Aráàlú sọ̀rọ̀ lórí ìkọlú àwọn agbébọn sí ṣọ́ọ̀ṣì kan l'Ekiti
+, Duration 3,25
+4 Èbibi 2026
+3:19
+Fídíò,
+"Igede Ekiti ni ilé Osun, omi rẹ̀ sàn dé Osogbo ni, ohun tó mú u yíra padà kò di odò ńlá rèé"
+, Duration 3,19
+1 Èbibi 2026
+1:06
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,06
+10 Òkùdu 2026
+Ìṣọ́ òru di ibùdó ẹ̀jẹ̀ níjọ CAC Eda Oniyo l‘Ekiti, agbébọn pa pásítọ̀, jí ọ̀pọ̀ ọmọ ìjọ gbé lọ
+29 Ìgbé 2026
+Ọba kì í ṣe òṣèlú, Olubadan, ẹ jáwọ́ níbẹ̀ kẹ́ ẹ má baà mú àrífín wá - Balogun Olubadan
+18 Ìgbé 2026
+4:01
+Fídíò,
+Omi Arinta, omi ńlá tó máa ń yọ̀ nígbàkúgbà tó bá rí ènìyàn ní àyíká rẹ̀
+, Duration 4,01
+3 Ẹrẹ̀nà 2026
+3:38
+Fídíò,
+Ilupeju Ekiti: Ìlú tí ọmọ bíbí rẹ̀ kò gbọdọ̀ ṣe oògùn owó
+, Duration 3,38
+28 Èrèlè 2026
+Ọfà ni wọ́n ta mọ́ mí tó sọ mi di arọ, àwọn tó wà nídìí ọ̀rọ̀ mi kò jáwọ́ lẹ́yìn tí mo gbádùn tán - Ọ̀rọ̀ tí Okemesi sọ kó tó kú
+26 Èrèlè 2026
+INEC kéde orúkọ àwọn olùdíje fún ìbò Gómìnà Ekiti lọ́dún 2026, olùdíje fẹ́gbẹ́ òṣèlú PDP kò sí níbẹ̀, ìdí rèé
+30 Ọ̀pẹ̀̀ 2025
+Ọ̀rọ̀ di gbas-gbos láàárín Makinde àti Fayose lórí ₦50bn tí Fayose ní Tinubu fún ìpínlẹ̀ Oyo lórí ìbúgbàmù Bodija n'Ibadan
+29 Ọ̀pẹ̀̀ 2025
+5:37
+Fídíò,
+"Àwọn dókítà yọ kíndìnrín mi láì sọ fún mi, oṣù kẹta rèé tí mi ò lè tọ̀, ṣe ni inú mi ń wú tí mo bá jẹun kékeré"
+, Duration 5,37
+23 Ọ̀pẹ̀̀ 2025
+3:56
+Fídíò,
+Ọba ìlú Epe Ekiti fi àṣẹ ìṣẹ̀mbáyé ṣépé fáwọn ọmọ ìlú, ìlú bá fárígá fìbínú lé nílùú
+, Duration 3,56
+15 Ọ̀pẹ̀̀ 2025
+Olórí ọ̀dọ́, Afọbajẹ àti ẹgbẹ́ obìnrin ní Epe Ekiti ṣàlàyé ìwà ẹ̀gbin tí ọba hù, tí wọ́n ṣe lé e kúrò nínú ìlú
+13 Ọ̀pẹ̀̀ 2025
+Mo fẹ́ kí wọ́n sìnkú mi láàárín ọ̀sẹ̀ mẹ́rin tí mo bá jáde láyé - Ayodele Fayose
+15 Bélú 2025
+Ọmọ orílẹ̀èdè Mexico joyè Gbáwoníyì ní Ekiti, ó ní àṣà Yoruba kò gbọdọ̀ parun
+8 Bélú 2025
+Wo Ọba kan nílẹ̀ Yorùbá tí ilé ẹjọ́ ní kí wọ́n yẹgi fún torí ó jí ọmọ ọdún kan láti fi ṣe ètùtù
+8 Owewe 2025
+Ìyá tí wọ́n pa ọmọ rẹ̀ torí obìnrin l'Ekiti ń bèèrè ìdájọ́ òdodo
+6 Owewe 2025
+Mọ̀ síi nípa ọdún Udiroko, àjọ̀dún tó ń sàmì ọdún tuntun nílùú Ado Ekiti?
+20 Ògún 2025
+Ọwọ́ ọlọ́pàá tẹ afurasí tó jí ìkókó ní Ekiti, wọn rí ọmọ tuntun náà gbà padà
+6 Ògún 2025
+Page
+1
+nínú
+14
+1
+2
+3
+4
+5
+6
+7
+14
+Tókàn
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f1d8/live/2355c6c0-8bb9-11f0-9513-6500cffb25f5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f2c/live/214e9970-55ca-11f1-adcb-c17fd6ea17a6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/033c/live/a755b810-dfdb-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.topics.cqywjwv55ywt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acqywjwv55ywt]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ipinl%E1%BA%B9%2520Ekiti]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87d9/live/ef336bc0-c242-11f0-8052-6dceed777eed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/18c3/live/c17ce210-bbe4-11f0-8252-53776b9338e4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/06df/live/927c5500-d99d-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cccc/live/b9516490-d41b-11f0-aae0-a150da5fcfef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/59b2/live/9ee6ff40-72f8-11f0-ae1b-6136eac144e6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36f7/live/894bdd50-4baa-11f1-ab7c-8f5ba6f1c1f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/40a4/live/401e3390-e579-11f0-940f-0db71993e405.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2617/live/5e02b7c0-3aa4-11f1-9480-e5fcbe143b8e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe27/live/3a19cb70-6e0b-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b76e/live/4be14e50-545b-11f1-a996-23a66636b2cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f0a/live/6081b130-1336-11f1-ab49-071111eed6a7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f10/live/07980a00-43a7-11f1-9d89-8526d1435c1c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2435/live/73a697b0-8a80-11f0-b4ed-15140726731b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f66/live/eface7b0-60d6-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ea0/live/81efb5a0-17a1-11f1-801d-ed3cff6bf876.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1094/live/f32270b0-e4a6-11f0-86bc-7f4eee801597.jpg.webp
+  ... and 5 more

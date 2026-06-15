@@ -1,0 +1,84 @@
+URL        : https://www.bbc.com/sport/darts
+TITLE      : Darts Results, Scores &amp; Latest News - BBC Sport
+SCRAPED    : 2026-06-11T15:45:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (123 words, 49 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+Darts
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted29 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted28 May
+- Attribution
+- Posted28 May
+- Attribution
+- Posted27 May
+- Attribution
+- Posted27 May
+- Attribution
+- Posted26 May
+- Attribution
+- Posted21 May
+- Attribution
+- Posted21 May
+- Attribution
+- Posted18 May
+- Attribution
+- Posted14 May
+- Attribution
+- Posted14 May
+- Attribution
+- Posted12 May
+- Attribution
+- Posted11 May
+- Attribution
+- Posted8 May
+- Attribution
+- Posted7 May
+- Attribution
+- Posted7 May
+- Attribution
+- Posted5 May
+- Attribution
+- Posted1 May
+- Attribution
+- Posted30 April
+- Attribution
+- Posted30 April
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ac45/live/9b365200-59e4-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/69e8/live/d37565a0-5adb-11f1-a816-bbe88eee7ef6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7972/live/49eb3db0-48b5-11f1-90e6-350a323e11ac.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/652a/live/91ef96f0-4fe1-11f1-b25f-11d991ea08a3.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b043/live/4fba27b0-5b2a-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4ded/live/4bbdf540-61f8-11f1-84e9-173a64a8e10a.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a6f1/live/55703c00-5ae7-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d2df/live/82553020-5558-11f1-b427-e5f9d829c03e.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4f7d/live/f937aee0-4f75-11f1-9bf8-a147799c023a.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3abe/live/9ad3e750-4ae9-11f1-bd52-e755d604ece4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e117/live/7424bd50-5b42-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/73d3/live/b5d689c0-63e6-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b0a0/live/a12a1c10-4def-11f1-8191-8bac3ae59130.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a5ed/live/47bfaf90-5926-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/48b7/live/6abb3a40-52fb-11f1-a254-dfebbd019402.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6d6e/live/d2a3b000-44dd-11f1-ac78-2112837ce2aa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/404d/live/5e3655e0-fd22-11f0-b988-cf853dfdf506.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3391/live/95a8e690-453a-11f1-a613-4794dd5170f2.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d958/live/a05fc940-4d15-11f1-8bc5-29e986c81a72.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6043/live/00ef9bd0-44ad-11f1-a323-5fb501c33fac.jpg
+  ... and 4 more

@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0nm1967/watch
+TITLE      : 'I was told I had months to live. Now I've been born again'
+SCRAPED    : 2026-06-11T15:31:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (57 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'I was told I had months to live. Now I've been born again'
+Tracey Emin is one of Britain's most uncompromising artists. From My Bed to her landmark retrospective at Tate Modern, her work has laid bare love, loss and vulnerability.
+Now in recovery from cancer, Emin reflects on survival, legacy and a renewed urgency to create.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07b7pjb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08xmpyh.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07nj5b4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07dtcq3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ky7326.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09blkfv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0994qbp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cypjgf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gq5zc4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07nj4zk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

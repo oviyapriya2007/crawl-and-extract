@@ -1,0 +1,35 @@
+URL        : https://www.bbc.com/yoruba/articles/c87e81lzqqvo
+TITLE      : Kò ṣe é má gbọ̀ ọ́ - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (180 words, 16 lines)
+MEDIA      : 5 images
+────────────────────────────────────────────────────────────
+
+Kò ṣe é má gbọ̀ ọ́
+Ẹgbẹ APC ati Accord koju ara wọn nipinlẹ Osun, eeyan kan ku, ọpọ farapa.
+Lasiko tawọn ọmọ ẹgbẹ APC n wọde atilẹyin fun oludije ipo gomina, Bola Oyebamiji lọjọ Iṣẹgun.
+Rogbodiyan bẹ silẹ latari iwe ipolongo ibo ẹgbẹ Accord tawọn kan bẹrẹ si i faya.
+Lọrọ ba di yọbẹ, yada atibọn.
+Ka idi ti Gomina Adeleke ṣe ke gbajare ẹ gba mi si Tinubu ati DSS lori ọrọ yii loju opo wa
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;………………….
+Apa wa ka awọn agbebọn to n daamu Naijiria, ta a ba ri awọn oniṣẹṣe tootọ.
+Ijọba ko le fi ẹgbẹrun kan kurani ati miliọnu kan bibeli jagun igbesunmọmi.
+Akojọpọ awọn oniṣẹṣẹ kaakiri ipinlẹ Yoruba ti BBC ba sọrọ lori ọna abayọ si igbesunmomi
+Kan soju opo wa fun ohun ti wọn ni kijọba ṣe.
+……………………………………………………………………….
+Idije Ife ẹyẹ agbaye ọdun 2026 yoo bẹrẹ lọla Ọjọbọ.
+Orilẹede mejidinlaadọta ni yoo kopa amọ Naijiria ko si nibẹ.
+Dakun ṣalaye awọn to n kopa ati isọri wọn lapapọ.
+Kan si BBC.COM/YORUBA lati mọ awọn to n kopa, isọ̀rí, pápá iṣere atawọn nnkan mii.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6fcb/live/b99f4e50-64a6-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.c87e81lzqqvo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac87e81lzqqvo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[K%C3%B2%2520%E1%B9%A3e%2520%C3%A9%2520m%C3%A1%2520gb%E1%BB%8D%CC%80%2520%E1%BB%8D%CC%81]&amp;x11=[2025-07-31T13%3A17%3A12.259Z]&amp;x12=[2026-06-10T14%3A10%3A26.442Z]&amp;x13=[Boko%2BHaram~Culture~Politics~All%2BProgressives%2BCongress~National%2Bsecurity~Osun%2Bstate~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[0b037f5a-dd64-4760-89b8-c830a6f0ddd8~6a73afa3-ea6b-45c1-80bb-49060b99f864~75612fa6-147c-4a43-97fa-fcf70d9cced3~95ef5951-ee2e-44a8-a085-30b8864691e8~b46d0167-5dc3-417e-8c4b-a73e2c81f3a0~f213db91-b464-4919-9c27-c42faf0c0744~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Boko%2BHaram~Culture~Politics~All%2BProgressives%2BCongress~National%2Bsecurity~Osun%2Bstate~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f0d4/live/f3ba0840-6407-11f1-9079-0f9adc5d3034.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1110/live/9051df70-64bc-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

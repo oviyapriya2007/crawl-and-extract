@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/reel/video/p0gcbkjs/watch
+TITLE      : Sweden’s innovative solution to powering electric cars
+SCRAPED    : 2026-06-11T15:32:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (48 words, 2 lines)
+MEDIA      : 24 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Sweden’s innovative solution to powering electric cars
+Sweden is exploring the possibility electric roads which charge electric vehicles as they drive. Adrienne Murray paid a visit to a demonstration project in the south of the country where a new type of technology is being put through its paces.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fbt4ch.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gb2q9t.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gjtpt1.jpg.webp
+  ... and 4 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

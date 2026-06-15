@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/culture/music
+TITLE      : BBC Culture | Music
+SCRAPED    : 2026-06-11T15:26:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (848 words, 1 lines)
+MEDIA      : 29 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+MusicI wanted to quit Eurovision twice - then won it, says Bangaranga singer DaraThe Bulgarian singer says her historic victory in Vienna came close to never happening.See moreLatest headlinesTeacher abandons holiday to duet with Ed SheeranPetty, jealous or insecure? Olivia Rodrigo on songwritingOlivia Rodrigo sings about heartbreak but she's already chosen her wedding songSir Mick Jagger performs impromptu pub gigCancelling 2027 festival 'not an easy decision'FeaturesKraftwerk's Radioactivity: From eerie 1970s track to anti-nuclear protest anthemFifty years old this month, Kraftwerk's single Radioactivity was a groundbreaking track that morphed into the German electronic pioneers' most political protest song.The tiny Tokyo shrine where people pray for concert ticketsIn Japan, "idol worship" can be surprisingly literal, as superfans pray for coveted concert tickets at a centuries-old shrine.The kitsch '60s act that dominated the US chartsIn the middle of the 1960s rock revolution, a jazz trumpeter smashed chart records and briefly became bigger than the Beatles. Now aged 91, Herb Alpert talks to the BBC.Michael Jackson biopic set to be a controversial hitA new film about Michael Jackson's extraordinary but troubled life is due to open in cinemas. It's tracking to be very popular – but will it tell the full story?Wired headphone sales are exploding. What's with the Bluetooth backlash?Is the return of wired headphones driven by a simple desire for better sound quality or is it part of a backlash against modern tech? Thomas Germain tries to find out.The lifelong benefits of making musicFrom helping people cope with age-related disorders to altering our perception of physical pain, music's impact on our bodies can ring loud.WatchEd Sheeran has already planned his posthumous albumThe musician has plans to release a posthumous album and even reveals the name he has in mind.MusicBruce Springsteen joins surprise radio call with Sam FenderJeremy Allen White dials the boss live on air - then Stephen Graham gets Sam Fender to join the call.MusicTaylor Swift shows off engagement ringThe pop star describes the proposal from Travis Kelce that broke the internet.Film & TVInside the 1950s house that shaped a British rock legendSir Paul McCartney's childhood home in Liverpool offers a rare glimpse into the early life of a global icon.BBC SelectWhy Elton John burst into tears after recording a songThe musician explains a heavy moment thinking about the lyrics of a song from his forthcoming album.MusicHow a performance lab is putting musicians to the test BBC Click visits a simulator lab that allows musicians to practice performance in real-world conditions.InnovationMore music1 day agoModel who alleges Kanye West choked her tells BBC she felt 'suffocated and scared'West claims the encounter on a music video set was part of a "provocative theatrical performance".1 day ago2 days agoAriana Grande and Ethan Slater split after three yearsThe pair met on the set of the first Wicked movie, for which Grande received an Oscar nomination.2 days ago2 days agoChaka Khan and Simple Minds to headline Radio 2 in the ParkThe three-day flagship event is set to take place between 11 and 13 September in City Park, Stirling.2 days ago3 days agoFestival tent 'like a scene from Final Destination'Organisers of the Weston-super-Mare event say they have received positive and constructive feedback.3 days ago3 days agoStormzy among stars remembering killed Grammy winnerThe musician whose real name was Mark Orabiyi - was "a gem", rapper Wretch 32 said.3 days ago3 days agoFrom rappers to rock: Everything you need to know about BelsonicAll you need to know about the annual Belfast festival as it gears up for 10 nights of music over three weeks in Ormeau Park.3 days ago4 days agoRagas and symphonies: Indian maestro Ilaiyaraaja is still reshaping music 50 years onFifty years after his debut, Ilaiyaraaja remains one of the most celebrated composers in Indian cinema.4 days ago5 days agoThe Script play surprise gig at Irish pubDaniel Harkin, the surprised manager of The Four Provinces says the offer came out of the blue.5 days ago5 days agoYoung people team up with Lottery Winners to write hometown anthemYoung people in Leigh team up with the indie chart-toppers to write a song championing their hometown.5 days ago5 days agoWeekly round-up: Stories you may have missedHere is our selection of stories from the Channel Islands that you may have missed.5 days ago5 days agoFestival boss 'praying' for end to US-Iran warLee Martin, organiser of Lakefest, says he is expecting a "major increase" in costs this year.5 days ago5 days agoWhen will Taylor Swift get married? Fans have some ideasSwifties worldwide are looking for clues about the superstar's nuptials to American football star Travis Kelce.5 days ago6 days agoSinger Fally Ipupa's pride at being given major DR Congo honourHe follows the late great Papa Wemba in becoming a knight of the National Order of the Leopard.6 days ago6 days agoAudience musician steps in to save La La Land concertA musician in the audience of a La La Land concert stepped in to save it.6 days ago6 days ago'I never expected to sing it to a dog!', Tim WheelerWheeler is the singer and guitarist for the band Ash, which was formed in Downpatrick in County Down in 1992.6 days ago12345...7
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cb24/live/d6ee5cb0-6313-11f1-aecd-df176a37a192.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/22ed/live/336c83c0-5f2e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f8a7/live/ac0c5440-602d-11f1-a33a-8765d90528ad.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m709wd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b895/live/0b86b6e0-60d3-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/abed/live/9a04c6a0-5da4-11f1-baa9-1f66f2ed2a5f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fedf/live/19af0a40-61b6-11f1-bd2b-bf85d34aede9.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1681/live/3cb21e10-63e6-11f1-a3a0-bfd230095adb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nf1b2x.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n0mtz2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lxygzh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mcjkpb.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7aff/live/d3b722b0-60f3-11f1-a1a9-f9b22d7f0b50.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kjgrpp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kpwv9z.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhtzxv.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/07a7/live/aa337750-60b6-11f1-9b5a-5531746793c9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b890/live/dac42590-634f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nfqvnp.jpg.webp
+  ... and 9 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

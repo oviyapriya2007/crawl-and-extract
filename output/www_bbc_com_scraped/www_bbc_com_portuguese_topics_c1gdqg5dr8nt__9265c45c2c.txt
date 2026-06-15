@@ -1,0 +1,130 @@
+URL        : https://www.bbc.com/portuguese/topics/c1gdqg5dr8nt
+TITLE      : Rússia - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:07
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (560 words, 95 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Rússia
+Por que Xi Jinping visita a Coreia do Norte — e o que está em jogo na disputa com a Rússia
+8 junho 2026
+Como Putin controla cada detalhe de sua imagem e a usa como instrumento de poder na Rússia
+7 junho 2026
+Zelensky propõe encontro com Putin e cessar-fogo: 'A escolha agora é sua, chega de guerra'
+4 junho 2026
+Rússia faz um dos maiores ataques à Ucrânia em meses e deixa rastro de mortes e destruição em várias cidades
+2 junho 2026
+'Rússia cruzou mais uma linha': a reação da UE e da Otan após drone russo atingir prédio na Romênia
+29 maio 2026
+1:53
+Vídeo,
+Como guerra leva mulheres na Ucrânia a se tornarem barriga de aluguel — e por que prática está sob 'ameaça'
+, Duration 1,53
+26 maio 2026
+O 'último cidadão soviético': o cosmonauta 'abandonado' no espaço há 35 anos durante o colapso da União Soviética
+23 maio 2026
+Por que a Rússia faz o maior exercício militar com arsenal nuclear das últimas décadas
+21 maio 2026
+O que Vladimir Putin e Xi Jinping discutiram na visita do presidente russo a Pequim uma semana após viagem de Trump à China
+20 maio 2026
+O monumento na Coreia do Norte que pode revelar quantos soldados do país morreram na guerra entre Rússia e Ucrânia
+19 maio 2026
+China e Rússia juntas: o que realmente mantém os dois países unidos
+19 maio 2026
+Robôs x robôs: o que operação na Ucrânia revela sobre a guerra do futuro
+17 maio 2026
+Como ataque brutal a festa de uma mulher revela ascensão de grupo paramilitar russo
+15 maio 2026
+Como a Ucrânia conseguiu usar a seu favor o tremendo impacto da guerra no Irã
+11 maio 2026
+As guerras na Ucrânia e no Irã são parte de uma mesma guerra mundial, diz professor americano
+9 maio 2026
+Rússia: o que desfile sem tanques no Dia da Vitória revela sobre a guerra na Ucrânia
+8 maio 2026
+As imagens de satélite de nova ponte entre Coreia do Norte e Rússia que sinalizam relação próxima entre os países
+7 maio 2026
+'Podemos atingir alvos a 2 mil km': por dentro da base secreta da Ucrânia que lança drones que matam milhares de soldados da Rússia todos os meses
+6 maio 2026
+29:44
+Vídeo,
+40 anos do desastre de Chernobyl: o que aconteceu no maior acidente nuclear da história
+, Duration 29,44
+28 abril 2026
+2:30
+Vídeo,
+'Fizeram amor para aliviar a dor': Nobel relembra o horror de Chernobyl 40 anos depois
+, Duration 2,30
+28 abril 2026
+'Fugi descalça, vestida de noiva': a lembrança traumática do último casamento em Chernobyl, 40 anos após pior acidente nuclear da história
+24 abril 2026
+Lula pede regulação global das redes sociais: 'Muito ódio, promiscuidade, sexo e jogatina'
+18 abril 2026
+'Estamos vendo você': o recado do Reino Unido à Rússia em acusação de atividade 'maligna' que ameaçava infraestrutura submarina na costa britânica
+10 abril 2026
+O que é o lado oculto da Lua e por que é importante estudá-lo
+8 abril 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b7e/live/2858f9d0-542c-11f1-bd9c-8db586c51fbd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/acfd/live/327186e0-3b1c-11f1-b1b8-59274407f83c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9638/live/a2f93d80-447d-11f1-88ff-575186ed76aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/48fb/live/eaf67f90-3a4a-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0bf/live/159cb490-48c3-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aec8/live/383069d0-49f8-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71f5/live/873cfa10-5377-11f1-ba02-4b5b8fc65c30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1555/live/457bb460-5e47-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cf6/live/c2e09010-56cc-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/abcc/live/8dc39600-4a3a-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e593/live/2f2d8410-4941-11f1-861c-270dbba6d6ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba7b/live/11618360-536d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bcc6/live/dc30a4f0-4331-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d35/live/f4bbabc0-60d0-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8cc7/live/e25b3560-4e04-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bfb6/live/d2906a10-4896-11f1-b55d-0f258dce1735.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c1gdqg5dr8nt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1gdqg5dr8nt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[R%C3%BAssia]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f763/live/36d086c0-496b-11f1-8708-4f6b126b8cbf.jpg.webp
+  ... and 5 more

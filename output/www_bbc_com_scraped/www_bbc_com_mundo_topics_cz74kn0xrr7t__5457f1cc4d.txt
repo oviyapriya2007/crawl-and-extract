@@ -1,0 +1,128 @@
+URL        : https://www.bbc.com/mundo/topics/cz74kn0xrr7t
+TITLE      : Cáncer - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (585 words, 93 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Cáncer
+Lo que un avance contra la caída del cabello puede significar para mujeres como yo
+6 junio 2026
+Por qué la aspirina puede ayudar a reducir el riesgo de desarrollar algunos tipos de cáncer intestinal
+22 abril 2026
+"Es increíble, como ciencia ficción": los nuevos tratamientos con inmunoterapia que están eliminando el cáncer
+14 abril 2026
+La IA encontró mi cáncer de mama porque era demasiado pequeño para ser detectado por el ojo humano
+2 abril 2026
+Muere a los 43 años Leonid Radvinsky, el dueño de OnlyFans que revolucionó el mundo del porno
+23 marzo 2026
+Documental BBC: la estafa global a niños con cáncer
+20 marzo 2026
+Casi pierdo la lengua por un cáncer y ahora alerto a otros hombres sobre el riesgo del virus del papiloma humano
+17 febrero 2026
+Cómo reconocer a tiempo los síntomas del cáncer de colon, la enfermedad por la que murió el actor James Van Der Beek a los 48 años
+12 febrero 2026
+La inspiradora historia de dos primos adolescentes que viven con tumores cerebrales inoperables
+5 febrero 2026
+Los tumores de más de 100 años de antigüedad que podrían guardar el secreto de por qué están aumentando los casos de cáncer de intestino en jóvenes
+24 enero 2026
+5 razones para mirar el futuro con optimismo
+1 enero 2026
+Muere a los 35 años Tatiana Schlossberg, nieta de John F. Kennedy, un mes después de anunciar que tenía cáncer terminal
+30 diciembre 2025
+El esperma de un donante con un gen cancerígeno se utilizó para concebir a casi 200 niños: "Varios desarrollaron tumores y algunos ya han muerto"
+10 diciembre 2025
+"Realmente pensé que iba a morir": la innovadora terapia que les salvó la vida a pacientes con un cáncer de sangre incurable
+9 diciembre 2025
+Qué es la leucemia mieloide aguda, el agresivo cáncer terminal que padece la nieta del expresidente John F. Kennedy
+25 noviembre 2025
+Tatiana Schlossberg, nieta de John F. Kennedy, anuncia a los 35 años que tiene cáncer terminal
+23 noviembre 2025
+"Mis amigas no me dejaban ir a ninguna cita médica sola. Nada te hace tan fuerte contra el cáncer como el afecto": Berta Rojas, la artista que le dio el primer Latin Grammy a Paraguay tras superar el cáncer de mama
+19 octubre 2025
+Cómo se está usando el ultrasonido para destruir el cáncer sin cirugía
+12 octubre 2025
+La joven que murió a los 27 años de un cáncer que fue ignorado por los médicos e inspiró una nueva guía en Reino Unido
+25 septiembre 2025
+El escándalo de los protectores solares en Australia, el país con las tasas de cáncer de piel más altas del mundo
+12 septiembre 2025
+"Nuestra hermana murió por las teorías conspirativas de nuestra madre sobre el cáncer"
+30 junio 2025
+Cómo la donación de un desconocido que vivía al otro lado del mundo me salvó la vida
+5 junio 2025
+Diagnostican una forma "agresiva" de cáncer de próstata al expresidente de Estados Unidos Joe Biden
+20 mayo 2025
+Qué es la escala de Gleason que valora la gravedad del cáncer de próstata como el que sufre el expresidente de EE.UU. Joe Biden
+19 mayo 2025
+Página
+1
+de
+9
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e96/live/fe0bd640-4dea-11f0-a466-d54f65b60deb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed01/live/2c3845a0-446f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a4e5/live/fd26c170-3ae6-11f0-9b36-75be5ac2a538.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f23/live/a7d7c1e0-26bf-11f1-8e76-0980f24c4126.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f98/live/4d34ba60-ca24-11f0-97da-d5d25c7170a0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f6d/live/fad3ec70-ed4e-11f0-97f1-59b209113382.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3042/live/3de63510-8a4c-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e05/live/317ad670-dff9-11f0-a2de-33898a73620d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9e8/live/3d0a1200-9957-11f0-9789-e38e7689efaf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/70aa/live/c97b1760-a605-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/970b/live/af329d70-374f-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80fa/live/45bd06b0-d5dd-11f0-b33e-1f14457e259b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f0e/live/7b4c0010-34a2-11f0-8947-7d6241f9fce9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9bc/live/574b12b0-1bbe-11f1-964c-87b629a369ca.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/65ae/live/c20e07e0-d435-11f0-8642-e5058b210012.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58c3/live/ebb2f1a0-3426-11f0-8947-7d6241f9fce9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee34/live/a9b1ea70-23dd-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47c8/live/cdf92fd0-02a7-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8867/live/6d1c57e0-a448-11f0-8a21-ff96e44d1cc2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a5b/live/b6618ba0-3d9a-11f1-ac78-2112837ce2aa.jpg.webp
+  ... and 5 more

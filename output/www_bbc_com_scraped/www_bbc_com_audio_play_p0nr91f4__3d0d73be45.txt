@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/audio/play/p0nr91f4
+TITLE      : BBC Audio | Global News Podcast | US launches fresh attacks on Iran
+SCRAPED    : 2026-06-11T15:31:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (268 words, 11 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Global News Podcast
+US launches fresh attacks on Iran
+11 June 2026
+26 minutes
+Available for 89 days
+The United States says it's now completed the latest wave of airstrikes on Iran early Thursday morning local time. Iran says it responded with attacks of its own. Earlier on Wednesday, President Trump promised to keep up military pressure on Tehran because Iranian leaders were taking “too long to negotiate”. Also, on the eve of the men's football World Cup kicking off in Mexico the boss of FIFA, Gianni Infantino, has defended the handling of the event amid mounting criticism. Billionaire Microsoft founder, Bill Gates, has faced a US congressional committee keen to learn more about his relationship with the dead sex offender, Jeffery Epstein. In Northern Ireland, crowds gathered for a second night of anti-immigration unrest in parts of Belfast, following a stabbing in the city. And Nigeria is preparing to repatriate its citizens from South Africa following weeks of protests and attacks on illegal migrants across the country.
+The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
+Get in touch: globalpodcast@bbc.co.uk
+Photo: USS Michael Murphy (DDG 112) launches Tomahawk cruise missiles against multiple targets in Iran.
+Credit: U.S. Central Command.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr91hj.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

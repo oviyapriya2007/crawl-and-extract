@@ -1,0 +1,90 @@
+URL        : https://www.bbc.com/somali/articles/cy025vp9992o
+TITLE      : Maxaa sababay inuu xumaado xiriirka Imaaraadka Carabta ee Soomaaliya iyo qaar ka mid ah dalalka Carabta? - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1222 words, 55 lines)
+MEDIA      : 26 images
+────────────────────────────────────────────────────────────
+
+Maxaa sababay inuu xumaado xiriirka Imaaraadka Carabta ee Soomaaliya iyo qaar ka mid ah dalalka Carabta?
+- Author, Axmed Rawaba
+- Role, BBC
+- Published
+- Waqtiga akhriska: 6 daqiiqo
+Imaaraadka Carabta waa dalka labaad ee ugu dadka badan Khaliijka Carabta kadib Sacuudiga, iyadoo ay ku nool yihiin in ka badan 11 milyan oo qof. Hase yeeshee, 90% dadkaas waa ajaanib ka kala yimid ku dhowaad 200 jinsiyadood, badankoodna ka yimid Hindiya, Pakistan iyo Bangladesh. Dadka Hindida ah ayaa gaaraya 38.45% ka mid ah dadka dalka.
+Dadka haysta jinsiyadda Imaaraadka waxay gaarayaan 1.31 milyan (tirakoob 2025). Raggu waxay ka yihiin 63.8%, halka dumarku yihiin 36.2%, taas oo ay sabab u tahay tirada shaqaalaha ajaanibta ah ee keligood yimaada.
+Dakhliga guud ee gudaha (GDP) ee Imaaraadku waa 504 bilyan oo doollar, halka UK ay tahay 3.3 tirilyan. Dakhliga qofkiiba Imaaraadka waa qiyaastii 53,000 doollar.
+Dhaqaalaha Imaaraadka wuxuu si weyn ugu tiirsan yahay shidaalka, oo ka ah 30% GDP-ga iyo 41% dakhliga dowladeed. Waxay soo saaraan 3.38 milyan oo foosto maalintii, kaydkooduna waa 113 bilyan oo foosto.
+Heshiisyada Abraham
+Imaaraadka wuxuu sanadkii 2020 saxiixay heshiisyada Abraham si uu xiriir ula sameeyo Israa'iil, isaga iyo Baxreyn, Morocco iyo Sudan. Wuxuu sheegay tallaabadaasi inay ahayd "in la joojiyo in Israa'iil ku darto Dhulka Galbeed".
+Ganacsiga labada dal ayaa si weyn u kordhay — laga bilaabo 160 milyan oo doollar 2020 ilaa 2.3 bilyan sanadkii 2023.
+Intii lagu jiray dagaalka Qasa, Imaaraadku wuxuu cambaareeyay weerarkii Xamaas ee 7 Oktoobar 2023, wuxuuna ku baaqay xabbad joojin degdeg ah. Ganacsiga Imaaraadka iyo Israa'iil ayaa sii socday, iyadoo dhaqaalaha Imaaraadka uu kordhay 11 boqolkiiba intii u dhaxaysay 2023 iyo 2024.
+Xiriirka Iiraan
+Imaaraadku wuxuu ka mid ahaa dalalkii go'doomiyay Qadar 2017 ilaa 2021, isaga oo ay weheliyaan Sacuudiga, Baxreyn iyo Masar, isagoo ku eedeeyay "taageeridda argagixisada" iyo xiriir dhow oo ay la leedahay Iiraan.
+Imaaraadku wuxuu dalbanayaa saddex jasiiradood oo Iiraan ay gacanta ku hayso: Abu Musa, Tunb weyn iyo Tunb yar. Muhiimadda jasiiradahani waa inay ku yaallaan Marinka Hormuz, oo uu maro qiyaastii rubuc ganacsiga saliidda ee adduunka iyo sidoo kale gaaska dabiiciga ah iyo bacriminta.
+Hase yeeshee, xaqiiqdu waxay tahay in Imaaraadku yahay dalka Khaliijka ugu xiriirka badan Iiraan ganacsi ahaan. Tirakoobyada 2023 iyo 2024 waxay muujinayaan inuu yahay lammaanaha ganacsi ee labaad ee ugu weyn Iiraan kadib Shiinaha.
+Ganacsiga labada dal wuxuu kor uga kacay 11 bilyan oo doollar ilaa 24 bilyan 2020/2021. Marka la barbar dhigo, ganacsiga Imaaraadka iyo Maraykanka 2012 ma dhaafin 22 bilyan.
+Markii Sacuudigu joojiyay xiriirka Iiraan 2016, Imaaraadku wuxuu hoos u dhigay wakiilladiisa diblomaasiyadeed, balse xiriirka ammaanka iyo dhaqaalaha ayaa dib u xoogaystay 2019.
+Calooshood u shaqeystayaasha Yemen
+Warbixinada qotada dheer iyo wararka BBC Somali oo toos kuugu imanaaya WhatsApp.
+Halkaan kaga soo biir
+Dhamaadka xayeysiinta
+Imaaraadku wuxuu ku biiray 2015 isbahaysiga milatari ee uu hoggaaminayo Sacuudiga ee Yemen, si looga hortago Xuutiyiinta ay taageerto Iiraan. Dhulka Imaaraadka ayaa marar badan lala beegsaday gantaallo ay Xuutiyiintu rideen.
+Sanadkii 2019 ayuu ku dhawaaqay "ka bixitaanka milatari" ee Yemen. Si kastaba, wuxuu sii hayay "ciidamo gaar ah" oo uu sheegay in ay la dagaallamayaan "argagixisada". Taas macnaheedu waxa uu ahaa inuusan si toos ah uga qeyb qaadan dagaalka lagula jiro Xuutiyiinta.
+Baaritaan BBC-du sameysay ayaa muujiyay in Imaaraadku tan iyo 2015 uu shaqaaleysiiyay askar Maraykan ah si ay u fuliyaan dilal siyaasadeed oo Yemen ka dhacay, kuwaasoo inta badan lagu bartilmaameedsaday hoggaamiyeyaasha xisbiga Islaax.
+Imaaraadku wuu diiday dilka shacabka wuxuuna sheegay in hawlgalladiisu ay beegsanayaan Al-Qaacida iyo kooxda Daacish. Si kastaba, baaritaanka BBC wuxuu muujiyay in uu shaqaaleysiiyay xubno hore uga tirsanaa kooxahaas si ay uga mid noqdaan hay'adihiisa ammaanka ee Yemen.
+Ka saaridda go'doominta Bashaar Al-Assad
+Jaamacadda Carabta waxay sanadkii 2011 hakisay xubinnimada Suuriya, iyadoo ka dalbatay maamulka Bashaar al-Assad inuu "ilaaliyo shacabka" intii ay socotay colaadda.
+Laakiin 2018, Imaaraadku wuxuu dib u furay safaaraddiisa Dimishiq. Sanadkii 2020 ayuu Maxamed bin Zayed la hadlay Bashaar al-Assad, isagoo u soo bandhigay caawimaad la xiriirta xanuunka Covid-19.
+Sanadkii 2022 ayuu Bashaar al-Assad booqday Imaaraadka — booqashadii ugu horreysay ee dal Carbeed tan iyo markii dagaalku billowday 2011.
+Imaaraadku wuxuu si joogto ah u riixayay in Suuriya dib loogu soo celiyo Jaamacadda Carabta, taas oo dhacday May 2023.
+Liibiya
+Kadib dilkii Muammar Qadaafi 2011, Liibiya waxay gashay dagaal sokeeye. Imaaraadku wuxuu ka mid ahaa dalal taageeray dhinacyo kala duwan.
+Sanadkii 2014, diyaarado uu leeyahay Imaaraadka ayaa weeraray maleeshiyaad Islaami ah.
+BBC waxay sheegtay in diyaarado aan duuliye lahayn oo Imaaraadku leeyihiin ay dileen 26 arday oo ku jiray dugsi milatari oo ku yaalla Tripoli sanadkii 2020.
+Imaaraadku wuu diiday inuu ku lug lahaa faragelin milatari wuxuuna sheegay inuu taageerayo dadaallada nabadda ee Qaramada Midoobay.
+Dagaalka sokeeye ee Suudaan
+Warbixin ay wakaaladda wararka ee Reuters daabacday ayaa sheegtay in Imaaraadku dhisay xarun milatari oo lagu tababaro kumannaan ka tirsan Ciidanka Taageerada Degdegga ah (RSF).
+Dawladda Suudaan waxay dacwad ka gudbisay Imaaraatka, iyadoo ku eedaysay ka qeybqaadasho xasuuq. Waxay sheegtay in Imaaraadku siiyo hub iyo rasaas kooxda RSF.
+Imaaraadku wuxuu ku tilmaamay eedeymahaas "olole dacaayad ah", maxkamadduna way diidday dacwadda sabab la xiriirta awooddeeda.
+Soomaaliya iyo Israa'iil
+Bartamihii Janaayo, dowladda Soomaaliya waxay ku dhawaaqday inay baabi'isay heshiiskii iskaashiga amniga iyo maamulka dekedaha ee ay la saxiixatay Imaaraadka Carabta. Khudbad uu telefishinka ka jeediyay, madaxweynaha Soomaaliya Xasan Sheekh Maxamuud ayaa ku eedeeyay xukuumadda Abu Dhabi inay "ku xadgudubtay madax-bannaanida iyo xorriyadda dalkiisa."
+Hadalkaasi wuxuu tixraacayaa aqoonsiga Israa'iil ee Somaliland inay tahay dal madax-bannaan, tallaabadaas oo ay dowladda federaalka ee Muqdisho u aragto mid jabinaysa midnimada dhuleed iyo madax-bannaanideeda. Soomaalidu waxay aaminsan yihiin in Imaaraadku door muhiim ah ka qaatay tallaabadaas ay qaadday xukuumadda Benjamin Netanyahu.
+Bishii Diseembar ee la soo dhaafay, Israa'iil ayaa noqotay dalka ugu horreeya adduunka ee aqoonsada madax-bannaanida Somaliland. B
+Xaqiiqdii, shakiga dowladda Soomaaliya ee ku saabsan "doorka shakiga leh" ee Imaaraadka ee arrimaha midnimada dhuleed ayaa soo bilowday 2024. Soomaalidu waxay aaminsan yihiin in Abu Dhabi ay taageertay is-afgarad ay Somaliland la saxiixatay Itoobiya, inkastoo ay ka soo horjeesatay dowladda federaalka ee Muqdisho.
+Is-afgaradkaas wuxuu dhigaya in Itoobiya, oo xulafaysi la leh Imaaraadka, ay heli doonto xaq ay uga samaysato saldhig badeed xeebaha Somaliland, isla markaana ay u isticmaasho dekedda Berbera hawlaheeda ganacsi. Beddelkeedana, Addis Ababa waxay aqoonsan doontaa madax-bannaanida Somaliland — tallaabo hore ay u qaadday Israa'iil.
+Khilaafka Aljeeriya
+Khilaafaadka Aljeeriya iyo Imaaraadku way sii kordheen kadib markii uu xilka ka degay Abdelaziz Bouteflika.
+Aljeeriya waxay ku eedaysay Imaaraadka inuu ku faragelinayo arrimaheeda gudaha, isla markaana uu taageerayo jabhado gooni-goosad ah.
+"Dagaalka Argagixisada"
+Sanadkii 2017, wasiirka arrimaha dibadda ee Imaaraadka, Abdullah bin Zayed, ayaa khudbad ka jeediyay Madasha Dhaqaalaha Adduunka ee Geneva, isagoo ku dhaliilay hoggaamiyeyaasha Yurub "dabcigooda jilicsan" ee ay u muujiyaan Islaamiyiinta. Wuxuu uga digay in dalalkoodu ay mustaqbalka dhow arki doonaan mowjado xagjirnimo Islaami ah oo ka dhalanaya "jilicsanaantan."
+Abdullah bin Zayed ayaa u sheegay hoggaamiyeyaasha Yurub:
+"Waqti ayaa iman doona marka aan aragno xagjir iyo argagixiso badan oo ka soo baxaya Yurub, taasoo ay sabab u tahay ka gaabiska iyo dabacsanaanta. Tani waxay ka dhalatay in Yurubiyiintu ay u maleynayaan inay si ka fiican nooga fahmaan Bariga Dhexe iyo Islaamka. Nasiib darro, tani waa jahli weyn."
+Faransiiska gudihiisa, Jean‑Luc Mélenchon, hoggaamiyaha xisbiga bidix ee La France Insoumise, ayaa ku eedeeyay Imaaraadka inuu maalgeliyay warbixin ka digaysa dowladda Faransiiska "in Ikhwaanul Muslimiinta ay ku dhex milmeen hay'adaha dowladda iyo bulshada." Warbixintan ayaa horseedday in baarlamaanka lagu furo baaritaan arrintan ku saabsan.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/160/cpsprodpb/e182/live/6b036db0-3e3d-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/69cd/live/3b3d07f0-396d-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a5cd/live/237b7360-6553-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/31c6/live/f56f7370-3633-11f1-a895-c3dff3d219b9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bf51/live/a1d431e0-3e50-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/cf49/live/51c00300-3e50-11f1-bb02-b7764f8dd2b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5b2c/live/73895ac0-d737-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.cy025vp9992o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acy025vp9992o]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Maxaa%2520sababay%2520inuu%2520xumaado%2520xiriirka%2520Imaaraadka%2520Carabta%2520ee%2520Soomaaliya%2520iyo%2520qaar%2520ka%2520mid%2520ah%2520dalalka%2520Carabta%3F]&amp;x11=[2026-05-07T05%3A09%3A27.366Z]&amp;x12=[2026-05-07T05%3A09%3A27.366Z]&amp;x13=[United%2BArab%2BEmirates~Yemen~Iran~India~Sudan~China~Israel~Algeria~Somalia~Libya~Middle%2BEast~Employment]&amp;x14=[11a75753-69d5-4c83-a585-9904467e5c91~3d9ca6eb-a694-4880-88db-de4ed05d42cc~511accd7-6ee6-4dfb-8e2b-b236be8cb14c~5a08f030-710f-4168-acee-67294a90fc75~620270e1-cd82-443d-a7e4-98d177627606~6892384e-1966-4c03-9ce3-f694a8f9f69e~84b77b58-6acb-4074-8733-c237a0687641~b8ecc08b-60d7-4eff-b4a0-b6aa5b206e95~c4baf2ae-4576-40ad-a041-be4498e4c6fa~db8d6c6f-13c2-44d7-963c-54c06ab0da36~dc27493c-d8e8-4fe2-9fbd-150564b5b959~ee4d5541-afdc-4511-9ba6-a42823b19429]&amp;x17=[United%2BArab%2BEmirates~Yemen~Iran~India~Sudan~China~Israel~Algeria~Somalia~Libya~Middle%2BEast~Employment]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6a5e/live/1db18200-651f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b56c/live/3b35f880-3e4e-11f1-bb02-b7764f8dd2b3.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9e10/live/727b2e90-3e4f-11f1-bb02-b7764f8dd2b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4a35/live/23fdc730-49d2-11f1-9da6-d3b3046bcf8e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  ... and 6 more

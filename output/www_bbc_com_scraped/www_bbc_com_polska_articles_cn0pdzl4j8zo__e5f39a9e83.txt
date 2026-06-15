@@ -1,0 +1,71 @@
+URL        : https://www.bbc.com/polska/articles/cn0pdzl4j8zo
+TITLE      : Czy podnoszenie ciężarów może wydłużyć nam życie? - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (627 words, 37 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+Czy podnoszenie ciężarów może wydłużyć nam życie?
+- Autor, Dominic Hughes
+- Stanowisko, Korespondent ds. zdrowia
+- Autor, Lesley Hitchen
+- Stanowisko, Producentka ds. zdrowia
+- Autor, James Govan
+- Stanowisko, Producent ds. zdrowia
+- Data publikacji
+- Czas czytania: 4 min
+Według najnowszych badań 90 minut do dwóch godzin treningu siłowego tygodniowo może znacznie zmniejszyć ryzyko przedwczesnej śmierci.
+Dane z trwającego kilka dekad badania wskazują, że regularne wykonywanie przez dłuższy czas ćwiczeń siłowych może obniżyć ryzyko zgonu z powodu chorób serca i udaru mózgu, a także chorób neurologicznych.
+Według ekspertów to kolejny dowód na to, że trening siłowy może poprawić nam zdrowie i ulżyć przeciążonej służbie zdrowia.
+Kate Hogarth ma dopiero 28 lat, ale już teraz myśli o tym, jak zachować sprawność w podeszłym wieku. Lubi trening siłowy: mówi, że dzięki niemu czuje się bardziej pewna siebie. Kolejnym argumentem są dla niej płynące z ćwiczeń siłowych długoterminowe korzyści zdrowotne.
+„Chcę być niezależna w późniejszych latach życia," mówi Kate.
+„Istnieje mnóstwo badań dotyczących korzyści z treningu siłowego – dla zdrowia układu krążenia, mięśni, kości i zdrowia psychicznego."
+„Gdy będę miała 70, 80 czy 90 lat, chcę móc podróżować po świecie. Chcę być w stanie podnosić wnuki i bawić się z nimi... posiadanie takiego poziomu niezależności jest naprawdę ważne".
+Korzyści płynące z ćwiczeń aerobowych – w tym biegania, pływania i jazdy na rowerze – są powszechnie znane.
+Według brytyjskiej służby zdrowia (NHS) regularna aktywność aerobowa może zmniejszyć ryzyko chorób serca, udaru mózgu i cukrzycy typu 2, a także pomóc w redukcji stresu i poprawie samooceny.
+Światowa Organizacja Zdrowia (WHO) zaleca dorosłym wykonywanie tygodniowo 150–300 minut umiarkowanych ćwiczeń aerobowych lub 75–150 minut bardziej intensywnego treningu.
+Rola ćwiczeń siłowych w zmniejszaniu ryzyka zgonu była natomiast mniej jasna - choć dziś sytuacja zaczyna się zmieniać.
+Badanie opublikowane w czasopiśmie British Journal of Sports Medicine objęło ponad 147 tys. mężczyzn i kobiet w wieku powyżej 30 lat.
+Według danych u osób konsekwentnie trenujących siłowo przez 90-120 minut tygodniowo ryzyko przedwczesnej śmierci - niezależnie od przyczyny - było o 13% niższe.
+Ryzyko zgonu z powodu chorób układu krążenia, na przykład zawału serca lub udaru mózgu, zmniejszyło się o 19%.
+Jeszcze większy spadek, o 27%, odnotowano w przypadku ryzyka zgonu z powodu chorób neurologicznych, w tym demencji.
+Według naukowców grupę „najniższego ryzyka" stanowiły osoby, które intensywnie uprawiały zarówno ćwiczenia aerobowe, jak i trening siłowy.
+Wśród osób, które co tydzień spędzały dodatkowo wiele godzin na aktywności aerobowej, ogólne ryzyko przedwczesnej śmierci spadło nawet o 58%.
+Jednak naukowcy stwierdzili też, że dodatkowe treningi siłowe - czyli więcej niż dwie godziny ćwiczeń tygodniowo - nie przynosiły dodatkowych korzyści.
+Bev Wilson jest trenerką personalną w Harrogate w angielskim hrabstwie North Yorkshire. Mówi, że na co dzień dostrzega w pracy korzyści z treningu siłowego.
+„Gdy trenuję klientów, szczególnie kobiety, zauważam, że zgłaszają się do mnie z bólem stawów, niskim poziomem energii lub spowolnionym metabolizmem, a także z nadwagą."
+„W moim doświadczeniu trening siłowy znacznie pomaga poprawić i kontrolować poziom cukru we krwi. Łagodzi też bóle stawów i wzmacnia kości."
+Bev mówi, że dzięki ćwiczeniom siłowym jej klienci „czują się znacznie silniejsi, pełni wigoru i energii".
+Według Bev trening siłowy wpływa też na zdrowie mózgu. „Oprócz tego, że [klienci] czują się znacznie bardziej energiczni i zdrowsi, zauważają poprawę funkcji poznawczych."
+„Mogą się lepiej skoncentrować w pracy, mają też mniejsze problemy z pamięcią".
+Tom Burton, kierownik ds. strategii w organizacji publicznej Sport England, mówi, że aktywność fizyczna jest kluczem do budowania zdrowszych, zamożniejszych i szczęśliwszych społeczności.
+„Trening siłowy jest potężnym narzędziem, szczególnie jeśli chodzi o wspieranie zdrowszej starości. Pomaga zapobiegać problemom zdrowotnym lub je opóźniać, pozwala zachować sprawność ruchową i niezależność. Przynosi też ulgę przeciążonej służbie zdrowia i opiece społecznej," przekonuje.
+Tekst został napisany i sprawdzony przez dziennikarzy BBC. Przy tłumaczeniu użyto narzędzi AI, w ramach projektu pilotażowego.
+Edycja: Joanna Kozłowska
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/96d2/live/d53686c0-f84f-11ef-b5bf-275f2ed479cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4c65/live/073dc5a0-e583-11ef-a319-fb4e7360c4ec.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6e9f/live/bd5e80b0-f05c-11f0-963f-9521d78d3d01.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2043/live/875c77e0-64ad-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9e16/live/9d7781f0-df2e-11f0-b6a6-1bf5f87ee304.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6b4c/live/461da070-5e99-11f1-be30-5d712cf191bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b8d6/live/dfbfa550-2c0a-11f1-b5a6-011ae525765c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3c87/live/4b521ae0-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f020/live/debf8c50-0bfe-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.cn0pdzl4j8zo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acn0pdzl4j8zo]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Czy%2520podnoszenie%2520ci%C4%99%C5%BCar%C3%B3w%2520mo%C5%BCe%2520wyd%C5%82u%C5%BCy%C4%87%2520nam%2520%C5%BCycie%3F]&amp;x11=[2026-06-10T05%3A49%3A27.899Z]&amp;x12=[2026-06-10T05%3A49%3A27.899Z]&amp;x13=[Gyms~Fitness~Health~Sports%2Btraining]&amp;x14=[5678322b-0f1b-444f-a8a2-418761cb4385~afb55a6e-921b-45ac-9108-7f11b4a0ea2d~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2~d8f0faaf-d5f5-4120-a4ee-bd8da1c264ab]&amp;x17=[Gyms~Fitness~Health~Sports%2Btraining]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/936b/live/55ee9670-5e9a-11f1-95ff-f5086c3b3d40.jpg.webp

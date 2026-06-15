@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/cwyg1r1nkldo
+TITLE      : Popemobile becomes a mobile health clinic for Gaza children
+SCRAPED    : 2026-06-11T15:48:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (70 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Popemobile becomes a mobile health clinic for Gaza children
+An iconic Popemobile belonging to the late Pope Francis has been turned into a mobile medical clinic for children in the war-torn Gaza Strip.
+Aid workers say it has a practical purpose and also serves as a symbol of goodwill.
+The BBC's Middle East Correspondent, Yolande Knell, went to Bethlehem in the occupied West Bank to see the newly converted vehicle.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0493/live/15e953d0-6002-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bbdd/live/57504f40-4923-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3ca6/live/d630e000-48af-11f1-90e6-350a323e11ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1b21/live/246eea50-4194-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a36b/live/fdf2dbd0-43d6-11f1-bf3e-3d07e81b01ce.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a6fc/live/90386e50-a95f-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8a4e/live/d8b8c430-4fd2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5ceb/live/ae3e85f0-26e7-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b31e/live/d42150c0-3559-11f0-8519-3b5a01ebe413.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/58e7/live/6555cfe0-025e-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5bf0/live/17079090-3f3e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/778e/live/9bcb6560-c610-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/df3a/live/27ff0570-4ad5-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/59b2/live/9d32f210-3a37-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6400/live/49bc1600-a9c5-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5633/live/6c71f230-6326-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0e63/live/32ce7950-5aec-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3a0e/live/09fab950-ac21-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/543e/live/90a00970-4973-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8e75/live/a51c09f0-3b1b-11f1-879d-1b2f5c3919b8.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

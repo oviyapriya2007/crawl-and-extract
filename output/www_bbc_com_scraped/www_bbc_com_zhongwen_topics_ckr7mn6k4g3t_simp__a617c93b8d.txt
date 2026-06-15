@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/zhongwen/topics/ckr7mn6k4g3t/simp
+TITLE      : 环境 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (91 words, 85 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+环境
+“伊万卡，回家去！”特朗普家族项目引发阿尔巴尼亚民众抗议
+2026年6月8日
+3:32
+视频,
+气候变迁加剧厄尔尼诺现象 2027或成“最炎热的一年”
+, 节目全长 3,32
+2026年6月3日
+47°C高温下“早晨和夜晚已不复存在”：印度最炎热地区的一天
+2026年6月2日
+日本飞驒山难幸存港人：如果再选一次，我会不去
+2026年5月29日
+日本由来已久的花粉过敏，源头竟是1950年代的一项政策？
+2026年5月21日
+幽灵鲨与食肉海绵：过去一年发现逾千种海洋新物种
+2026年5月20日
+大卫·艾登堡爵士百岁：BBC纪录片宗师如何塑造了“绿色好莱坞”
+2026年5月11日
+老鼠、选票与科学：拆解台北“安鼠之乱”背后的治理危机
+2026年5月8日
+登顶旺季到来，通往珠穆朗玛峰的路线却被巨大冰川碎块阻挡
+2026年4月24日
+阿波罗计划与阿提米丝计划：58 年间地球发生了怎样的变化
+2026年4月21日
+中国籍男子从肯尼亚走私蚂蚁被判监一年
+2026年4月16日
+中国男子涉嫌企图从肯尼亚走私两千蚁后被捕
+2026年3月13日
+“令人窒息”：六十年代加拿大塑料垃圾冲上英国奥克尼群岛海滩
+2026年2月19日
+中国如何迷上人工增雨技术
+2026年2月15日
+特朗普撤销温室气体有害公共健康的裁定
+2026年2月13日
+日本富士山城为何取消樱花祭
+2026年2月6日
+观看过400多次北极光的摄影师分享“追光”秘诀
+2026年1月25日
+“失败”的珠峰垃圾按金制可能被等额清理费取代
+2026年1月1日
+加拿大北极熊妈妈被罕见记录到收养幼熊
+2025年12月18日
+火山爆发或是引发欧洲致命黑死病瘟疫的原因
+2025年12月5日
+英国立法禁售塑胶湿纸巾，但新式湿纸巾适合扔进马桶吗？
+2025年11月20日
+从海豹到海龟：塑料造成的致命代价有哪些
+2025年11月20日
+“国运与王国衰亡”：历史上的极光成因理论
+2025年11月18日
+习近平跟特朗普都不去 COP30开来还有意义吗？
+2025年11月11日
+Page
+1
+的
+15
+1
+2
+3
+4
+5
+6
+7
+15
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2fdc/live/1db76050-0d39-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/795b/live/c46795a0-5f19-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8cde/live/a64b25a0-3d40-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/70a7/live/009c0ac0-5a3c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78df/live/828df520-0a32-11f1-96c8-11adc0f254a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2568/live/4a93dda0-5d99-11f1-b199-9da46582c1b0.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4cb0/live/8c18a850-f9ad-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cdc6/live/3570dfa0-bbe5-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7955/live/fe2739d0-d139-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9621/live/745b6a00-4d26-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f70/live/a38a62d0-0899-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e498/live/05b2c820-5422-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5403/live/b17f2870-52cd-11f1-b4b8-8bc40cabb834.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfa7/live/eee574e0-c168-11f0-a255-0f6bee817455.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f63b/live/49272250-1ddf-11f1-b78b-695aa1f5fbef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4da8/live/fecb9f90-4a2c-11f1-91d3-69962f9a0625.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f86/live/8e8d4920-db61-11f0-b1a4-5dc5d1c6f4ef.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ab0/live/9770ac90-3f0b-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/048e/live/0f83aff0-c394-11f0-bf6d-2303f4ff06b7.jpg.webp
+  ... and 5 more

@@ -1,0 +1,118 @@
+URL        : https://www.bbc.com/somali/topics/cyx5kxx3r65t
+TITLE      : Hay'adda Caafimaadka Adduunka (WHO) - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (443 words, 83 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Hay'adda Caafimaadka Adduunka (WHO)
+Todobada xanuun ee ugu halista badan dunida ee qaarkod Soomaaliya lagu arkay
+3 Juunyo 2026
+Maxay yihiin saddexda tallaal ee Ebola ee horumarinta lagu wado?
+2 Juunyo 2026
+Ebola oo u fidiya si ka dhaqsiyo badan intii la filayay
+19 Maajo 2026
+WHO oo ku dhawaaqday cudurka Ebola ee ka dillaacay DR Congo uu yahay xaalad degdeg oo caalami ah
+18 Maajo 2026
+Muxuu yahay xanuunka ku dhacay ninkan ee uu uga digay ragga?
+20 Febraayo 2026
+Muxuu yahay heshiiska xakameynta tubaakada ee ay meel mariyeen xildhibaanada golaha shacabka BFS
+12 Jannaayo 2026
+Maxaa ka taqaanaa xiriirka u dhexeeya cirrada iyo kansarka?
+26 Disembar 2025
+Xannuun dilaa ah oo ka dilaacay Itoobiya iyo Soomaalida oo looga digay
+13 Nofembar 2025
+Wax ka ogow xanuunka faafa ee laga helay magaalada Garissa
+3 Nofembar 2025
+Xanuunnada halista ah ee laga yaabo inay yeelan karaan dadka qoorta weyn leh
+2 Nofembar 2025
+Daraasad: Kiniinnada ka hortaga uurka ma waxay kordhiyaan Kansarka
+20 Oktoobar 2025
+Hadii aad sameyso siddeedaan caado 24 sano oo dheeraad ah ayay cimrigaaga ku dari kartaa
+16 Oktoobar 2025
+4:50
+Cod,
+Dhegeyso: Soomaaliya oo mar kale uu ku soo laabtay cudurka Kaduudiyaha iyo WHO oo ka digeysa
+, Muddada 4,50
+24 Luulyo 2025
+"Soomaaliya: Heerka cudurka Cagaarshowga wuxuu marayaa meel laga naxo"
+15 Luulyo 2025
+Waxa keeni kara in cirridkaagu dib durko iyo waxa aad samayn karto si aad uga hortagto
+11 Luulyo 2025
+Muxuu yahay cudurka halista ah ee lagu arkay Itoobiya?
+26 Maajo 2025
+Mucjiso la yaab leh: Sida labo kun oo sano kadib lagu ogaaday maskax bini'aadam oo dhalo isku beddeshay iyo halka laga helay
+2 Maarso 2025
+4:48
+Cod,
+Dhegeyso: Amarka uu Mareykanka uga baxayo WHO saameyn intee ah ayuu ku yeelanayaa Afrika iyo Soomaaliya?
+, Muddada 4,48
+22 Jannaayo 2025
+Maxaa kajira in deegaanno ay Soomaali deggen yihiin laga helay Furuqa Daanyeerka oo dalal badan ku faafaya
+27 Agoosto 2024
+Muxuu yahay cudurkan ay WHO ku sheegtay 'walaac caafimaad oo caalami ah'?
+15 Agoosto 2024
+Sidee ayay ku suurto-gashay maxaabiis is dhaafsiga weyn ee dhex maray Mareykanka iyo Ruushka?
+2 Agoosto 2024
+Waa maxay cudurka busbuska ee faraha ba'an ku haya dalkan Afrika ku yaalla, sidee ayuuna u faafaa?
+28 Juunyo 2024
+Israa'iil oo shaacisay tiro askarteeda ah oo looga dilay Rafax iyo Xamaas oo ka hadashay
+16 Juunyo 2024
+Soomaaliya oo xil sare looga doortay Golaha Shirweynaha Caafimaadka Aduunka
+28 Maajo 2024
+Bog
+1
+of
+3
+1
+2
+3
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6bdc/live/67f79340-50d1-11ef-aebc-6de4d31bf5cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/428a/live/3e826b40-615e-11f0-b5c5-012c5796682d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9af9/live/78fa4d60-1cdb-11ef-baa7-25d483663b8e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff64/live/547a9890-536c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/45a5/live/dce5a770-0d57-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cyx5kxx3r65t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acyx5kxx3r65t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Hay&#x27;adda%2520Caafimaadka%2520Adduunka%2520(WHO)]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f543/live/06c00c80-5db1-11f1-8132-9508271dd882.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f05b/live/c31e2c30-efbc-11f0-a55a-65bc8daf763d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/894a/live/49849540-5ade-11ef-997c-711b7066309d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/98c3/live/191799e0-e074-11ef-bd1b-d536627785f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e253/live/93770800-5257-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d982/live/28bca0d0-b7f0-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6458/live/861c7250-acd8-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d263/live/328f3b20-2b8f-11ef-bdc5-41d7421c2adf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71fa/live/7bba2c90-e238-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79ce/live/24eab170-f736-11ef-896e-d7e7fb1719a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90d1/live/ec7ac740-5f39-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f81a/live/ddafd290-aa6d-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52e4/live/3b07ead0-6484-11ef-b970-9f202720b57a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cb2/live/71ad65b0-3536-11ef-a044-9d4367d5b599.jpg.webp
+  ... and 5 more

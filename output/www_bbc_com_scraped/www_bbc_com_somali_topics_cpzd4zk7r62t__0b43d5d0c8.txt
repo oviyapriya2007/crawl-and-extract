@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/cpzd4zk7r62t
+TITLE      : Masar - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (413 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Masar
+Isbahaysiga Eritrea iyo Masar – iyo saameynta uu ku yeelan karo Geeska Afrika
+10 Juunyo 2026
+Waxuu lahaa 'Cod ka soo kacaya culayska dhulka oo u socda meelaha ay gaadhaan malaa'igtu'
+6 Juunyo 2026
+"Helitaanka Badda Cas": Cutub cusub oo ku saabsan khilaafka Masar iyo Itoobiya
+3 Juunyo 2026
+Itoobiya: "Masar waxay carqaladaynaysaa dadaalkeenna ku aaddan helitaanka marin baddeed"
+22 Maajo 2026
+Maxaa ka mid ah arrimaha Badda cas ee ay ku heshiiyeen Masar iyo Eritrea
+18 Maajo 2026
+Muxuu yahay lataliyaha hadalhaynta dhaliyey ee madaxweynaha Masar magacaabay?
+19 Abriil 2026
+Dagaalkii Karameh: Isbahaysigii Falastiin iyo Urdun ee la daagallanka Israa'iil
+23 Maarso 2026
+Maxaad ka taqaanaa qalabka ay wataan ciidamada Masar ee 'Soomaaliya imaanaya'?
+12 Febraayo 2026
+Dalal Soomaaliya si weyn u taageera oo kala saxiixday heshiis difaac oo ku kacaya boqolaal malyan oo doollar
+9 Febraayo 2026
+Villa Somalia oo BBC da uga warantay kulankii dhexmaray Masar iyo Soomaaliya
+9 Febraayo 2026
+Itoobiya oo warqad u qortay Eritrea digniinna u dirtay
+8 Febraayo 2026
+Labada waddan ee Afrikaan ah ee haysta diyaaradda F-16
+4 Febraayo 2026
+Sidee Itoobiya ula tacaali doontaa tartanka adag ee geeska Afrika?
+23 Jannaayo 2026
+Maxay Itoobiya ka yeeli doontaa warqadda uu Trump u diray Masar?
+19 Jannaayo 2026
+Shiinaha: "Itoobiya hal waddo unbey bad ku heli kartaa"
+10 Jannaayo 2026
+Maxay Itoobiya uga aamusan tahay aqoonsiga Israa'iil ee Somaliland?
+30 Disembar 2025
+Sida looga falceliyay hooyo Masaari ah oo sheegtay in ay iibineyso carruurteeda
+23 Disembar 2025
+Maxay tahay sababta Eritrea ay uga baxday IGAD? Ma waxay la xiriirtaa Itoobiya?
+16 Disembar 2025
+Maxay ka dhignayd macsalaamayntii Maxamed Saalax ee taageerayaasha Liverpool iyadoo wali su'aalo dul hoganayaan
+14 Disembar 2025
+Maxaad ka ogtahy saddexda booqasho ee Afwerki ku tagay hal dal muddo laba bilood gudahood ah iyo ujeedka ka dambeeya
+11 Disembar 2025
+Wax ka ogow 10 ka waddan ee Afrika ee lagu leeyahay deynta ugu badan
+11 Disembar 2025
+Jamaal Cabdinaasir: Ninkii hoggaaminayay afgembigii ugu horreeyay ee Afrika
+10 Disembar 2025
+Masar iyo Soomaaliya oo ka wada hadlay arrimo muhiim ah oo ay Badda Cas ka mid tahay
+8 Disembar 2025
+Masar oo samaysatay diyaarad nooca isqarxiya ah iyo hadal heyn wayn oo ka dhalatay
+5 Disembar 2025
+Bog
+1
+of
+12
+1
+2
+3
+4
+5
+6
+7
+12
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3820/live/28312830-d414-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1583/live/19729650-55a9-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02a6/live/e7b53150-062a-11f0-94d4-6f954f5dcfa3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b2e/live/c0c43b20-dfac-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/794e/live/80431b70-d0f2-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b58b/live/32c5dbf0-3a6d-11f1-8606-05fe34b06e1b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea25/live/44e811c0-52d4-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1597/live/554cea10-0507-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f25/live/8354a690-01d9-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0042/live/46846740-6328-11f1-b1db-af71d47507d6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cpzd4zk7r62t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acpzd4zk7r62t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Masar]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8eb/live/3e972c90-5f16-11f1-b047-217c8e47e828.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c91/live/b2290d20-61ac-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ff2/live/d6375180-0578-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be8b/live/77f23780-efbf-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/59e3/live/66cddbd0-d8db-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/03d5/live/790efda0-ee08-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/065c/live/b58fc8a0-05b3-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/55c7/live/07da4100-d9d9-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f383/live/3e1b3de0-d5f2-11f0-9fb5-5f3a3703a365.jpg.webp
+  ... and 5 more

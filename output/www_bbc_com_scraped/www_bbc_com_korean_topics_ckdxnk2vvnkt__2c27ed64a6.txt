@@ -1,0 +1,122 @@
+URL        : https://www.bbc.com/korean/topics/ckdxnk2vvnkt
+TITLE      : 네팔 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (306 words, 87 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+코리아
+내용 보기
+뉴스
+비디오
+라디오
+다운로드
+섹션
+뉴스
+국내
+북한
+세계
+건강·과학
+문화
+국내
+북한
+세계
+건강·과학
+문화
+네팔
+'교육과 자유를 위해' … 아프간 여성 최초 에베레스트 등정
+2026년 5월 28일
+등반 성수기 맞은 에베레스트, 거대한 빙하 덩어리에 등반로 가로막혀
+2026년 4월 24일
+네팔의 '전직 래퍼' 출신 발렌드라 샤 총리는 누구인가?
+2026년 3월 27일
+'하마스의 수류탄을 친구가 밖으로 내던진 덕에 전 살았습니다'
+2025년 10월 15일
+히말라야의 가을 등반이 위험해진 이유
+2025년 10월 15일
+네팔, 반정부 시위 후 첫 여성 지도자 탄생
+2025년 9월 13일
+네팔의 Z세대가 시위에 나선 이유
+2025년 9월 11일
+네팔 'SNS 금지' 항의 시위에 19명 사망...결국 조치 철회
+2025년 9월 9일
+히말라야 산맥을 보는 것이 점점 더 어려워지는 이유
+2025년 5월 18일
+'가족들은 물속으로 사라졌고, 저 혼자 살아남았어요'
+2024년 7월 13일
+네팔 농촌에서 수백만루피 상당의 보리수나무가 도난당한 이유는?
+2024년 6월 25일
+'불가능이란 없습니다'…에베레스트 여성 최단기록 14.5시간만에 등정한 싱글맘
+2024년 6월 5일
+1:09
+비디오,
+네팔 지진 ‘집이 그네처럼 앞뒤로 흔들렸어요’
+, 방송 길이 1,09
+2023년 11월 6일
+네팔 지진: 그릇과 접시로 잔해를 파헤쳐 생존자를 찾는 사람들
+2023년 11월 6일
+2:07
+비디오,
+첫 출전에 금메달...보디빌더가 된 41세 네팔 가정주부
+, 방송 길이 2,07
+2023년 9월 30일
+네팔 항공기 추락으로 숨진 희생자들의 사연
+2023년 1월 18일
+네팔 항공기 추락: 인도 탑승객 휴대폰에 포착된 마지막 순간
+2023년 1월 17일
+한국 여행객에 익숙한 네팔 항공 사고 노선...한국인 부자 여행 중 사고
+2023년 1월 16일
+네팔, 최악의 항공 재난 사태에 애도의 날 선포
+2023년 1월 16일
+네팔에서 72명 탄 항공기 추락...한국인 2명 탑승 추정
+2023년 1월 15일
+23:00
+비디오,
+네팔 기독교 열풍 이끄는 한인 선교사에 엇갈린 시선
+, 방송 길이 23,00
+2023년 1월 15일
+4:49
+비디오,
+네팔 호랑이의 귀환… 인간과 공존할 수 있을까?
+, 방송 길이 4,49
+2022년 7월 30일
+동굴에서 태어난 미혼모...세계 최고의 등반가가 되기까지
+2022년 4월 27일
+코로나19: '팬데믹 때문에 코끼리까지 팔아야 할 지경'
+2021년 5월 25일
+Page
+1
+/
+2
+1
+2
+다음
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb66/live/609b8ad0-3397-11f0-8947-7d6241f9fce9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/B4B3/production/_131295264_p0ghmkpd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1505E/production/_128301168_p0dwfrhd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/228b/live/a98d2bb0-2980-11f1-bb4a-35e9b693d2a7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/424B/production/_128317961_mediaitem128317960.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/C896/production/_128305315_a7d245934c3c22dd44012ad4b2d2e200b8e695b10_148_2948_16591000x563-1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba50/live/2749f2c0-8d16-11f0-8737-efba0c8331e8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17BE6/production/_118645279_5be9fabd-aad5-4638-a8bc-8d20df6338aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a9b/live/b4914a40-2122-11ef-8537-a190f3d775be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ab0/live/9770ac90-3f0b-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99f9/live/db61de90-a5c5-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4d9/live/1e5a2810-501e-11ee-9da2-2d659a4c145b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/292D/production/_124214501_61150441.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/140AA/production/_128309028_capture.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1867A/production/_131626999_p0gqy5gn.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/110EE/production/_128307896_4d01237d-e438-47f6-9bd5-e3ef23322bf4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94fe/live/d4baadb0-8e05-11f0-9f52-518f0cda8f56.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a57f/live/9ab35420-a910-11f0-b5e8-25b94b51d777.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/D39A/production/_126107145_p0cq2c3f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/170D4/production/_128302449_d6359512-712b-4467-9536-e5525262b476.jpg.webp
+  ... and 5 more

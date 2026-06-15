@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/somali/articles/cvgz0z4g2n9o
+TITLE      : Koobka Adduunka 2026: Wax walba oo aad dooneyso inaad ka ogaato - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (22 words, 17 lines)
+MEDIA      : 12 images
+────────────────────────────────────────────────────────────
+
+Dib laga soo sheegi doonaa
+NaN
+
+-
+
+NaN
+Dib laga soo sheegi doonaa
+
+(Gool ku laadyada)
+
+NaN
+
+-
+
+NaN
+
+(Garoonka Loos Anjelis)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0db9/live/22a0d8f0-5e4f-11f1-a8d1-c3a6936cb189.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.cvgz0z4g2n9o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acvgz0z4g2n9o]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Koobka%2520Adduunka%25202026%3A%2520Wax%2520walba%2520oo%2520aad%2520dooneyso%2520inaad%2520ka%2520ogaato]&amp;x11=[2026-06-02T06%3A49%3A20.807Z]&amp;x12=[2026-06-02T06%3A49%3A20.807Z]&amp;x13=[Mexico~Sport~Canada~Fifa~United%2BStates~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[3deb0e53-87ed-4c7d-97c8-d53b5ab50359~4063f80f-cccc-44c8-9449-5ca44e4c8592~4bc7e064-44b5-4f17-870c-8bf927f0c9bd~82660f42-77a5-414f-a7a7-586b1c3b7d79~82857f8e-8134-462a-bb32-b7b14f4eab75~ba6e1118-f874-054e-b159-b797c16e9250~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Mexico~Sport~Canada~Fifa~United%2BStates~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c933/live/330e86a0-ecae-11f0-ae8e-9b7561ed1466.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

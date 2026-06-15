@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/news/topics/c302m85qenvt
+TITLE      : Spain - BBC News
+SCRAPED    : 2026-06-11T15:48:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (42 words, 3 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Pope begins Spain visit with praise for country's opposition to war and support for migrants
+On the first day of his official seven-day tour of Spain, the Pope praises the country's "active commitment to peace and solidarity among peoples".
+5 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/473f/live/8e6e1370-61cb-11f1-8c97-a551be738222.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/57c2/live/2496e740-5f39-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0df7/live/2e648ce0-651b-11f1-b280-8babe0ebcc6b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ce61/live/a900c290-6249-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/131c/live/56c9b6a0-655d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bbd8/live/0fc580a0-5fe4-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bdb2/live/b6786430-5b84-11f1-bcbb-431c39a62187.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c96b/live/2c425c00-60f0-11f1-a1a9-f9b22d7f0b50.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c73/live/43765330-6344-11f1-b363-0978caabd15d.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

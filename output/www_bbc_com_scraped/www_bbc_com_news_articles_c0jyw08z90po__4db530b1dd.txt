@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/news/articles/c0jyw08z90po
+TITLE      : Lifelong fan's Doctor Who collection fetches £49,000 at auction
+SCRAPED    : 2026-06-11T15:17:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (334 words, 13 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Lifelong Doctor Who collection fetches £49,000
+One man's lifelong collection of Doctor Who memorabilia, including original artwork and a replica car, has gone under the hammer, fetching almost £50,000.
+The extensive collection belonged to former Workington football club chairman Dale Brotherton, from west Cumbria, who died in 2024 and worked on the long-running BBC show when he was younger.
+Auctioneer Fred Wyrley-Birch, of Newcastle-based Anderson and Garland, described the trove of memorabilia as "almost a museum of Doctor Who".
+All but two of the 142 lots found buyers, with Bessie, the replica yellow Edwardian-style car, driven by the Third Doctor, Jon Pertwee, fetching the highest individual price, at £4,200.
+The Siva Edwardian Tourer kit car was lovingly recreated by Brotherton and carries the registration plate WHO 244, as well as being registered with the DVLA - meaning, in theory, it is legal to drive.
+Ahead of Wednesday's auction, Wyrley-Birch described how Pertwee had written a letter to Brotherton, praising the replica as "better" than the original. Correspondence from the actor accompanied the lot.
+A costume from the Warriors of the Deep serial sold for £2,210, as did a prop handgun, with a full-size replica Dalek fetching £1,700.
+The memorabilia included toys, costumes, models and original artwork, and was particularly focused on the period covering Pertwee's tenure through to Sylvester McCoy's turn as the Seventh Doctor, from approximately 1970 to 1989.
+The sale took place on the day the BBC announced the 2026 Christmas special has been cancelled as plans for the next phase of the sci-fi show are developed.
+Showrunner Russell T Davies also confirmed he will leave the programme, having returned to oversee the show during the most recent two series starring Ncuti Gatwa as the Doctor.
+The finale aired in May 2025 with Gatwa's Doctor apparently regenerating into Billie Piper, who previously played the Doctor's assistant Rose Tyler on the show.
+Follow BBC North East on X and Facebook and BBC Cumbria on X and Facebook and both on Nextdoor and Instagram.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6805/live/a266ce50-17d7-11f1-992f-8778a9867203.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6f5b/live/f565aa80-6409-11f1-a17d-bf3062638caa.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7854/live/71839320-64e6-11f1-a1ac-711fb29896f6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/32a9/live/5ac6fe70-6409-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0d8f/live/eb3f2f70-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f076/live/001b5e30-544b-11f1-a7b8-69effa3bf7d0.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/43a7/live/b98ccb90-930f-11f0-a647-dff301f4a439.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9ed9/live/e893ce40-6409-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/454a/live/f41bfc30-63f8-11f1-a0df-153d41dd474d.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

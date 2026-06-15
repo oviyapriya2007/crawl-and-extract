@@ -1,0 +1,130 @@
+URL        : https://www.bbc.com/mundo/topics/cnq687xnvj8t
+TITLE      : Donald Trump - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (588 words, 95 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Donald Trump
+Abuchean a Trump en Nueva York durante un partido de las Finales de la NBA
+9 junio 2026
+Qué pasó en México, Colombia y Venezuela después de que sus organizaciones criminales fueran clasificadas como terroristas por EE.UU.
+9 junio 2026
+La revolución de los flamencos: las masivas protestas en Albania contra el resort que quieren construir Ivanka Trump y Jared Kushner
+4 junio 2026
+"Estás completamente loco": la tensa llamada telefónica entre Trump y Netanyahu que complica las conversaciones con Irán
+3 junio 2026
+Al menos un muerto y decenas de heridos en un ataque con drones de Irán contra el aeropuerto de Kuwait
+3 junio 2026
+"Es un honor darle mi apoyo": el polémico respaldo de Trump a Abelardo de la Espriella de cara a la segunda vuelta de las presidenciales en Colombia
+3 junio 2026
+"Trump necesita que la guerra termine, pero Irán no se lo va a poner fácil"
+2 junio 2026
+¿Son los chequeos médicos de los presidentes de EE.UU. un mero ejercicio de relaciones públicas?
+30 mayo 2026
+Lo que el precio de una sola taza de café dice sobre la agitación económica actual
+30 mayo 2026
+Cómo operan el Primer Comando de la Capital y el Comando Vermelho, los poderosos grupos criminales de Brasil designados como terroristas por EE.UU.
+29 mayo 2026
+EE.UU. e Irán están cerca de alcanzar un acuerdo para extender el alto el fuego, según el vicepresidente JD Vance
+29 mayo 2026
+El gobierno de EE.UU. inicia una investigación penal contra la escritora que acusó a Trump de abuso sexual
+28 mayo 2026
+La esposa de Joe Biden dice que pensó que el expresidente estaba sufriendo un derrame cerebral durante el debate de 2024 frente a Trump
+28 mayo 2026
+Las imágenes de la jaula que Trump construye en la Casa Blanca para un inédito combate de artes marciales mixtas
+27 mayo 2026
+Por qué China no está apoyando más a su aliada Cuba frente a las presiones de Estados Unidos
+25 mayo 2026
+"Todos los que se han ido están aquí": por qué 1980 es un año clave para entender la crisis migratoria que conecta a Centroamérica y EE.UU.
+24 mayo 2026
+Agentes del Servicio Secreto abaten a un sospecho de un tiroteo afuera de la Casa Blanca
+24 mayo 2026
+Las imágenes del ejercicio militar de EE.UU. en Caracas autorizado por el gobierno de Venezuela
+23 mayo 2026
+Trump anuncia que tiene un acuerdo "prácticamente negociado" con Irán que incluiría la apertura del estrecho de Ormuz
+23 mayo 2026
+El gobierno de Trump exigirá a la mayoría de los inmigrantes que solicitan la residencia que abandonen primero EE.UU.
+22 mayo 2026
+Marco Rubio afirma que Cuba es una amenaza para EE.UU. y ve poco probable un acuerdo diplomático
+22 mayo 2026
+¿Habrá una invasión de EE.UU.?: 3 posibles desenlaces de la crisis en Cuba tras la acusación penal contra Raúl Castro
+22 mayo 2026
+6:47
+Video,
+De qué acusa EE.UU. a Raúl Castro en Cuba y cómo su caso se compara con el de Maduro en Venezuela
+, Duración 6,47
+21 mayo 2026
+Qué cargos presentó EE.UU. contra Raúl Castro por el derribo de dos avionetas en 1996
+20 mayo 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5023/live/ad89ec00-4ef4-11f1-85df-7fe19d922bf1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d493/live/c0877780-5711-11f1-b335-9ba571f22a27.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de7d/live/e6483f20-5a1a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/290b/live/d0add7e0-554e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7399/live/04ee7920-5553-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08db/live/a5895d30-5db6-11f1-8b6d-5b89cbb85786.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc08/live/ce88a2e0-5b6d-11f1-a914-b7de1b16af02.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8dc9/live/677c59f0-5840-11f1-9fcc-95002e18ab8a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1024/live/6d38ee70-5c51-11f1-998d-a9332a228e20.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce6c/live/3ffea150-56fe-11f1-b354-598dee438f41.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c3d/live/dc634240-553b-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7754/live/e233ead0-5c48-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc2a/live/65db6600-6055-11f1-9e88-654a746d9a45.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19b3/live/828ab740-5f99-11f1-9327-116d48c78d42.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78f3/live/eae47360-5aa5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f25/live/e8f162b0-5ab5-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1764/live/f1cf6d20-5f63-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/619c/live/ab411af0-56eb-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86d1/live/baf29970-63ce-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cnq687xnvj8t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acnq687xnvj8t]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Donald%2520Trump]
+  ... and 5 more

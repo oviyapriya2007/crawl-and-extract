@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0nqp157/watch
+TITLE      : Watch rare Gobi bear's reaction to finding water
+SCRAPED    : 2026-06-11T15:33:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (72 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch rare Gobi bear's reaction to finding water
+The critically endangered Gobi bear, of which fewer than 40 remain, inhabits the harsh, waterless Gobi Desert in Asia, where they undertake arduous journeys of up to 100 miles to find water.
+The critically endangered Gobi bear, of which fewer than 40 remain, inhabits the harsh, waterless Gobi Desert in Asia, where they undertake arduous journeys of up to 100 miles to find water.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kmn3fl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np1tq9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jlbp2h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0klpfx9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k7jvmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k8jb3g.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kh9cjj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l7dh59.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jklf59.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfb2v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kbf3f4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jf8x8m.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

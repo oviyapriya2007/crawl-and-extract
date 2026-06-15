@@ -1,0 +1,131 @@
+URL        : https://www.bbc.com/sport/olympics
+TITLE      : Paris Olympics 2024 - Latest news, updates &amp; highlights - BBC Sport
+SCRAPED    : 2026-06-11T15:45:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (422 words, 96 lines)
+MEDIA      : 47 images
+────────────────────────────────────────────────────────────
+
+Olympic Games
+Biles reveals health scare after 'almost dying'
+Seven-time Olympic champion Simone Biles reveals she suffered a health scare, describing the experience as "almost dying".
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted28 May
+- Attribution
+- Posted21 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted7 May
+- Attribution
+- Posted6 May
+- Attribution
+- Posted8 April
+Former BOA and Wada executive Reedie dies aged 84
+Sir Craig Reedie, the former chair of the British Olympic Association and president of the World Anti-Doping Agency, dies at the age of 84.
+- Attribution
+- Posted6 April
+- Attribution
+- Posted31 March
+- Attribution
+- Posted27 March
+- Attribution
+- Posted26 March
+- Attribution
+- Posted20 March
+- Attribution
+- Posted12 March
+- Attribution
+- Posted14 February
+Khelif willing to take sex test for 2028 Olympics
+Algerian boxer Imane Khelif says she would take a sex test if it allowed her to compete at the 2028 Olympic Games.
+- Attribution
+- Posted4 February
+- Attribution
+- Posted15 January
+- Attribution
+- Posted14 January
+- Attribution
+- Posted30 January
+- Attribution
+- Posted15 January
+- Attribution
+- Posted30 December 2025
+- Attribution
+- Posted30 December 2025
+I've realised I can make a difference - Hoy
+In a new BBC documentary, Sir Chris Hoy shows how he is using his Olympic mindset to reframe his purpose following a terminal cancer diagnosis.
+- Attribution
+- Posted18 December 2025
+- Attribution
+- Posted11 December 2025
+- Attribution
+- Posted26 November 2025
+- Attribution
+- Posted4 December 2025
+- Attribution
+- Posted12 November 2025
+- Attribution
+- Posted14 November 2025
+- Posted10 November 2025
+Liverpool to bid for 2030 World Gymnastic Championships
+British Gymnastics plans to bid for the 2030 World Championships to be hosted at M&S Bank Arena in Liverpool.
+- Attribution
+- Posted22 October 2025
+- Attribution
+- Posted22 October 2025
+- Attribution
+- Posted15 October 2025
+- Attribution
+- Posted15 October 2025
+- Attribution
+- Posted16 October 2025
+- Attribution
+- Posted31 October 2025
+- Attribution
+- Posted24 September 2025
+The Olympics on BBC Sounds
+- AttributionBBC Radio Somerset
+- Posted1 August 2024
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+The Olympics on BBC World Service
+- AttributionBBC World Service
+- Available for over a year
+- AttributionBBC World Service
+- Available for over a year
+- AttributionBBC World Service
+- Available for over a year
+- AttributionBBC World Service
+- Available for over a year
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/110d/live/2e5fcec0-c184-11f0-8456-eff94716b162.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ncxyk3.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bbcb/live/41f9c780-f094-11f0-b5f7-49f0357294ff.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/538c/live/954c5740-e509-11f0-a8dc-93c15fe68710.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a82/live/7f419710-af1e-11f0-9f87-dd1917f781b7.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f47f/live/37bbe250-f0f1-11f0-b73e-bb27305d3b96.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2ec7/live/ae479be0-626a-11f1-9ff1-d70e7badaa49.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/67b0/live/fb6612f0-1e25-11f1-ae25-5d55e47d8760.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cd3b/live/7fd19450-021b-11f1-b2b9-b9b4cd3ef0d4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jbmcgg.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jbmdgp.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b13a/live/76460000-2a08-11f1-af48-7dd725bb0b8b.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/76d5/live/c9110540-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f6d2/live/f4712c40-aa18-11f0-aa13-0b0479f6f42a.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d7dd/live/e5116500-5a97-11f1-883b-75d248b8f01f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/616d/live/fa637a00-fdfa-11f0-9b60-41cc1d5a6ea2.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e715/live/1a7c2ad0-52a2-11f0-9641-1774b19dc1c9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fd51/live/ad5cd140-5154-11f1-a307-0d3da2ea1bdc.jpg
+  ... and 27 more

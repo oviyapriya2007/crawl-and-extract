@@ -1,0 +1,125 @@
+URL        : https://www.bbc.com/mundo/topics/cqvqe04dljvt
+TITLE      : Javier Milei - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (626 words, 90 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Javier Milei
+Las denuncias por la falta de protección a las mujeres en Argentina tras el brutal asesinato de Agostina Vega
+5 junio 2026
+Cómo Chile se convirtió en el "shopping" de cada vez más compradores argentinos
+26 mayo 2026
+Por qué es tan cara la ropa en Argentina y hasta el gobierno promueve comprarla en el extranjero
+7 mayo 2026
+Por qué el escándalo de una cascada en una piscina ha puesto en aprietos a Javier Milei en Argentina
+6 mayo 2026
+Quién es José Antonio Kast, el ultraderechista que asumió la presidencia de Chile para darle al país su mayor giro conservador desde Pinochet
+11 marzo 2026
+Llega a Argentina Nahuel Gallo, el gendarme detenido en Venezuela por más de un año
+2 marzo 2026
+3 claves de la polémica reforma laboral impulsada por Javier Milei y aprobada por el Senado de Argentina
+28 febrero 2026
+Cómo la captura de Maduro y la turbulenta relación entre Trump y Petro influyen en Colombia a meses de las elecciones
+8 enero 2026
+Cómo es la derecha que representa José Antonio Kast, presidente electo de Chile (y cómo se compara con la de Trump, Milei y Bukele)
+14 diciembre 2025
+La polémica que genera la designación de Milei del primer militar como ministro de Defensa en Argentina desde el regreso de la democracia
+25 noviembre 2025
+"Ganamos mucho dinero gracias a esas elecciones": Trump celebra el triunfo de Milei en las legislativas en Argentina y el alza de los mercados
+27 octubre 2025
+Cuáles son las razones que explican el triunfo de Milei en las elecciones legislativas de Argentina en medio de crisis y escándalos (y qué efecto tuvo Trump)
+27 octubre 2025
+El partido de Javier Milei obtiene un fuerte respaldo en las elecciones de medio término: "Hoy comienza la construcción de la Argentina grande"
+27 octubre 2025
+Qué se juegan Milei, la oposición y Trump en las elecciones legislativas de Argentina
+26 octubre 2025
+"America first, not America Alone": por qué a Trump le interesa rescatar al gobierno de Milei (y las críticas que recibe dentro de EE.UU.)
+14 octubre 2025
+"Si pierde, no vamos a ser tan generosos con Argentina": Trump refuerza su respaldo electoral a Milei durante su encuentro en la Casa Blanca
+14 octubre 2025
+EE.UU. confirma el inicio del auxilio financiero a Argentina: qué es un "swap" de monedas como el acordado entre los gobiernos de Trump y Milei
+9 octubre 2025
+El insólito concierto con el que Milei buscó "recuperar la mística" en medio de los escándalos de corrupción y la crisis económica en Argentina
+7 octubre 2025
+"Operación Tridente": la polémica decisión de Milei que permite a soldados de EE.UU. realizar ejercicios militares en 3 bases navales de Argentina
+2 octubre 2025
+"Efecto Tequila": qué pasó cuando el Tesoro de EE.UU. rescató a México hace 30 años y cómo se compara ahora con el caso de Argentina
+29 septiembre 2025
+Un rescate de hasta US$20.000 millones y otras ayudas que el gobierno de Trump ofreció para apoyar a la economía argentina
+24 septiembre 2025
+3 causas del deterioro de la economía argentina que llevó al inédito respaldo de Trump a Milei
+24 septiembre 2025
+El inédito respaldo que el gobierno de Trump le ofrece a Milei en medio del deterioro de la economía argentina
+23 septiembre 2025
+4 razones que explican la peor derrota electoral de Javier Milei en Argentina desde que es presidente
+8 septiembre 2025
+Página
+1
+de
+6
+1
+2
+3
+4
+5
+6
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d2e/live/5209fcc0-b305-11f0-8f14-ab5a5f0036c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f09/live/5e1048e0-d997-11f0-bde3-d30208105bfe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df4f/live/3014c0e0-496f-11f1-b2fc-834a194ec883.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa62/live/fd9bca10-8cda-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d5d9/live/1ef0c250-a92e-11f0-a87a-599d240e4891.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb80/live/6144e3c0-9fbf-11f0-b73e-e715acbd6a10.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec0b/live/89e98ae0-6109-11f1-9134-bfd933b9750c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/928e/live/af29a120-9b2d-11f0-a36f-61e3cbd26965.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b82/live/fdeb4120-a94b-11f0-b67f-d71103006ec5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f5e7/live/23770ef0-b30c-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7923/live/449b3c20-a3ce-11f0-8e38-cd80949d3755.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8aad/live/4592cb50-ca09-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c06f/live/cc223660-0cee-11f1-a015-553217367293.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4517/live/3836f740-b34f-11f0-ad84-99ce12c6004d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b21/live/82aed9a0-9f81-11f0-9ccd-4dc2d8fa5ad2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0293/live/b12ede10-b0c5-11f0-a4e2-3dc7e4914bd9.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cqvqe04dljvt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acqvqe04dljvt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Javier%2520Milei]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d529/live/5ef99f00-4a07-11f1-9595-b54f38a93bc1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c882/live/adf97c20-ec9b-11f0-be98-fd0ce9c3379d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/95aa/live/35b8c750-98b5-11f0-97ac-f7b1eb4c1aa8.jpg.webp
+  ... and 5 more

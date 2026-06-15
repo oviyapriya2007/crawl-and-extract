@@ -1,0 +1,118 @@
+URL        : https://www.bbc.com/somali/topics/c8y94y6y5qpt
+TITLE      : Afgaanistan - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (432 words, 83 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Afgaanistan
+Shiicada oo si adag u dhaliishay Taliban: "Cadaadiska hanalaga joojiyo"
+30 Maajo 2026
+Gabadhii ugu horeysay ee reer Afgaanistaan oo fuusha buurta aduunka ugu dheer ee Everest oo fariin dirty
+29 Maajo 2026
+Wasiirka Difaaca Afqaanistaan Mullah Yaqoob oo booqasho ku tagay Ruushka lana saxiixday Ruushka heshiis 'nidaamka difaaca hawada'
+29 Maajo 2026
+Iibinta carruurta si loo noolaado: Aabbayaasha Afgaanistaan oo lagu qasbay go'aanno aan macquul ahayn
+19 Maajo 2026
+'Kansar lagu daaweeyo tufta': Dadka Afgaanistaan oo ka niyad jabay adeegyada caafimaadka oo maciin biday daaweeyayaal ruuxi ah
+1 Maajo 2026
+Pakistan oo loo haysto dilka dad Afghaanistiyiin ah xilli ay dalal kale dhexdhexaadinayso
+28 Abriil 2026
+Maxay tahay xiisadda afka ah ee u dhaxaysa Israa'iil iyo madaxweyneyaasha Turkiga iyo Kuuriyada Koonfureed?
+14 Abriil 2026
+Markii Osama bin Laden uusan qori aqoon balse uu yaqaanay wadista cagafta: Dib-u-milicsi wajiyada noloshiisii hore
+12 Maarso 2026
+Pakistan oo sheegtay in "dagaal furan" ay kula jirto Afghanistan, ka dib markii Islamabad duqeysay Kabul
+27 Febraayo 2026
+Isbarbardhig: awoodda Afghanistan iyo Pakistan
+27 Febraayo 2026
+Dhowr arrimood ka ogow waxyaabaha salka u ah dagaalka u dhaxeeya Pakistan iyo Talibanta Afgaanistan
+27 Febraayo 2026
+Taalibaan oo war ka soo saartay aqoonsiga Israa'iil ee Somaliland
+29 Disembar 2025
+Saxafi isu rogay dagaalyahan: Sidee Casiis Azzam ku noqday Af-hayeenka Daacish
+20 Disembar 2025
+Maxay kooxaha xagjirka ah u jecel yihiin gawaaridda shirkaddan?
+29 Nofembar 2025
+Mid ka ah askartii la toogtay oo geeriyootay iyo ninkii weerarka gaystay oo xog dheeri ah laga helay
+28 Nofembar 2025
+Jacayl ka bilowday xabsi: Sida nin Muslim ah oo reer Afgaanistaan ah u guursaday haweeney Yuhuudi ah
+25 Oktoobar 2025
+Sawir mudan kun eray: Wixii dhex maray haween weriyeyaal ah iyo wasiir Taalibaan ka socday
+15 Oktoobar 2025
+Taliban oo sheegtay in weerar aargoosi ah ay Pakistan uga laayeen askar badan
+12 Oktoobar 2025
+Faahfaahin ka soo baxaysa dagaal xalay dhexmaray Pakistan iyo Afqaanistaan
+12 Oktoobar 2025
+"Wax xun baa dhici doona" Trump oo u hanjabay Afqaanistaan
+21 Sebtembar 2025
+Lammanaha Ingiriiska u dhashay ee ay siidaayeen Taalibaan
+19 Sebtembar 2025
+Muxuu yahay qorshaha qarsoodiga ahaa ee Afghanistiyiin badan UK lagu geeyay?
+16 Luulyo 2025
+Taliban oo haweenka Afghanistan u diiday in ay bartaan umulisonimada
+6 Disembar 2024
+Maxay yihiin mamnuucista khusaysa ragga iyo dumarka ee ku jira shuruucda adag ee Taalibaan
+31 Agoosto 2024
+Bog
+1
+of
+9
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b379/live/d584fa40-1396-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b8c/live/bfa7b2b0-96de-11f0-90f2-5f87cb020b24.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/979c/live/5f2d26e0-67b9-11ef-8c32-f3c2bc7494c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5da5/live/cfdc2830-cd13-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e238/live/59813890-13e7-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b780/live/2aad3660-61f2-11f0-b5c5-012c5796682d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b125/live/9f3ba580-a71a-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/855c/live/bca10710-5b5a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9df7/live/23f63f00-44a1-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/610d/live/75da0b10-42af-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36d4/live/14b6fc30-a764-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2867/live/88541440-e47a-11f0-b937-21035674d0ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7cbb/live/4f2b18b0-dd97-11f0-aae2-2191c0e48a3b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f24/live/ab336b10-5be8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b932/live/abc04230-5b6e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d00a/live/8aa4f8f0-a7fc-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df51/live/b93bd600-b3df-11ef-a0f2-fd81ae5962f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/154d/live/0a3c6be0-fcca-11ef-8c03-7dfdbeeb2526.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/051a/live/f96f6980-9561-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b79/live/f08d7cd0-13ec-11f1-801d-ed3cff6bf876.png.webp
+  ... and 5 more

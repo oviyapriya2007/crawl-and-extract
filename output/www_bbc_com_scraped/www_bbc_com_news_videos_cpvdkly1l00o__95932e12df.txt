@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/videos/cpvdkly1l00o
+TITLE      : Watch: Quebec debates stricter rules on religion in public spaces
+SCRAPED    : 2026-06-11T15:48:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (142 words, 6 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: Quebec debates stricter rules on religion in public spaces
+The Canadian province of Quebec plans to impose restrictions on public prayer and limit the exclusive offering of religion-based menus, like kosher and halal meals, in public institutions. The new bill would expand on a 2019 religious symbols law that has fuelled fierce debate throughout the country. Bill 21 prohibits public officials in positions of authority - such as judges, police officers, teachers and public servants - from wearing religious symbols such as the kippah, turban or hijab while at work.
+It also requires public services to be provided and received with the face uncovered.
+But critics argue it targets mostly religious minorities, especially women of Muslim faith.
+The BBC spoke to people in the city of Montreal to find out what they think of the proposed bill.
+Video by Eloise Alanna
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b0cf/live/f08a89a0-602a-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a713/live/ba48b6b0-6443-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0f35/live/ad152fc0-593d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/df2b/live/49ba0b50-5b1b-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/adaa/live/b115f350-5944-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/954a/live/3f94a910-64ed-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6cda/live/652459e0-59e5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1a6/live/9f466470-5df4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f3d7/live/3e53d550-5960-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af2c/live/09dd2ec0-5bb3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d50/live/5a8ec2d0-5905-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/828e/live/c12a2290-5b63-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/69ef/live/c758b530-5ee4-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/572e/live/a5b274d0-5a9c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/129b/live/5fa94d50-5868-11f1-be4e-d7a885f34348.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ddc1/live/41057640-5e8e-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b76c/live/1a4bd440-5957-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

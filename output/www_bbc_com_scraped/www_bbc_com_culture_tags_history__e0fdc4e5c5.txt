@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/history
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:59:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (257 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+History4 hrs agoBrewery's 150-year history in city preservedWolverhampton City Archives is applying for funding to create a full professional catalogue of items4 hrs ago22 hrs agoThe woman who hid on a ship to report on D-DayUS journalist Martha Gellhorn tricked officers so that she could write firsthand dispatches from Normandy in June 1944. In 1991, she told the BBC about her daring subterfuge.22 hrs ago1 day ago'Lost cannons' returned to ruined Highland clan strongholdArdvreck Castle's two guns disappeared after being placed into safekeeping more than 50 years ago.1 day ago2 days agoEngineering marvels of the world's tallest churchAntoni Gaudí was known as "God's architect", and the centuries-old arch design he drew on for Barcelona's Sagrada Família helps it soar higher than any other church in the world.2 days ago2 days agoEngland's 'oldest paper archive' book recognisedIt was "new cutting-edge technology" at the time, says archivist Luke Shackell.2 days ago3 days agoGold ring 'once in a lifetime find' for detectoristThe 16th Century ring found by Stuart Jones is set to attract bids of up to £20,000 at auction.3 days ago3 days agoCultural hub to revert back to original four namesExtensive restoration work is carried out on the historical building for about a year.3 days ago3 days agoThe airfield where motor racing returned after WW2A racing event nearly 80 years ago set the template for the sport's evolution, a historian says.3 days ago3 days agoRevamped museum to showcase rare whalebone artThe museum in Hull city centre is due to reopen in August following a £20m, five-year renovation.3 days ago...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a3a2/live/d30b8f50-6336-11f1-8268-5574e824c854.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bc3c/live/d8c2a9a0-63e6-11f1-a3a0-bfd230095adb.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c3da/live/5951c8b0-64bb-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6de5/live/9a0a8a60-60c2-11f1-b682-cf91850925ea.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2106/live/2a3513c0-60d8-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f6e8/live/0a8dcd80-61bb-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqv7st.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d033/live/e320d3c0-6357-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvr4k.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

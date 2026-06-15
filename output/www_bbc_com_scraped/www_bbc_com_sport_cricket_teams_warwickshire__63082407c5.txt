@@ -1,0 +1,84 @@
+URL        : https://www.bbc.com/sport/cricket/teams/warwickshire
+TITLE      : Warwickshire - BBC Sport
+SCRAPED    : 2026-06-11T15:13:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (128 words, 49 lines)
+MEDIA      : 23 images
+────────────────────────────────────────────────────────────
+
+Warwickshire
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted23 hours ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted1 June
+- Attribution
+- Posted31 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted27 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted22 May
+- Attribution
+- Posted22 May
+- Attribution
+- Posted21 May
+- Attribution
+- Posted18 May
+- Attribution
+- Posted18 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted15 May
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7f12/live/1056adb0-52aa-11f1-9ab8-af14435162fc.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8434/live/a4572e30-52d3-11f1-b007-610198cfc259.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1afd/live/b26579a0-5616-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5d3e/live/7e5c2f80-5145-11f1-8a79-a1e2421260e1.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e588/live/de4ea2c0-5b76-11f1-b93a-99fdf449fe40.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e5a3/live/0f531e30-577d-11f1-bafe-434e6ec4ac4b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/40b5/live/7c066160-6298-11f1-a636-b14d1813ab56.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/736c/live/0d02ac80-6318-11f1-aecd-df176a37a192.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e17a/live/ba389bb0-521c-11f1-a5ee-af750a14c013.jpg
+  https://ichef.bbci.co.uk/ace/standard/438/cpsprodpb/55be/live/66b5aff0-64b4-11f1-a758-750f2ac1a6ce.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0026/live/89706470-6123-11f1-a7a7-2725e47953a6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8ee8/live/fc621970-6271-11f1-803e-eb6c61688af4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1e38/live/c3832ce0-5775-11f1-8180-75dead54ac39.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9c17/live/37be7d80-5d25-11f1-8f59-595c6d3ed387.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e963/live/fabee780-6102-11f1-9134-bfd933b9750c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a947/live/5181f320-5b9d-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae2b/live/886ca3d0-64b7-11f1-bedc-d9888df33c20.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/db1a/live/710789e0-5dd6-11f1-a574-05510226f57f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/345c/live/356c5d40-514a-11f1-8a79-a1e2421260e1.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/374c/live/2ea0a1a0-5079-11f1-b637-39d6d94b351f.jpg
+  ... and 3 more

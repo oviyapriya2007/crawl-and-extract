@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/sport/football/teams/england
+TITLE      : England Men's Football Team - BBC Sport
+SCRAPED    : 2026-06-11T15:45:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (32 words, 7 lines)
+MEDIA      : 29 images
+────────────────────────────────────────────────────────────
+
+England Men's Football Team
+Scores & Fixtures
+- FriendliesFull timeEngland3Costa Rica0
+- FIFA World CupplaysEnglandCroatia
+at21:00 onWedthe17 ofJun - FIFA World CupplaysEnglandGhana
+at21:00 onTuethe23 ofJun - FIFA World CupplaysPanamaEngland
+at22:00 onSatthe27 ofJun
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cd26/live/6ec9c120-6524-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6451/live/2bba3d20-650a-11f1-b671-296779147873.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6857/live/f06b8110-6429-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7f5e/live/a92078a0-6443-11f1-b2d1-a5b179e0f0d4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1c48/live/21f9eb60-6572-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/ghana.04e9ecf65f.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/226a/live/a2b72430-6526-11f1-80d0-f76c750f1dfa.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/england.59b13579db.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6643/live/9d267d00-64cb-11f1-b6a3-ad1d6981e942.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/457f/live/a9a36500-64d7-11f1-aa53-952ce05f4e6c.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/panama.b1c1d066d2.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f707/live/df16c990-631d-11f1-bb1c-fb31ab5e71d7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7e64/live/f4722f50-63f4-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0d27/live/5011e510-6203-11f1-981e-5d56d63bfc24.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2f01/live/451ede70-6315-11f1-aecd-df176a37a192.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/edd4/live/1d0c1150-64be-11f1-8f51-b550443b533b.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/croatia.3bea7ae714.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  ... and 9 more

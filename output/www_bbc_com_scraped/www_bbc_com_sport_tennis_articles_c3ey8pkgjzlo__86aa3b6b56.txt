@@ -1,0 +1,66 @@
+URL        : https://www.bbc.com/sport/tennis/articles/c3ey8pkgjzlo
+TITLE      : Serena Williams: American's Queen's campaign in doubt after Victoria Mboko injury - BBC Sport
+SCRAPED    : 2026-06-11T15:14:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (714 words, 31 lines)
+MEDIA      : 35 images
+────────────────────────────────────────────────────────────
+
+Williams' Queen's campaign in doubt after Mboko injury
+- Published
+Serena Williams' doubles campaign at Queen's is in jeopardy after her partner Victoria Mboko suffered a knee injury in her singles match against Karolina Pliskova.
+The 23-time Grand Slam champion, 44, made her return to tennis on Tuesday after almost four years away from the sport, playing doubles alongside Mboko.
+The pair knocked out the third seeds, but there is now uncertainty around their quarter-final match on Thursday after Mboko suffered a nasty fall.
+The 19-year-old Canadian cried out in pain as she slipped while trying to reach a forehand by Pliskova, who was facing break point, and went down clutching her left knee.
+Mboko was able to get to her feet and walk back to her chair a few moments later, but she was visibly upset and covered her face with a towel before retiring and limping off the court in tears.
+"It's such a shame. I think we played quite a good game and she was improving as the match was going on," said 2021 Wimbledon finalist Pliskova, who was leading 6-2 3-4.
+"I wish her only the best. It's not the way I want to win so hopefully she is going to be fine for Wimbledon."
+Williams rolls back the years on return at Queen's
+- Published1 day ago
+Mboko and Williams are scheduled to face Canada's Leylah Fernandez and Germany's Laura Siegemund in the last eight on Thursday - scheduled for not before 17:30 BST.
+"It's a heartbreaker, you hate to see that," former British number one Annabel Croft said on BBC Two. "She would've been so excited to play with Serena once again.
+"It's just a classic grass-court injury where the legs go in different directions and then you twist the knee. You just hope and pray that she's not out for Wimbledon."
+Wimbledon, the only grass-court Grand Slam on the calendar, starts on Monday, 29 June.
+"She's absolutely devastated and it's devastating for all the fans watching her because she's such a great, bright hope and doing so well out there on the tour," Croft said of Mboko.
+'Tough lessons' - Anisimova returns to winning ways on grass
+Earlier on Wednesday, Amanda Anisimova sailed past Siegemund as she returned to the grass for the first time since her heavy Wimbledon final defeat last year.
+The American reached her first Grand Slam final at the All England Club but suffered an excruciating 6-0 6-0 loss against Poland's Iga Swiatek.
+It was the first time a woman had won a Wimbledon final with a double bagel - the name given to a victory without dropping a game - since Dorothea Lambert Chambers in 1911.
+But the 24-year-old Anisimova, a finalist at Queen's last year, showed why she is so effective on grass with a commanding 6-1 6-3 win over world number 44 Siegemund.
+"It was an incredible year for me last year," said Anisimova, who also finished as runner-up to Aryna Sabalenka at the 2025 US Open.
+"A lot of highs, a lot of low moments where there were some tough lessons I had to learn, but those are the ones that shaped me as a person and a athlete.
+"I'm trying to carry that into this year - everything that I learned."
+The second seed, who received a first-round bye, will face fellow American Iva Jovic in the quarter-finals.
+Eighteen-year-old sixth seed Jovic defeated her good friend Alexandra Eala, 21, for the second time in two weeks with a 6-2 6-2 victory on Andy Murray Arena.
+"There is no bad blood. We were just talking in the locker room. It's all good. We're back to being friends now off the court," said Jovic, who also beat Eala in the first round of the French Open.
+The final singles match of the day, between former Wimbledon semi-finalist Donna Vekic and Czech player Marie Bouzkova, was suspended because of rain with Vekic 6-5 up in the first set.
+On Thursday, all three remaining British players play their last-16 matches - Emma Raducanu facing in-form Sorana Cirstea, Katie Boulter taking on Romanian Jaqueline Cristian and Harriet Dart playing lucky loser Kamilla Rakhimova - after her initial opponent Belinda Bencic pulled out with a "small" ankle injury.
+Related topics
+- Published2 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ac49/live/73f28890-64ec-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/541/cpsprodpb/be82/live/de97e2d0-5508-11ef-aebc-6de4d31bf5cd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 15 more

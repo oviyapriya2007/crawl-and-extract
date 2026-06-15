@@ -1,0 +1,60 @@
+URL        : https://www.bbc.com/news/articles/ce371kw2ex2o
+TITLE      : Trump says US will hit Iran 'hard' again today
+SCRAPED    : 2026-06-11T13:43:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (888 words, 36 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Trump says US will hit Iran 'hard' again today
+President Donald Trump has said the US will hit Iran "hard" on Wednesday, after the two sides exchanged strikes overnight.
+"We hit them hard yesterday and we're going to hit them hard again today," he said, speaking to reporters in the Oval Office.
+Iran's president Masoud Pezeshkian said in a post on X following Trump's briefing that Iran "will stand firm against any pressure or threat".
+US Central Command (Centcom) said on Wednesday night that forces had begun launching strikes at 17:15 Eastern Time (22:15 BST) against "multiple targets" in Iran.
+It added in a post on X that the strikes were "in response to Iran's unwarranted and continued aggression".
+The US also launched strikes on Iran on Tuesday after Trump said Iran had downed a US Army helicopter.
+Iran's Islamic Revolutionary Guard Corps (IRGC) said it responded with strikes on US bases in the region.
+Trump reiterated a call for Iran to "sign a deal" during his briefing on Wednesday, while US Defence Secretary Pete Hegseth told reporters later that day that bombs would be "dropping on key facilities in Iran".
+He added: "President Trump said we will be hitting Iran hard and we will be".
+Earlier on Wednesday Trump wrote on his social media account: "They've taken too long to negotiate a deal that would have been great for them, now they will have to pay the price!!!"
+He said Iran had been "completely defeated" militarily.
+Iran's foreign ministry spokesman Esmaeil Baqai meanwhile accused the US of "damaging this diplomatic process through the contradictory messages it sends, its repeated shifts in positions and demands, and, worst of all, through repeated violations of the ceasefire".
+He said Iran needed to re-assess the situation, adding that any diplomatic process required a minimum of stability.
+Separately on Wednesday, the US military said it had struck an oil tanker in the Gulf of Oman that had "violated the ongoing blockade by attempting to transport oil from Iran".
+The Indian government said three Indian sailors were missing and 21 crew had been rescued after an attack on the Settebello off the coast of Oman.
+The US is blockading Iranian ports after the key Strait of Hormuz shipping route was effectively closed by Iran in response to the US and Israeli attacks on Tehran in February. The Settebello is the eighth ship the US has fired on.
+Tuesday's US strikes on Iran targeted Iranian defence systems, ground control stations and radar sites near the Strait of Hormuz, Centcom said.
+Iranian state media said US strikes had hit two reservoirs in the area, leaving thousands of people in the southern port town of Sirik without access to drinking water for 12 hours.
+Iran's IRGC said it had launched strikes on 21 targets at American bases in the region, one in Bahrain and the other in Jordan, while Kuwait's army said it was also intercepting an attack.
+Reuters cited a US official on Wednesday as saying nearly all of the Iranian missiles and drones launched at US bases in the Middle East in response were intercepted, with no reported casualties.
+On Tuesday, Centcom described its strikes on Iran as "a proportional response" for the Apache helicopter downing on Monday.
+Trump previously said on Truth Social that the helicopter had been "shot down" as it was patrolling the Strait of Hormuz. Fox News quoted Trump on Wednesday as saying that an Iranian drone had hit the helicopter without exploding as it flew "very low" .
+The two crew members survived and were rescued by an American sea drone.
+Iran's semi-official Iranian Mehr News Agency reported that Iran had not claimed responsibility for downing the aircraft.
+The war began on 28 February, after the US and Israel launched strikes on Iran that killed the country's supreme leader.
+Iran responded by launching attacks on Israel and US-allied states in the Gulf. The fighting escalated quickly across the region, with Lebanon drawn into the conflict in March.
+In April, the US and Iran agreed to a ceasefire that was initially meant to last for a period of two weeks.
+Both sides have since exchanged intermittent fire, without returning to full-scale hostilities.
+Meanwhile, the countries' representatives have engaged in fraught negotiations, including a meeting in Pakistan, in an attempt to find a lasting solution to the conflict.
+Trump said during his press briefing on Wednesday that the deal being offered to Iran "doesn't give them a right to have a nuclear weapon, in fact it totally prohibits them from ever having a nuclear weapon".
+Separately on Wednesday, the International Atomic Energy Agency (IAEA) - the UN nuclear watchdog - approved a US-backed resolution telling Iran to provide details on its uranium stockpile and production facilities.
+The Iran Mission to the UN in Vienna, where the IAEA is based, criticised the move, saying "the resolution hypocritically expresses support for a diplomatic solution, while the US simultaneously engages in further acts of aggression including against Iranian civilian infrastructure".
+Iran's nuclear programme is central to negotiations between it and the US and Israel, who have both led Western opposition to the programme, claiming Iran is seeking to develop a nuclear bomb.
+Iran insists its nuclear programme is entirely peaceful and denies it is seeking to develop nuclear weapons.
+Additional reporting by Ghoncheh Habibiazad
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd73/live/32b0aef0-64ee-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7ec0/live/cf80b5f0-651a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62be/live/cf0ecc40-61e3-11f1-9d65-25806bc9fb5f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eea8/live/d488f180-64ec-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/14e1/live/dee5cd20-654f-11f1-a6c4-5b723c32aa98.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cd5b/live/b65765c0-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

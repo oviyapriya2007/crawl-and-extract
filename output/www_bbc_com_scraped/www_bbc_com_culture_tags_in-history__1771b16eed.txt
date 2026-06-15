@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/in-history?page=4
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:52:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (366 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+In History24 Nov 2025How the Cabbage Patch Kids caused a near-riotXavier Roberts' cuddly-toy business grew into a billion-dollar empire in the space of a few years. Why did these dolls have Christmas shoppers scrambling to buy them in 1983?24 Nov 202517 Nov 2025The shocking downfall of Margaret ThatcherIn November 1990, the UK's prime minister made her tearful departure from 10 Downing Street. She was ousted by her own party, having been weakened by an unlikely enemy.17 Nov 202510 Nov 2025Why the teenage David Bowie was already a rebelOn 12 November 1964, the would-be pop star told the BBC that cruelty to long-haired men "just has to stop" – a stunt that hinted at his unconventional spirit.10 Nov 20253 Nov 2025The question that made Elizabeth Taylor furiousRichard Burton, born 100 years ago this month, was famously married - twice - to Elizabeth Taylor. In 1966, a BBC interview with them saw a furious Taylor come to her husband's aid.3 Nov 202527 Oct 2025The untold story of Princess Margaret's first loveElizabeth II's sister had to choose between ending her engagement and renouncing her title in 1955. Or did she? In 1978, the BBC talked to the war hero who almost married a princess.27 Oct 202520 Oct 2025Why Little Richard's Tutti Frutti was so risquéWhen the single was released in 1955, it was a big hit – but only after the original lyrics were changed. In 1972, the singer told the BBC that "there's nothing bad" about his music.20 Oct 202513 Oct 2025How Hitler's architect escaped the death penaltyAlbert Speer distanced himself from the Nazis' atrocities at the Nuremberg war crimes tribunal in October 1946. In History revisits a 1970 BBC interview with Hitler's former friend.13 Oct 20256 Oct 2025The century-long search for the Loch Ness MonsterA hotel manager's glimpse of something strange in 1933 helped to create a modern monster myth. In 1987, the BBC reported on the scientists who used sonar to hunt for Nessie.6 Oct 202529 Sep 2025The first person ever to appear on TVOn 2 October 1925, John Logie Baird transmitted a moving image of a human face. Forty years later, the world's first television star told the BBC about that dramatic moment.29 Sep 20251...3456...11
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m9336z.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m7phgl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mczhxr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mbp4p9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mghbtp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m4x3nd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mj14h3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mfbrnh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6dm1y.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

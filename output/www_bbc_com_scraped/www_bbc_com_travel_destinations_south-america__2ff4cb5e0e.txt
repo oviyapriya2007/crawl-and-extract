@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/travel/destinations/south-america
+TITLE      : BBC Travel | Destinations | South America
+SCRAPED    : 2026-06-11T15:26:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (754 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+DestinationsAfricaAntarcticaAsiaAustralia and PacificCaribbean & BermudaCentral AmericaEuropeMiddle EastNorth AmericaSouth AmericaMore How huge statues 'walked' 900 years agoLiving on a remote, barren isle bestowed with few resources, the Rapanui needed to combine ingenious design with flawless sculpting to move the massive moai without any machinery.7 Sep 2022TravelBrazil's sacred, newly opened mountainNearly 20 years ago, Brazil banned access to its highest mountain. Now, a new initiative could show how ecotourism can protect the Amazon rainforest from environmental threats.11 Oct 2022TravelHow huge statues 'walked' 900 years agoLiving on a remote, barren isle bestowed with few resources, the Rapanui needed to combine ingenious design with flawless sculpting to move the massive moai without any machinery.7 Sep 2022TravelBrazil's sacred, newly opened mountainNearly 20 years ago, Brazil banned access to its highest mountain. Now, a new initiative could show how ecotourism can protect the Amazon rainforest from environmental threats.11 Oct 2022TravelWhy remote workers are flocking to RioLaunched in January 2022, Brazil's new Digital Nomad Visa is enticing a new type of traveller to the South American country. And Rio is one of the most alluring spots to settle.25 Apr 2023TravelThe outlawed drink making a comebackVillainised, stigmatised and still officially outlawed, the indigenous beverage chicha has been making a comeback.28 Mar 2023TravelArgentina's answer to YellowstoneOnce a degraded backwater, Argentina's Iberá Wetlands is home to a stunning collection of wildlife – and one of the continent's most ambitious eco-initiatives.Why remote workers are flocking to RioLaunched in January 2022, Brazil's new Digital Nomad Visa is enticing a new type of traveller to the South American country. And Rio is one of the most alluring spots to settle.25 Apr 2023TravelThe outlawed drink making a comebackVillainised, stigmatised and still officially outlawed, the indigenous beverage chicha has been making a comeback.28 Mar 2023TravelMore South America destinationsMore travellers are choosing painful, extreme adventures. What's the appeal?Forget relaxing on holiday - more travellers are opting for physically punishing adventures in some of the world’s toughest places.A 1,400km bike ride along the 'End of the World' in PatagoniaWild, rugged and breathtakingly beautiful, Patagonia is one of the most stunning places on Earth – and the best way to appreciate this wild frontier is on a bike.Tourism to Rio's favelas is booming. Is visiting them safe and ethical?Once notorious no-go areas, Rio's sprawling favelas are now drawing more tourists than some of its most famous monuments.Which country can claim steak?From Japan to Argentina to the US, nations around the world have put their own stamp on the mouthwatering meat – making beef a destination in itself.The best countries for solo female travellersFrom Costa Rica's social surf towns to Norway's remote Arctic landscapes, new data and traveller insights reveal where solo female travellers feel most secure.Five countries welcoming travellers in 2026As some of the world's most popular cities impose caps and surcharges, these places are expanding airports, easing visas and planning for sustainable growth.More travel2 Mar 2026The little-known 'Serengeti of South America'In the vast tropical grasslands of Los Llanos, visitors will find a stunning array of biodiversity, a proud cowboy culture and almost no other tourists.2 Mar 202628 Feb 2026Six of the best spring getaways for 2026From hidden boat-to-beaches in Puerto Rico to carnival street parties in Cape Town, these global escapes will provide a welcome springtime reset for both body and soul.28 Feb 202615 Feb 2026Where tourism is growing fastest in 2026As global travel rebounds, the fastest growth is happening beyond the usual tourism heavyweights – from Ethiopia to Bhutan.15 Feb 202614 Feb 2026The most anticipated restaurant openings of 2026From flame-seared dishes in Mexico to avant-garde cooking in India, these six new restaurants are worth travelling for this year.14 Feb 202610 Feb 2026The most anticipated hotel openings of 2026From luxury island villas in the Maldives to an off-grid Australian resort, these are the six new property openings we're most excited about.10 Feb 202621 Jan 2026Is it time to retire terms like 'Venice of the East'?From "Venice of the East" to "lost civilisations", colonial-era travel metaphors still shape how some see non-Western places. But that language deserves a rethink.21 Jan 202612 Jan 2026How Trump is disrupting global travelSome travellers are now second-guessing whether it's safe to visit destinations the US has recently threatened.12 Jan 20262 Jan 2026Beat the winter blues with these escapesFrom a Maldivian island alliance to Peru's pisco heartlands, these warm-weather trips pair sunshine with soul-enriching experiences.2 Jan 202614 Dec 2025Brazil's astonishing, lagoon-filled desertLençóis Maranhenses looks like a desert, but it's alive with shimmering pools, remote villages and ancient paths that only local guides know how to read.14 Dec 202512345...10
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fn17jk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n3rg8q.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nbcrxn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n3fyn5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cyndds.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n0n503.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n8gj55.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1376xn/p0mpf2cx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fhg1x1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnfdw2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mn4wkr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n50r88.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlh63s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mt5tht.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0f87154.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw68hh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1376xn/p0n1118c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0mzzhb8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq026s.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

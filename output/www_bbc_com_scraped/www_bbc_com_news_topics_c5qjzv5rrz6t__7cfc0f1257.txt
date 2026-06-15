@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c5qjzv5rrz6t
+TITLE      : Libraries - BBC News
+SCRAPED    : 2026-06-11T13:52:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (249 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Libraries8 hrs agoWatch: Historic US-Canada border library gets new Quebec-only entranceAfter more than a century of sharing the main entrance, Canadians were barred from using the library's US-side door by the Trump administration in 2025.8 hrs ago2 days agoOverdue library book returned almost 77 years lateThe book, due back in 1949, is found in an attic and is finally available to be borrowed again.2 days ago3 days agoLibraries given blood pressure monitors to loan outAs many as 50,000 people in the county are thought to have undiagnosed high blood pressure.3 days ago3 days agoCultural hub to revert back to original four namesExtensive restoration work is carried out on the historical building for about a year.3 days ago5 days agoHistoric library to let public peruse rare booksFor one day a month, people can view important volumes usually only seen by researchers.5 days ago7 days agoNew library policy 'Orwellian', says councillorLibrarians are being told they can no longer promote events such as Pride and Black History Month.7 days ago7 days ago'Library of Things' aims to help people save moneyVolunteers who run it are hoping it will change how people think about buying and owning items.7 days ago7 days ago'Library of Things' aims to help people save moneyVolunteers in Leamington have launched a new type of library where you can borrow household items.7 days ago8 days agoLibrary staff told to tone down support for eventsWorkers will not be able to promote events, including Pride, on the council's social media channels.8 days ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f6e8/live/0a8dcd80-61bb-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/065d/live/37e5afe0-5e6a-11f1-9e22-3514086b3d4d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5348/live/80618100-63ff-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/54f6/live/60c6a770-3ccd-11f1-8076-af27da54a8f3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9569/live/8c9ea550-5e83-11f1-84f9-415a7794a502.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3331/live/e23d5d00-5ff3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8321/live/40bef650-5f5d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d91c/live/9a3bd5c0-6342-11f1-8546-8f19e4fe30f4.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0n2bs8d/watch
+TITLE      : Lego’s new smart brick
+SCRAPED    : 2026-06-11T15:32:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (78 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Lego’s new smart brick
+From a carpenter’s workshop in Denmark to a global icon of creativity, LEGO has been teaching generations how to build, imagine and experiment. Now, the company best known for simple plastic bricks is adding something new to the mix. Reporting for Tech Now, Shiona McCallum gets her hands on the new Smart Brick designed to bring physical play in a new, tech-powered dimension.
+This video is from Tech Now, the BBC’s flagship technology programme.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7sbcl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw101s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mz01ld.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mp4yzm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xk7n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mmh11p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njx5yg.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mmx5gk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

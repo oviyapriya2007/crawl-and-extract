@@ -1,0 +1,72 @@
+URL        : https://www.bbc.com/sport/basketball
+TITLE      : NBA News, Results &amp; Scores - Basketball - BBC Sport
+SCRAPED    : 2026-06-11T15:45:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (147 words, 37 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+Basketball
+Spurs 'dumbest team in history' after Knicks record comeback win, says Barkley
+NBA legend Charles Barkley brands the San Antonio Spurs "the dumbest basketball team in the history of civilisation" after the New York Knicks move 3-1 ahead of the San Antonio Spurs.
+- Attribution
+- Posted2 hours ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+- Posted6 days ago
+- Attribution
+- Posted7 days ago
+- Attribution
+- Posted31 May
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted29 May
+- Attribution
+- Posted26 May
+- Attribution
+- Posted26 May
+Insight: Must-read sporting stories
+- Attribution
+- Posted14 April
+- Attribution
+- Posted22 October 2025
+- Attribution
+- Posted26 June 2025
+- AttributionBBC World Service
+- Available for over a year
+- Attribution
+- Posted22 June 2023
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/05d5/live/1db04090-5fdc-11f1-a6ac-25064f49a40b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9cfe/live/ef4a5920-6567-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6e69/live/3bfc0cc0-612e-11f1-83c8-eb17c0ff297e.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/af0f/live/51d91a50-af37-11f0-af8d-b3eb0ba73076.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/678c/live/03a65900-529a-11f0-971a-49c187c3b380.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/76d5/live/c9110540-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/86d1/live/baf29970-63ce-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2806/live/ab3ae710-6178-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lgt1gv.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2fb5/live/90f61010-58c6-11f1-bd85-fdb4eb90d195.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c6e4/live/29d93050-63c6-11f1-997d-4b8ab5668d59.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8B50/production/_130146653_bias_getty.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ad57/live/b4b8fc20-3741-11f1-b669-c509fb2e8e1e.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/af7e/live/8cc6a820-6022-11f1-95e8-2f6b295436fc.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7ffa/live/1bd69240-5ce1-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f56d/live/f63bd240-5b21-11f1-9ceb-29e699f10d6f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8e2a/live/67e761a0-590d-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 2 more

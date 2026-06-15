@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0k4x9jb/watch
+TITLE      : Mary Mallon: 'The most dangerous woman in America'
+SCRAPED    : 2026-06-11T15:00:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (47 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Mary Mallon: 'The most dangerous woman in America'
+Mary Mallon, an Irish cook for New York's elite in the early 1900s, became known as the 'most harmless yet most dangerous woman in America' after being identified as an asymptomatic typhoid super-spreader.
+Watch the full documentary Filthy Cities.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kr32ny.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6kkz4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jx5sh2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kttmll.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0j2fhvd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jg5n89.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l7ym7b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lvdt0p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ky7326.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

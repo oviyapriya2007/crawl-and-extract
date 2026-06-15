@@ -1,0 +1,73 @@
+URL        : https://www.bbc.com/yoruba/articles/cvgzglp66xwo
+TITLE      : World Cup 2026: Wo àwọn agbábọ́ọ̀lù méje tí yóò gbé ògo Afrika ga nínú ìdíje ife ẹ̀yẹ agbáyé ọdún 2026 - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (635 words, 38 lines)
+MEDIA      : 31 images
+────────────────────────────────────────────────────────────
+
+Wo àwọn agbábọ́ọ̀lù méje tí yóò gbé ògo Afrika ga nínú ìdíje ife ẹ̀yẹ agbáyé ọdún 2026
+- Author, Rob Stevens
+- Role, BBC Sport Africa
+- Published
+- Ìye àkókó tí a fi kà á: Ìṣẹ́jú 3
+Orilẹede Afrika mẹwaa ni yoo kopa ninu idije ife ẹyẹ agbaye ọdun 2026.
+Morocco wọ inu iwe itan lọdun mẹrin sẹyin lẹyin to di ikọ ilẹ Afrika kini ti yoo wọ ipele 'semi-finals' ninu idije ọhun
+Cape Verde yoo kopa ninu idije naa fun igba akọkọ nigba ti DR Congo yoo kopa ninu idije ọhun fun igba akọkọ lati ọdun 1974.
+BBC mu awọn agbabọọlu lati Afrika meje to ṣeeṣe ki wọn fakọyọ ninu idije ife ẹyẹ agbaye ọdun yii ni Amẹrika, Mexico ati Canada lati ọjọ kọkanla, oṣu Kẹfa titi di ọjọ kọkandinlogun, oṣu Keje, ọdun 2026 yii.
+Antoine Semenyo (Ghana)
+Ilu London ni wọn bi Semenyo si, bo tilẹ jẹ pe ko kopa ninu ifẹsẹwọnsẹ Premier League pẹlu Manchester Citya amọ ipa to ko ninu ifẹsẹwọnsẹ pẹlu Chelsea ni idije FA Cup ran ikọ naa lọwo.
+Ọpọ ọmọ Ghana lo ṣeeṣe ki wọn fi ireti wọn sinu Semenyo latari pe agbabọọlu Ghana mii to n gba bọọlu ni Premier fun Tottenham, Mohammed Kudus, ti ṣeṣe.
+Bo tilẹ jẹ pe Ghana ko kopa ninu idije 2025 Africa Cup of Nations (Afcon), o ti gbaradi lati fakọyọ ninu idije ife ẹyẹ agbaye ọdun 2026.
+Yan Diomande (Ivory Coast)
+Ivory Coast n pada si idije ife ẹyẹ agbaye lọdun yii fun igba akọkọ lati ọdun 2014. Wọn si ni agbabọọlu to ta lẹnu ni German Bundesliga.
+Ẹni ọdun mọkandinlogun naa jẹ goolu mejila fun RB Leipzig lati gbe ipo kẹta ni Champions League.
+A tilẹ gbọ pe o ṣeeṣe ko tẹkọ leti lọ si Liverpool tabi Chelsea laipẹ.
+Ronwen Williams (South Africa)
+Lati ọdun 2010, South Africa tun ti pada si idije ife ẹyẹ agbaye lẹẹkan si lẹyin ti wọn ṣagbatẹru idije naa ni 2010.
+Lara awọn agbabọọlu wọn to ta lẹnu ni aṣọle wọn Williams wa.
+Williams gbajumọ lẹyin to mu ọpọlọpọ goolu ninu ifẹsẹwọnsẹ pẹlu Cape Verde ni 2023.
+South Africa ni yoo kọkọ ṣi idije naa loju pẹlu Mexico ki wọn to tun waa ko pẹlu Czech Republic ati South Korea.
+Roberto 'Pico' Lopes
+Ọkunrin yii lo n gba apa ẹyin fun Cape Verde ti wọn gbe ipo kẹjọ nini idije Afcon 2023.
+Ẹni ọdun mẹtalelọgbọn naa ti wọn bi ni Dublin gba bọọlu fun orilẹede rẹ fun igba akọkọ lọdun 2019.
+Ninu ipin H ti wọn wa ni wọn yoo ti pade Spain ati Urugauy to fi mọ Saudi Arabi, iriri Lopes yoo si ṣe orilẹede rẹ lanfani ninu idije yii.
+Brahim Diaz (Morocco)
+Agbabọọlu Real Madrid yii fakọyọ fun Morocco ninu idije Afcon 2025 lẹyin to sọ goolu marun un sinu awọn ẹgbẹ alatako wọn.
+Ninu ipin C ti wọn wa ni wọn yoo ti koju Brazil ki wọn to tun lọ pade Scotland ati Haiti.
+Ismaila Sarr (Senegal)
+Igba mọkanlelogun ọtọtọ ni ẹni ọdun mejidinlọgbọn yii ti gba bọọlu to jọju fun Crystal Palace ni saa bọọlu yii.
+Ikọ agbabọọlu Teranga Lions yoo koju France, orilẹede Erling Haaland, Norway ati Iraq ni ipin I.
+Ni 2022 ti Senegal kọkọ kopa ninu idije ife ẹyẹ agbaye, Senegal ko paṣan kan si odo fun France.
+Ọpọ eeyan lo ti n duro de nnkan ti Sarr yoo ṣe fun Senegal lọtẹ yii.
+Omar Marmoush (Egypt)
+Ọdun to kọja ni agbabọọlu yii kuro ni Eintracht Frankfurt to si darapọ mọ Man City.
+Igba mẹjọ pere lo gba bọolu fun City ni saa bọọlu 2025-2026 amọ o wa lara awọn ti yoo lewaju fun Egypt ninu idije ife ẹyẹ agbaye yii.
+Ninu idije Afcon 2025, igba meji ọtọtọ lo sọ bọọlu sinu awọn, yoo si tiraka lati ṣe ju bẹẹ lọ ninu idije ife ẹyẹ agbaye yii.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3f66/live/eface7b0-60d6-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f8e4/live/2ac34460-552f-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6169/live/a6127f30-655d-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/dad4/live/733d77d0-5532-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.cvgzglp66xwo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acvgzglp66xwo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[World%2520Cup%25202026%3A%2520Wo%2520%C3%A0w%E1%BB%8Dn%2520agb%C3%A1b%E1%BB%8D%CC%81%E1%BB%8D%CC%80l%C3%B9%2520m%C3%A9je%2520t%C3%AD%2520y%C3%B3%C3%B2%2520gb%C3%A9%2520%C3%B2go%2520Afrika%2520ga%2520n%C3%ADn%C3%BA%2520%C3%ACd%C3%ADje%2520ife%2520%E1%BA%B9%CC%80y%E1%BA%B9%2520agb%C3%A1y%C3%A9%2520%E1%BB%8Dd%C3%BAn%25202026]&amp;x11=[2026-06-05T10%3A47%3A05.866Z]&amp;x12=[2026-06-05T10%3A47%3A05.866Z]&amp;x13=[Sport~Football~Africa%2BSport~African%2BFootball]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~ba6e1118-f874-054e-b159-b797c16e9250~cee098ab-896e-4820-b145-1345e89b4a58~e05a00e2-7c37-4af9-a7d8-0202dd1f00f8]&amp;x17=[Sport~Football~Africa%2BSport~African%2BFootball]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8914/live/68a63d40-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7c53/live/73b78db0-5b70-11f1-a914-b7de1b16af02.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2558/live/bf4d75d0-552d-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  ... and 11 more

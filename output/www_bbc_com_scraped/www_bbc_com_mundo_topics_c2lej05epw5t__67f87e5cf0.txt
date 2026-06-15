@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/mundo/topics/c2lej05epw5t
+TITLE      : Internacional - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (583 words, 94 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Página actual,
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Página actual,
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Internacional
+Estados Unidos e Irán intercambian ataques en Medio Oriente por segundo día consecutivo
+1 hora
+El Mundial "más caro y más politizado": 4 claves del conflictivo megatorneo en Norteamérica
+6 horas
+Bill Gates dice que Epstein intentó utilizar sus relaciones extramaritales para presionarlo, pero que no lo permitió
+9 horas
+"Mi abuela le practicó la ablación a mi hija a mis espaldas cuando solo tenía 6 meses": el ciclo sin fin de la mutilación genital en Colombia que una mujer lucha por terminar
+9 horas
+"Un escenario apocalíptico": el brutal ataque con cuchillo a un hombre que desató violentas protestas en Belfast
+10 junio 2026
+"Me encanta la inflación": Trump asegura que no le preocupa el alza de precios del 4,2% en EE.UU., la cifra más alta en 3 años
+10 junio 2026
+"Vamos a golpearles con fuerza de nuevo": Trump amenaza a Teherán después de que EE.UU. e Irán intercambiaran nuevos ataques
+10 junio 2026
+"Prometo que arbitraré en la próxima Copa del Mundo": el referí somalí al que se le negó la entrada a EE.UU. es recibido como un héroe en su país
+10 junio 2026
+Trump y Netanyahu querían reconfigurar Medio Oriente, pero el riesgo ahora es una crisis permanente
+10 junio 2026
+Cómo es vivir en los 5 países más seguros del mundo
+9 junio 2026
+El piloto de Air Canada que voló durante 17 años sin la licencia adecuada
+9 junio 2026
+Abuchean a Trump en Nueva York durante un partido de las Finales de la NBA
+9 junio 2026
+Cambios en 10 segundos y otras 6 normas nuevas que se aplicarán en el Mundial 2026
+9 junio 2026
+Muere el doctor australiano que fue pionero en el tratamiento de su propio tumor cerebral
+9 junio 2026
+Mundial de fútbol 2026: consulta los resultados, tabla de posiciones y el calendario de partidos de tu selección (con el horario de tu país)
+9 junio 2026
+Cómo los recientes ataques de Irán contra Israel indican que Teherán se siente cada vez más fuerte
+9 junio 2026
+Por qué la creciente popularidad de los banquetes masivos en Francia despierta recelos en la izquierda del país
+9 junio 2026
+Cómo se activó el dispositivo cardíaco del futbolista danés Eriksen al volver a colapsar durante un partido
+9 junio 2026
+Irán e Israel anuncian que detendrán sus ataques tras intercambiar fuego por primera vez desde el cese el fuego en abril
+8 junio 2026
+Decenas de muertos y heridos por un fuerte terremoto de magnitud 7,8 en el sur de Filipinas que obligó a emitir alertas de tsunami
+8 junio 2026
+"Muchos espectadores no aceptarían un James Bond negro": el actor Idris Elba pide que el agente secreto no sea "woke"
+8 junio 2026
+Xi Jinping visita a Kim Jong-un: cuál es el origen de la relación amor-odio entre China y Corea del Norte
+8 junio 2026
+"El Mundial no es para nosotros, es para ellos": el enfado de los fans a los que no conceden visas para ir a EE.UU. a ver el torneo
+8 junio 2026
+Bishkek, la moderna capital de Kirguistán que está demoliendo su imponente arquitectura soviética
+7 junio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/854b/live/6db43dd0-64f5-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/127b/live/d754c2e0-64c4-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0db/live/0fbe0d50-6036-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1bbd/live/729d0bb0-64e1-11f1-bac9-d90357f227c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f8cd/live/f42dfd80-64bc-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c2lej05epw5t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac2lej05epw5t]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Internacional]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/384b/live/0121e4b0-5acd-11f1-824c-2d27d300392d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94c9/live/0b6417e0-633d-11f1-81a3-11c500fa26e7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86d1/live/baf29970-63ce-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c48/live/490cc1a0-396c-11f1-a650-6399b8700755.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe89/live/ddafb630-64e3-11f1-a518-0d9b8b5d7f8d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0842/live/229c1ea0-62dc-11f1-b890-9d23b0af7a91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ee3/live/19d6fc10-6410-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c108/live/21da3800-6249-11f1-a7c4-8d00479306ea.jpg.webp
+  ... and 5 more

@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/reel/video/p0jkkyc6/watch
+TITLE      : In Australia, sea lions help researchers map the ocean floor
+SCRAPED    : 2026-06-11T15:44:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (44 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+In Australia, sea lions help researchers map the ocean floor
+An innovative research method helps discover sea lion behaviours and maps ocean habitats.
+Video by Ellenoor Shameli
+An innovative research method helps discover sea lion behaviours and maps ocean habitats.
+Video by Ellenoor Shameli
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0klpfx9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l7dh59.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kjwjj4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jfrc8h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kg006p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4s8kk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kcjlr1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kh9cjj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k7jvmc.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

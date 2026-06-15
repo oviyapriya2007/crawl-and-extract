@@ -1,0 +1,53 @@
+URL        : https://www.bbc.com/hindi/podcasts/p09ds7zx
+TITLE      : मीनाक्षी नटराजन का नामांकन रद्द, हंगामा क्यों? - दिनभर: पूरा दिन,पूरी ख़बर (Dinbhar) - Hindi - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:05:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (70 words, 36 lines)
+MEDIA      : 3 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+हिंदी
+सामग्री को स्किप करें
+साइन इन
+सेक्शन
+होम पेज
+भारत
+विदेश
+लाइव टीवी
+हेल्थ
+मनोरंजन
+करियर
+फ़ाइनेंस
+खेल
+विज्ञान-टेक्नॉलॉजी
+सोशल
+वीडियो
+पॉडकास्ट
+होम पेज
+भारत
+विदेश
+लाइव टीवी
+हेल्थ
+मनोरंजन
+करियर
+फ़ाइनेंस
+खेल
+विज्ञान-टेक्नॉलॉजी
+सोशल
+वीडियो
+पॉडकास्ट
+दिनभर: पूरा दिन,पूरी ख़बर (Dinbhar)
+,
+मीनाक्षी नटराजन का नामांकन रद्द, हंगामा क्यों?
+10 जून 2026
+कैसे और क्यों मध्य प्रदेश से कांग्रेस की राज्यसभा उम्मीदवार का नामांकन खारिज हुआ.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/256x256/p0nq9t2v.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=hindi.bbc_hindi_radio.podcasts.programmes.p09ds7zx.page&amp;x1=[urn%3Abbc%3Apips%3Ap09ds7zx]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[player-episode]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A4%AD%E0%A4%B0%3A%2520%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A4%BE%2520%E0%A4%A6%E0%A4%BF%E0%A4%A8%2C%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%80%2520%E0%A4%96%E0%A4%BC%E0%A4%AC%E0%A4%B0%2520(Dinbhar)%2520-%2520BBC%2520News%2520%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

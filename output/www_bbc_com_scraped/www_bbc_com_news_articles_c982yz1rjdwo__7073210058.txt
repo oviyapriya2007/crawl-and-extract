@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/news/articles/c982yz1rjdwo
+TITLE      : Gateshead's landmark Metrocentre put up for sale
+SCRAPED    : 2026-06-11T15:17:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (317 words, 14 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Major shopping centre put up for sale
+One of the country's biggest shopping centres has been put up for sale, ahead of a major redevelopment.
+The owners of the Metrocentre in Gateshead have confirmed the centre has been put on the market to "support the next phase of its development", which includes plans to build thousands of homes around the site.
+Reports suggest Frasers Group - owned by former Newcastle United owner Mike Ashley - is in talks to buy the shopping centre, but the company has declined to comment on any potential interest.
+A spokesperson for the Metrocentre said the sales process was still in its "early days".
+"Metrocentre's sustained strong performance, combined with increasing investor interest from investors in major retail and leisure destinations, has led Metrocentre to move forward with a sale process to support the next phase of its development," the spokesperson said.
+The company said it had invested £60m in the centre since 2020, which had helped increase footfall to 16 million for the first time since the pandemic.
+A target sale price has not been made public, but the centre is expected to fetch upwards of £500m.
+The Metrocentre and its surrounding brownfield land has been earmarked to become a major new neighbourhood, known as MetroRiverside.
+The plans are a collaboration between the Metrocentre Partnership and Gateshead Council and would see thousands of homes built on land near the River Tyne.
+It is being designed around the 20-minute city concept - an urban-planning model which allows residents to meet the majority of their daily needs within walking distance of their homes.
+It is not known how the sale of the Metrocentre will affect the MetroRiverside development. However, the development is still at an early stage and no plans have yet to be formally approved.
+Gateshead Council has been contacted for comment.
+Follow BBC North East on X, Facebook, Nextdoor and Instagram.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e526/live/ad3873a0-64cc-11f1-b6a3-ad1d6981e942.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62e1/live/77b44730-640a-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a3d/live/8e087880-6568-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/78c4/live/3c594870-64d2-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0946/live/d40a6930-641c-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/da43/live/32545b10-6362-11f1-b1db-af71d47507d6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

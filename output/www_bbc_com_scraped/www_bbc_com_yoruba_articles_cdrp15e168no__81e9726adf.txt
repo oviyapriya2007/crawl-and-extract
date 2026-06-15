@@ -1,0 +1,45 @@
+URL        : https://www.bbc.com/yoruba/articles/cdrp15e168no
+TITLE      : Ilé ẹjọ́ dájọ́ ikú fún mẹ́rin nínú afurasí márùn ún fún ìkọlù ìjọ Kátólíkì nílùú Owo, tí wọ́n ti pa èèyàn 41 lọ́dún 2022 - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (286 words, 10 lines)
+MEDIA      : 29 images
+────────────────────────────────────────────────────────────
+
+Ilé ẹjọ́ dájọ́ ikú fún mẹ́rin nínú afurasí márùn ún fún ìkọlù ìjọ Kátólíkì nílùú Owo, tí wọ́n ti pa èèyàn 41 lọ́dún 2022
+Ninu idajọ rẹ, Onidajọ Emeka Nwite sọ pe merin ninu awon afurasi yii, wa ninu ẹgbẹ àgbèsunmọmi ti a mọ si Iswab, tí wọn si lọwọ ninu iwa ipaniyan to waye ni ilu ọwọ sugbon eni karun ko lọwọ nibe.
+Adajo ni gbogbo ẹ̀sùn mẹsan an tí wọn fi kan àwọn merin yìí ni wọn jẹbí rẹ ,tí adajọ sì dá ẹni Kàrún silẹ.
+Ile ẹjọ ti dá ẹjọ ikú fn àwọn merin afurasi wonyi pé ki wọn yẹgi fún wọn títí ti ẹ̀mí yóò fi bọ ninu wọn.
+Ile ẹjọ sì ti dá ẹni karùn-ún silẹ pé kò jẹ̀bi ẹ̀sùn ti wọn fi kan an.
+Oni ni ireti wa pe ile ẹjọ giga ijọba apapọ to fi ikalẹ si ilu Abuja tii ṣe olu ilu orilẹede Naijiria yoo gbe idajọ kalẹ lori awọn afurasi ti wọn fi ẹsun kan pe wọn ṣe ikọlu si ile ijọsin ijọ aguda St. Francis Catholic Church ni ilu Ọwọ ni ipinlẹ Ondo.
+Ikọlu naa to waye ni ọjọ karun un oṣu kẹfa ọdun 2022 ninu eyi ti olujọsin mọkanlelogoji ti jade laye ti ogoje miran si farapa.
+Ijọba apapọ n fi ẹsun mẹsan an to da lori igbesunmọmi kan awọn marun un naa niwaju Onidajọ Emeka Nwite ti ile ẹjọ giga apapọ kan ni ilu Abuja.
+Ijọba apapọ tun sọ niwaju ile ẹjọ ọhun ṣaaju pe awọn afurasi naa, Idris Omeiza, Al-Qasim Idris, Jamiu Abdul Malik, Abdulhaleem Idris ati Momoh Abubakar, wa lara ikọ agbesunmọmi labẹ ẹgbẹ Al-Shabab ni ipinlẹ Kogi.
+Onidajọ Nwite ti ile ẹjọ giga apapọ nilu Abuja lo n gbọ ẹjọ naa.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3f66/live/eface7b0-60d6-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6169/live/a6127f30-655d-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a8f6/live/1d4c5940-5f19-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.cdrp15e168no.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acdrp15e168no]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Il%C3%A9%2520%E1%BA%B9j%E1%BB%8D%CC%81%2520d%C3%A1j%E1%BB%8D%CC%81%2520ik%C3%BA%2520f%C3%BAn%2520m%E1%BA%B9%CC%81rin%2520n%C3%ADn%C3%BA%2520afuras%C3%AD%2520m%C3%A1r%C3%B9n%2520%C3%BAn%2520f%C3%BAn%2520%C3%ACk%E1%BB%8Dl%C3%B9%2520%C3%ACj%E1%BB%8D%2520K%C3%A1t%C3%B3l%C3%ADk%C3%AC%2520n%C3%ADl%C3%B9%C3%BA%2520Owo%2C%2520t%C3%AD%2520w%E1%BB%8D%CC%81n%2520ti%2520pa%2520%C3%A8%C3%A8y%C3%A0n%252041%2520l%E1%BB%8D%CC%81d%C3%BAn%25202022]&amp;x11=[2026-06-03T08%3A52%3A54.880Z]&amp;x12=[2026-06-03T11%3A06%3A34.453Z]&amp;x13=[Nigeria~Policing~National%2Bsecurity~Law%2Band%2Border~Religion]&amp;x14=[3d5d5e30-dd50-4041-96d5-c970b20005b9~8470b75a-3b8c-42cb-9921-5953515d07cc~b46d0167-5dc3-417e-8c4b-a73e2c81f3a0~d94f45db-bb47-4e7b-b1a2-5bc3e6afd0aa~fbcd47f3-d67a-4b69-b15c-d4b6c270adbf]&amp;x17=[Nigeria~Policing~National%2Bsecurity~Law%2Band%2Border~Religion]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8914/live/68a63d40-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b503/live/27877020-5f3c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  ... and 9 more

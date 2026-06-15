@@ -1,0 +1,53 @@
+URL        : https://www.bbc.com/dari/topics/cr4qx6xn94et
+TITLE      : مکزیک - BBC News دری
+SCRAPED    : 2026-06-11T15:44:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (116 words, 33 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+دری
+مشاهده محتوا
+صفحه اول
+ببینید
+بشنوید
+صفحه ها
+صفحه اول
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+مکزیک
+با ممانعت از ورود به امریکا، بهترین داور افریقا از جام جهانی بازماند
+۹ جون ۲۰۲۶
+جام جهانی فوتبال ۲۰۲۶؛ جدول و برنامه مسابقات
+۹ جون ۲۰۲۶
+اعضای کارتل مواد مخدر پس از کشته شدن رئیسشان شهرهای مکزیکو را به آشوب کشیدند
+۲۳ فبروری ۲۰۲۶
+قرعهکشی جام جهانی فوتبال ۲۰۲۶؛ تیمها گروهها و رقبای خود را شناختند
+۶ دسامبر ۲۰۲۵
+بدرفتاری با دختر شایسته مکسیکو؛ سازمان جهانی دختر شایسته هیئتی از مدیران بینالمللی را برای مدیریت مسابقه اعزام کرد
+۷ نوامبر ۲۰۲۵
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0057/live/4d3913e0-10b4-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da15/live/22e0c010-644d-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c3ea/live/470f5ad0-bb03-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c63f/live/47ce8e30-d293-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=142&amp;p=dari.topics.cr4qx6xn94et.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acr4qx6xn94et]&amp;x2=[responsive]&amp;x3=[news-dari]&amp;x4=[prs]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%85%DA%A9%D8%B2%DB%8C%DA%A9]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6076/live/19ead560-6414-11f1-b1db-af71d47507d6.png.webp

@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/travel/destinations/europe
+TITLE      : BBC Travel | Destinations | Europe
+SCRAPED    : 2026-06-11T15:29:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (808 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+DestinationsAfricaAntarcticaAsiaAustralia and PacificCaribbean & BermudaCentral AmericaEuropeMiddle EastNorth AmericaSouth AmericaMore London's newest hip area isn't where you thinkA few miles from East London's perennially hip neighbourhoods, an explosion of art and culture is transforming a once-neglected stretch into one of the city's hottest destinations.2 May 2025TravelThe European nation where bears are boomingAs Romania's bear population grows, so do the opportunities for travellers to come face to face with the predators in a responsible way.28 Apr 2025TravelLondon's newest hip area isn't where you thinkA few miles from East London's perennially hip neighbourhoods, an explosion of art and culture is transforming a once-neglected stretch into one of the city's hottest destinations.2 May 2025TravelThe European nation where bears are boomingAs Romania's bear population grows, so do the opportunities for travellers to come face to face with the predators in a responsible way.28 Apr 2025TravelInside the fortress that inspired HamletAs Radiohead and the RSC launch an innovative reinterpretation of Hamlet, a visit to the play's setting in Denmark brings a new dimension to the tragedy.25 Apr 2025TravelThere's more to Iceland than Reykjavik This more remote part of Iceland offers visitors a deep dive into its fascinating history and authentic culture.14 Feb 2025TravelEurope's most exciting getaways for 2025 travelFrom romantic retreats in the Mediterranean to fresh-air-filled Alpine hikes, these are the most exciting areas of Europe to visit this year.Inside the fortress that inspired HamletAs Radiohead and the RSC launch an innovative reinterpretation of Hamlet, a visit to the play's setting in Denmark brings a new dimension to the tragedy.25 Apr 2025TravelThere's more to Iceland than Reykjavik This more remote part of Iceland offers visitors a deep dive into its fascinating history and authentic culture.14 Feb 2025TravelMore travel in EuropeQueer Eye's chef on his favourite meals from around the worldCelebrity chef Antoni Porowski dishes on "one of the best bites I've ever had in my life" and shares why he always looks for a grandma when he travels. The world's five safest countries for 2026There are now more active conflicts than at any point since World War Two. Residents in Iceland, New Zealand and elsewhere explain the qualities that make their nations so peaceful.Why travellers are exploring Europe after darkAs temperatures soar across Europe, travellers are skipping the hottest hours and discovering that the continent's best summer experiences happen after sunset.More travellers are choosing painful, extreme adventures. What's the appeal?Forget relaxing on holiday - more travellers are opting for physically punishing adventures in some of the world’s toughest places.10 winning pictures from the World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.The end of the passive wellness retreatThe new generation of hotel spas is selling treatments that promise better sleep, lower stress and longer, healthier lives.More travel16 May 2026Where to go in England this summer if you want to skip LondonFrom remote islands and wild moors to slow canals and starry skies, these six destinations encapsulate all that’s best about England in summer.16 May 202615 May 2026José Andrés's top tips for enjoying tapasThe Michelin-starred chef helped bring tapas culture to the US, but there's nothing like enjoying them in Spain. Here are his tips for enjoying the beloved shared plates.15 May 20269 May 2026Six families, six very different summer tripsFamily summer travel is evolving. We spoke to six families around the world to learn where they're going this year, what they're spending and how they made their plans.9 May 20261 May 2026Oswestry: The English town that belongs in WalesIn the border town of Oswestry, Welsh is heard in shops, on signs and in daily life – despite the town being firmly in England.1 May 202628 Apr 2026Where to travel in Europe without high costs and massive crowdsFrom Latvia to the Balkan coast, these destinations offer the beauty, culture and atmosphere travellers want – without the price or crowds.28 Apr 202625 Apr 2026How to shop for perfume in Paris like a ParisianFrench perfume expert Clémence Pelle lives and breathes fragrance. Here, she shares her favourite perfumeries in Paris, plus her tips on how to buy scent the French way.25 Apr 202613 Apr 2026A strange paradox means no one knows how long England's coastline really isA new hiking trail will soon allow travellers to walk around England's entire coast – but a strange paradox means no one knows exactly how long it is.13 Apr 20269 Apr 2026This metro stop is Ancient Rome's new attractionConstruction on Rome's Metro C has uncovered spectacular Roman ruins, and its new "archaeo-stations" are giving visitors a whole new way to experience the city's ancient past.9 Apr 20268 Apr 2026How to not embarrass yourself in a British pubA British pub may look informal but it runs on strict rules, from invisible queues to round-buying, tipping and last orders.8 Apr 202612345...11
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kr306t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nl54lm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l30jj9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0npyph6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nqqmpn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0ngtqjf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l7p6r3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmn0fd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nbz1j1.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl1tr1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ngflqr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l6h9tt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ncllr4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nqys8p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm4rbn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nc52ww.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nh8m7k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4pgy8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq026s.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

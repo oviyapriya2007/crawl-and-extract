@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/c6vzyv7660jt
+TITLE      : Turkey - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (428 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Turkey
+The Telegraph: Guul darrada Trump ee dagaalka Bariga dhexe waa guusha Erdogan
+2 Juunyo 2026
+Soomaaliya oo rajo fiican ka qabta qodista shidaalka dhamaadka sannadkan
+27 Maajo 2026
+Soomaaliya oo sheegtay in Turkigu uu markaan u soo jeesanayo macdanteeda
+26 Maajo 2026
+Wax ka ogow gantaalka qaaradaha isaga gudba ee Turkiga oo guuxiisa ka dheereeya 25 jeer
+7 Maajo 2026
+Ma suuragalbaa in Israa'iil weerarto Turkiga?
+4 Maajo 2026
+Drones-ka Ukraine ee gaaraya 2,000 oo kilomitir oo xanuun ku noqday Putin
+3 Maajo 2026
+Turkiga oo isu diyaarinaya inuu dayaxa aado sannadka soo socda
+30 Abriil 2026
+Dalal hor leh oo ka hor yimid safiirka ay Israa'iil u soo magacowday Somaliland
+19 Abriil 2026
+Madaxwaynaha Turkiga oo ka hadlay Shidaal qodista Soomaaliya iyo Markabkii dhawaan gaaray Muqdisho
+15 Abriil 2026
+Maxay tahay xiisadda afka ah ee u dhaxaysa Israa'iil iyo madaxweyneyaasha Turkiga iyo Kuuriyada Koonfureed?
+14 Abriil 2026
+Maxaa ceelka shidalka ee Soomaaliya laga qodayo ka dhigaya kan labaad ee ugu dheer dunida?
+13 Abriil 2026
+Faahfaahin: Weerarkii ka dhacay afka hore ee qunsuliyadda Israa'iil iyo ragii la qabtay oo su'aalo la waydiinayo
+7 Abriil 2026
+Goorta uu Turkiga qodista shidaalka ka bilaabayo Soomaaliya oo la shaaciyay
+31 Maarso 2026
+Maxay ahayd fariintii Wasiirka Arrimaha Dibadda Turkiga intii uu ku guda jiray booqashadiisa dalalka Khaliijka?
+24 Maarso 2026
+Maxay tahay cabsida Turkiga soo wajahday ka dib weerarrada Maraykanka iyo Israa'iil ee Iran?
+17 Maarso 2026
+Maxay Ukraine ku diiddan tahay in ay drones-ka difaaca ka iibiso dalalka Khaliijka?
+9 Maarso 2026
+Sidee bay Turkiga u saameynaysaa xaaladda sii darsanaysa ee bariga dhexe
+3 Maarso 2026
+Waa maxay waxa ay Iimaaraadka, Turkiga iyo Sacuudiga oo aan isku dan ahayn ka doonayaan Itoobiya
+26 Febraayo 2026
+Muxuu ra'iisul wasaarihii hore ee Israa'iil "khatar" ugu arkaa hubka nukliyeerka ee Pakistan
+24 Febraayo 2026
+Halkee ayuu soo marayaa markabka Turkiga ee shidaalka ka qodaya Soomaaliya?
+16 Febraayo 2026
+Saamaynta Turkiga ee wadamo ay ka mid yihiin Soomaaliya iyo Itoobiya iyo caqabadaha horyaal
+16 Febraayo 2026
+Turkiga oo faahfaahin ka bixiyay markabka shidaal qodista ee uu u diray Soomaaliya
+16 Febraayo 2026
+Dalal Soomaaliya si weyn u taageera oo kala saxiixday heshiis difaac oo ku kacaya boqolaal malyan oo doollar
+9 Febraayo 2026
+Maxay dowladda Soomaaliya ka tiri diyaaradda F-16 ee timid Muqdisho?
+5 Febraayo 2026
+Bog
+1
+of
+19
+1
+2
+3
+4
+5
+6
+7
+19
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/61ee/live/c2967830-2199-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5258/live/5695eb30-029e-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d1e/live/0695e9e0-1bb3-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29d5/live/2f6882a0-47bf-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd87/live/448c4220-12d6-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad72/live/b3546c40-0b11-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9368/live/151f7a90-494d-11f1-bd44-e578c5bd51ff.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c6vzyv7660jt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac6vzyv7660jt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Turkey]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fba3/live/0f81f470-3712-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b27/live/3029a970-46f3-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/572e/live/bc42c540-117e-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ca8/live/f50060b0-2ced-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/065c/live/b58fc8a0-05b3-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b84/live/d804c850-445f-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d51d/live/f110cc00-0b38-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5af8/live/a97c1030-5e2f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c6a/live/2474d9e0-38e5-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd7d/live/5205a0e0-5912-11f1-af23-bb32e1c95452.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/31c6/live/f56f7370-3633-11f1-a895-c3dff3d219b9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c46e/live/df86c7c0-2738-11f1-934f-036468834728.jpg.webp
+  ... and 5 more

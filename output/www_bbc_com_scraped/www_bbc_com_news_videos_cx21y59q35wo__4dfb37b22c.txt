@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/cx21y59q35wo
+TITLE      : Russian jets intercepting an RAF spy plane is 'serious incident'
+SCRAPED    : 2026-06-11T15:48:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (107 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Why Russian jets intercepting an RAF spy plane is 'serious incident'
+Two Russian warplanes "dangerously" intercepted an unarmed RAF spy plane over the Black Sea last month, the Ministry of Defence has said on Wednesday.
+A Russian Su-35 fighter approached the surveillance aircraft - close enough to trigger its emergency systems - while a Su-27 jet carried out six passes in front of it.
+The MoD said the Rivet Joint had been conducting a routine international flight to aid in securing Nato's eastern flank.
+BBC Security Correspondent Frank Gardner described the incident as "really serious", pointing to the potential for escalation amid tensions between Russia and Nato.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3989/live/32eaf550-5536-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0fa8/live/20b6aad0-f354-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d16d/live/9cfa9420-591c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/340e/live/97db3510-4a0a-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024x1024/p0hq72jn.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d976/live/5b1bbd40-5cfa-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d0b/live/c9366980-4b96-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f65/live/e04aa9a0-5aa1-11f1-9626-f75d5d5577d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f0c/live/6c3abf20-521b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/72a0/live/af4add30-4d44-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/800e/live/a5f44ed0-5193-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8555/live/bba59380-5d30-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f3c2/live/387e7810-3426-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a2ff/live/f8febba0-53f6-11f1-89a3-d1f559421220.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/dari/bbc_dari_radio/programmes/w13xtwbw
+TITLE      : Gapdil - گپ دل - Dari - BBC News دری
+SCRAPED    : 2026-06-11T15:44:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (51 words, 27 lines)
+MEDIA      : 3 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+دری
+مشاهده محتوا
+صفحه اول
+ببینید
+بشنوید
+صفحه ها
+صفحه اول
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+گپ دل
+,
+Gapdil
+۹ جون ۲۰۲۶
+درس های موثر از فراز و نشیب زند گ یک فرد
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=142&amp;p=persian.bbc_dari_radio.programmes.w13xtwbw.page&amp;x1=[urn%3Abbc%3Apips%3Aw13xtwbw]&amp;x2=[responsive]&amp;x3=[news-dari]&amp;x4=[fa]&amp;x7=[player-episode]&amp;x8=[simorgh-nojs]&amp;x9=[%DA%AF%D9%BE%2520%D8%AF%D9%84%2520-%2520BBC%2520News%2520%D9%81%D8%A7%D8%B1%D8%B3%DB%8C]
+  https://ichef.bbci.co.uk/images/ic/256x256/p0mk02tf.png.webp

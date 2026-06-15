@@ -1,0 +1,111 @@
+URL        : https://news.ycombinator.com/
+TITLE      : Hacker News
+SCRAPED    : 2026-06-11T13:40:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (859 words, 92 lines)
+MEDIA      : 2 images, 1 pdfs
+────────────────────────────────────────────────────────────
+
+| 1. | | Pokémon Go Scans Trained the Navigation Tech for Military Drones (dronexl.co) |
+| 109 points by vrganj 1 hour ago | hide | 45 comments |
+|
+| 2. | | AI agent runs amok in Fedora and elsewhere (lwn.net) |
+| 363 points by tanelpoder 7 hours ago | hide | 125 comments |
+|
+| 3. | | Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable (techcrunch.com) |
+| 398 points by speckx 9 hours ago | hide | 356 comments |
+|
+| 4. | | Macaroni – a single HTML file messenger (github.com/vanyapr) |
+| 24 points by snowflaxxx 1 hour ago | hide | 22 comments |
+|
+| 5. | | πFS (github.com/philipl) |
+| 714 points by helterskelter 13 hours ago | hide | 168 comments |
+|
+| 6. | | Anthropic requires 30 day data retention for Fable and Mythos (claude.com) |
+| 385 points by lebovic 12 hours ago | hide | 189 comments |
+|
+| 7. | | Starfish by Peter Watts (1999) (rifters.com) |
+| 30 points by zetalyrae 3 hours ago | hide | 5 comments |
+|
+| 8. | | Reverse engineering the Creative Katana soundbar to control it from Linux (nns.ee) |
+| 46 points by theanonymousone 4 hours ago | hide | 2 comments |
+|
+| 9. | | Sequoyah’s syllabary created a written language for the Cherokee (smithsonianmag.com) |
+| 146 points by grahambargeron 10 hours ago | hide | 91 comments |
+|
+| 10. | | I'm Eric Ries, author of "The Lean Startup" and new book "Incorruptible" – AMA |
+| 640 points by eries 17 hours ago | hide | 478 comments |
+|
+| 11. | | Vacuum-Form Signage (bethmathews.substack.com) |
+| 60 points by benbreen 7 hours ago | hide | 11 comments |
+|
+| 12. | | The Road to the WASM Component Model 1.0 (bytecodealliance.org) |
+| 73 points by emschwartz 5 hours ago | hide | 46 comments |
+|
+| 13. | | PgDog is funded and coming to a database near you (pgdog.dev) |
+| 444 points by levkk 18 hours ago | hide | 219 comments |
+|
+| 14. | | Klondike Solitaire game for curses in 5k of C (nanochess.org) |
+| 68 points by nanochess 7 hours ago | hide | 7 comments |
+|
+| 15. | | How JPL keeps the 13-year-old Curiosity rover doing science (ieee.org) |
+| 220 points by pseudolus 14 hours ago | hide | 61 comments |
+|
+| 16. | | GeoLibre 1.0 (geolibre.app) |
+| 227 points by jonbaer 14 hours ago | hide | 19 comments |
+|
+| 17. | | L'Affaire Siloxane (mceglowski.substack.com) |
+| 213 points by idlewords 14 hours ago | hide | 36 comments |
+|
+| 18. | | CSS: Unavoidable Bad Parts (matklad.github.io) |
+| 65 points by surprisetalk 7 hours ago | hide | 19 comments |
+|
+| 19. | | Linux latency measurements and compositor tuning (farnoy.dev) |
+| 3 points by GalaxySnail 1 hour ago | hide | discuss |
+|
+| 20. | | Show HN: Extend UI – open-source UI kit for modern document apps (extend.ai) |
+| 203 points by kbyatnal 14 hours ago | hide | 47 comments |
+|
+| 21. | | Who's the smartest corvid? (thetyee.ca) |
+| 99 points by NaOH 15 hours ago | hide | 87 comments |
+|
+| 22. | | Cheap Iranian drone downed $25M US Army helicopter–maybe by chance (arstechnica.com) |
+| 13 points by rbanffy 1 hour ago | hide | 10 comments |
+|
+| 23. | | World Capitals Voronoi (jasondavies.com) |
+| 76 points by vincnetas 10 hours ago | hide | 36 comments |
+|
+| 24. | | Are insecure code completions in PyCharm a vulnerability? (sethmlarson.dev) |
+| 29 points by 12_throw_away 6 hours ago | hide | 13 comments |
+|
+| 25. | | Building an HTML-first site doubled our users overnight (mohkohn.co.uk) |
+| 1101 points by edent 19 hours ago | hide | 499 comments |
+|
+| 26. | | Raspberry Pi 5 – 16GB RAM (adafruit.com) |
+| 245 points by akman 12 hours ago | hide | 248 comments |
+|
+| 27. | | What is it like to be a bat? (1974) [pdf] (upenn.edu) |
+| 86 points by shadow28 11 hours ago | hide | 90 comments |
+|
+| 28. | | Show HN: HelixDB – A graph database built on object storage (github.com/helixdb) |
+| 119 points by GeorgeCurtis 15 hours ago | hide | 34 comments |
+|
+| 29. | | Apache Burr: Build reliable AI agents and applications (apache.org) |
+| 208 points by anhldbk 17 hours ago | hide | 99 comments |
+|
+| 30. | | The Conductor Rewrite: What They Changed to Make It Fast (performance.dev) |
+| 5 points by Charlieholtz 2 hours ago | hide | 4 comments |
+|
+|
+| More |
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://news.ycombinator.com/s.gif
+  https://news.ycombinator.com/y18.svg
+
+[PDFS]
+  https://www.sas.upenn.edu/~cavitch/pdf-library/Nagel_Bat.pdf

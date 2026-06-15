@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/portuguese/topics/cjgn7g1316pt
+TITLE      : Direitos Humanos - BBC News Brasil
+SCRAPED    : 2026-06-11T15:43:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (529 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Direitos Humanos
+Tren de Aragua: como facção venezuelana na mira de Trump age no Norte do Brasil
+10 junho 2026
+'O massacre dos idosos': como doença do filho de chefe de facção no Haiti levou à maior chacina do século nas Américas
+27 abril 2026
+O julgamento coletivo em El Salvador que reúne centenas de acusados de integrar a gangue MS-13
+22 abril 2026
+Prisioneiros algemados e executados: as acusações de crimes de guerra contra o soldado mais condecorado da Austrália
+19 abril 2026
+'O crime mais grave contra a humanidade': deve haver compensações pelo comércio de pessoas escravizadas?
+28 março 2026
+'Nunca imaginaríamos que seria tão sinistro': as lembranças do golpe que mudou a Argentina há 50 anos
+25 março 2026
+'Não conseguia acreditar que meu torturador vivia livremente nos EUA': os venezuelanos que reconheceram em novela na TV militar que os prendeu
+15 março 2026
+Quais são os principais grupos de oposição no Irã e o que querem para o futuro do país
+2 março 2026
+México reduz jornada de trabalho para 40 horas semanais, mas não veta 6x1: como está o debate na América Latina?
+26 fevereiro 2026
+Delcy Rodríguez anuncia anistia a 'presos políticos' e fechamento de centro de tortura na Venezuela
+30 janeiro 2026
+BBB 26: Brasil tem 54 novos processos por importunação sexual por dia
+19 janeiro 2026
+'Minha mãe entregou minha vida a um homem quando eu tinha 14 anos': o drama do casamento infantil nos EUA, onde prática é legal em 34 Estados
+18 janeiro 2026
+'Sentenciado à morte em dois dias': quem é Erfan Soltani, manifestante que pode ser executado no Irã, segundo grupo de direitos humanos
+14 janeiro 2026
+As churrascarias e restaurantes japoneses acusados de manter trabalhadores em condições análogas à escravidão: 'Parece presídio'
+7 janeiro 2026
+Como é prisão onde Maduro está detido em Nova York: 'Inferno na Terra'
+5 janeiro 2026
+O povoado russo criado no Uruguai para ser 'paraíso na Terra' — mas que viveu um inferno
+27 dezembro 2025
+Médica venezuelana condenada a 30 anos por criticar Maduro em áudio no WhatsApp deixa a prisão
+26 dezembro 2025
+As fotos que mostram como negros combateram o racismo em plena ditadura
+19 novembro 2025
+'O regime precisava calá-la': a denúncia contra Bukele do marido de advogada detida há meses em El Salvador
+19 novembro 2025
+Da escola para a linha de frente: como crianças ucranianas estão sendo treinadas para lutar contra o próprio país
+18 novembro 2025
+As milhares de pessoas adotadas por pais americanos que agora temem ser deportadas
+15 novembro 2025
+O depoimento de pai de jovem de 14 anos morto em operação contra Comando Vermelho: 'Ele se iludiu'
+6 novembro 2025
+Grupo de especialistas da ONU cobra investigação sobre operação no Rio
+31 outubro 2025
+Os americanos adotados que temem a deportação para um país do qual não se lembram
+31 outubro 2025
+Página
+1
+de
+30
+1
+2
+3
+4
+5
+6
+7
+30
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47da/live/1039dc70-f13a-11f0-bac6-01fa62f5abf0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c3f/live/fea8c710-e9bd-11f0-a91c-bd59c52d8147.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3088/live/ab602b80-b654-11f0-969b-0be52cca84d5.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fec7/live/30c4f640-b01d-11f0-b2a1-6f537f66f9aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f854/live/3b936440-132c-11f1-8080-b36026ca95b4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20b0/live/d9f165e0-eba6-11f0-a422-4ba8a094a8fa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e81/live/1dfe9fd0-b684-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bbc3/live/a06f6070-16ed-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3581/live/a57d9bf0-b5c6-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e08/live/690aeea0-3a43-11f1-a743-c960ad2c2c95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e01c/live/e43c05d0-c3f8-11f0-929e-4989947c77c0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9388/live/ff83b680-3dab-11f1-b377-d7765ac78768.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d467/live/c0feef80-dc51-11f0-9a7f-c7039481c80d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a28/live/a8651670-fe3e-11f0-8f48-61ce95826fe9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0653/live/894928c0-c564-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6864/live/017c7f50-3f17-11f1-80a9-03674e4a073c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b8e1/live/f1511750-f234-11f0-b0c7-71b671ae4961.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8f8b/live/b3c7cde0-cb9f-11f0-8949-3315c2bcefc9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df84/live/ddc2ac10-ba78-11f0-98a7-ed301ba6f979.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  ... and 5 more

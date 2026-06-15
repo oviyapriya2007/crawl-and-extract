@@ -1,0 +1,34 @@
+URL        : https://www.bbc.com/hindi/watch/bbc_hindi_tv/live
+TITLE      : बीबीसी हिन्दी पर देखें देश-दुनिया की बड़ी ख़बरें और विश्लेषण - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:05:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (52 words, 3 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+बीबीसी हिन्दी पर देखें देश-दुनिया की बड़ी ख़बरें और विश्लेषण
+देश और दुनिया की हर बड़ी ख़बर और उसका विश्लेषण. राजनीति, विज्ञान, मनोरंजन, इतिहास, खेल और भी बहुत कुछ.बीबीसी दुनिया देखने के लिए यहाँ क्लिक करें
+देखिए सोमवार से शुक्रवार हर रात 10 बजे से BBC News Hindi के होम पेज पर.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5f6/live/11c27630-24a7-11ef-a13a-0b8c563da930.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3634/live/67c312a0-5a7f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/1a87/live/b16ed000-59b8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/e7f9/live/569567a0-29fe-11f1-934f-036468834728.png.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/c37b/live/7dd83770-29fe-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/e4c9/live/093a8560-6001-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=hindi.bbc_hindi_tv.livetv.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac8ejg56rd62t]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[player-live]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%AC%E0%A5%80%E0%A4%AC%E0%A5%80%E0%A4%B8%E0%A5%80%2520%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80%2520%E0%A4%AA%E0%A4%B0%2520%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A5%87%E0%A4%82%2520%E0%A4%A6%E0%A5%87%E0%A4%B6-%E0%A4%A6%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%2520%E0%A4%95%E0%A5%80%2520%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A5%80%2520%E0%A4%96%E0%A4%BC%E0%A4%AC%E0%A4%B0%E0%A5%87%E0%A4%82%2520%E0%A4%94%E0%A4%B0%2520%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%B7%E0%A4%A3]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/7dd0/live/98d87360-59b9-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/aa57/live/10a7aeb0-6162-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/67a5/live/61b30430-29fe-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/fb97/live/2fbada20-63d3-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/1271/live/46b19070-29fe-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/bdea/live/317b59f0-5a7f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4b90/live/ac66dfd0-60bb-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/c562/live/72709990-29fe-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/5e3e/live/1514e1f0-6164-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/36aa/live/580c6230-63d0-11f1-8e1d-bbbb1017d210.png.webp

@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/polska/articles/cvgellgdne1o
+TITLE      : Dlaczego jestem dumna z nowego serwisu BBC News Polska - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (406 words, 14 lines)
+MEDIA      : 12 images
+────────────────────────────────────────────────────────────
+
+Dlaczego jestem dumna z nowego serwisu BBC News Polska
+Jestem prezenterką BBC News z ponad 20-letnim doświadczeniem w dziennikarstwie telewizyjnym. Regularnie prowadzę flagowe programy BBC, zarówno w nadającym całą dobę kanale BBC News, jak i w serwisach informacyjnych BBC One oraz wielu programach radiowych i podcastach BBC News.
+Jak sugeruje moje nazwisko, mam polskie korzenie. Urodziłam się w Londynie, ale jako dziecko co roku odwiedzałam Polskę, gdy kraj był za Żelazną Kurtyną, by spotkać się z dziadkami. Nie pojechałam tylko raz, w 1981 r., kiedy w Polsce wprowadzono stan wojenny.
+Jednym z moich najbardziej wyrazistych wspomnień z dzieciństwa jest to, kiedy mama zamawiała przez centralę rozmowę telefoniczną do Polski i spędzała długie godziny późną nocą, czekając na połączenie.
+Czekaliśmy razem, aż w końcu udawało się przez chwilę porozmawiać z dziadkami. W słuchawce było słychać kliknięcia, bo operatorzy nasłuchiwali rozmów, by upewnić się, że nie wymieniamy żadnych tajnych informacji.
+Każdego lata moja mama pakowała nasz samochód po brzegi jedzeniem i ubraniami dla rodziny. W latach 80., gdy Polska pozostawała w strefie wpływów Związku Radzieckiego, system reglamentacji sprawiał, że prawie niczego nie było w sklepach.
+Nigdy nie zapomnę, gdy byłam dzieckiem, a dziadek wstawał o trzeciej nad ranem, żeby pojechać rowerem do sklepu i stanąć w kolejce po chleb. Często wracał z pustymi rękami.
+Moja znajomość Polski i Europy Wschodniej sprawia, że regularnie przyjeżdżam tu zawodowo, by relacjonować wydarzenia. Prowadziłam transmisję na żywo ze Starego Miasta w Warszawie, gdy ogłaszane były wyniki referendum w sprawie brexitu.
+Na początku pełnoskalowej inwazji Rosji na Ukrainę byłam jedną z pierwszych międzynarodowych dziennikarek relacjonujących na żywo z polsko-ukraińskiej granicy, gdzie widziałam tysiące uciekających ludzi. Niedawno byłam tu tam znowu, by relacjonować emocjonującą drugą turę wyborów prezydenckich w Polsce.
+Z dumą wspieram uruchomienie BBC News Polska, gdzie będziemy oferować rzetelne dziennikarstwo BBC w języku polskim.
+To dla mnie zaszczyt kontynuować dziedzictwo Sekcji Polskiej BBC World Service, która odegrała tak ważną rolę podczas II wojny światowej i zimnej wojny, dostarczając w latach 1939–2005 bezstronne informacje Polsce i Polakom za granicą – w tym także mojej rodzinie.
+W czasach, gdy Europa znów zmaga się z polaryzacją i dezinformacją, bezstronne dziennikarstwo jakie prezentujemy w BBC News jest ważniejsze niż kiedykolwiek.
+Dlatego cieszę się, że będę mogła dzielić się moimi refleksjami na temat relacjonowania w BBC News najważniejszych wydarzeń, a także pokazywać wam moje rozmowy z jednymi z najbardziej wpływowych postaci w Polsce, jak również odsłaniać kulisy pracy naszej redakcji.
+Witam w nowym serwisie BBC News Polska.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e52e/live/e2d5ca60-4cec-11f0-81a8-0dd4b9474c5a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.cvgellgdne1o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acvgellgdne1o]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Dlaczego%2520jestem%2520dumna%2520z%2520nowego%2520serwisu%2520BBC%2520News%2520Polska]&amp;x11=[2025-06-20T13%3A55%3A32.174Z]&amp;x12=[2025-06-20T13%3A55%3A32.174Z]&amp;x13=[BBC~United%2BKingdom~Poland]&amp;x14=[25844b6e-80b0-4de9-8ea0-7a35e7d4086f~2e91364c-5c77-4660-b76e-d76202785e64~c0deef5a-45d4-459d-80f0-6f1d5c23a28d]&amp;x17=[BBC~United%2BKingdom~Poland]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp

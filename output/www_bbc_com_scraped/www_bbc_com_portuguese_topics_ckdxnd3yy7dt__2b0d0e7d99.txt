@@ -1,0 +1,124 @@
+URL        : https://www.bbc.com/portuguese/topics/ckdxnd3yy7dt
+TITLE      : Organização Mundial de Saúde (OMS) - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (486 words, 89 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Organização Mundial de Saúde (OMS)
+Diabetes tipo 5: a nova categoria da doença, que divide cientistas e médicos
+10 junho 2026
+Entenda o plano de contingência do Brasil contra o Ebola após duas suspeitas em São Paulo e no Rio de Janeiro
+31 maio 2026
+Surto de Ebola pode estar se espalhando mais rápido que o esperado, alerta médica da OMS
+19 maio 2026
+Ebola: pelo menos 100 mortes registradas na República Democrática do Congo e 6 americanos expostos ao vírus
+18 maio 2026
+Hantavírus mata quase metade dos infectados no Brasil: onde há mais risco (e por que não tem a ver com surto em cruzeiro)
+11 maio 2026
+A corrida para rastrear passageiros que desembarcaram do navio atingido por surto de hantavírus
+8 maio 2026
+Devemos nos preocupar com o hantavírus que já matou 3 em navio?
+7 maio 2026
+Surto de hantavírus: quais são os maiores riscos de saúde a bordo de um navio de cruzeiro?
+7 maio 2026
+'Não posso permitir a entrada': o futuro incerto do navio com surto de hantavírus
+6 maio 2026
+'Não somos só notícia, somos pessoas': o apelo dos passageiros presos em cruzeiro com surto de hantavírus
+5 maio 2026
+1:46
+Vídeo,
+O que é o vírus Nipah e como ele é transmitido?
+, Duration 1,46
+4 fevereiro 2026
+Nipah: o vírus que causa preocupação na Ásia e voltou a deixar aeroportos em alerta na região
+27 janeiro 2026
+Gripe K é identificada no Brasil: como é a variante do influenza A que gerou alerta da OMS para 2026
+17 dezembro 2025
+As mães que lutam pela sobrevivência de seus filhos 10 anos após crise do zika: 'É a gente que segura uma a mão da outra'
+29 maio 2025
+Os destinos turísticos pensados para receber pessoas autistas
+13 outubro 2024
+Qual o risco real de beber álcool?
+2 outubro 2024
+Humanidade conquistou 'poderes divinos', mas pode acabar em Armagedom, diz autor futurista
+14 setembro 2024
+Quanto devemos nos preocupar com a mpox?
+22 agosto 2024
+Suécia registra primeiro caso de nova variante da mpox fora da África: o que é a doença e como é transmitida?
+15 agosto 2024
+'É o inferno na terra': a vida em Gaza em meio a água de esgoto e montanhas de lixo
+28 julho 2024
+Como se proteger contra a hepatite
+27 julho 2024
+152 milhões de vidas salvas em 50 anos: 4 gráficos que mostram o sucesso das vacinas no mundo
+30 junho 2024
+As doenças 'esquecidas' que deixam 28 milhões de brasileiros sob risco
+29 fevereiro 2024
+Por que covid-19 ainda mata tanta gente no Brasil
+27 fevereiro 2024
+Página
+1
+de
+19
+1
+2
+3
+4
+5
+6
+7
+19
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2d3/live/7e0bda20-5a9c-11f1-9626-f75d5d5577d2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/812a/live/98821d10-4a02-11f1-a9e7-0f8f590f205b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8684/live/ac530f40-4889-11f1-bcab-efc229dd9518.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3db8/live/1b1c4660-6076-11ef-b43e-6916dcba5cbf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6be/live/1c155760-9d06-11ef-82c3-45a801b7330b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.ckdxnd3yy7dt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ackdxnd3yy7dt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Organiza%C3%A7%C3%A3o%2520Mundial%2520de%2520Sa%C3%BAde%2520(OMS)]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b1cf/live/fc2f12b0-492f-11f1-a36a-6bbcbd5b2296.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f694/live/0e835070-8541-11ef-ad45-893aa022fcbc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da4f/live/28d9a370-4ad4-11f1-941e-d3689d7c57f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bffd/live/ad10eec0-4d70-11f1-8dfc-834fa8ba00b4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a155/live/867c5260-d282-11ee-934f-8307bb8c36fb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1429/live/3adc6d20-0211-11f1-b5e2-dd58fc65f0f6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1831/live/7bf52a00-608b-11ef-b970-9f202720b57a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/61b9/live/9528c040-d9b1-11f0-b051-c9966e31459d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8a6/live/042105c0-33cd-11ef-90be-b75b34b0bbb2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/04c4/live/06080ad0-5795-11f1-85d6-97cd1565aacc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eefd/live/e0c21d40-326c-11f0-96c3-cf669419a2b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f90b/live/129bcef0-46c4-11ef-9dc2-33f313ec8e99.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4f6/live/ef7a5f10-33bb-11ef-90be-b75b34b0bbb2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff64/live/547a9890-536c-11f1-89a3-d1f559421220.jpg.webp
+  ... and 5 more

@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/future-planet\
+TITLE      : BBC Earth | Environment, Climate Change, AI, Food, Health, Social, &amp; Technology
+SCRAPED    : 2026-06-11T15:37:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (788 words, 1 lines)
+MEDIA      : 29 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+EarthThe astronomers living in a Bond villain lairDaniel Craig's James Bond battled a malign villain here. But Chile's futuristic Residencia is actually home to astronomers.Whale graveyard dating back five million years discoveredFour days of extreme rain killed 7% of world's rarest orangutans, study saysMangrove forests are healing after decades of human destructionMore climate newsWhat is El Niño and why could it mean record temperatures?What are UV levels and how can you protect yourself?How will the weather affect the start of the World Cup?Pollution rules criticised for raising new home costsFuture PlanetBees behaving strangely? It must be hurricane seasonIn Fiji in the South Pacific, farmers are reading nature's warning signs to predict hurricanes – from creeping Yam vines to hornets nesting.As chlamydia threatens koalas, one island offers hopeInside the island colony being tapped to help save Australia's koalas from deadly chlamydia.World of WonderInside the world's only floating national parkLoktak Lake in India is a living mosaic of floating islands home to the only floating national park on Earth.See moreMore videoNext El Niño could be strongest in decadesA new phase of the natural El Niño weather pattern could begin in a matter of weeks, the UN has warned, boosting temperatures on a planet already under strain from climate change.No, weather maps did not change to 'scare' peopleSocial media posts wrongly claim the colours used in maps to show temperatures are designed to mislead.Paris 'punishingly hot' as Western Europe hit by heatwaveHugh Schofield reports from Paris as a heat dome settled over Western Europe bringing temperatures above the average for May.EuropeParis 'punishingly hot' as Western Europe hit by heatwaveHugh Schofield reports from Paris as temperatures in the French capital reached 34C on Tuesay. UK records highest ever May temperature of 33.5CThe record for the hottest May day has been broken, with a temperature of 33.5C recorded at London's Heathrow.Warning of record global temperaturesWarning of record global temperatures as chance of very strong El Niño growsMore Earth2 days agoScotland's greenhouse gas emissions fall slightly as progress slowsThe amount of planet-warming gases produced in 2024 fell by 1% compared to the previous year.2 days ago2 days ago'Value of trees' in council's healthy spaces planThe authority wants a more consistent approach to trees and woodlands with more protections.2 days ago2 days agoUK's last outstanding coal mine plan rejectedPlans to dig for 85,000 tonnes of coal at Glan Lash mine near Llandybie have been refused. 2 days ago4 days ago'The deep sea will come to me': The diver photographing creatures of the deepWhen photographer Jialing Cai plunged into the ocean in the dead of night, she found creatures of the deep had risen up to meet her.4 days ago7 days agoThis trafficked pangolin was destined for a grisly end. Now he's back in the wildStevie the pangolin was saved from the illegal wildlife trade. After months of care, he’s now back in the wild – and thriving.7 days ago7 days agoFailing sea defences 'disaster' for nature reserveAn internationally important nature reserve in Hampshire is under threat from failing flood defences.7 days ago7 days agoCostly fuel pushes more Indians to buy electric cars but challenges remain High fuel prices are strengthening the case for EV adoption in the world's third largest auto market. 7 days ago3 Jun 2026Reform council vows to call off climate emergencySuffolk County Council plans to audit all its environmental projects.3 Jun 20262 Jun 2026No males exist in this fish species. How has it survived for 100,000 years?The Amazon molly has been puzzling scientists for nearly a century. New research is starting to unravel this mystery.2 Jun 20262 Jun 2026'Mornings and nights no longer exist' at 47C: A day in the hottest place in IndiaWhat a day in India's hottest district reveals about life on the frontline of extreme heat.2 Jun 202631 May 2026The real story of the Amazon's 'lost city'This sprawling ancient metropolis in the jungle of Ecuador has revealed a unique form of urbanism. The BBC visits the site for the story of this mysterious civilisation.31 May 202630 May 2026The environmental cost when rockets go wrongSpace launches are increasing and the rockets are getting bigger. But there can be some major environmental consequences when things don't go to plan.30 May 202629 May 2026How light is erasing one of Earth’s darkest placesHumanity’s artificial glow is swallowing the night sky. Even astronomers in this remote observatory in the South American desert cannot escape it.29 May 202629 May 2026Farmers warn food security can't be taken for grantedFarmers at the Bath and West Show say there are strong parallels between energy and food security.29 May 202629 May 2026Portugal breaks hottest May day record as Europe swelters in heatwaveFrench students are taking their exams in baking schools, while red alerts are issued in Italy.29 May 2026123456
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/145c/live/90921d20-6024-11f1-95e8-2f6b295436fc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a66b/live/640a5760-63f6-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nptxkf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2701/live/93f27230-5e8f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e6bd/live/11b1bcb0-5ab4-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/951b/live/47d130e0-5a88-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/news/1024/cpsprodpb/d374/live/b286ba40-5d8a-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nbkdrj.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c5b3/live/cdfa5e50-5fdb-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bb4b/live/326da500-55a4-11f1-9126-4384e74964e6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d16d/live/9cfa9420-591c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/09b4/live/d55c26a0-5a91-11f1-b5ae-83d5964726ad.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/475f/live/dd4f83d0-4fa5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np07gg.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/32c0/live/896ef580-63ef-11f1-97a1-1f201aaa0cb9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cda3/live/a670dfc0-6545-11f1-a7c3-3f1baf1de75b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a3e7/live/559dbf90-64f6-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9eae/live/1446a0c0-5835-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1007/live/884add30-6305-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 9 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

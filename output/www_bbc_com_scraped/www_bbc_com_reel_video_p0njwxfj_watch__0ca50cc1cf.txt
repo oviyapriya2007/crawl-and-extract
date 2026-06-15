@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0njwxfj/watch
+TITLE      : Instagram turns off privacy tech. What happens to your DMs?
+SCRAPED    : 2026-06-11T15:33:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (59 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Instagram turns off privacy tech. What happens to your DMs?
+End-to-end Encryption is the ultra-private technology that prevents anyone except the sender and the receiver from viewing online communications. Reporting for Tech Now, Joe Tidy reports on a huge U-turn for big tech as Instagram stops end-to-end encryption.
+This video is from Tech Now, the BBC's flagship technology programme.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7sbcl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw101s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mz01ld.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mp4yzm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xk7n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mmh11p.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mmx5gk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mn7wsc.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

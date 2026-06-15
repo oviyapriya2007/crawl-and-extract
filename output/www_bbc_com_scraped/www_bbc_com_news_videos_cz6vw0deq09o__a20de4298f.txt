@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/cz6vw0deq09o
+TITLE      : Watch: Iran's World Cup team arrives in Mexico amid US visa row
+SCRAPED    : 2026-06-11T13:50:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (123 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Iran's World Cup football team arrives in Mexico amid US visa row
+The Iranian football sqaud has arrived in Tijuana, Mexico, which will serve as its base for the 2026 World Cup amid a row over US visas.
+The side's original plan to stay in Tucson, Arizona was changed after visas were denied for several members of staff, including the head of Iran's football federation, Mehdi Taj.
+All of Iran's group games are in the US, but players will have to fly in and out of the country on each match day.
+It comes as the US-Israeli war with Iran continues, making this the first World Cup to see a host nation receive the team of a country it is at war with.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a9a3/live/5c6bebe0-5613-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c7a1/live/7103b4e0-635e-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/954a/live/3f94a910-64ed-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d13d/live/6c13d1a0-5449-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9abd/live/ee4dd700-d628-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/830b/live/c9dd7e00-215c-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c2d/live/de16a170-0d17-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d600/live/3b45a1f0-1085-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/832f/live/17f42920-4dfc-11f0-86d5-3b52b53af158.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd07/live/be063e00-5618-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/43b7/live/21ef4870-e7fc-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6be9/live/101691a0-94a3-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/30c9/live/a150d4e0-120d-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e3ba/live/745e6710-5ec8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e6d9/live/978df260-2b47-11f0-b26b-ab62c890638b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2674/live/6f6fa4b0-4e94-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2627/live/b60131c0-12dd-11f1-9120-a910fc22c6ac.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4548/live/c222d580-1198-11f1-9120-a910fc22c6ac.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

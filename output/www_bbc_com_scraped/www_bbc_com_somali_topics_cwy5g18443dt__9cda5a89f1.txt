@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/somali/topics/cwy5g18443dt
+TITLE      : Fan iyo Dhaqan - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (438 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+Bogga hadda,
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Bogga hadda,
+Fan iyo Dhaqan
+Fan iyo Dhaqan
+Haweeney Abaal-marinta Filimka Afrika usoo xiratay dhar ka sameysan 500 oo xabbo oo rooti
+11 Maajo 2026
+Wax ka ogow toddobada dal ee ugu yar adduunka
+4 Maajo 2026
+TikToker 81-jir ah oo adduunka caan ka ah
+19 Abriil 2026
+5:06
+Cod,
+Dhegeyso: Siciid Saalax oo ka hadlaya shaqsiyadda Buuni iyo Qoraa Dr Cali Jimcaale
+, Muddada 5,06
+3 Abriil 2026
+Isla xafladda qalin-jebinta ayaa lagu siiyay saddex abaal-marin iyo shaqo
+20 Maarso 2026
+Caadada ku salaysan in la uleeyo dadka lagu helo khaladaad ka baxsan dhaqamada bulshada
+5 Febraayo 2026
+Muxuu yahay walaaca ay qabaan farsamayaqaannada tumi jiray agabka la isticmaalo
+19 Jannaayo 2026
+Cunto laga helo guryaha Soomaalida oo ay isticmaali jireen boqorrada oo kaliya
+31 Disembar 2025
+Maxaad ka xusuusataa dadka caanka ah ee geeriyooday 2025
+22 Disembar 2025
+Afar goobood oo ku yaalla adduunka oo aan la ogolayn in cag la dhigo
+11 Disembar 2025
+Maxaad ka taqaan taariikhda fanka ee Fuaad Axmed (Ilkacase) oo ku geeriyooday Jabuuti
+8 Disembar 2025
+Soomaali ka carootay shaqaale Itoobiyaan ah oo ku kacay fal anshax xumo ah iyo musaafurin ka dhalatay
+5 Disembar 2025
+Jilaaga aflaamta Hindiga ee Soomaalidu aadka u taqaano, jacayl dartiina u islaamay oo geeriyooday
+24 Nofembar 2025
+BBC-da oo raalli-gelin siisay Trump laakiin diidday in ay lacag magdhow ah siiso
+14 Nofembar 2025
+Maxay yihiin caanaha liska ah ee uu dhamay Haaland ee hadalhaynta badan dhaliyay?
+1 Nofembar 2025
+Dadka daawada mareeg baahisa muuqaalo qaawani ah oo hoos u dhacay '77%' gudaha UK.
+31 Oktoobar 2025
+Shayma Meecaad: Gabadhii xiisaha u gashay sawir-gacmeedka ee imika xirfad ay ku shaqaysato ka dhigatay
+25 Oktoobar 2025
+Xus la yaab leh oo ka dhaca dalkan Muslimka ee Soomaaliya xiriirka dheer la leh
+22 Oktoobar 2025
+BIRI-MA-GEYDO - Waa kuwee dadka dilka ka caaggan
+21 Oktoobar 2025
+Maxaa lagu xalliyay xiisadii ka dhalatay xafladda xeerka Ciise ee Seylac
+7 Oktoobar 2025
+Deegaan Soomaaliyeed oo jaangooyey kharashka ku baxa guurka. Ciddii diidda maxay mutaysan kartaa
+19 Maajo 2025
+Dalka ugu farxadda badan adduunka: Soomaalida ku nool Finland ma dareemaan farxadda lagu sheegay dalkaas?
+22 Abriil 2025
+Sida musqushan dahabka ka sameyysan ee qiimaheedu yahay lix malyan oo doolar loogu xaday shan daqiiqo
+2 Maarso 2025
+Wax ka ogow daawadan laga yaabo in aad u cuntid gaas, laakiin loo adeegsado ilma iska soo xaaqidda
+21 Febraayo 2025
+Bog
+1
+of
+7
+1
+2
+3
+4
+5
+6
+7
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/07e0/live/c28ab740-2f61-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4668/live/5e429070-1f2f-11f0-b1b3-7358f8d35a35.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f807/live/ce2f7420-ee9c-11ef-a819-277e390a7a08.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/535a/live/63a05d40-c0ab-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/284b/live/12629fd0-f737-11ef-8f95-49270627b5cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d34e/live/bc6004c0-b198-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6677/live/80f1f7f0-e60d-11f0-a8dc-93c15fe68710.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e4d/live/00b7dab0-b6aa-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0fc/live/3b3a5bf0-238c-11f1-9336-9f1d049f3214.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80c2/live/89af72f0-a61b-11f0-860a-456736746653.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b8da/live/f4de4bb0-d185-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50ae/live/ee6288d0-4d0b-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e577/live/75f6eee0-4702-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c42/live/0ca3d090-e459-11f0-a04b-55457a87d199.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b58/live/c9b941e0-df29-11f0-a8dc-93c15fe68710.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cwy5g18443dt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acwy5g18443dt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Fan%2520iyo%2520Dhaqan]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae3d/live/4c2ae620-b689-11f0-aa13-0b0479f6f42a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f19d/live/6e92a6e0-3a77-11f1-a60d-fbe629a6a3c1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6bc3/live/693b5d70-c945-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b81b/live/01d802a0-d665-11f0-9fb5-5f3a3703a365.png.webp
+  ... and 5 more

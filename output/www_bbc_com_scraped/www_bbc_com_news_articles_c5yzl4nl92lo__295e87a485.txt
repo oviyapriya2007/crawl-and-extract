@@ -1,0 +1,34 @@
+URL        : https://www.bbc.com/news/articles/c5yzl4nl92lo
+TITLE      : Arrest after fire at former Sutton Bridge hotel in asylum row
+SCRAPED    : 2026-06-11T13:51:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (240 words, 10 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Arrest after fire at former hotel in asylum row
+A man has been arrested following a fire at a former hotel at the centre of an asylum row.
+Lincolnshire Police said it received a call just after 08:10 BST on Thursday reporting that the former Sutton Bridge Hotel had been broken into and a fire had been started, causing damage.
+A protest was held outside the hotel last week, after the local council raised concerns asylum seekers could be housed there, but the building's owner said it had no intention to allow the government to do so.
+On Sunday, the force said a 56-year-old man from Norfolk had been arrested on suspicion of arson, sending a communication threatening death or serious harm, and threatening to damage or destroy property.
+Police said the man had been questioned and released on bail, which included a condition he should not enter Lincolnshire.
+The group Unite The Right organised a protest outside the former hotel on Sunday 31 May after South Holland District Council raised concerns that the government had earmarked it for housing asylum seekers.
+The building's owner, API Property Investments, said it had no intention to let the building to the Home Office, or any other government body.
+Listen to highlights from Lincolnshire on BBC Sounds, watch the latest episode of Look North.
+Download the BBC News app from the App Store for iPhone and iPad or Google Play for Android devices
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/890e/live/5ffb2ad0-3ec9-11f0-889a-595eadf25ce0.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e7ff/live/beb9cf70-1873-11f1-8f1d-d7bdb1ea156f.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac1c/live/dcfa93b0-3efe-11f0-bce3-15b011ba39fe.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c85/live/b1e61f40-b3d1-11ef-a0f2-fd81ae5962f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/177f/live/13a3f340-239f-11f1-b297-95b0a0a8331e.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/07e1/live/b269ab60-3e2f-11f0-a630-5f905e7d7396.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/urdu/articles/czx2xrzpp0no
+TITLE      : اردو کا تنازع: کیا واقعی اردو زبان انڈیا میں زیرِ عتاب ہے؟ - BBC News اردو
+SCRAPED    : 2026-06-11T13:55:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (143 words, 10 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+اردو کا تنازع: کیا واقعی اردو زبان انڈیا میں زیرِ عتاب ہے؟
+اردو کا تنازع: کیا واقعی اردو زبان انڈیا میں زیرِ عتاب ہے؟
+وقت اشاعت
+انڈیا کی ریاست بہار میں حکومت نے دو سو آٹھ نئے ڈگری کالجز قائم کرنے کے منصوبے کا اعلان کیا جس نے ایک نئی سیاسی اور ثقافتی بحث چھیڑ دی ہے۔
+مسئلہ یہ ہے کہ بہار کی دوسری سرکاری زبان ہونے کے باوجود اِن کالجز میں اردو کو مضامین کی فہرست سے مکمل طور پر خارج کر دیا گیا ہے۔ دوسری طرف انڈیا کے زیرِ انتظام کشمیر میں بھی نائب تحصیل دار جیسے کچھ اہم عہدوں پر تعیناتی کے لیے اردو پر عبور کی شرط کو ختم کرنے پر احتجاج ہوئے ہیں۔
+میزبان: عالیہ نازکی
+پروڈیوسر: عارف شمیم
+وژول پروڈیوسر: خالد کرامت
+رپرورٹرز: مہتاب عالم، ریاض مسرور، سیٹو تیواری
+کیمرہ پرسنز: شاہنواز احمد، شفاعت فاروق، اقبال حسین
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba2a/live/d2662ce0-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/effb/live/d8a97c80-640b-11f1-a17d-bf3062638caa.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=95&amp;p=urdu.articles.czx2xrzpp0no.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Aczx2xrzpp0no]&amp;x2=[responsive]&amp;x3=[news-urdu]&amp;x4=[ur]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%A7%D8%B1%D8%AF%D9%88%2520%DA%A9%D8%A7%2520%D8%AA%D9%86%D8%A7%D8%B2%D8%B9%3A%2520%DA%A9%DB%8C%D8%A7%2520%D9%88%D8%A7%D9%82%D8%B9%DB%8C%2520%D8%A7%D8%B1%D8%AF%D9%88%2520%D8%B2%D8%A8%D8%A7%D9%86%2520%D8%A7%D9%86%DA%88%DB%8C%D8%A7%2520%D9%85%DB%8C%DA%BA%2520%D8%B2%DB%8C%D8%B1%D9%90%2520%D8%B9%D8%AA%D8%A7%D8%A8%2520%DB%81%DB%92%D8%9F]&amp;x11=[2026-06-06T08%3A48%3A29.416Z]&amp;x12=[2026-06-06T08%3A48%3A29.416Z]&amp;x13=[Patna~Bihar~Kashmir~Language~Art~India~Delhi~Education~Politics~University%2Blecturer~College~Srinagar]&amp;x14=[0097adbc-f7c3-4af3-986e-55f1010e30c5~2aa8cb43-36cd-447a-a1f1-fafe81b85092~2f5b1359-19b3-47c2-92a7-70879ac4823c~31777b10-9008-49e0-a9c0-9dd6f6e7c7fb~37dcc888-51a7-4470-82d8-8ef2b811d482~5a08f030-710f-4168-acee-67294a90fc75~65cb5b06-fd93-4667-8ce6-94373a564409~6942cb29-9d3f-4c9c-9806-0a0578c286d6~75612fa6-147c-4a43-97fa-fcf70d9cced3~77a70b51-d1db-4fea-8d8b-3b1b40749049~8817ce7c-7163-40c0-bfab-4a94421ca36f~99101b50-b8c4-4251-8d0d-c75f93af24da]&amp;x17=[Patna~Bihar~Kashmir~Language~Art~India~Delhi~Education~Politics~University%2Blecturer~College~Srinagar]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13ee/live/aef64dd0-655c-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4dac/live/cd0d2c10-64a5-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

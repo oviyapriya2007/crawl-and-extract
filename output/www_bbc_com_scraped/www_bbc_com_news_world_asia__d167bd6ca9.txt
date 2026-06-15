@@ -1,0 +1,35 @@
+URL        : https://www.bbc.com/news/world/asia
+TITLE      : Asia | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:31:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (758 words, 1 lines)
+MEDIA      : 17 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NewsAsiaChinaIndiaThree Indian sailors killed in US strike on oil tankerThe US military had attacked the Palau-flagged tanker on Wednesday after accusing it of not complying with directions.2 hrs agoWorldThai court sentences two men to death over Bangkok shrine bombing Twenty people died and 120 others were injured in the explosion at the Erawan shrine 11 years ago.3 hrs agoAsiaAn Everest guide's miraculous survival raises questions for tourism industryWhy was a cook leading clients up the world's highest peak? And why was he left to rescue himself?12 hrs agoAsiaThe furious dispute over what caused Air India flight 171 to crashThe final conclusions of the investigation have yet to be published, although more could become apparent in the coming days. 11 hrs agoBBC InDepthFamily of British toddler criticises police as Australian inquiry into cold case murders beginsNSW inquiry will also examine whether notorious serial killer Ivan Milat was responsible for more murders.6 hrs agoAustraliaChinese police detain man after dog torture videos spark outrageThe man allegedly posed as an "adopter" of animals but ended up abusing the dogs and cats he took in.4 hrs agoAsiaFour days of extreme rain killed 7% of world's rarest orangutans, study saysClimate change-induced weather events are pushing orangutan populations to extinction, says a study.6 hrs agoAsiaThousands march in Pakistan-administered Kashmir as clashes kill at least 15An uneasy silence has blanketed the capital, with empty streets, closed shops and patrolling police.Three Indian sailors missing after US says it hit tanker in Gulf of OmanIndia's government said 21 crew had been rescued after the hit on the Settebello off the coast of Oman.First charges laid over deadly Hong Kong fireThe Wang Fuk Court blaze last year was the deadliest that Hong Kong had seen in 70 years, killing 168 people.Pakistan launches deadly air strikes in Afghanistan, reigniting tensionsThe fresh strikes come after weeks of relative calm in the restive border region between the two countries.Growing backlash in Japan over Trump's use of anime charactersThe US president has angered some fans by using the images of characters like Pikachu and Naruto.FeaturesWorld's largest chipmaker does not rule out price rises as costs increaseIn a rare interview, a senior executive at TSMC discusses the AI boom, the geopolitics of chips and what it means for the price of electronics.Air India crash pilot's father vows to defend son's reputationInvestigators are expected to soon release an update on the crash, which killed 260 people last year.Inside Myanmar, rebels are losing ground as military forces men into armyThe BBC travels with rebels to frontline positions in Myanmar to see how the war is unfolding. How one of India's most successful female politicians is losing her partyMamata Banerjee's once-dominant Trinamool Congress party is unravelling, weeks after losing power in West Bengal.'Please send help': Crew's distress call after ship hit by US missileThe crew of a sanctioned oil tanker were rescued off Oman after it was struck by a missile fired from a US fighter jet.Latest updates3 hrs agoThai court sentences two men to death over Bangkok shrine bombing Twenty people died and 120 others were injured in the explosion at the Erawan shrine 11 years ago.3 hrs ago4 hrs agoChinese police detain man after dog torture videos spark outrageThe man allegedly posed as an "adopter" of animals but ended up abusing the dogs and cats he took in.4 hrs ago6 hrs agoFour days of extreme rain killed 7% of world's rarest orangutans, study saysClimate change-induced weather events are pushing orangutan populations to extinction, says a study.6 hrs ago9 hrs agoThousands march in Pakistan-administered Kashmir as clashes kill at least 15An uneasy silence has blanketed the capital, with empty streets, closed shops and patrolling police.9 hrs ago12 hrs agoAn Everest guide's miraculous survival raises questions for tourism industryWhy was a cook leading clients up the world's highest peak? And why was he left to rescue himself?12 hrs ago19 hrs agoPakistan launches deadly air strikes in Afghanistan, reigniting tensionsThe fresh strikes come after weeks of relative calm in the restive border region between the two countries.19 hrs ago20 hrs agoGrowing backlash in Japan over Trump's use of anime charactersThe US president has angered some fans by using the images of characters like Pikachu and Naruto.20 hrs ago21 hrs agoFirst charges laid over deadly Hong Kong fireThe Wang Fuk Court blaze last year was the deadliest that Hong Kong had seen in 70 years, killing 168 people.21 hrs ago21 hrs agoAir India crash pilot's father vows to defend son's reputationInvestigators are expected to soon release an update on the crash, which killed 260 people last year.21 hrs ago12345...11
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c4dd/live/90e5dc80-6484-11f1-a405-07dfe6333f53.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/54c4/live/bec37aa0-655a-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c87/live/ab3d00b0-64eb-11f1-a1ac-711fb29896f6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b592/live/64617a00-64a4-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/677d/live/192e0db0-6417-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6090/live/c175e960-63fa-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3e2a/live/44b6eb20-6555-11f1-8d7e-ad7b338182d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/93a5/live/ac2cfa10-64ab-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cda3/live/a670dfc0-6545-11f1-a7c3-3f1baf1de75b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ae97/live/1e6870f0-6556-11f1-96b7-ade3a5c64d14.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5bea/live/da3ed330-64b3-11f1-a758-750f2ac1a6ce.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9212/live/fc3e91f0-9939-11f0-869a-3fa4ad43e8ee.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0073/live/e8e49210-6424-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fcd2/live/254b5f90-64de-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1954/live/d014be90-64d8-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1b1f/live/465adfe0-6320-11f1-b31a-bb3d090df46a.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

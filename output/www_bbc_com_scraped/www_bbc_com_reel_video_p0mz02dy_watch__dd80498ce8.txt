@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0mz02dy/watch
+TITLE      : A rare peek at La Sagrada Família's finishing details
+SCRAPED    : 2026-06-11T15:12:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (63 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+A rare peek at La Sagrada Família's finishing details
+A century after Gaudí's passing, his most ambitious masterpiece, la Sagrada Família, is at last reaching its conclusion. Reporting for the Travel Show, Rajan Datar goes behind the scenes to see the final sculptures being prepared for installation at the iconic basilica.
+This video is from The Travel Show, the BBC's flagship travel programme.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7b3mh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm847v.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n1cnt1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfb2v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mlm3dh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n49l74.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n084xs.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlvlxb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nc8mtf.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

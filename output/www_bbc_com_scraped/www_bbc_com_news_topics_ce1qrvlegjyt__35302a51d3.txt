@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/ce1qrvlegjyt
+TITLE      : Retailing - BBC News
+SCRAPED    : 2026-06-11T15:17:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (252 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Retailing11 hrs agoMike Ashley's Frasers offers £1.73bn to buy all of Hugo BossThe retail group already owns just over a quarter of the German fashion brand but wants to buy the rest of it.11 hrs ago11 hrs agoNew candy stores are popping up across NYC. Why?While US consumer confidence is at an historic low the Big Apple's sweet shops are expanding.11 hrs ago1 day agoTown set to lose Post Office as convenience store shutsThe Woodley Post Office has been located with a Morrisons Daily convenience store.1 day ago1 day agoAmazon opens site and shares plans for a secondThe online giant announces the opening of its sorting centre alongside plans for a second hub.1 day ago1 day agoMajor shopping centre put up for saleMike Ashley's Frasers Group has not commented on rumours it wants to buy Gateshead's Metrocentre.1 day ago1 day ago'Iconic' Australian BBQ chain goes out of business after almost 50 yearsBarbeques Galore will close dozens of stores across the country with the loss of about 500 jobs.1 day ago2 days agoCouncil's plan to tackle empty shops with grant offerThe council says money could be used to refurbish and fit out empty units in the town. 2 days ago2 days agoBusiness owner losing 'thousands' to copycatsLauren Aston gained a following after Claudia Winkleman wore one of her designs on The Traitors.2 days ago3 days agoM&S launches new traineeship for 1,000 young people The scheme aims to tackle the "growing challenge" of young people not in employment, education, or training. 3 days ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a3d/live/8e087880-6568-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/da43/live/32545b10-6362-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/506f/live/1d372a80-6472-11f1-a7ee-45f1eea2366f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/13ae/live/f5aa3f90-6343-11f1-b363-0978caabd15d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3d9f/live/e0326750-6410-11f1-9216-c3eba4acaf31.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9a8f/live/44043620-6356-11f1-8b15-6100cfbc3083.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e526/live/ad3873a0-64cc-11f1-b6a3-ad1d6981e942.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2bb4/live/57ade640-6256-11f1-be00-fb33099ec41d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62e1/live/77b44730-640a-11f1-a17d-bf3062638caa.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

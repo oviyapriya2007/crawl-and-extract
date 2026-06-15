@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/cwy244dvxzjo
+TITLE      : Watch: Massive hailstones pound Denver in powerful storm
+SCRAPED    : 2026-06-11T15:35:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (71 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: Massive hailstones pound Denver in powerful storm
+Strong winds, heavy rain and hailstones the size of golf balls hammered Denver, Colorado during a major hailstorm on Monday.
+The storm hit the city and the surrounding area in the afternoon, causing disruption on the roads and delays at Denver International Airport.
+Footage shows huge hailstones - some one or two inches in diameter - battering cars and homes across the region.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/65a0/live/542dc800-644a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ca9/live/89af29a0-642d-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a53e/live/3a318650-faee-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8bf/live/2d88d5b0-64d5-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bd98/live/a0423400-0528-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/326f/live/689ccd40-247b-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af2c/live/09dd2ec0-5bb3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7c5a/live/1bc4f3c0-5a28-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c28b/live/38faadc0-0ce6-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9256/live/991df9f0-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c2eb/live/aa45cc90-2199-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bd55/live/3945b400-fb20-11f0-a47f-d352a7d9988a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1185/live/3a04d0b0-fc51-11f0-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d50/live/5a8ec2d0-5905-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1a6/live/9f466470-5df4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/711f/live/015d13b0-0ff4-11f1-9120-a910fc22c6ac.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0ae8/live/d59d2e00-fe1d-11f0-9972-d3f265c101c6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

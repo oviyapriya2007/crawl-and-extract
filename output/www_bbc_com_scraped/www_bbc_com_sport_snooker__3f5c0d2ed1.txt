@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/sport/snooker
+TITLE      : Snooker - Latest Scores, Results, News &amp; Highlights
+SCRAPED    : 2026-06-11T15:46:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (303 words, 82 lines)
+MEDIA      : 37 images
+────────────────────────────────────────────────────────────
+
+Snooker
+Former world champion Doherty announces retirement
+Former world champion Ken Doherty announces his retirement from professional snooker to end his 36-year career.
+- Attribution
+- Posted3 June
+- Attribution
+- Posted24 May
+- Attribution
+- Posted19 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted10 May
+- Attribution
+- Posted5 May
+- Attribution
+- Posted7 May
+- Attribution
+- Posted4 May
+- Attribution
+- Posted5 May
+- Attribution
+- Posted4 May
+- Attribution
+- Posted3 May
+- Attribution
+- Posted3 May
+- Attribution
+- Posted3 May
+- Attribution
+- Posted3 May
+- Attribution
+- Posted2 May
+- Attribution
+- Posted1 May
+- Attribution
+- Posted30 April
+Features and analysis
+Crucible pressure '50 times worse than driving test'
+The Crucible is snooker's most intense venue but how do players cope with the pressure and what do they think about when watching on helplessly?
+- Attribution
+- Posted26 April
+- Attribution
+- Posted20 April
+- Attribution
+- Posted24 April
+- Attribution
+- Posted22 April
+- Attribution
+- Posted20 April
+- Attribution
+- Posted16 April
+- Attribution
+- Posted29 November 2025
+Watch and listen
+Higgins wins final-frame decider to beat O'Sullivan. Video, 00:03:08
+Four-time winner John Higgins produces a sensational recovery from 8-3 and 9-4 down to defeat Ronnie O'Sullivan 13-12 in a final-frame Crucible epic to reach the World Championship quarter-finals.
+- Attribution
+- Posted27 April
+- Attribution
+- Posted20 April
+- Attribution
+- Posted24 March
+- Attribution
+- Posted26 February
+- Attribution
+- Posted24 February
+- Attribution
+- Posted4 February
+- Attribution
+- Posted18 January
+Framed podcast
+- AttributionBBC Essex
+- Available for over a year
+- AttributionBBC Essex
+- Available for over a year
+- AttributionBBC Essex
+- Available for over a year
+- AttributionBBC Essex
+- Available for over a year
+- AttributionBBC Essex
+- Available for over a year
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/392f/live/ccc81300-3f25-11f1-b9c3-8be9c0df6b27.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5cc0/live/8f498a50-3cb3-11f1-879d-1b2f5c3919b8.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b646/live/76ae21b0-39a0-11f1-9d5c-8ba507d7dbde.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7b54/live/58208100-4253-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cee0/live/de671030-3d8f-11f1-ac78-2112837ce2aa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9722/live/862ddd40-3eed-11f1-bd52-e755d604ece4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/770e/live/d56143c0-4a4b-11f1-ac78-2112837ce2aa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1311/live/7a7075e0-1309-11f1-b048-c9424b2cf5fd.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0d4w1qs.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/94a4/live/1e390180-4cb5-11f1-9405-55557e85b81b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7663/live/7b66a510-5228-11f1-a7e8-ff5c727a7b2e.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/10f7/live/49f5b5a0-3cdb-11f1-9d5c-8ba507d7dbde.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7dd6/live/eae365f0-46f1-11f1-9217-a5b6a670d3f7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e3f0/live/93e17e90-400c-11f1-ac78-2112837ce2aa.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ffd9/live/20d09da0-cc53-11f0-8c06-f5d460985095.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/80ac/live/4e35c410-f4c0-11f0-b5f7-49f0357294ff.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b1c9/live/032e81d0-467a-11f1-8764-25ccb7d7a02c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/90e1/live/ee50bc80-11d9-11f1-b048-c9424b2cf5fd.jpg
+  ... and 17 more

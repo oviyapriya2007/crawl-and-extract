@@ -1,0 +1,49 @@
+URL        : https://www.bbc.com/yoruba/articles/czrxgx4xxg4o
+TITLE      : Ẹ lo agbára àwọn alálẹ̀ láti ṣẹ́gun ìgbéṣùmọ̀mí - Ooni - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (352 words, 14 lines)
+MEDIA      : 29 images
+────────────────────────────────────────────────────────────
+
+Ẹ lo agbára àwọn alálẹ̀ láti ṣẹ́gun ìgbéṣùmọ̀mí - Ooni
+Bi ọrọ ba kọ òkè to kọ ilẹ̀, o nibi kan àá gbe e si ni Yoruba wi.
+Ọrọ ijinigbe, igbesunmọmi ati aisi aabo to gbilẹ kaakiri Naijiria bayii ni Ooni Ile Ife, Ọba Enitan Adeyeye Ogunwusi ti n bẹ awọn ọba ẹgbẹ rẹ nilẹẹ Yoruba lati ji giri si bayii.
+Atẹjade kan ti Ooni fi sita lọjọ Aiku, ọjọ keje oṣu Kẹfa ọdun 2026 yii, latọwọ Akọwe iroyin rẹ, Moses Olafare, lo ti ni kawọn ọba alade lo agbara awọn alalẹ lati koju iṣoro ai si aabo yii, paapaa fun ilẹ Yoruba.
+"A gbọdọ mu agbara iṣẹdalẹ wa lo, ka tun sowọpọ pẹlu ijọba"
+Ninu alaye rẹ, Ooni Ogunwusi sọ pe o di dandan fun awọn ọba alaye kaakiri ilẹ Yoruba lati mu agbara iṣẹdalẹ lo.
+O ni wọn ni lati sowọpọ pẹlu awọn ẹṣọ alaabo lati ṣẹgun awọn ẹni ibi to n ṣọṣẹ lagbegbe wọn.
+"A gbọdọ mu agbara ibilẹ wa papọ, pẹlu awọn ajogunba agbara, ati ẹkọ ajọṣepọ ta a ni, lati le awọn agbesunmọmi, ajinigbe atawọn ọdaran gbogbo kuro nilẹẹ Yoruba ati ni Naijiria lapapọ.
+"Awọn babanla wa duro fun idajọ ododo ati alaafia awujọ, a si gbọdọ lo awọn nnkan naa bayii. O to gẹẹ!
+Ooni tẹsiwaju pe igbesi aye alaafia lo yẹ kawọn eeyan ilẹ wa maa gbe, ki wọn si le rin bo ṣe wu wọn lai si ibẹru lọkan wọn.
+"Awọn ọba gbọdọ ṣe ojuṣe wọn fun aabo ilu wọn, bi wọn ṣe n ṣe bẹẹ naa ni wọn yoo si maa ti ijọba lẹyin pẹlu awọn ẹṣọ alaabo."
+Ooni sọ pe ijọba apapọ lo ni ojuṣe aabo ẹmi ati dukia ju, o ni ṣugbọn wọn ko le da a ṣe lai si ifọwọsowọpọ awọn ẹka bii lọbalọba, olori ẹsin, awọn alẹnulọrọ ati araalu.
+Eyi naa lo si fi gboriyin fun Aarẹ Bola Tinubu, fun igbiyanju rẹ lati ṣẹgun iṣoro aisi aibo ni Naijiria.
+O bu ẹnu atẹ lu ijinigbe to waye l'Ogbomoso ati Borno, o si sure pe awọn to wa nigbekun yoo wale layọ, awọn ẹbi wọn yoo si gba itura ọkan.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.czrxgx4xxg4o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Aczrxgx4xxg4o]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%E1%BA%B8%2520lo%2520agb%C3%A1ra%2520%C3%A0w%E1%BB%8Dn%2520al%C3%A1l%E1%BA%B9%CC%80%2520l%C3%A1ti%2520%E1%B9%A3%E1%BA%B9%CC%81gun%2520%C3%ACgb%C3%A9%E1%B9%A3%C3%B9m%E1%BB%8D%CC%80m%C3%AD%2520-%2520Ooni]&amp;x11=[2026-06-07T13%3A28%3A58.470Z]&amp;x12=[2026-06-07T13%3A28%3A58.470Z]&amp;x13=[Yoruba%2Blanguage~Nigeria~Culture]&amp;x14=[0ebf2150-adff-4583-9f1c-2d0c9b363800~3d5d5e30-dd50-4041-96d5-c970b20005b9~6a73afa3-ea6b-45c1-80bb-49060b99f864]&amp;x17=[Yoruba%2Blanguage~Nigeria~Culture]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  ... and 9 more

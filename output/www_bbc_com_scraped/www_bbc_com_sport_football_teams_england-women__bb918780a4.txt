@@ -1,0 +1,82 @@
+URL        : https://www.bbc.com/sport/football/teams/england-women
+TITLE      : England Women's Football Team - BBC Sport
+SCRAPED    : 2026-06-11T15:13:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (131 words, 47 lines)
+MEDIA      : 27 images
+────────────────────────────────────────────────────────────
+
+England Women's Football Team
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted7 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted1 June
+- Attribution
+- Posted29 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted28 May
+- Attribution
+- Posted26 May
+- Attribution
+- Posted26 May
+- Attribution
+- Posted19 May
+- Attribution
+- Posted19 May
+- Attribution
+- Posted19 May
+- Attribution
+- Posted30 April
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/87ae/live/cf11b560-5da4-11f1-baa9-1f66f2ed2a5f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5a6c/live/74c79800-5376-11f1-b682-cf91850925ea.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8bd2/live/1d3240a0-6342-11f1-81a3-11c500fa26e7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/09df/live/9c0c8810-6016-11f1-8599-9bb939e0da6c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4741/live/3d710130-64aa-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/43ab/live/2f90d850-55fb-11f1-9773-43c89bcb1e91.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/160d/live/349bd830-534a-11f1-b9af-e33eb39631b3.jpg
+  https://ichef.bbci.co.uk/ace/standard/228/cpsprodpb/5497/live/7d8e75f0-ec81-11f0-b385-5f48925de19a.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c65/live/774e7250-5368-11f1-b319-63ed6ac90e5f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1105/live/500bda60-612e-11f1-83c8-eb17c0ff297e.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/203a/live/63fe5ef0-cf55-11f0-902b-b378fe598ba1.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4e08/live/eefee710-611b-11f1-86f4-6db419becf4c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/483c/live/432c4450-60f3-11f1-b682-cf91850925ea.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/england.59b13579db.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/64ea/live/ce0a1e50-5ff2-11f1-9e8e-893122412ba5.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3db0/live/2000aec0-6446-11f1-b2d1-a5b179e0f0d4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1ca6/live/0f87a2d0-5a8a-11f1-b5ae-83d5964726ad.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6b65/live/68efe190-643d-11f1-a936-d75187a800c2.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2ad7/live/575fa940-59d1-11f1-94f3-bd26b0dff349.jpg
+  ... and 7 more

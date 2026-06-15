@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cly39j2588pt
+TITLE      : Pope Leo XIV - BBC News
+SCRAPED    : 2026-06-11T15:48:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (288 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Pope Leo XIV3 hrs agoPope Leo heads to Canary Islands to highlight perilous journeys of migrantsDuring his visit, the Pope will appeal for a humane approach and respectful welcome for migrants seeking a better life. 3 hrs ago12 hrs agoFireworks illuminate Barcelona's Sagrada Família during Pope visitPope Leo XIV says Barcelona's iconic Sagrada Família is a masterpiece of "stones, colours and light" during his visit to Spain.12 hrs ago4 days agoHuge crowds throng Madrid streets for Pope's open-air MassThe pontiff waved at those gathered from his popemobile as he arrived at the Plaza de Cibeles.4 days ago5 days agoPope begins Spain visit with praise for country's opposition to war and support for migrantsOn the first day of his official seven-day tour of Spain, the Pope praises the country's "active commitment to peace and solidarity among peoples".5 days ago1 Jun 2026Pope Leo honours dedicated Maidstone volunteerA woman from Maidstone is one of several people to receive an honour for their volunteering efforts.1 Jun 202627 May 2026Pope Leo inspects Ferrari's first fully electric vehicleLuxury sports car maker Ferrari has unveiled its first fully electric car - the $640,000 (£474,320) Luce. 27 May 202627 May 2026Ghana welcomes Pope's apology over Catholic Church's role in slaveryThe West African nation was one of the main gateways for the transatlantic slave trade.27 May 202625 May 2026Pope Leo says AI must be 'disarmed' in first major teachingThe pontiff also warned of a "new digital slaveries" in his first encyclical since becoming Pope last year.25 May 202623 May 2026Pope Leo has 'genuine desire' for end of wars - Irish PMTaoiseach Micheál Martin and his wife Mary were greeted in the San Damaso Courtyard on Friday morning before meeting the Pope in the Papal Library.23 May 2026...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/473f/live/8e6e1370-61cb-11f1-8c97-a551be738222.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5699/live/cbf7bfd0-5dd3-11f1-a574-05510226f57f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ce61/live/a900c290-6249-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6ec4/live/89add830-5847-11f1-9fcc-95002e18ab8a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/131c/live/56c9b6a0-655d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2fe9/live/f8bd6ad0-59b2-11f1-a4b7-619c279792a3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ff15/live/3985b380-55d3-11f1-9a5f-8f70d4bfa4fc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/907e/live/dc6d13a0-59d8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0df7/live/2e648ce0-651b-11f1-b280-8babe0ebcc6b.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

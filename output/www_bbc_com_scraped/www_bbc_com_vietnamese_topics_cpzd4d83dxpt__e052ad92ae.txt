@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/vietnamese/topics/cpzd4d83dxpt
+TITLE      : Trung Quốc - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (498 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Trung Quốc
+Philippines yêu cầu Trung Quốc dỡ cấu trúc nổi tại bãi cạn Scarborough
+10 tháng 6 năm 2026
+'Tuyệt kĩ ngồi xổm châu Á' có lợi gì cho sức khỏe chúng ta?
+10 tháng 6 năm 2026
+'Tôi luyện trong máu lửa': Mối quan hệ yêu-ghét giữa Trung Quốc và Triều Tiên
+8 tháng 6 năm 2026
+Ông Tập Cận Bình tới Triều Tiên: Tình bạn hay đòn bẩy?
+8 tháng 6 năm 2026
+Bồi đắp đảo ở Biển Đông: Nhanh tay khi còn có thể
+8 tháng 6 năm 2026
+Trung Quốc siết chặt nội dung gợi dục, bạo lực và chủ nghĩa vật chất
+5 tháng 6 năm 2026
+Trung Quốc: Thảm họa nổ mỏ than gợi nhắc quá khứ đen tối của ngành
+1 tháng 6 năm 2026
+Bên trong các 'nhà tù cho người mập' ở Trung Quốc
+1 tháng 6 năm 2026
+Các hãng xe toàn cầu vất vả cạnh tranh với Trung Quốc
+29 tháng 5 năm 2026
+Trung Quốc tử hình người đầu độc ông trùm ngành game
+27 tháng 5 năm 2026
+Phi hành gia người Hong Kong đầu tiên bay vào vũ trụ trên tàu của Trung Quốc
+26 tháng 5 năm 2026
+Nga và Trung Quốc lên án việc Mỹ truy tố cựu lãnh đạo Cuba Raúl Castro
+22 tháng 5 năm 2026
+Dù được tiếp nồng hậu, ông Putin vẫn hụt thỏa thuận về dầu với Trung Quốc
+22 tháng 5 năm 2026
+Philippines điều máy bay đuổi các 'nhà khảo sát' Trung Quốc tại Đá Hoài Ân
+20 tháng 5 năm 2026
+'Trung Quốc đã bí mật huấn luyện khoảng 200 quân nhân Nga'
+20 tháng 5 năm 2026
+Ông Trump 'cảnh báo', nhưng liệu Đài Loan có muốn theo đuổi độc lập?
+19 tháng 5 năm 2026
+Điều gì thực sự gắn kết Trung Quốc và Nga?
+19 tháng 5 năm 2026
+Cảnh sát mật và tuyên truyền: Các đặc vụ Trung Quốc theo dõi kiều dân tại Mỹ là ai?
+17 tháng 5 năm 2026
+Đài Loan khẳng định độc lập sau cảnh báo của ông Trump
+17 tháng 5 năm 2026
+Ông Trump cảnh báo Đài Loan 'không nên tuyên bố độc lập', chỉ vài giờ sau cuộc gặp với ông Tập
+16 tháng 5 năm 2026
+Thượng đỉnh Trump-Tập: 'Đạt được đồng thuận mới' và gì nữa?
+15 tháng 5 năm 2026
+Trump-Tập: 'luôn hòa hợp' và rủi ro 'bẫy Thucydides'
+14 tháng 5 năm 2026
+Sau 10 năm, ông Trump thăm lại một Trung Quốc hùng mạnh hơn
+13 tháng 5 năm 2026
+Hội nghị Trump-Tập có thể định hình quan hệ siêu cường trong nhiều năm tới
+13 tháng 5 năm 2026
+Page
+1
+của
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6ad/live/2e082250-6329-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a1ec/live/dbdd32c0-5411-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c76c/live/ce1dcbe0-5024-11f1-b671-e9f5d6b2697c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eecb/live/c8f720c0-5511-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cpzd4d83dxpt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acpzd4d83dxpt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Trung%2520Qu%E1%BB%91c]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc97/live/44d90680-5077-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b3f/live/fab5e450-513f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5e8/live/f939ab00-5a47-11f1-8d7c-61e7f5f32f93.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f31d/live/403b1fd0-5466-11f1-90bc-1d92dab59cbe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29c7/live/e0ed31c0-6492-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2489/live/d26bb2d0-5b54-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01fe/live/b7319ce0-6078-11f1-8ba8-b772d95cbb2a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b12/live/7e23d310-5406-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b95/live/ee25fd80-52c8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f281/live/dd2a3110-3e58-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f404/live/6a72cc70-58d6-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a764/live/ecd6a5e0-4e01-11f1-aa37-6b8846c2f74e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68ff/live/376628f0-506f-11f1-8c42-ed39d04e1525.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d9a/live/3cf76600-5815-11f1-be4f-892ca05ec266.jpg.webp
+  ... and 5 more

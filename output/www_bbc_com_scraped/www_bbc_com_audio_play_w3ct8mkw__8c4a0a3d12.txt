@@ -1,0 +1,32 @@
+URL        : https://www.bbc.com/audio/play/w3ct8mkw
+TITLE      : BBC Audio | The Global Story | World Cup 2026: Your questions answered
+SCRAPED    : 2026-06-11T15:28:06
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (146 words, 14 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The Global Story
+The Global Story
+World Cup 2026: Your questions answered
+10 June 2026
+27 minutes
+Available for over a year
+The Fifa World Cup kicks off this week. Beginning Thursday, football - or soccer - matches, depending on your preference, will be played in the US, Mexico, and Canada, with a record 48 nations competing for the trophy.
+However, the tournament has been beset by controversies over ticket prices, travel bans that affect fans and officials, and security concerns.
+We answer questions from the audience about what to expect from this year’s World Cup, with BBC Sports football issues correspondent, Dale Johnson.
+Producer: Cat Farnsworth and Xandra Ellin
+Executive producer: Bridget Harney
+Sound engineer: Travis Evans
+Senior news editor: China Collins
+(Photo: A Fifa soccer ball in a locker room at Kansas City Stadium ahead of the 2026 Fifa World Cup. Credit: Denny Medley/Reuters)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr388v.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

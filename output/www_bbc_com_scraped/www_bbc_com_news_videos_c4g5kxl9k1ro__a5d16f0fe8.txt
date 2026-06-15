@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/c4g5kxl9k1ro
+TITLE      : Romania: Residents shaken after drone hits block of flats
+SCRAPED    : 2026-06-11T15:48:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (111 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'I will sleep with fear': Romanians shaken after block of flats hit by drone
+The BBC visited a block of flats in Romania's eastern city of Galați, near the border with Ukraine, after it was hit by what the country described as a Russian drone on Friday.
+A resident of the building said he was afraid after the incident, which injured two people.
+"If I go back to my flat tonight, I will sleep with fear," he told BBC's Eastern Europe correspondent Sarah Rainsford.
+Romanian President Nicușor Dan said the drone was likely hit by Ukrainian air defences over Kyiv's territory, altering its trajectory, though Moscow questioned whether it was Russian.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6881/live/8f5cac80-f0a9-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3989/live/32eaf550-5536-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0fa8/live/20b6aad0-f354-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d16d/live/9cfa9420-591c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/340e/live/97db3510-4a0a-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/de78/live/3da3f970-4a0e-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/29c4/live/e85a34b0-1b9c-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2909/live/e19d89e0-4470-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d0b/live/c9366980-4b96-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f65/live/e04aa9a0-5aa1-11f1-9626-f75d5d5577d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f0c/live/6c3abf20-521b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/800e/live/a5f44ed0-5193-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bee5/live/dd77aed0-5493-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8555/live/bba59380-5d30-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a2ff/live/f8febba0-53f6-11f1-89a3-d1f559421220.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

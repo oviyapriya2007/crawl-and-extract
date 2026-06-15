@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/travel/destination/hungary
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:50:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (295 words, 1 lines)
+MEDIA      : 10 images, 2 iframes
+────────────────────────────────────────────────────────────
+
+AdvertisementHungary8 days ago10 winning pictures from the World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.8 days ago3 Jan 2024Budapest's five best thermal bath experiencesCo-founder of the Hungarian cult skincare line Omorovicza, Margaret de Heinrich shares her favourite thermal baths in Budapest, from the spectacular Széchenyi to the glam Gellért.3 Jan 202415 Dec 2022Hungary's ode to its conflicted pastSince 1993, Memento Park has been home to Hungary's fallen and toppled communist-era statues, a graveyard to dictators that provides a place to teach and remember, but not to idealise.15 Dec 202221 Jul 2022A rare living legacy of Jewish foodDriven by his family history, Tibor Rosenstein is preserving Jewish-Hungarian cuisine through his Budapest restaurant, which has become a bucket list destination for food lovers.21 Jul 202228 Feb 2022Budapest’s hidden Jewish ghettoExploring the buildings that housed Jews for a brief time during the Holocaust offers a window on a tumultuous period.28 Feb 202225 Feb 2022Where the water is too pure to touchNatural caves exist throughout Hungary, but a cave system in the small town of Tapolca has an especially memorable method of exploration.25 Feb 202225 Feb 2022Welcome to Europe’s cowboy countryThe Great Hungarian Plain is Europe’s answer to the American West – complete with rough-and-tumble herdsmen, horses trained to lie flat on command and a history of highwaymen.25 Feb 202226 Apr 2013Mini guide to Budapest's spasTake advantage of the Hungarian city’s thermal waters, as the Romans first did almost two millennia ago.26 Apr 201319 Apr 2013Europe’s cheapest cities, 2013From Bucharest to Budapest, the third annual European Backpacker index found that travelling to the previously pricey continent is actually less expensive than you would think.19 Apr 201312
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dnk6qp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p017qk36.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/raw/p0npyph6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cm02tr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h2431t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p023y9z9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p017v1n5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p03yglgm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p02f4mwv.jpg.webp
+
+[IFRAMES]
+  https://cm.g.doubleclick.net/partnerpixels?gdpr=0&amp;gpp=DBABLA~BVQqAAAAAgA.QA&amp;gpp_sid=7&amp;url=https%3A%2F%2Fwww.bbc.com%2Ftravel%2Fdestinations%2Fhungary
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

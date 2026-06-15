@@ -1,0 +1,47 @@
+URL        : https://www.bbc.com/audio\
+TITLE      : BBC Audio | Radio, Podcasts
+SCRAPED    : 2026-06-11T15:37:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (72 words, 9 lines)
+MEDIA      : 49 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Fame Under Fire
+Kanye West is being sued for allegedly choking model & sticking his fingers in her mouth
+Recommended Today
+Global News Podcast
+Iran responds to US strikes by attacking American bases in the Gulf region
+Fame Under Fire
+Kanye West is being sued for allegedly choking model & sticking his fingers in her mouth
+Global News Podcast
+Iran responds to US strikes by attacking American bases in the Gulf region
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr8094.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlj07y.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkz1sj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlgkf2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqzzgx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqxdn8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl7wr7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnfwvs.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmrvwh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njvhd3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n8vb9y.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lxths6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl8wvk.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njf6hx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lgh95t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0kp26p1.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm6qr0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkt6ww.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0kqc994.png.webp
+  ... and 29 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

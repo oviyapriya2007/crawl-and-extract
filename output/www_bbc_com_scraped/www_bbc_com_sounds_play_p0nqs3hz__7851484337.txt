@@ -1,0 +1,24 @@
+URL        : https://www.bbc.com/sounds/play/p0nqs3hz
+TITLE      : BBC Audio | Test Match Special | Women's T20 World Cup Preview
+SCRAPED    : 2026-06-11T15:14:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (59 words, 6 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Test Match Special
+Women's T20 World Cup Preview
+8 June 2026
+49 minutes
+Available for over a year
+Alison Mitchell is joined by World Cup winner Isa Guha and former New Zealand wicket-keeper Katey Martin to look ahead to the Women's T20 World Cup. We also hear from many of the captains speaking to Henry Moeran on Waterloo Bridge.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqs40n.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

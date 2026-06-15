@@ -1,0 +1,33 @@
+URL        : https://www.bbc.com/news/articles/c9d2l9032d4o
+TITLE      : Views sought on future plans for Alderney's waters
+SCRAPED    : 2026-06-11T15:32:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (214 words, 10 lines)
+MEDIA      : 6 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Views sought on future plans for Alderney's waters
+People are being asked to help shape the future of Alderney's territorial waters.
+The States of Alderney has set out to draft the island's first Marine Spatial Plan (MSP) to help manage the approximately 570 sq miles (1475 sq km) of marine space.
+The hope was to build a clearer understanding of how the waters were currently used, and how those uses may evolve over time by bringing together local knowledge, officials said.
+The government's Marine and Energy Working Group said the sea had "always been central to Alderney history, identity and way of life".
+"There is increasing interest in how Alderney waters may be used in future, including the opportunities linked to offshore wind and tidal energy," said Bill Abel, chair of the working group.
+"The Marine Spatial Plan provides an opportunity for the community to help shape those discussions from an early stage and ensure local knowledge and experience helps inform the way forward."
+People who wish to contribute can fill out a questionnaire on the government website, or collect a physical copy from the General Office at the Island Hall.
+The deadline to submit views is 10 July.
+Follow BBC Guernsey on X and Facebook and Instagram. Send your story ideas to channel.islands@bbc.co.uk.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b251/live/771b9fd0-60cc-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/466e/live/7b736340-64d4-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bde6/live/840e57f0-64a5-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bcb2/live/a70b08e0-6bbb-11f0-82e5-136004252dd4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9149/live/6459d5c0-63dc-11f1-add6-53e983221998.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8e00/live/42df5bc0-5f51-11f1-b658-099eb92ce9d6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

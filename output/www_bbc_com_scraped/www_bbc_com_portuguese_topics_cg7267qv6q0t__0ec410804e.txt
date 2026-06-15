@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/portuguese/topics/cg7267qv6q0t
+TITLE      : Jair Bolsonaro - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (531 words, 92 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Jair Bolsonaro
+A solução de Oxford para reduzir polarização entre lulistas e bolsonaristas
+5 junho 2026
+Jovens no Brasil são mais ou menos conservadores do que os mais velhos? O que pesquisa descobriu sobre a geração Z
+4 junho 2026
+Simone Tebet diz que ministros do STF podem sofrer impeachment se houver 'denúncias sérias e comprovação': 'Ninguém está acima da lei'
+3 junho 2026
+Por que ONG da produtora de 'Dark Horse' é alvo de operação da Polícia Civil em São Paulo
+1 junho 2026
+EUA classificaram PCC e CV como terroristas 'após pressão dos Bolsonaros', diz NY Times; como a imprensa internacional noticiou decisão
+29 maio 2026
+Por que Lula ou Flávio Bolsonaro podem vencer no 1º turno, segundo especialista em pesquisas
+26 maio 2026
+'Dark Horse' virou 'comédia de erros' que ameaça candidatura de Flávio Bolsonaro, diz Financial Times
+25 maio 2026
+'O STF é um tribunal que julga muito e acaba sempre desagradando alguém', diz ex-ministro Luis Barroso
+23 maio 2026
+1:02
+Vídeo,
+'Pode não ser crime, mas é no mínimo imoral', diz Salles sobre relação entre Flávio Bolsonaro e Vorcaro
+, Duration 1,02
+22 maio 2026
+'Timing do escândalo com Vorcaro foi bom para Flávio Bolsonaro, dará tempo de se recuperar', diz Marcos Nobre
+22 maio 2026
+As contradições que família Bolsonaro e produtores do filme 'Dark Horse' acumulam uma semana após revelação de investimento atribuído a Vorcaro
+20 maio 2026
+Joaquim Barbosa vai disputar a Presidência? Quem são os pré-candidatos confirmados até agora
+20 maio 2026
+Chapa com Michelle no lugar de Flávio 'ganharia muita adesão', diz ex-ministro de Bolsonaro
+20 maio 2026
+'Estão entregando a eleição de mão beijada': como bolsonaristas e indecisos reagiram à revelação do elo entre Flávio e Vorcaro
+19 maio 2026
+O que Flávio Bolsonaro diz sobre encontro com Vorcaro após primeira prisão do banqueiro do Master
+19 maio 2026
+Eduardo Paes sobre chance de ser governador do Rio: 'Se eu sair vivo e não terminar preso, já é uma vitória'
+19 maio 2026
+Quanto o filme sobre Bolsonaro, 'Dark Horse', precisaria arrecadar para 'pagar' investimento atribuído a Vorcaro?
+19 maio 2026
+Havengate: o fundo na mira da PF que conecta Vorcaro, Flávio e Eduardo Bolsonaro
+16 maio 2026
+Após negar, Eduardo confirma ter assinado contrato de gestão financeira de filme de Bolsonaro; entenda
+15 maio 2026
+Vazamento 'bombástico' ameaça candidatura de Flávio Bolsonaro, diz a revista The Economist
+15 maio 2026
+Por que orçamento de filme sobre Bolsonaro é considerado desproporcional por cineastas
+15 maio 2026
+2:20
+Vídeo,
+O que Flávio Bolsonaro falou sobre o Banco Master e Daniel Vorcaro nos últimos meses
+, Duration 2,20
+14 maio 2026
+'Flávio Bolsonaro acabou' e 'frenesi vai durar pouco': as reações de políticos aos áudios entre senador e banqueiro do Master
+14 maio 2026
+Fim da taxa das blusinhas turbina pacote eleitoral de Lula: isso terá algum efeito na campanha?
+14 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd87/live/aa626f40-53c0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9fb/live/655fbcd0-4f7f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/050d/live/a1ea9610-4fd5-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a302/live/a731b5d0-6002-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e297/live/77efd2e0-539e-11f1-960b-071e01d068d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d1a/live/f611e8b0-5566-11f1-ab55-37e8d4cd836a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e804/live/f9602810-539f-11f1-a184-d13a0f944f44.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3848/live/88350730-554f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0f1/live/d879d850-5947-11f1-af8d-3f91c4027c92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d960/live/45bca1d0-52be-11f1-90ba-cb59a8072381.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a201/live/d23ac790-580e-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbbd/live/901acd20-5074-11f1-8c42-ed39d04e1525.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/45de/live/bdb434b0-6050-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c734/live/91b8ff50-54ff-11f1-bdc1-e52cc571e3c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa3c/live/232e5380-4f07-11f1-bd52-e755d604ece4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cg7267qv6q0t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg7267qv6q0t]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Jair%2520Bolsonaro]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a18/live/48d98560-4fa1-11f1-907d-0d4a929425a2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0d47/live/75cfab30-5dd4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ecd/live/3d0c6b20-5e98-11f1-926a-77cd300adf90.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/93b2/live/905c3790-50a3-11f1-89a3-d1f559421220.jpg.webp
+  ... and 4 more

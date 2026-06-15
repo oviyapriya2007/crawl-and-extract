@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/news/topics/cjnwl8q4ny3t
+TITLE      : Religion - BBC News
+SCRAPED    : 2026-06-11T15:48:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (55 words, 4 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'I'm not Rastafarian, I'm Zoroastrian'
+What do Freddie Mercury and the family that founded Tata Steel have in common?
+Apart from global success, they all have links to Zoroastrianism, one of the world's oldest religions, which is being showcased for the first time at Headstone Manor and Museum in Harrow, north-west London.
+29 May 2026
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f411/live/8a31d470-5d59-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fd53/live/8c6ffed0-5b4f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0ed8/live/5263b870-5e8e-11f1-af26-693a71517b6e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ce61/live/a900c290-6249-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/63e1/live/972383c0-62f6-11f1-a297-491ec919ac76.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/131c/live/56c9b6a0-655d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7f8c/live/4e965730-6338-11f1-8268-5574e824c854.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fa52/live/c05f5730-557e-11f1-91ff-e97a8b5bbeab.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a0a7/live/6ea58fa0-6419-11f1-b8c4-d17e7970dcab.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

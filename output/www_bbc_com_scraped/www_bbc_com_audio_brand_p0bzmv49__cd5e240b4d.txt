@@ -1,0 +1,46 @@
+URL        : https://www.bbc.com/audio/brand/p0bzmv49
+TITLE      : BBC Audio | BBC Women's Football Weekly
+SCRAPED    : 2026-06-11T15:00:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (172 words, 23 lines)
+MEDIA      : 6 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+BBC Women's Football Weekly
+Your go-to for women's football. Weekly WSL chat with Ben Haines, Ellen White and Jen Beattie, plus exclusives with the biggest stars. Subscribe for weekly episodes.
+Episodes (65 available)
+England must take the longer route to Brazil 2027 via the play-off rounds later this year
+48 mins
+Ben catches up with two of the Lionesses rising stars!
+38 mins
+Ellen and Jen take over to preview the June international break with Rhian Wilkinson!
+37 mins
+We speak to Chiamaka Nnadozie, Madison Haley and Sydney Lohmann!
+30 mins
+Can London City pull off the WSL's biggest transfer and sign the Barcelona captain?
+41 mins
+Trophies lifted, club legends departed, and two massive showdowns are on the horizon!
+48 mins
+What did Manchester City get so right?
+45 mins
+Lucy Staniforth tells Em Sanders she is 'at ease' and ready for life after football.
+18 mins
+Birmingham City’s Martha Harris and Crystal Palace’s Hayley Ladd chat WSL promotion!
+47 mins
+Bayern Munich’s assist queen chats to Ben Haines.
+37 mins
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhwtcz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njnn42.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np10kt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npwnrf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lz125l.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

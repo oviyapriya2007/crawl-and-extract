@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/news/videos/cqlplddez4xo
+TITLE      : Watch: Protesters topple World Cup player statues in Mexico City
+SCRAPED    : 2026-06-11T15:35:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (72 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Protesters topple World Cup player statues in Mexico City
+Protesters have toppled over World Cup player statues installed in Mexico City, just days ahead of the tournament start. The demonstrators are a group of teachers demanding higher wages, and they say they will disrupt the matches if the federal government does not convene with them to discuss their demands.
+The 2026 Fifa World Cup kicks off in Mexico City on 11 June.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/F87D/production/_127731636_p0dhs4gc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3cbd/live/1c8016b0-1148-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1c10/live/b88c1e10-601b-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/87d5/live/92c06e80-0250-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2627/live/b60131c0-12dd-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0065/production/_121310100_day_of_the_dead.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/10C93/production/_132855786_p0hh1hgn.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a92a/live/6eae6d00-5375-11f1-b319-63ed6ac90e5f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d600/live/3b45a1f0-1085-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8f07/live/e6244c40-3da6-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c2d/live/de16a170-0d17-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0529/live/f7adf260-336d-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7dcf/live/65d8c160-eb3a-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/12F4B/production/_127734677_p0dhv193.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/30c9/live/a150d4e0-120d-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1738A/production/_120741159_p09x8v3j.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ADD7/production/_127730544_p0dhst5p.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/65a0/live/542dc800-644a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/604D/production/_122235642_usainimageclean.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

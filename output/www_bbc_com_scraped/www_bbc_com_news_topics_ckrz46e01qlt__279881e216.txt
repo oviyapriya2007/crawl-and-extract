@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/ckrz46e01qlt
+TITLE      : Ofqual - BBC News
+SCRAPED    : 2026-06-11T14:55:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (238 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Ofqual6 days agoSmart tech could make exam cheating 'harder to detect'The growing use of smart technology could make cheating in exams harder to detect, the head of England's exams regulator has warned.6 days ago7 days agoExams watchdog warns of rise in high-tech cheatingOfqual chief says invigilators are being trained to detect devices like smart glasses and hidden earpieces.7 days ago31 Jul 2025Exam board faces £350k fine for wrong GCSE resultsMore than 1,500 pupils in England were given incorrect grades by the Welsh exam board in 2024.31 Jul 202515 Aug 2024Five key takeaways from 2024's A-level resultsThe north-south divide persists and T-level dropout rates remain high. Here's what you need to know.15 Aug 202415 Aug 2024Top A-level grades rise across England, Wales and NIIt is the first rise since 2021, with 27.8% of all grades either A* or A.15 Aug 202431 Dec 2022Tony Hudgell's campaigning mother appointed OBEPaula Hudgell successfully campaigned for tougher sentences for convicted child abusers.31 Dec 20221 Dec 2022GCSE pupils to have extra help with exams next yearIn mathematics, physics and combined science, students will be provided with supporting material.1 Dec 202230 Sep 2022Exam grades to fall to pre-Covid levels in EnglandA-level and GCSE results in 2023 will be much closer to 2019 levels after a boom in top grades.30 Sep 202214 Aug 2022Students told most will get first-choice uni placeTeenagers are getting a reassuring message by the regulator before this week's A-level results.14 Aug 2022123
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2698/live/6ad41db0-60d6-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e10f/live/9e69a4d0-6e09-11f0-aeff-9d04adb9c80e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/22c2/live/37f3bcb0-5ff6-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/640f/live/4c4f6f10-5b20-11ef-9d9c-851c070111ab.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/41C2/production/_127843861_boyexam.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/87be/live/2c391a90-5b17-11ef-9256-fbeae1bb95b3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8350/production/_128161633_paulahudgell4.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/163BD/production/_126896019_gettyimages-1363069797.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/16C5F/production/_126297239_joefarrelly.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

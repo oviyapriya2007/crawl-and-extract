@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/zhongwen/topics/c6j36w5z117t/simp
+TITLE      : 体育 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:29
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (92 words, 85 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+体育
+香港篮球教练体罚亲历者：“全部人都觉得不妥，但你又可以怎么样？”
+56 分钟前
+美加墨世界杯规模空前，却因政治因素而代价高昂
+3 小时前
+5:38
+视频,
+球员大脑揭秘：“心流状态”现代足球的致胜关键？
+, 节目全长 5,38
+4 小时前
+国足无缘世界杯，裁判马宁成为中国球迷追捧对象
+2026年6月10日
+2026足球世界杯赛程海报 点击这里免费下载
+2026年6月9日
+小红书转播足球世界杯了，播球和看球的女性还会被视为“花瓶”吗？
+2026年6月9日
+全世界球迷都在玩的墨西哥“人浪”，你真的了解吗？
+2026年6月8日
+世界杯：伊朗称多名代表团成员遭美国拒发签证
+2026年6月7日
+FIFA世界杯2026：赛程、分组、开赛时间与场馆一览
+2026年6月5日
+世界杯攻略：48队赛制、分组与夺冠热门一次掌握
+2026年6月5日
+法国网球公开赛：被拒绝握手的王欣瑜，做错了什么？
+2026年5月29日
+2026法国网球公开赛：德国与中国选手激烈争吵后拒绝握手
+2026年5月28日
+足球世界杯2026：伊朗足协主席称球队基地已由美国改至墨西哥
+2026年5月25日
+足球世界杯2026：这些难得一见的参赛国家，你认识吗？
+2026年5月24日
+“我爱世界杯，但价格实在太离谱”：门票价暴涨五倍，球迷什么反应？
+2026年5月22日
+足球世界杯2026：美国大量酒店房间仍空置，盛事经济可能泡汤？
+2026年5月21日
+科学家警告：世界杯酷热天气或危及球员，大多球场或现危险级别的高温
+2026年5月20日
+FIFA世界杯2026：美加墨赛场的草地，是科学家数十年的心血
+2026年5月19日
+足球世界杯：央视转播权为何难以敲定？中国人还会熬夜看球吗？
+2026年5月8日
+吴宜泽世锦赛夺冠背后：家人的牺牲成就其冠军之路
+2026年5月6日
+吴宜泽斯诺克世锦赛夺冠，中国选手连续两年问鼎
+2026年5月5日
+2026高雄“亚洲同志运动会”：中国大陆选手为何全数被拒入境
+2026年4月30日
+马拉松历史性“破2”，关键之一是“超级跑鞋”？
+2026年4月29日
+安踏：一个正挑战耐克与阿迪达斯的中国运动品牌
+2026年4月27日
+Page
+1
+的
+12
+1
+2
+3
+4
+5
+6
+7
+12
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c7c/live/21e800a0-446e-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de59/live/4501e9e0-614f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e72/live/eee78690-4845-11f1-a408-2f3a24e8f02d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a3ee/live/2e0ee630-574e-11f1-b268-5d2e1e4da2c8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/258b/live/1d2ef320-3f91-11f1-803a-036a9bbb46d5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0abe/live/e3cb05c0-63c0-11f1-9ff9-5d58eb5d116f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d94c/live/5be09b90-480c-11f1-940e-3ffd566da2b5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e60/live/2d8f5a40-5830-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c4ff/live/58971fe0-4a0f-11f1-a5ee-8d3af4522d8c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0c8/live/56467c10-c94d-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/842b/live/d224de60-5e8c-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc60/live/ad703df0-5b33-11f1-adc4-274fecea7050.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7bad/live/7ed71440-5297-11f1-8c0e-c17580b720ed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff79/live/3a826050-60c6-11f1-80e9-dd3de3da8ef3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2219/live/0b4eaf30-4a93-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b252/live/b3d5c7a0-59e9-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f015/live/d2e52270-2c4a-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d833/live/17a247f0-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9644/live/2ae90fa0-6016-11f1-8599-9bb939e0da6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd8b/live/0d18fdb0-4229-11f1-b1fb-7beaa4094668.jpg.webp
+  ... and 5 more

@@ -1,0 +1,135 @@
+URL        : https://www.bbc.com/zhongwen/topics/cezw738jq50t/simp
+TITLE      : 抗议 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (123 words, 100 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+抗议
+5:11
+视频,
+韩国选举“缺票”抗议延烧 票站职员重组事发经过
+, 节目全长 5,11
+2026年6月8日
+古巴能源危机加剧 抗议者洗劫一座共产党建筑
+2026年3月15日
+13:08
+视频,
+BBC调查：尼泊尔年轻抗议者如何在街头被射杀
+, 节目全长 13,08
+2026年3月2日
+“极端的数位隔离”：伊朗的网路封锁会变成永久“封网”吗？
+2026年1月19日
+“快审快杀”：谁是面临处决的伊朗人索尔坦尼
+2026年1月15日
+分析：专制政权的消亡是一个渐进又突发的过程，但伊朗还未到那一步
+2026年1月14日
+伊朗示威死亡人数据报已超2500 特朗普宣称“援助要来了”
+2026年1月14日
+3:17
+视频,
+伊朗称反政府示威“已受控制” 特朗普考虑介入
+, 节目全长 3,17
+2026年1月13日
+特朗普宣布对与伊朗有商业往来的国家征收25%关税
+2026年1月13日
+伊朗大规模抗议持续 首都德黑兰等地民众上街
+2026年1月9日
+抗议加上美国警告，伊朗处于数十年来最脆弱的时刻
+2026年1月6日
+反特朗普集会席卷美国，“不要国王”示威吸引大批民群
+2025年10月19日
+尼泊尔Z世代的抗议：我们付出沉重代价，让政府48小时内倒台
+2025年9月20日
+尼泊尔封锁油管、脸书和WhatsApp，“Z世代”爆发抗议
+2025年9月9日
+印尼总统去看中国阅兵了 国内的“娘子军”接力抗议
+2025年9月4日
+送货司机之死如何引发印尼骚乱
+2025年9月2日
+中国四川江油校园霸凌事件引爆抗议活动
+2025年8月6日
+3:10
+视频,
+乌克兰人抗议反贪腐法案 民众担忧与欧盟渐行渐远
+, 节目全长 3,10
+2025年7月24日
+泰国总理佩通坦与洪森通话内容外泄引发下台危机
+2025年6月20日
+5:28
+视频,
+土耳其爆逾十年来最大示威 反对派市长被捕触发冲突
+, 节目全长 5,28
+2025年3月25日
+“我们会与金正恩统一”：阴谋论笼罩下的韩国
+2025年2月20日
+中国陕西蒲城职中学生坠楼身亡 当地爆发大规模民众游行抗议
+2025年1月7日
+韩国公调处宣布暂停执行逮捕总统尹锡悦令 戏剧性场面恐会在首尔继续上演
+2025年1月3日
+5:06
+视频,
+韩国总统尹锡悦被弹劾以后：民众和学者怎么看下一步走向？
+, 节目全长 5,06
+2024年12月16日
+Page
+1
+的
+8
+1
+2
+3
+4
+5
+6
+7
+8
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ded0/live/f979b280-0963-11f0-94d4-6f954f5dcfa3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e1e/live/d99353d0-ac8e-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02fd/live/abbf8cd0-f02c-11f0-839f-41595e85bc61.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3a2/live/fa5db1b0-d0bf-11ef-9fd6-0be88a764111.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/134a/live/e02cf810-f0ac-11f0-b546-d96774f73259.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e2bb/live/bf90dca0-ecd0-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc1c/live/73271fc0-4d7d-11f0-86d5-3b52b53af158.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cda8/live/a1f3af30-8892-11f0-aed1-db23423f7cc8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/721f/live/9bcb41a0-633d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10cc/live/9b657b60-f4e6-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b475/live/b10ead30-8d29-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0d7/live/7935b870-1629-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56a2/live/c9eb5020-71d5-11f0-bb15-e58cf64b3661.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1490/live/d499d220-bbb5-11ef-aff0-072ce821b6ab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1095/live/ad3f3800-6871-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47da/live/1039dc70-f13a-11f0-bac6-01fa62f5abf0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/55c5/live/b1acf2f0-e9ec-11ef-bd23-93fd6373c807.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19eb/live/80e0e7e0-9382-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f49/live/2effc750-c986-11ef-96be-57c6b4fcf379.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.cezw738jq50t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acezw738jq50t]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E6%8A%97%E8%AE%AE]
+  ... and 5 more

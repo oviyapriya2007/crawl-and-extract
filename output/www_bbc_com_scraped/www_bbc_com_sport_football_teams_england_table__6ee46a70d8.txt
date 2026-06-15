@@ -1,0 +1,225 @@
+URL        : https://www.bbc.com/sport/football/teams/england/table
+TITLE      : England Tables and Standings - Football - BBC Sport
+SCRAPED    : 2026-06-11T15:45:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1113 words, 195 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+England Tables
+FIFA World Cup
+Skip to table keyMatch Participants:- England, Position 1, Points 0
+Group L
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+Key
+- Position 1, 2 : 16th Finals
+- Position 3 : Possible 16th Finals
+FIFA World Cup Qualifying - European
+Skip to table keyMatch Participants:- England, Position 1, Points 24
+Group K
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 8 | 8 | 0 | 0 | 22 | 0 | 22 | 24 | - Result Win
+- Result Win
+- Result Win
+- Result Win
+- Result Win
+- Result Win
+| |
+| 8 | 4 | 2 | 2 | 7 | 5 | 2 | 14 | - Result Draw
+- Result Draw
+- Result Win
+- Result Win
+- Result Win
+- Result Loss
+| |
+| 8 | 4 | 1 | 3 | 9 | 10 | -1 | 13 | - Result Win
+- Result Loss
+- Result Loss
+- Result Win
+- Result Loss
+- Result Win
+| |
+4 Latvia | 8 | 1 | 2 | 5 | 5 | 15 | -10 | 5 | - Result Draw
+- Result Loss
+- Result Loss
+- Result Draw
+- Result Loss
+- Result Loss
+|
+5 Andorra | 8 | 0 | 1 | 7 | 3 | 16 | -13 | 1 | - Result Loss
+- Result Loss
+- Result Loss
+- Result Draw
+- Result Loss
+- Result Loss
+|
+Key
+- Position 1 : Final Tournament
+- Position 2 : Play-off
+UEFA European Championship
+Skip to table keyMatch Participants:- England, Position 1, Points 5
+Group C
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 3 | 1 | 2 | 0 | 2 | 1 | 1 | 5 | - No Result
+- No Result
+- No Result
+- Result Win
+- Result Draw
+- Result Draw
+| |
+| 3 | 0 | 3 | 0 | 2 | 2 | 0 | 3 | - No Result
+- No Result
+- No Result
+- Result Draw
+- Result Draw
+- Result Draw
+| |
+| 3 | 0 | 3 | 0 | 2 | 2 | 0 | 3 | - No Result
+- No Result
+- No Result
+- Result Draw
+- Result Draw
+- Result Draw
+| |
+| 3 | 0 | 2 | 1 | 1 | 2 | -1 | 2 | - No Result
+- No Result
+- No Result
+- Result Loss
+- Result Draw
+- Result Draw
+|
+Key
+- Position 1, 2 : 8th Finals
+- Position 3 : Possible 8th Finals
+UEFA European Championship Qualifiers
+Skip to table keyMatch Participants:- England, Position 1, Points 20
+Group C
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 8 | 6 | 2 | 0 | 22 | 4 | 18 | 20 | - Result Win
+- Result Win
+- Result Draw
+- Result Win
+- Result Win
+- Result Draw
+| |
+| 8 | 4 | 2 | 2 | 16 | 9 | 7 | 14 | - Result Draw
+- Result Win
+- Result Win
+- Result Loss
+- Result Win
+- Result Draw
+| |
+| 8 | 4 | 2 | 2 | 11 | 8 | 3 | 14 | - Result Win
+- Result Draw
+- Result Loss
+- Result Win
+- Result Win
+- Result Draw
+| |
+| 8 | 2 | 2 | 4 | 10 | 20 | -10 | 8 | - Result Loss
+- Result Draw
+- Result Win
+- Result Loss
+- Result Loss
+- Result Draw
+| |
+5 Malta | 8 | 0 | 0 | 8 | 2 | 20 | -18 | 0 | - Result Loss
+- Result Loss
+- Result Loss
+- Result Loss
+- Result Loss
+- Result Loss
+|
+Key
+- Position 1, 2 : Final Tournament
+UEFA Nations League
+Skip to table keyMatch Participants:- England, Position 3, Points 0
+Group 3
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+Key
+- Position 1, 2 : Quarter-finals
+- Position 3 : Relegation Play-off
+- Position 4 : Relegation
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/slovenia.3e6b4c06ed.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/england.59b13579db.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/panama.b1c1d066d2.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/denmark.50b2c1e190.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/croatia.3bea7ae714.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/malta.35486d619d.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/serbia.cc42caaf64.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/latvia.42d92ce255.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/andorra.24793bb1b5.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/ukraine.83b5879431.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/ghana.04e9ecf65f.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/north-macedonia.99cda7ab3b.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/czech-republic.1c1c36a56c.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/spain.0d18be31be.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/italy.f8a1ba3da2.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/albania.abf98e4e42.svg

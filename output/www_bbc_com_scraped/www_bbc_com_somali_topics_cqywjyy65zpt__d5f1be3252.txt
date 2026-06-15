@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/somali/topics/cqywjyy65zpt
+TITLE      : Baraha Bulshada - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (424 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Baraha Bulshada
+Sida qorshaha cusub ee Instgram uu fariimahaaga uga dhigi doono kuwo aan xafidnayn
+8 Maajo 2026
+TikToker 81-jir ah oo adduunka caan ka ah
+19 Abriil 2026
+Shirkadaha Meta iyo YouTube oo lagu helay dambi kadib dacwad lagu soo oogay
+26 Maarso 2026
+"Guul la'aan iyo timahii oo kusii bixi doona" Man United ma waxaa ku habsatay cuqubo?
+11 Febraayo 2026
+Sidee ku ogaan kartaa muuqaallada lagu sameeyo garaadka macmalka ah?
+29 Jannaayo 2026
+"Gabbaatigeygu waa Pakistan oo dhan; Guurkana Diyaar ayaan u ahay"
+25 Disembar 2025
+6:57
+Cod,
+Dhegeyso: Muxuu Garyaqaan ka yiri eedeymaha afduubka ah ee Mareykanku u jeediyay?
+, Muddada 6,57
+15 Disembar 2025
+Ilmahaaga Ma ka joojin kartaa isticmaalka baraha bulshada?
+9 Disembar 2025
+Ramla Cali: 'Markii aan Soomaaliya ka baxay waa lay hilmaamay'
+5 Disembar 2025
+'AI ayaa wiilkayga ku dhiirrigeliyay in uu isdilo'
+11 Nofembar 2025
+BBC oo daaha ka qaaday akoonno baraha bulshada Soomaalida oo iska dhiga muwaadiniin dhab ah balse si kale u shaqeeya
+20 Oktoobar 2025
+Dhallinyaro loo xidhxidhay in ay aflagaaddeeyeen madaxweynaha Soomaaliya
+17 Sebtembar 2025
+Maraykanka iyo shiinaha oo heshiis ka gaadhaya TikTok
+16 Sebtembar 2025
+4:33
+Cod,
+Dhegeyso: Dhibaatada ay leedahay marka baraha Bulshada fikrad laga dhiibto mowduuc aan aqoon loo lahayn
+, Muddada 4,33
+25 Luulyo 2025
+Sidee hadallo ku-tiri-ku-teen ah oo dad baraha bulshada caan ka ah abuureen ay u huriyeen afgambi aan jirin
+10 Luulyo 2025
+Muxuu yahay app-ka cusub ee Tiktok ku dhawaaqday, muxuuse kii hore kaga beddelan yahay?
+7 Luulyo 2025
+Saynab Yaasiin: Weriye laga diiday inay xijaab xirato oo iska casishay telefishin caan ah iyo dood ka dhalatay
+5 Abriil 2025
+Shirkadda Meta oo ay dhici karto in Kenya maxkamad lagu saaro, dagaalka Itoobiya awgiis
+4 Abriil 2025
+Maalqabeenkee iibsanaya Tiktok, ma Musk, MrBeast, mise Larry Ellison?
+25 Jannaayo 2025
+Dhegeyso: Walaaca ay TikTok-leyda Soomaalida ka qabaan in bartaas laga mamnuuco Mareykanka
+20 Jannaayo 2025
+RedNote: Maxay tahay barta cusub ee beddelaysa TikTok ee reer Maraykan u haajirayaan?
+18 Jannaayo 2025
+Maxaa dhici doona marka TikTok la mamnuuco?
+15 Jannaayo 2025
+Wiilka Museveni oo isaga huleelay X kadib hadalo muran dhaliyay oo uu ku qorarayay in muddo ah
+10 Jannaayo 2025
+TikTok ma waxa uu ku socdaa in uu noqdo shaqo xirfad ahaan la sheegan karo mustaqbalka
+2 Jannaayo 2025
+Bog
+1
+of
+6
+1
+2
+3
+4
+5
+6
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3271/live/3c8d7830-d511-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71bc/live/a223ea00-fcdd-11f0-a8b8-bdd2c5f9bcad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc0c/live/72fad280-bd71-11f0-8669-5560f5c90fbe.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89ac/live/486252d0-11ed-11f0-b234-07dc7691c360.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fec/live/5736ead0-937c-11f0-9cf6-cbf3e73ce2b9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc9b/live/bc48ac20-5ce9-11f0-a40e-a1af2950b220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f06/live/a6662c40-691c-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c12/live/a299ff90-d35f-11ef-87df-d575b9a434a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/25cf/live/f03501f0-1135-11f0-ac9f-c37d6fd89579.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/142e/live/47acc0e0-cf72-11ef-87df-d575b9a434a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/014f/live/27ebf8f0-dafa-11ef-a37f-eba91255dc3d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23a5/live/8860fc20-d96f-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f19d/live/6e92a6e0-3a77-11f1-a60d-fbe629a6a3c1.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cqywjyy65zpt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acqywjyy65zpt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Baraha%2520Bulshada]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb1d/live/97532730-28ca-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3363/live/7ea9eb60-4ae4-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9573/live/b26894d0-a8e9-11f0-92db-77261a15b9d2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a1d1/live/27cf0d80-e166-11f0-8d39-97f3ec76785d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c117/live/54e300b0-d1ee-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b85/live/611bc410-d6e1-11ef-87df-d575b9a434a4.jpg.webp
+  ... and 5 more

@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/zhongwen/articles/c2k2lv9g8yyo/simp
+TITLE      : 气候变迁恐加剧厄尔尼诺现象 2027或成“最炎热的一年” - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : minimal (15 words)
+MEDIA      : 12 images
+────────────────────────────────────────────────────────────
+
+# 气候变迁加剧厄尔尼诺现象 2027或成“最炎热的一年”
+
+**气候变迁加剧厄尔尼诺现象 2027或成“最炎热的一年”**
+
+Published
+
+根据世界气象组织（World Meteorological Organization），厄尔尼诺现象（圣婴现象）在六至八月有80%的机率会形成，并在全球许多地区引发更频繁、剧烈的极端天气。
+
+多个国家气象机构的预测显示，此次的厄尔尼诺现象可能比典型的厄尔尼诺年更加强烈；专家指出，气候变迁将进一步加剧它的影响。
+
+Published
+
+根据世界气象组织（World Meteorological Organization），厄尔尼诺现象（圣婴现象）在六至八月有80%的机率会形成，并在全球许多地区引发更频繁、剧烈的极端天气。
+
+多个国家气象机构的预测显示，此次的厄尔尼诺现象可能比典型的厄尔尼诺年更加强烈；专家指出，气候变迁将进一步加剧它的影响。
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e0ca/live/31240770-ec7c-11f0-ba9c-c9d74e6fde06.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b2cc/live/e79d9000-ce6f-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7653/production/_133619203_p0jztlrd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/CEA6/production/_133620925_p0k06wc1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/20fb/live/3abb52a0-4f57-11f1-8477-5bdfd2412ea9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9CF5/production/_133618104_p0jzl4cm.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/E8DC/production/_133621695_p0k0cwbm.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9ab0/live/9770ac90-3f0b-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/908f/live/0f83b2e0-5924-11f1-8da3-3d26e0ea35c3.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2568/live/4a93dda0-5d99-11f1-b199-9da46582c1b0.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.c2k2lv9g8yyo.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac2k2lv9g8yyo]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E6%B0%94%E5%80%99%E5%8F%98%E8%BF%81%E6%81%90%E5%8A%A0%E5%89%A7%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E7%8E%B0%E8%B1%A1%2520%25202027%E6%88%96%E6%88%90%E2%80%9C%E6%9C%80%E7%82%8E%E7%83%AD%E7%9A%84%E4%B8%80%E5%B9%B4%E2%80%9D]&amp;x11=[2026-06-03T09%3A38%3A06.755Z]&amp;x12=[2026-06-03T09%3A38%3A06.755Z]&amp;x13=[Environment~Science~Severe%2Bweather~Effects%2Bof%2Bglobal%2Bwarming~Climate%2Bchange]&amp;x14=[0f37fb35-7f9e-4e49-b189-9d7f1d6fb11f~0f469e6a-d4a6-46f2-b727-2bd039cb6b53~9b16a6c2-7c16-42b7-bff7-6549579622e8~9c8f5747-3e72-45a7-94c5-d105ebefbc66~e6369e45-f838-49cc-b5ac-857ed182e549]&amp;x17=[Environment~Science~Severe%2Bweather~Effects%2Bof%2Bglobal%2Bwarming~Climate%2Bchange]

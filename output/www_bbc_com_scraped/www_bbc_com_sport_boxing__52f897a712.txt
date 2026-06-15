@@ -1,0 +1,128 @@
+URL        : https://www.bbc.com/sport/boxing
+TITLE      : Boxing - Latest News, Results &amp; Upcoming Fights - BBC Sport
+SCRAPED    : 2026-06-11T15:45:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (412 words, 93 lines)
+MEDIA      : 63 images
+────────────────────────────────────────────────────────────
+
+Boxing
+Briton Cameron to face Mayer in unification bout
+Briton Chantelle Cameron will fight American Mikaela Mayer in a light-middleweight world title unification bout in Birmingham on 29 August.
+- Attribution
+- Posted20 hours ago
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+More boxing news
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted1 June
+- Attribution
+- Posted30 May
+Born to Brawl
+Natasha Jonas and Chris Eubank Jr feature
+Watch and listen
+- AttributionBBC Sport
+- Posted30 May
+- AttributionBBC Sport
+- Posted30 May
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- Attribution
+- Posted21 May
+- Attribution
+- Posted7 May
+Features and analysis
+'Cousin Amir opened doors, now it's my time' - Abdul Khan
+Abdul Khan tells BBC Sport about learning from his cousin Amir, a former world champion, and his ambitions to reach the pinnacle of the sport.
+- Attribution
+- Posted29 May
+- Attribution
+- Posted22 May
+- Attribution
+- Posted10 May
+- Attribution
+- Posted12 April
+- Attribution
+- Posted5 April
+- Attribution
+- Posted25 March
+- Attribution
+- Posted7 February
+Born to Brawl
+'You're under arrest' - how Ngamba made history against all odds. Video, 00:05:25
+Cindy Ngamba shares her incredible story from refugee to Olympic medallist.
+- Attribution
+- Posted5 March 2025
+- Attribution
+- Posted5 September 2023
+- Attribution
+- Posted2 May 2023
+- Posted28 April 2024
+- Attribution
+- Posted3 February 2022
+- Attribution
+- Posted23 August 2023
+- Attribution
+- Posted2 December 2021
+More to explore
+Phantom v Price - can a Gladiator keep up with a world champion? Video, 00:05:12
+Lauren Price meet Gladiator Phantom for a training session in the boxing gym.
+- Attribution
+- Posted3 April
+- AttributionBBC Sport
+- Available for 9 months
+- Attribution
+- Posted14 November 2025
+- AttributionBBC Sport
+- Available for 7 months
+- AttributionBBC Sport
+- Available for 5 months
+- Attribution
+- Posted1 October 2024
+- AttributionBBC Sport
+- Available for 3 months
+Elsewhere on the BBC
+Add to your watchlist on iPlayer and subscribe on Sounds
+Commentator Ian Dennis shares what tournament life is really like
+Rick Edwards and comedian Lloyd Griffith get ready for six weeks in the US together
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2f31/live/127d3040-5e68-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nj506m.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b1d4/live/3091bbf0-6340-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/747d/live/477d0300-4b09-11f1-bd52-e755d604ece4.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0ndcykp.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/54b4/live/2c7c6c90-4c5c-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np7yhv.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ffde/live/04929e50-52b2-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/64c1/live/43833060-6113-11f1-99e4-a11735b72dcc.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c11f/live/6b7b34c0-7d10-11ef-b1a2-c9aca664f64c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fb4/live/7b27c970-6412-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a075/live/628b2740-0297-11f1-972e-7f7d48639a75.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c090/live/2aa4a1e0-5dcc-11f1-8f26-6789fbd8337d.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nqckc9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b68a/live/4637c820-5de9-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f3f3/live/1099a6c0-6127-11f1-a7a7-2725e47953a6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9e08/live/49dd7d60-f910-11ef-896e-d7e7fb1719a4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2519/production/_129279490_p0fdzfdx.jpg
+  ... and 43 more

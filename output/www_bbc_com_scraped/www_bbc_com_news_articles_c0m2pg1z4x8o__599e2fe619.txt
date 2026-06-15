@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/news/articles/c0m2pg1z4x8o
+TITLE      : Son of Mango boss Isak Andic arrested over father's fatal fall from cliff
+SCRAPED    : 2026-06-11T14:55:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (353 words, 14 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Son of Mango boss arrested over father's fatal fall from cliff
+The son of Mango founder Isak Andic has been arrested in connection with his father's death.
+Jonathan Andic, 45, was detained by Catalan police on Tuesday as part of a renewed investigation into the death of the fashion tycoon, which was initially treated as an accident but was later reopened.
+Isak, 71, died in December 2024 after falling from a ravine while walking in the Montserrat mountains near Barcelona with his son. There have been conflicting media reports about whether they were alone or if other family members were present.
+Jonathan has previously denied responsibility for his father's death.
+A family spokesperson told Reuters that Jonathan was being questioned and that the family was confident of his innocence.
+He joined Mango in 2005 and later oversaw the company's Mango Man line. He became vice-chairman of the board after his father's death.
+Investigators in Catalonia initially closed the case in early 2025 after finding no evidence of criminal wrongdoing but reopened it later that year, claiming there were inconsistencies in Jonathan's testimony, the La Vanguardia newspaper reported.
+Jonathan was taken from his home shortly after 11:00 local time (09:00 GMT) where he was questioned by police again.
+He later appeared before a judge, who ordered a detention with bail, set at €1m (£865,000), ordered the withdrawal of his passport and required him to report to the court weekly.
+Born in Turkey, Isak founded Mango with the help of his brother, Nahman, in Barcelona in 1984 and the chain now operates almost 3,000 outlets in 120 countries.
+At the time of his death, Forbes estimated the businessman's net worth to be $4.5bn (£3.6bn).
+Mango CEO Toni Ruiz previously said Isak's death would "leave a huge void" and added: "All of us are, in some way, his legacy and the testimony of his achievements".
+"It is up to us, and this is the best tribute we can make to Isak and which we will fulfil, to ensure that Mango continues to be the project that Isak aspired to and of which he would feel proud."
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnqgzd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a392/live/93374260-5374-11f1-b319-63ed6ac90e5f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7122/live/4cf57270-4846-11f0-ad73-b517cf483813.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7406/live/8f94ad10-ba45-11ef-a0f2-fd81ae5962f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/851b/live/b3d6e150-6045-11f1-8640-4d9d14baae43.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/092e/live/8bc5e2c0-55d6-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5aae/live/935c28c0-5a75-11f1-8954-638c887fc9b3.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

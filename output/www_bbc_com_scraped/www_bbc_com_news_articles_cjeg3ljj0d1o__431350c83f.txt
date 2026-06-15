@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/articles/cjeg3ljj0d1o
+TITLE      : Couple arrested in Spain over gangland murder bid
+SCRAPED    : 2026-06-11T13:51:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (334 words, 17 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Couple arrested in Spain over gangland murder bid
+A couple with links to Edinburgh have been arrested in connection with a gangland shooting in Spain.
+The man and woman are alleged to have shot the victim four times in the back on his doorstep, in the San Javier district of Santiago de la Ribera, in November 2024.
+He was taken to hospital where he received months of intensive care and has been left with life-changing injuries.
+The Civil Guard, one of Spain's two national police agencies, suspect the couple are connected to a criminal gang known for acts of violence related to organised crime and drug trafficking.
+Eyewitnesses said the suspect fled the scene on foot after the shooting before getting into a nearby vehicle.
+An hour later, a car, believed to be the getaway vehicle, was found torched on a road between San Javier and Los Narejos.
+The Civil Guard said the stolen car, which had false license plates, matched the vehicle described by witnesses.
+Detectives carried out another search of a high-end British vehicle - with false plates - the following day in the Mazarrón region.
+A weapon with a silencer - later identified as the firearm used in the murder bid - was found inside as well as ammunition, a balaclava and gloves.
+The Civil Guard said two people were identified through DNA samples taken from the seized clothing.
+Investigators also collected detonated cartridges from the scene of the attack.
+The investigation, known as Operation Esbroya 24, saw Spanish authorities and UK law enforcement work together for more than a year.
+In April, the male suspect was arrested as he was about to board a flight to Edinburgh at the Alicante-Elche Migual Hernández international airport.
+Two weeks later, in May, the woman was arrested at Alicante airport as she entered the country.
+The couple are accused of travelling to Murcia in south east Spain to find and kill the man at his home.
+Officers said investigations into the shooting were ongoing.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0df7/live/2e648ce0-651b-11f1-b280-8babe0ebcc6b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dcc2/live/096388c0-6344-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/33b4/live/e6686710-64eb-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c73/live/43765330-6344-11f1-b363-0978caabd15d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/131c/live/56c9b6a0-655d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0eb3/live/191f1770-6344-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b086/live/03603430-644a-11f1-b85d-d958efe4702d.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4598/live/db71b8e0-643a-11f1-a936-d75187a800c2.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

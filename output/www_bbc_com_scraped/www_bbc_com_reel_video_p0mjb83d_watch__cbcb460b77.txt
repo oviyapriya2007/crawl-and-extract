@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0mjb83d/watch
+TITLE      : John Grisham on why he still writes as trends shift
+SCRAPED    : 2026-06-11T15:18:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (66 words, 3 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+John Grisham on why he still writes as trends shift
+Katty Kay speaks with bestselling author John Grisham about his new book The Widow—and what new data reveals about America’s steep decline in reading for pleasure since 2003.
+Katty Kay speaks with bestselling author John Grisham about his new book The Widow—and what new data reveals about America’s steep decline in reading for pleasure since 2003.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p06473d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06d1m80.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dyz4m6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07b0g1n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hdsr71.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06v8p6b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k7w1d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07phpmj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06pjdbx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  ... and 15 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

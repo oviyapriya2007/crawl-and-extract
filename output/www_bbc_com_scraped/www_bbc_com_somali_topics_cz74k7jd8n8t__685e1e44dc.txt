@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/cz74k7jd8n8t
+TITLE      : Shiinaha - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (429 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Shiinaha
+Saaxiibtinnimo mise kasbasho: Maxaa ku kallifay Xi Jinping inuu booqdo Kuuriyada Waqooyi?
+8 Juunyo 2026
+Shirkada sameeya baabuurta dunida oo la daaladhacaya in ay Shiinaha la tartamaan
+28 Maajo 2026
+Trump oo u sheegay Taiwan inaysan "ku dhawaaqin madax-bannaani" — balse ma rabtaa inay sidaas sameyso?
+19 Maajo 2026
+Maxaa khatar ka dhigay dayaaradda shiinuhu farsameeyo ee J-10C
+18 Maajo 2026
+Ma laga yaabaa in dunidu u guurto wax ku kala gadashada lacagta Yuan ee Shiinaha?
+16 Maajo 2026
+Trump oo uga digay Taiwan in ay ku dhawaaqdo madaxbanaani kadib kulankii madaxweynaha Shiinaha
+16 Maajo 2026
+Sawirro: Seddex meelood oo Shiinuhu u xushay inuu kaga yaabsado Trump intii uu dalkaas booqanayey
+15 Maajo 2026
+Maxaa laga filayaa booqashada Trump ee Shiinaha?
+14 Maajo 2026
+Shiinuhu ma soo afjari karaa dagaalka u dhexeeya Mareykanka iyo Iran?
+10 Maajo 2026
+Shiinaha oo dil ku xukumay laba wasiir oo hore u soo qabtay gaashaandhigga dalkaasi
+8 Maajo 2026
+Maxaa sababay inuu xumaado xiriirka Imaaraadka Carabta ee Soomaaliya iyo qaar ka mid ah dalalka Carabta?
+7 Maajo 2026
+Wax ka ogow gantaalka qaaradaha isaga gudba ee Turkiga oo guuxiisa ka dheereeya 25 jeer
+7 Maajo 2026
+Diyaarad ay ku dhinteen 132 ruux oo la ogaaday in si kutala gal ah shidaalka looga jaray
+5 Maajo 2026
+Shiinaha oo canshuurta dhoofka ka daayay dhammaan wadamada Afrika marka laga reebo hal dal
+1 Maajo 2026
+"Jasiirad hanti ah" Maxay Mareykanka, Shiinaha, iyo Taiwan ugu hardamayaan Somaliland?
+26 Abriil 2026
+Marin-badeedka Malacca: Walaac ka soo cusboonaaday marin kale oo muhiim u ah ganacsiga caalamka
+20 Abriil 2026
+Dhaqaalaha Shiinaha wuu kobcayaa inkastoo dagaalka Iran uu socdo. Sababta maxey tahay?
+18 Abriil 2026
+Mareykanka iyo Shiinaha oo ay ka dhex tafatay kadib markii maraakiibtiisu ay xoog ku jiireen Marinka Hormuz
+15 Abriil 2026
+Sagaalka waddan ee ugu awoodda badan dhinaca milatariga Adduunka
+13 Maarso 2026
+Shabakado tahriibiya qudhaanjada oo faro kulul ku haya Kiiniya
+12 Maarso 2026
+'Waa maxay qorshaha?': Dagaalka Iiraan wuxuu qalqal gelinayaa Shiinaha iyo hammigiisa
+6 Maarso 2026
+Warbaahinta Shiinaha iyo sida ay uga faalootay dagaalka Iran
+5 Maarso 2026
+Dagaalka bariga dhexe: Aaway saaxiibadii Iiraan ee Shiinaha iyo Ruushka?
+3 Maarso 2026
+"Intaad doonto qaado": Shirkad miis ka buuxisay lacag malaayiin ah, ka dibna shaqaalaha u fasaxday inay qaataan wixii ay qaadan karaan
+27 Febraayo 2026
+Bog
+1
+of
+15
+1
+2
+3
+4
+5
+6
+7
+15
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10ef/live/f919bfb0-4a1c-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/923e/live/233478d0-50da-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a8d/live/54187c10-3ecb-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c4d/live/aa4c93f0-16d0-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc2b/live/32624640-4480-11f1-86c2-d17d046f16a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/228c/live/ade9b260-3802-11f1-9d5c-8ba507d7dbde.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c343/live/78c80e70-5101-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9368/live/151f7a90-494d-11f1-bd44-e578c5bd51ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e2c/live/c40ef200-1e65-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f63b/live/49272250-1ddf-11f1-b78b-695aa1f5fbef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/26c0/live/bdc1a860-4f1c-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e951/live/27f2b010-18a6-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cz74k7jd8n8t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acz74k7jd8n8t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Shiinaha]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7198/live/75659290-3994-11f1-afdb-63f82099d974.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/db68/live/14ae0040-52b2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3469/live/f3789200-3b00-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/62c4/live/d67046d0-1887-11f1-aff7-a32b6621d3cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/72ff/live/c4844ff0-52e5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f8ca/live/6b7c5280-4896-11f1-b55d-0f258dce1735.png.webp
+  ... and 5 more

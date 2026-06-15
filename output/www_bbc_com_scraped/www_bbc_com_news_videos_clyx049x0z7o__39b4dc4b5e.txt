@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/clyx049x0z7o
+TITLE      : Watch: Pope Leo's plea for peace in Christmas message
+SCRAPED    : 2026-06-11T15:49:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (104 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: Pope Leo's plea for peace in Christmas message
+Pope Leo has called for an end to conflicts around the world during his first Christmas remarks to crowds in St Peter's Square.
+He used his Urbi et Orbi address, which is traditionally delivered by the pontiff on Christmas Day to worshippers gathered in Vatican City, to address conflicts in Ukraine and the Middle East, as well as in Thailand and Cambodia.
+"From God, let us ask for justice, peace and stability for Lebanon, Palestine, Israel, Syria," he said.
+It was his first Urbi et Orbi speech as pope since being elected on 8 May.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8d26/live/b5c311c0-dcef-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/41d7/live/4d8fe640-e22c-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e797/live/96208300-dbfc-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dda6/live/872407f0-55f5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8ba1/live/bb824bb0-33bd-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/03d8/live/ca586330-db67-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9091/live/9a4f53e0-e0c3-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8a33/live/f493da20-3fef-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9dcd/live/c2aca480-dc1a-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3eb4/live/f5202600-dd12-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0eab/live/af5bcfb0-e4a2-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8098/live/547b4a30-db2e-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ba9/live/21274a60-434a-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7dba/live/6fefe800-ebca-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

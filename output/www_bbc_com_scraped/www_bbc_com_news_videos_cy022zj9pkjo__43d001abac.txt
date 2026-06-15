@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/cy022zj9pkjo
+TITLE      : Protests grow outside ICE facility over alleged poor conditions
+SCRAPED    : 2026-06-11T15:35:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (141 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Protests escalate outside ICE facility over alleged inhumane conditions
+Detainees at a New Jersey ICE facility began a hunger strike 22 May alleging inhumane conditions with their family members also saying some are not receiving proper medical care.
+US Senator Andy Kim and New Jersey Governor Mikie Sherrill joined protesters outside the detention centre, with Kim able to go inside the facility. Kim said in a statement that detainees he spoke with reported poor food and water quality, along with limited access to medical care.
+In a written statement, the Department of Homeland Security said that detainees receive "medical, dental, and mental health services as available, and access to medical appointments and 24-hour emergency care", according to the BBC's reporting partner, CBS News.
+On Monday, ICE agents used pepper spray to disperse protesters, some of whom threw objects at the agents.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/65a0/live/542dc800-644a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ca9/live/89af29a0-642d-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a12/live/a82caa90-5a02-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8bf/live/2d88d5b0-64d5-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e537/live/296e1af0-586c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/70c9/live/7d6478c0-5f8d-11f1-8859-9bdac757aab4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/954a/live/3f94a910-64ed-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af2c/live/09dd2ec0-5bb3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7c5a/live/1bc4f3c0-5a28-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0f35/live/ad152fc0-593d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9256/live/991df9f0-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/129b/live/5fa94d50-5868-11f1-be4e-d7a885f34348.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e16d/live/3808a770-58a7-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7ec0/live/cf80b5f0-651a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d50/live/5a8ec2d0-5905-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1a6/live/9f466470-5df4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6cda/live/652459e0-59e5-11f1-89a3-d1f559421220.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

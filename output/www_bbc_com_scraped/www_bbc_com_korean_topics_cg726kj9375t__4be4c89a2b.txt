@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/korean/topics/cg726kj9375t
+TITLE      : 교육 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:06
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (307 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+코리아
+내용 보기
+뉴스
+비디오
+라디오
+다운로드
+섹션
+뉴스
+국내
+북한
+세계
+건강·과학
+문화
+국내
+북한
+세계
+건강·과학
+문화
+교육
+신체 활동이 아동의 건강과 행복에 중요한 이유는?
+2026년 6월 6일
+6:06
+비디오,
+'유치원 패러디 영상, 웃으며 볼 수 없었어요' 전현직 교사들이 말하는 유치원의 현실
+, 방송 길이 6,06
+2026년 5월 23일
+액상형 전자담배도 규제…'담배 정의' 확대, 무엇이 달라지나
+2026년 4월 20일
+'코로나 독감 검사 받으면 혼나'...왜 유치원 교사들은 고열에도 출근하나
+2026년 4월 10일
+나는 왜 '젠틀 페어런팅'을 선택했을까?
+2026년 2월 14일
+수년간 정규 교육 받지 못하다가 학교로 돌아온 가자지구 아이들
+2026년 1월 11일
+AI 챗봇이 사람들의 '생각하는 능력'을 저해할까?
+2025년 12월 20일
+3:04
+비디오,
+'밤 10시 종료' 가장 긴 수능을 치르는 학생들
+, 방송 길이 3,04
+2025년 11월 13일
+55만 수험생 '결전의 날'…수능 응시생 7년 만에 최다
+2025년 11월 13일
+'아침 8시부터 밤 10시까지' 가장 긴 수능을 치르는 학생들
+2025년 11월 12일
+선천적으로 수학을 못하는 사람도 있을까?
+2025년 10월 7일
+탈레반 인터넷 금지령에 '마지막 생명줄' 잃은 아프간 여성들
+2025년 10월 1일
+탈레반, 여성 저술 도서 아프간 대학 내 금지
+2025년 9월 20일
+'스마트폰 금지법' 통과...수업 중 스마트폰 사용 '불법' 됐다
+2025년 8월 27일
+1년 6개월간 의정갈등 마무리 수순…남은 과제는?
+2025년 8월 8일
+'중국 정부, 자국 해외 유학생들에게 동료 학생 감시하라 지시했다'...보고서 공개
+2025년 8월 4일
+일본 시골 되살리는 '폐교 숙박 체험'
+2025년 6월 29일
+미국, 유학생 비자 발급 재개…소셜미디어 심사는 '강화'
+2025년 6월 19일
+'하버드에 오기위해 시에라리온에서 2억원을 마련했지만 지금은 미래가 불확실하다'
+2025년 6월 5일
+미국 비자 중단? 유학생들에게 남은 선택지는 무엇일까
+2025년 5월 31일
+미국, 유학생 비자 인터뷰 일시 중단 … SNS 사전 심사 확대 검토
+2025년 5월 28일
+트럼프 정부, 하버드대의 유학생 등록 권한 박탈
+2025년 5월 23일
+눈 앞에 다가온 의대 유급 시한…앞으로 어떻게 되나
+2025년 4월 30일
+'SNS 인플루언서가 학생들 사이 여성혐오 조장' 영국 교사들의 우려
+2025년 4월 19일
+Page
+1
+/
+7
+1
+2
+3
+4
+5
+6
+7
+다음
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b88/live/965a74b0-7433-11f0-a975-cb151ca452f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.topics.cg726kj9375t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg726kj9375t]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%EA%B5%90%EC%9C%A1]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e54/live/9de25300-3c9e-11f0-9aef-6d0f1feb6f72.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9027/live/b4598050-1cb8-11f0-a3a8-a5e49d306c01.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1228/live/6b84a350-e814-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a6f/live/1cef6210-3c70-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b703/live/017e4000-2583-11f0-b26b-ab62c890638b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c44/live/71f58e60-6ecb-11f0-b172-55e938a4abab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b571/live/1a53ee20-dab1-11f0-b2d6-8b03c56348b7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/03e7/live/86d6f5a0-94a3-11f0-8e88-0f11af0637c1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e850/live/d1e9a590-34c8-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/062c/live/847c5980-9dc7-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fb0/live/67355500-a058-11f0-b687-23a5afa8b42e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f512/live/68c84cb0-82ee-11f0-ab3e-bd52082cd0ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c96/live/a91b5d00-3d31-11f0-b1db-7b03bfaa8894.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/73c2/live/b01b7440-3b7f-11f0-864e-f9e10943d317.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/973b/live/68437ef0-c03c-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/445e/live/66d70380-0802-11f1-85e5-698fcac96693.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e76/live/0d83c780-c042-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed0a/live/df7f4d00-4c97-11f0-afcf-e11b30db787d.jpg.webp
+  ... and 5 more

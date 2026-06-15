@@ -1,0 +1,79 @@
+URL        : https://www.bbc.com/mundo/articles/c3vyxggnyw9o
+TITLE      : Elecciones en Perú: Roberto Sánchez supera a Keiko Fujimori por un estrecho margen en el reñido recuento de votos para la presidencia - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1226 words, 44 lines)
+MEDIA      : 21 images
+────────────────────────────────────────────────────────────
+
+Elecciones en Perú: Roberto Sánchez supera a Keiko Fujimori por un estrecho margen en el reñido recuento de votos para la presidencia
+- Autor, Redacción
+- Título del autor, BBC News Mundo
+- Fecha de publicación
+- Tiempo de lectura: 7 min
+El recuento de votos de la segunda vuelta de las presidenciales en Perú avanza tras la jornada del domingo en la que más de 27 millones de ciudadanos estaban llamados a las urnas para elegir al noveno presidente que tendrá el país en una década.
+Los votantes tenían que escoger entre dos candidatos que representan los extremos del espectro ideológico: la derechista Keiko Fujimori, de 51 años y de la formación Fuerza Popular, y el izquierdista Roberto Sánchez, de 57 y representante de Juntos por el Perú.
+Con más del 97% de las actas escrutadas, los datos de la Oficina Nacional de Procesos Electorales de Perú muestran que Sánchez lleva una ajustada ventaja con el 50,026% de los votos, frente al 49,97% de Fujimori. A ambos candidatos les separan apenas unos 20.000 votos.
+Los del domingo son unos comicios que se siguen al milímetro tras los problemas logísticos y denuncias de fraude de la primera vuelta del 12 de abril, cuyos resultados tardaron un mes en conocerse.
+Dado lo ajustado de los resultados, se anticipa que el recuento de votos se prolongará durante varios días e incluso semanas.
+De hecho, este sábado el Jurado Nacional de Elecciones (JNE) informó que los resultados finales de esta segunda vuelta no se conocerán hasta mediados de julio, poco antes de la transferencia del mando en el país.
+La vocera del JNE, Grecia Rentería, explicó que la certificación de las cifras al 100% se retrasará por la introducción del nuevo proceso obligatorio de recuento de votos en los casos de mesas impugnadas o con observaciones.
+"Serenidad y respeto por la democracia"
+Tras conocerse los primeros resultados el domingo, Roberto Sánchez habló ante sus seguidores desde un balcón en la plaza San Martín, en el centro histórico de Lima, asegurando que "en esta noche bendita, vamos a acabar con el pacto mafioso que se ha apoderado de nuestro gobierno".
+"Queremos transmitir serenidad y respeto por la democracia. Hoy, el conteo rápido muestra una ventaja importante que reafirma la voluntad del pueblo. Como corresponde a quienes creemos en la democracia, este es el momento de defender el voto y la transparencia electoral. Invoco a nuestros personeros y a los movimientos sociales a respetar los resultados y la voz de los ciudadanos", aseguró.
+Por su parte, Fujimori habló ante la prensa en un hotel de Lima, señalando que "hasta el momento no hay ningún ganador en esta contienda".
+"Por tal razón, serán días largos hasta conocerlo. Se necesita contar cada una de las actas", dijo.
+"No pierdan la esperanza. Vamos a esperar con mucha fe y respetaremos los resultados finales", aseguró, pidiéndole a la comunidad internacional que siga atenta al desarrollo del recuento de votos.
+Esta es la cuarta vez que Keiko Fujimori, hija del controvertido expresidente Alberto Fujimori, cuyo legado reivindica, se postula a unas elecciones presidenciales, tras haber perdido anteriormente frente a Ollanta Humala (2011), Pedro Pablo Kuczynski (2016) y Pedro Castillo (2021).
+Sánchez, por su parte, se presenta como el heredero político del expresidente Pedro Castillo, de quien fue ministro de Comercio Exterior y Turismo.
+Castillo fue condenado el año pasado a 11 años y medio de prisión por los delitos de rebelión y conspiración, tras intentar sin éxito disolver el Congreso y concentrar poderes cuando estaba al frente del Ejecutivo en 2022.
+Dos visiones contrapuestas
+La inseguridad y la delincuencia han sido dos de los temas prioritarios para los votantes en esta segunda vuelta electoral.
+Al aumento de los homicidios se suman los cerca de 30.000 episodios de extorsión denunciados en Perú 2025, muchos de los cuales afectaron a pequeñas empresas o a trabajadores del sector del transporte.
+Fujimori ha basado su campaña en una serie de políticas de mano dura contra la delincuencia, declarando la "guerra" a los extorsionadores y prometiendo desplegar al ejército contra el crimen organizado, tomar el control de las cárceles y colaborar con las instituciones financieras para bloquear el dinero proveniente de la criminalidad.
+Es precisamente ese enfoque el que hace temer a muchos votantes que se produzca un regreso a la época de Alberto Fujimori —presidente entre 1990 y 2000—, cuya política de mano dura derivó en su encarcelamiento por violaciones de los derechos humanos.
+Los partidarios de Fujimori contraponen su enfoque de libre mercado y su promesa de atraer más inversión estadounidense a las propuestas de Sánchez: revisar contratos mineros, aumentar ciertos impuestos corporativos, elevar el salario mínimo y otorgar al Estado mayor control sobre los recursos naturales, ideas que han inquietado a los mercados financieros.
+Sánchez argumenta que la riqueza derivada de los recursos naturales de Perú no llega a la gente común ni a las comunidades —a menudo rurales— donde se concentra gran parte de la actividad minera.
+En cualquier caso, en los días previos a la segunda vuelta el candidato izquierdista matizó su discurso, presentando un nuevo plan de gobierno más moderado y distinto al de los comicios del 12 de abril, y asegurando que respetará la autonomía del banco central y el marco legal que facilita las inversiones, defendiendo la estabilidad macroeconómica como condición necesaria para atraer inversiones.
+Sánchez también ha prometido liberar al expresidente de izquierda Pedro Castillo.
+El viernes, un juez dictaminó que Sánchez podría ser juzgado por presuntos fondos de campaña no declarados correspondientes a elecciones regionales celebradas entre 2018 y 2020. Él niega las acusaciones y se prevé que apele la decisión.
+Keiko Fujimori también tuvo su propio escándalo: un caso de lavado de activos en el marco del caso Odebrecht. Tras pasar por la cárcel, el Tribunal Constitucional terminó archivando el proceso. La sentencia le permitió volver a ser candidata justo a tiempo para estas elecciones.
+¿Más inestabilidad?
+Más allá de quién resulte vencedor en las urnas, otra gran incógnita es la gobernabilidad del país, en un contexto en el que el Congreso peruano se ha convertido en un actor clave en la estabilidad política, con capacidad de condicionar la acción del Ejecutivo.
+En los últimos años, la combinación de un sistema de partidos fragmentado y la ausencia de mayorías sólidas ha desatado una persistente inestabilidad.
+La destitución de presidentes y los constantes enfrentamientos entre poderes han reforzado la percepción de que la gobernabilidad depende menos del resultado electoral y más de la capacidad del presidente de construir alianzas en un Congreso altamente volátil.
+Ningún partido cuenta con mayoría en el Congreso peruano, aunque el partido de Fujimori posee el bloque minoritario más grande.
+Muchos peruanos están agotados por esta inestabilidad.
+El año pasado estallaron protestas protagonizadas por la Generación Z, cuyos jóvenes argumentaban que el Estado no estaba logrando combatir la delincuencia, la corrupción y la desigualdad.
+Los menores de 30 años representan cerca de una cuarta parte del electorado peruano, y muchos de los que protestaron no creen que ninguno de los dos candidatos pueda lograr un cambio real.
+Con reportería de Ione Wells.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8306/live/dd1ed120-62d0-11f1-a954-9139f1fa1414.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/86d5/live/4368b3d0-3a61-11f1-9d5c-8ba507d7dbde.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/09ad/live/8d348da0-636e-11f1-b400-a9a3aa116c11.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/28f8/live/2efbbea0-62bc-11f1-b9eb-fd3d123f797c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/df21/live/dc9facb0-62e9-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3e62/live/126d5540-61eb-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2307/live/7be72450-62be-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.c3vyxggnyw9o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac3vyxggnyw9o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Elecciones%2520en%2520Per%C3%BA%3A%2520Roberto%2520S%C3%A1nchez%2520supera%2520a%2520Keiko%2520Fujimori%2520por%2520un%2520estrecho%2520margen%2520en%2520el%2520re%C3%B1ido%2520recuento%2520de%2520votos%2520para%2520la%2520presidencia]&amp;x11=[2026-06-07T22%3A43%3A03.517Z]&amp;x12=[2026-06-10T20%3A26%3A10.376Z]&amp;x13=[Peru~Keiko%2BFujimori~Roberto%2BS%C3%A1nchez~Latin%2BAmerica]&amp;x14=[03ef2794-4827-470e-b6dd-eec233217405~61c32b68-5489-4888-a54a-58859908f8b8~9f7d216c-55a3-4a8b-b081-8b8f6faf63f1~e0d04166-b92f-468e-9e68-d5f9330e6ae7]&amp;x17=[Peru~Keiko%2BFujimori~Roberto%2BS%C3%A1nchez~Latin%2BAmerica]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ea0a/live/ade34210-62e9-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8e61/live/de5198a0-610b-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  ... and 1 more

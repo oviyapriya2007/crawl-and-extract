@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/portuguese/topics/c95y3546p7zt
+TITLE      : Holanda - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (436 words, 81 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Holanda
+O experimento na Holanda que transformou santuário de animais em campo de extermínio
+1 junho 2026
+Como Holanda se tornou terceiro maior exportador de alimentos do mundo apesar do território pequeno
+10 maio 2026
+'Não somos só notícia, somos pessoas': o apelo dos passageiros presos em cruzeiro com surto de hantavírus
+5 maio 2026
+Por que Amsterdã proibiu qualquer propaganda de carne nas ruas
+4 maio 2026
+Novo cigarro? As cidades que estão proibindo propagandas ligadas a combustíveis fósseis
+7 março 2026
+O país que silenciosamente vem reduzindo a jornada de trabalho para quatro dias por semana
+12 fevereiro 2026
+Como os tentáculos no narcotráfico estão se infiltrando no coração da União Europeia
+3 dezembro 2025
+Bairros flutuantes, a ousada solução holandesa para um mundo que está afundando no mar
+1 dezembro 2025
+'Sobrevivi oito dias na selva, gravemente ferida, após ser a única a escapar de um acidente de avião'
+20 setembro 2025
+O quadro roubado por nazistas em Amsterdã há 8 décadas que foi achado na Argentina — e sumiu de novo
+28 agosto 2025
+Como era o 'Brasil holandês', território no Nordeste que ficou por 25 anos sob domínio dos Países Baixos
+11 dezembro 2024
+O holograma em vitrine da Holanda usado para tentar desvendar assassinato de prostituta
+11 novembro 2024
+O polêmico caso do doador de esperma que teve mil filhos e inspirou série da Netflix
+12 julho 2024
+Por que um casal feliz decidiu parar de viver
+29 junho 2024
+O casal que morreu de mãos dadas em eutanásia dupla
+19 fevereiro 2024
+A brutal corrida no gelo que pode acabar devido às mudanças climáticas
+23 janeiro 2024
+Geert Wilders: o político anti-Islã que venceu eleições na Holanda
+23 novembro 2023
+O que se sabe sobre ataques a tiros que deixaram mortos na Holanda
+28 setembro 2023
+'Agro do futuro' tem lavouras resistentes a secas - e não usa combustíveis fósseis
+11 setembro 2023
+Guerra na Ucrânia: por que jatos F-16 doados devem ser ponto de virada no conflito
+23 agosto 2023
+O que levou Amsterdã a proibir cruzeiros
+21 julho 2023
+Niksen: a solução holandesa para reduzir o estresse
+4 junho 2023
+O apelo da polícia para identificar 22 mulheres assassinadas desde 1976 na Europa
+11 maio 2023
+5 símbolos escondidos nas obras de Vermeer, pintor de 'Moça com Brinco de Pérola'
+25 fevereiro 2023
+Página
+1
+de
+3
+1
+2
+3
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af0f/live/e0f66d90-fdce-11ed-92cc-b3a9bf1f67e9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5946/live/7ad99df0-ba31-11ee-8685-316409d66f25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d158/live/aaea5b80-2795-11ee-b1d7-8fdc93c2782e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8684/live/ac530f40-4889-11f1-bcab-efc229dd9518.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8667/live/754c2010-d0fa-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/51a2/live/9454ed40-b398-11f0-bf3b-c15df672b751.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d10/live/a389a890-cc28-11ee-a734-b5c4e6ed1081.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/772a/live/c243c3c0-1284-11f1-8c67-57f0ddb6f757.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/654d/live/9af8bb80-efd8-11ed-8219-b970f2a57d88.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/891e/live/d9fcf800-cc80-11f0-93ea-199ffe9fe785.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5499/live/5945dee0-5e2b-11ee-9bb8-274eae9eb44a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/142f/live/e1ce7d00-b2ee-11ed-a863-afbd73bfb871.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46f5/live/f136fcc0-4b22-11f1-be9e-ad2f8d891a76.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ee9/live/f80b7120-4107-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6bff/live/886e4b90-3ee4-11ef-96a8-e710c6bfc866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/165e/live/0f6831b0-b059-11f0-b20a-936c1d71916e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8ad/live/070a6910-50cb-11ee-97e4-29e909959636.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bb1/live/d655a720-33a6-11ef-bbb9-0347a45c614d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4140/live/d2daa120-4472-11f1-b545-b533bcf4cad2.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c95y3546p7zt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac95y3546p7zt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Holanda]
+  ... and 5 more

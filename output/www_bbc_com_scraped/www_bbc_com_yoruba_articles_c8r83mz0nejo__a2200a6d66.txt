@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/yoruba/articles/c8r83mz0nejo
+TITLE      : Wo ohun tó yẹ kí o mọ̀ nípa àrùn Ebola tuntun - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:51:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (389 words, 20 lines)
+MEDIA      : 7 images
+────────────────────────────────────────────────────────────
+
+Wo ohun tó yẹ kí o mọ̀ nípa àrùn Ebola tuntun
+Ṣé ẹ ti gbó pé ajọ to n ri si ọrọ ajakalẹ aarun ni ilẹ Africa ti kede pe wọn tun ti ṣawari ajakalẹ àrùn Ebola ẹ̀dá miran ni ilu Ituri, tó wá ni ẹkun ila oorun orilẹ ede Democratic Republic of Congo, DRC?
+Ajọ Centres for Diseases Control and Prevention ni Africa, CDC sọ pe eeyan 246 ni wọn ti lugbadi alárùn Ebola Sudan tuntun bí a ṣe ń sọ̀rọ̀ yìí.
+Bẹẹ, Èèyàn marundinlaadọrin (65) ni wọn ti dagbere fàyè ni agbegbe Mongwalu ati Rwanpara.
+Àjọ World Health Organization (WHO) fidié mulẹ pé láti ara adan ni arun Ebola ti wa,
+Àti pé O buru jọjọ nípasẹ̀ bo ṣe maa n gbẹmi eeyan laipẹ ọjọ.
+Ẹranko bii Inaki, Adan ati Ẹgbin lo maa n ní Ebola tí wọn sì ń kóo ran eeyan.
+Ebola maa n mu ki ọna ọfun dun eeyan, o tun maa n ṣadede fun eeyan ni iba lairo tẹlẹ.
+Ti Ebola ba ti wọ ara eeyan lára tan, irufẹ ẹni bẹe yoo maa bi, yoo si maa ṣe igbọnsẹ gbuuru, nigba mii ẹni to ba ni Ebola yoo maa yọ ẹjẹ jade lati idi.
+Laarin ọjọ meji pere si ọsẹ mẹta ni arun Ebola fi maa n dagba lara èèyàn.
+Omi ara awọn to ba ni arun naa mas n tete gbẹ, eyii to maa n yọri si iku airotẹ́lé fún wọn
+Ọdun 2014 ni arun naa milẹ titi julọ lagbaye nígbà tó ṣekú pá ẹgbẹrun mọkanla èèyàn.
+BÁWO LÓ ṢE LÈ DÈNÀ EBOLA?
+-- Maa fọ ọwọ rẹ pẹlu omi ati ọṣẹ ni gbogbo igba
+-- Maṣe fi ọwọ rẹ kan ẹni to ba ti ko arun naa tẹlẹ tó sì ń gbà itọju lọ́wọ́
+--Maṣe fi ọwọ tabi ara kan òkú enikankan lásìkò yii, paapaa ẹni ti o ko mọ irufẹ ohun to gbẹmi rẹ.
+-- Ṣọra fun pipa, fifi ọwọ kan tabi jijẹ ẹran igbẹ láti òní lọ.
+--- Abẹrẹ ajẹsara wa nigba kan ri fun ẹda Zaire arun Ebola amọ ko tii si abẹrẹ ajẹsara kankan fun ẹda Ebola Sudan tó gbòde kan bayii.
+Wayi o, awọn onimọ ti sọ pe ẹni ti wọn ba tete ṣawari arun naa lara rẹ to si tètè gba itọju to peye le ru u la.
+A kò ní rí ikú òjìji ó!
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc21/live/33207bc0-6572-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ca54/live/2b738ae0-5369-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc26/live/cebf0640-655f-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.c8r83mz0nejo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac8r83mz0nejo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Wo%2520ohun%2520to%CC%81%2520ye%CC%A3%2520ki%CC%81%2520o%2520mo%CC%A3%CC%80%2520ni%CC%81pa%2520a%CC%80ru%CC%80n%2520Ebola%2520tuntun]&amp;x11=[2026-05-19T09%3A59%3A30.215Z]&amp;x12=[2026-05-19T09%3A59%3A30.215Z]&amp;x13=[Ebola%2Bcrisis~World%2BHealth%2BOrganization%2B(WHO)]&amp;x14=[156ef5e7-ef6e-4d75-828e-af22caefcbba~e7f068e4-c41a-448c-9efc-769ef0ee1803]&amp;x17=[Ebola%2Bcrisis~World%2BHealth%2BOrganization%2B(WHO)]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

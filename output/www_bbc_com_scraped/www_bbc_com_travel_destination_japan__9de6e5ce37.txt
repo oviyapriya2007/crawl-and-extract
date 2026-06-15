@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/travel/destination/japan
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:50:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (316 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Japan3 days agoHoliday divers are helping save sharks in JapanPadi's new citizen-science diving programme is turning holidaymakers into ocean researchers as warming seas put reefs, sharks and rays under mounting pressure.3 days ago8 days ago10 winning pictures from the World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.8 days ago9 May 2026Six families, six very different summer tripsFamily summer travel is evolving. We spoke to six families around the world to learn where they're going this year, what they're spending and how they made their plans.9 May 20265 May 2026The tiny Tokyo shrine where people pray for concert ticketsIn Japan, "idol worship" can be surprisingly literal, as superfans pray for coveted concert tickets at a centuries-old shrine.5 May 202610 Apr 2026Six of the world's most stunning diving spotsFrom Fiji's kaleidoscopic reefs to shark-packed passes in French Polynesia, these destinations offer some of the most unforgettable underwater experiences.10 Apr 20266 Apr 2026Which country can claim steak?From Japan to Argentina to the US, nations around the world have put their own stamp on the mouthwatering meat – making beef a destination in itself.6 Apr 202627 Mar 2026Japan's most spectacular bloom festivalsFrom pink plum blossoms in Setagaya to purple sprays of wisteria in Fukuoka, here are five alternative bloom festivals in Japan – and how to enjoy them responsibly.27 Mar 202624 Mar 2026How to 'Marie Kondo' your next tripFrom packing your suitcase and finding your footing after a flight to decluttering your hotel room, the Japanese organising expert shares her top travel tips.24 Mar 202614 Mar 202610 things all visitors to Japan should knowIn Japan, small gestures matter. From how to hold your bowl to what to do with rubbish, our local expert explores Japanese social etiquette – and how travellers can follow with ease.14 Mar 202612345...12
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7vrdb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhtzxv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nqsmtq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nbcrxn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmn0fd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n67x9s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0ncyf2t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0npyph6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n8n43k.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

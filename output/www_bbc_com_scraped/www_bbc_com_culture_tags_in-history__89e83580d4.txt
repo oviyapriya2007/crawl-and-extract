@@ -1,0 +1,20 @@
+URL        : https://www.bbc.com/culture/tags/in-history?page=11
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:52:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (61 words, 1 lines)
+MEDIA      : 2 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+In History26 Aug 2024Julie Andrews on being 'teased' for Mary PoppinsIn a 1976 interview with the BBC, the Hollywood star talked about being defined by Poppins' sugar-sweet, wholesome persona.26 Aug 202425 Dec 2023The Christmas Truce that stopped WW1In 1914, in a poignant moment of shared humanity, British and German troops entered into a spontaneous ceasefire over the Christmas period.25 Dec 20231...7891011
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jl2d1w.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h0gy9w.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

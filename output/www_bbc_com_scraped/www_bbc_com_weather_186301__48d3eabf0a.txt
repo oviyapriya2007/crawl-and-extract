@@ -1,0 +1,211 @@
+URL        : https://www.bbc.com/weather/186301
+TITLE      : Mombasa - BBC Weather
+SCRAPED    : 2026-06-11T15:04:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (900 words, 195 lines)
+MEDIA      : 2 images
+────────────────────────────────────────────────────────────
+
+Mombasa - Weather warnings issued
+Forecast - Mombasa
+Day by day forecast
+Thundery showers and a moderate breezeLight rain showers and a moderate breezeLight rain showers and a moderate breezeSunny and a moderate breezeThundery showers and a moderate breezeThundery showers and a moderate breezeThundery showers and a moderate breezeDrizzle and a moderate breezeSunny and a moderate breezeLight rain showers and a moderate breezeLight rain showers and a moderate breezeThundery showers and a moderate breezeSunny and a moderate breezeSunny and a moderate breeze
+Environmental Summary
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Hour by hour forecast
+- 1300Thundery Showers
+Thundery Showers 29° 84°42%14 mph22 km/h 14 22Thundery showers and a moderate breeze- Humidity
+- 64%
+- Pressure
+- 1016 mb
+- Visibility
+- Good
+Temperature feels like 37°98°Chance of precipitationA moderate breeze from the south-south-east - 1400Sunny
+Sunny 29° 84°59%14 mph22 km/h 14 22Sunny and a moderate breeze- Humidity
+- 62%
+- Pressure
+- 1016 mb
+- Visibility
+- Very Good
+Temperature feels like 37°99°Chance of precipitationA moderate breeze from the south-south-east - 1500Sunny
+Sunny 29° 83°56%14 mph23 km/h 14 23Sunny and a moderate breeze- Humidity
+- 64%
+- Pressure
+- 1015 mb
+- Visibility
+- Good
+Temperature feels like 37°98°Chance of precipitationA moderate breeze from the south-south-east - 1600Sunny
+Sunny 29° 83°62%14 mph22 km/h 14 22Sunny and a moderate breeze- Humidity
+- 64%
+- Pressure
+- 1015 mb
+- Visibility
+- Very Good
+Temperature feels like 36°98°Chance of precipitationA moderate breeze from the south-south-east - 1700Sunny Intervals
+Sunny Intervals 28° 82°62%13 mph21 km/h 13 21Sunny intervals and a moderate breeze- Humidity
+- 66%
+- Pressure
+- 1015 mb
+- Visibility
+- Very Good
+Temperature feels like 36°97°Chance of precipitationA moderate breeze from the south-south-east - 1800Sunny
+Sunny 27° 81°70%12 mph19 km/h 12 19Sunny and a gentle breeze- Humidity
+- 69%
+- Pressure
+- 1016 mb
+- Visibility
+- Good
+Temperature feels like 34°94°Chance of precipitationA gentle breeze from the south-south-east - 1900Partly Cloudy
+Partly Cloudy 26° 79°76%9 mph14 km/h 9 14Partly cloudy and a gentle breeze- Humidity
+- 75%
+- Pressure
+- 1016 mb
+- Visibility
+- Good
+Temperature feels like 33°92°High chance of precipitationA gentle breeze from the south - 2000Light Rain Showers
+Light Rain Showers 25° 78°72%8 mph12 km/h 8 12Light rain showers and a gentle breeze- Humidity
+- 78%
+- Pressure
+- 1017 mb
+- Visibility
+- Good
+Temperature feels like 33°91°High chance of precipitationA gentle breeze from the south - 2100Partly Cloudy
+Partly Cloudy 25° 77°74%7 mph11 km/h 7 11Partly cloudy and light winds- Humidity
+- 80%
+- Pressure
+- 1017 mb
+- Visibility
+- Good
+Temperature feels like 32°90°High chance of precipitationLight winds from the south - 2200Clear Sky
+Clear Sky 25° 77°40%7 mph12 km/h 7 12A clear sky and light winds- Humidity
+- 82%
+- Pressure
+- 1017 mb
+- Visibility
+- Good
+Temperature feels like 32°90°Chance of precipitationLight winds from the south - 2300Clear Sky
+Clear Sky 25° 77°56%7 mph11 km/h 7 11A clear sky and light winds- Humidity
+- 82%
+- Pressure
+- 1017 mb
+- Visibility
+- Good
+Temperature feels like 32°90°Chance of precipitationLight winds from the south - 0000FriClear Sky
+Clear Sky 24° 76°53%7 mph11 km/h 7 11A clear sky and light winds- Humidity
+- 83%
+- Pressure
+- 1017 mb
+- Visibility
+- Good
+Temperature feels like 32°89°Chance of precipitationLight winds from the south-south-west - 0100Clear Sky
+Clear Sky 24° 75°38%6 mph9 km/h 6 9A clear sky and light winds- Humidity
+- 84%
+- Pressure
+- 1017 mb
+- Visibility
+- Good
+Temperature feels like 31°88°Chance of precipitationLight winds from the south-south-west - 0200Partly Cloudy
+Partly Cloudy 24° 75°23%6 mph9 km/h 6 9Partly cloudy and light winds- Humidity
+- 84%
+- Pressure
+- 1016 mb
+- Visibility
+- Very Good
+Temperature feels like 31°87°Low chance of precipitationLight winds from the south-south-west - 0300Clear Sky
+Clear Sky 24° 75°26%6 mph9 km/h 6 9A clear sky and light winds- Humidity
+- 84%
+- Pressure
+- 1016 mb
+- Visibility
+- Very Good
+Temperature feels like 30°87°Low chance of precipitationLight winds from the south-south-west - 0400Clear Sky
+Clear Sky 24° 75°20%5 mph9 km/h 5 9A clear sky and light winds- Humidity
+- 84%
+- Pressure
+- 1016 mb
+- Visibility
+- Good
+Temperature feels like 30°86°Low chance of precipitationLight winds from the south-west - 0500Clear Sky
+Clear Sky 23° 74°20%5 mph8 km/h 5 8A clear sky and light winds- Humidity
+- 84%
+- Pressure
+- 1016 mb
+- Visibility
+- Good
+Temperature feels like 30°86°Low chance of precipitationLight winds from the south-west
+Environmental Summary
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Forecast for the Middle East and Africa
+Latest forecast for the Middle East and Africa
+To play this video you need to enable JavaScript in your browser.
+This video can not be played
+- Last updated16 hours ago
+Observations for Mombasa
+Observed at, 09:00 BST Thursday 11 June
+weather type not available
+- Humidity: 66%,
+- Visibility, not available,
+- Pressure: 1017 millibars, Steady,
+Observation station: Mombasa (4.000° South, 39.600° East)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cs_ucfr=0&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=unknown&x2=[responsive]&x3=[bbc_website]&x4=[en]&x8=[reverb-3.12.0-nojs]&x11=[weather_gnl]&x12=[weather]

@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/news/world/australia
+TITLE      : Australia | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:27:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (737 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NewsAustraliaFamily of British toddler criticises police as Australian inquiry into cold case murders beginsNSW inquiry will also examine whether notorious serial killer Ivan Milat was responsible for more murders.6 hrs agoAustralia'Iconic' Australian BBQ chain goes out of business after almost 50 yearsBarbeques Galore will close dozens of stores across the country with the loss of about 500 jobs.1 day agoAustraliaAustralian doctor who underwent world-first brain tumour treatment diesThe melanoma doctor's brain cancer treatment experiment has sparked hope for a breakthrough.4 days agoAustraliaMan dies after shark attack in Western Australia, police sayThe man was spearfishing off Michaelmas Island with his family, according to local reports.5 days agoAustraliaAlleged Bondi Beach gunman charged with another 19 offences Naveed Akram, 24, is already facing 59 charges over an attack on a Jewish festival in December.1 day agoAustraliaCricket: Bangladesh beat Australia for first time in 21 yearsAustralia suffer only their second one-day international defeat by Bangladesh - and first for 21 years - in their series opener in Mirpur.2 days agoCricketFather and daughter battle storms and health scare as they sail around the worldThe pair are in Cornwall after setting sail from Australia in March 2025 and plan to sail to Norway.4 days agoCornwallFeatures & Analysis'It's like a decaying body': Australian farmers battle mouse plague Farmers report thousands of mice per hectare destroying crops and invading homes.Alleged murder of Aboriginal girl highlights Australia's deep inequalitiesHer death has sparked outrage across Australia and intense debate about disparities in society.Australia has some of the world's costliest homes. Will scrapping tax breaks help?The government hopes reforms will help young people enter the market, while critics say it will stifle supply.Australian ex-minister launches crowd-funded inquiry into Aukus submarine dealInquiry will look at whether Australia will receive the submarines and whether it will make the country safer.Return of IS-linked families sparks debate in terror-traumatised AustraliaMost Australians do not want the women and children to come home, but advocates say they're in danger.Watch/ListenWhy are devastating mice plagues happening in Australia?Crops are being ravaged and homes are being invaded by the rodents - and it’s costing farmers hundreds of thousands of dollars.Who is Kumanjayi Little Baby and why has her death caused outrage in Australia?The BBC's Katy Watson explains the case, the cultural sensitivities and why it has caused so much anger. What happened when Rebel Wilson gave evidence in court?The Hollywood star is accused by fellow Australian actress Charlotte MacInnes of making defamatory statements.Why is this game only legal across Australia one day a year?Two-up is a coin toss betting game that was played by Australian soldiers during World War One - it’s now only legal across Australia on 25 April.Refinery fire risks Australia's oil supply amid Iran war fuel crisisBBC's Simon Atkinson reports on the potential impact of the blaze, as the government warns of impacts to petrol production.Latest updates6 hrs agoFamily of British toddler criticises police as Australian inquiry into cold case murders beginsNSW inquiry will also examine whether notorious serial killer Ivan Milat was responsible for more murders.6 hrs ago1 day agoAlleged Bondi Beach gunman charged with another 19 offences Naveed Akram, 24, is already facing 59 charges over an attack on a Jewish festival in December.1 day ago1 day ago'Iconic' Australian BBQ chain goes out of business after almost 50 yearsBarbeques Galore will close dozens of stores across the country with the loss of about 500 jobs.1 day ago4 days agoAustralian doctor who underwent world-first brain tumour treatment diesThe melanoma doctor's brain cancer treatment experiment has sparked hope for a breakthrough.4 days ago5 days agoMan dies after shark attack in Western Australia, police sayThe man was spearfishing off Michaelmas Island with his family, according to local reports.5 days ago5 days agoWhy are devastating mice plagues happening in Australia?Crops are being ravaged and homes are being invaded by the rodents - and it’s costing farmers hundreds of thousands of dollars.5 days ago6 days agoJudge urges Melbourne orchestra and pianist to resolve case over Gaza comments without himUK-Australian pianist Jayson Gillham says he was discriminated against over his comments at a 2024 show.6 days ago6 days agoGiant hissing cockroaches among $200,000 worth of illegal insects seized in AustraliaAuthorities say the roaches, some as big as the palm of a hand, were likely sold as food for pet reptiles.6 days ago7 days agoBondi Beach shooting hero charged with assaultAhmed al Ahmed disarmed one of the alleged shooters during the deadly attack at a Jewish event.7 days ago12345...12
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/44a2/live/b7537ff0-607c-11f1-a52f-555186c7b493.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f970/live/bca13880-4755-11f0-b0c9-6d45bf8bef21.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1250/live/77867840-5f5b-11f1-8dad-8347ac6f73d8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4804/live/9b3b1360-0b08-11f1-b8d0-21adbc414b0b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dc8d/live/ad0f00d0-59e1-11ef-bb64-15bd2e309174.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6ded/live/01840610-4e91-11f1-ac78-2112837ce2aa.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/318d/live/4c838870-6417-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b1cc/live/5be24640-4a9e-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d818/live/6396eb30-617c-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f4bf/live/fe3e74c0-3957-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9212/live/fc3e91f0-9939-11f0-869a-3fa4ad43e8ee.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1dc6/live/03030fe0-49fa-11f1-a9e7-0f8f590f205b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e112/live/4565aa80-5b09-11f1-8f67-b1eb7a0ac68a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/57ec/live/ad783d20-42dd-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c83f/live/f424db00-505e-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9ce3/live/0c6d0f60-5ffb-11f1-a129-231866914bc9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4857/live/cef03b80-6095-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d49e/live/39d2b0c0-3f87-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c108/live/21da3800-6249-11f1-a7c4-8d00479306ea.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

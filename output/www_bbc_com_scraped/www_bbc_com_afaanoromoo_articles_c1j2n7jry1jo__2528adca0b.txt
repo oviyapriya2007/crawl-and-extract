@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/c1j2n7jry1jo
+TITLE      : Namichi sobaan 'dabballee ABO Shaneeti' jedhee hiriyaasaa hiisise hidhaa cimaan adabame - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (327 words, 14 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+Namichi sobaan 'dabballee ABO Shaneeti' jedhee hiriyaasaa hiisise hidhaa cimaan adabame
+Taateen kuni kan mudate Bulchiinsa Magaala Shaggar kutaa Magaala Galaan Guddaatti.
+Jiraataa kutaa magaalichaa kan ta'e namni maqaan isaa Mazgabuu Darajjee jedhamu hiriyaasaa kan ta'e nama Urgeessaa Qaabataa jedhamu waliin hojii geejjiba gaarii hojjetaa turan.
+Ittigaafatamaan waajjira Abbaa Alangaa Kutaa Magaala Galaan Guddaa Obbo Masarat Yaaddessaa BBC'tti akka himanitti, namootni lamaan kunneen dura waldhabdee dhuunfaa qabaachuu himu.
+"Gaarii fardaa irratti waldhabdee dhuunfaa qabu ture. Sababa kanaan gaaafa 22/07/2028 naannoo sa'aatii saddeetii irratti Mazgabuun waajjira poolisii kutaa magaalichaa deemuun hiriyaansaa Urgeessaa jedhamu kuni 'Dabballee ABO Shaneeti' jechuun poolisiif eeruu kenne" jedhan.
+Eeruu kenname bu'uura godhachuun poolisiin magaalichaa nama 'Dabballee ABO Shaneeti' jedhame kana to'annoo jala oolche.
+"Namni eeruun irratti kenname kuni A L I guyyaa 22/07/2018 hanga guyyaa 24/07/2018 waajjira poolisiitti to'annoo jala oole".
+Poolisiin magaalichaa abbaa alangaa waliin ta'uun eeruu shakkamaa kanarratti kenname yeroo qulqulleessanitti shakkamaan kuni dhugumaan 'Dabballee ABO Shanee osoo hin taane waldhabdee dhuunfaatiif ittiin miidhuuf akka eeruun kuni raawwatme bira gahame.
+"Poolisiin ka'umsi eeruu kanaa, waldhabdee dhuunfaa ta'uu erga bira gahee booda nama hiriyaasaa 'Dabballee ABO Shaneeti' jechuun sobaan himate kana too'annoo jala oolche.
+"Ergasii nama sobaan maqaa namaa yakke kanarratti abbaan alangaa bu'uura seera Yakkaa keewwata 447/A jalatti himannaa banuun falmii gaggeessaa ture" jedhan Obbo Masarat.
+Dhimmichi mana murtii magaala Galaan Guddaatti kan ilaalame yoo ta'u, himatamaan sobaan maqaa hiriyaasaa yakkee hiisisee ture ragaa ittisaa dhiheeffatee ofirraa ittisuu waan hin dandeenyeef murtiin balleessummaa itti kenname.
+Haaluma kanaan manni murtichaa dhaddacha A L I Caamsaa 03, bara 2018 ooleen himatamaa hiriyaasaa sobaan 'Dabballee ABO Shaneeti' jechuun maqaa balleessee guyyootaaf hiisise kuni hidhaa cimaa waggaa lamaa fi birrii kuma lamaan akka adabamu itti mure.
+Hawaasa keessatti gochi maqa balleessii fi sobaan walfarrajuu taasifamu kamuu seera yakkaatiin kan nama gaafachiisu akka ta'e eerameera.
+Waan ragaa qabatamaa hin qabneen maqaa namaas ta'ee dhaabbataa xureessuun yakka ta'uu hubachuun of eeggannoo gochuu, kanneen maqa balleessiin nurra gahe jedhan ammoo dhimma isaanii seeraan gaafachuu akka danda'an dhaaman Obbo Masarat.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.c1j2n7jry1jo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac1j2n7jry1jo]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Namichi%2520sobaan%2520&#x27;dabballee%2520ABO%2520Shaneeti&#x27;%2520jedhee%2520hiriyaasaa%2520hiisise%2520hidhaa%2520cimaan%2520adabame]&amp;x11=[2026-05-15T04%3A14%3A44.579Z]&amp;x12=[2026-05-15T04%3A14%3A44.579Z]&amp;x13=[Oromo%2Bpeople~Law%2Band%2Border~Ethiopia]&amp;x14=[01be9174-f16e-4076-99eb-2a2ea4ddf695~d94f45db-bb47-4e7b-b1a2-5bc3e6afd0aa~e986aff5-6b26-4638-b468-371d1d9617b4]&amp;x17=[Oromo%2Bpeople~Law%2Band%2Border~Ethiopia]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/246d/live/d617f050-4f7f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp

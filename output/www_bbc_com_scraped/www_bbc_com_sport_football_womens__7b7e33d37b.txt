@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/sport/football/womens
+TITLE      : Women's Football - BBC Sport
+SCRAPED    : 2026-06-11T15:14:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (408 words, 94 lines)
+MEDIA      : 58 images
+────────────────────────────────────────────────────────────
+
+Women's Football
+National League clubs urge FA to end proposals over academy teams
+Fifty-two Women's National League clubs sign a letter sent to the Football Association opposing proposals to bring top tier academy teams into their league.
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted22 hours ago
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+Women's football video
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+Bite-sized video
+More top stories
+Fresh faces to managerial mayhem - NI's qualifying campaign
+A World Cup group qualifying campaign with many talking points for Northern Ireland comes to an end with the main objective achieved - keeping the World Cup dream alive.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+Women's Football Weekly
+Your go-to for women’s football with weekly WSL chat, plus exclusives with the biggest stars
+Women's football podcasts
+- AttributionBBC Radio 5 Live
+- Available for 24 days
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+More news and stories
+Watch 24 Hours with Ella Toone on BBC iPlayer. Video, 29 minutes
+Go behind the scenes for a day in the life of England star Ella Toone.
+- AttributionBBC Sport
+- Available for 11 months
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted1 June
+- Attribution
+- Posted26 May
+- Attribution
+- Posted23 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+Women's Super League
+Get the latest news, analysis & gossip from the clubs that interest you
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/36b3/live/137eb770-58e6-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6b62/live/d3a4d440-58d1-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c5cb/live/c2bf00e0-60e9-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4fd9/live/9804c7d0-5136-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/41db/live/094f0b30-6127-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3727/live/1a74ab70-633b-11f1-81a3-11c500fa26e7.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lz125l.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d3d1/live/34da5870-64bc-11f1-8f51-b550443b533b.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/58b7/live/8f99e950-6107-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/08af/live/21e99fc0-6456-11f1-9d09-9d4366ff92f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/754a/live/79144b80-601c-11f1-95e8-2f6b295436fc.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3070/live/d9971d80-5157-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/613f/live/c7b404a0-513b-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ec38/live/474d6540-6428-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/468f/live/2e9be490-60bd-11f1-89a3-d1f559421220.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d777/live/027b68d0-59de-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/678a/live/d13c3cd0-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr1l59.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d0fe/live/552ec860-5132-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  ... and 38 more

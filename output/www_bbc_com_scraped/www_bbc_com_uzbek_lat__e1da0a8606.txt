@@ -1,0 +1,84 @@
+URL        : https://www.bbc.com/uzbek/lat
+TITLE      : Bosh sahifa - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:48:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (788 words, 49 lines)
+MEDIA      : 68 images
+────────────────────────────────────────────────────────────
+
+BBC News, O'zbek - Bosh sahifa
+Bosh maqola
+Jahon chempionatida g‘alabalar: tarixdan kutilmagan saboqlar
+Tahlillar avvalgi yilgi g‘alaba keyingi muvaffaqiyat uchun yaxshi belgi emasligini, xorijlik murabbiyni yollash esa katta tavakkal bo‘lishi mumkinligini ko‘rsatyapti.
+Markaziy Osiyo dayjesti: terrorchilik fitnasi, harbiy islohotlar va O‘zbekiston futbolchilari qanday kutib olindi?
+Markaziy Osiyoda keskin hafta: Qirg‘izistonda aksilterror reydlari, AQShda o‘zbek futbolchilari tekshiruvi va O‘zbekistonda yangi harbiy qo‘mondonlik tashkil etildi.
+Tahlil: Rossiya O‘zbekiston va mintaqada o‘z nomini yaxshilashga intilmoqdami? Bu nimalarda ko‘rinadi?
+Rossiya Markaziy Osiyoga munosabatini o‘zgartirmoqdami? Kreml yangi departament tuzib, agressiv ritorikani yumshatishga va mintaqa bilan “pragmatik” aloqalarni kuchaytirishga urinmoqda. Solovьyovning janjalli bayonotlari ortidan efirdan vaqtincha g‘oyib bo‘lishi, Putinning qirg‘iz va qozoq tillarida murojaat qilishi, Moskvaning migrantlar va til masalasida ehtiyotkorroq pozitsiya tuta boshlagani — bularning barchasi Rossiyaning mintaqadagi ta’sirini saqlab qolish uchun o‘z qiyofasini o‘zgartirayotganini ko‘rsatadi. Ammo Kreml ichidagi “lochinlar” va imperialistik kayfiyatlar bu yangi strategiyaga qanchalik xalal beradi? BBC Monitoring tahlilida Rossiya–Markaziy Osiyo munosabatlarining yangi bosqichi haqida.
+Putin Ukraina masalasida hamon murosasiz, ammo Rossiyada urush borasida jamoatchilik muhokamalari o‘zgarayotgan bo‘lishi mumkinmi?
+Rossiya Ukrainadagi hujumlarni kuchaytirmoqda, ammo to‘rt yildan ziyod davom etayotgan urush hatto Putinga sodiq kishilar orasida ham xavotir uyg‘otmoqda.
+Nega Afg‘on oilalari qizlarini erga berishni so‘nggi chora sifatida ko‘rishmoqda?
+Aliya (uning ismini xavfsizligi uchun o‘zgartirdik) o‘tgan yili turmushga chiqishdan qochib, o‘z qishlog‘idan Kobulgacha yuzlab kilometr yo‘l bosdi.
+Prezident Mirziyoyev six ham, kabobni ham kuydirmayaptimi?
+Prezident Shavkat Mirziyoyevning Sankt-Peterburgga tashrifiga munosabat borasida O‘zbeklarning fikrlari ikkiga bo‘lindi, deb yozdi BBC Monitoring.
+Ukraina hujumlari ortidan Rossiyada yoqilg‘i inqirozi kuchaymoqda
+Kiev Moskva bosib olgan Ukraina yerlariga harbiy va noharbiy ta’minotni qiyinlashtirib qo‘ygani kuzatilayapti.
+Qashqadaryodagi gaz quyish shoxobchasida portlash: olti kishi halok bo‘ldi
+8 iyunь kuni Qashqadaryo viloyati Qarshi tumanida joylashgan suyultirilgan gaz quyish shoxobchasida kuchli portlash sodir bo‘ldi. Favqulodda vaziyatlar vazirligi ma’lumotiga ko‘ra, hodisa oqibatida olti kishi halok bo‘lgan, yana besh kishi turli darajadagi tan jarohatlari bilan shifoxonaga yotqizilgan.
+Yaqin Sharqda yana keskinlik: Eron va Isroil yana bir-biriga hujum qilmoqda - (Video)
+Yaqin Sharq yana urush yoqasiga keldi: Eron va Isroil bir-biriga to‘g‘ridan-to‘g‘ri raketa hamda havo zarbalari bermoqda. Mojaro Livan, Yaman va G‘azoga ham yoyildi. Dunyo yetakchilari zudlik bilan sulh chaqiriqlarini kuchaytirmoqda, neft narxi esa keskin oshdi.
+JCh-2026 - O‘yinlar va natijalar
+Siz bu yerda 2026 yilgi jahon chempionati o‘yinlarini kuzatib borishingiz mumkin. Jadval real vaqtda yangilanib boradi.
+O‘zbekiston
+BBC News O‘zbek WhatsApp
+O‘zbekiston, mintaqa, dunyo yangiliklari hamda tahlil va munosabat
+Faqat bizda
+Muharrir tanlovi
+Kimga ishonasiz, shifokorgami yo Chatbot sun’iy intellektga?
+Bir yildan buyon o‘zining salomatligi bilan bog‘liq savollarga sun’iy idrokdan javob topishga harakat qilib kelayotgan Abi bir-biriga zid maslahatlar oldi.
+Gullar va baqlajonlar taqiqda. Saylovlar arafasida Rossiyaning Armanistonga bosimi
+Armanistonda 7 iyun kuni bo‘lib o‘tadigan parlament saylovlari yaqinlashar ekan, Rossiya Armanistonning Rossiyaga eksportining katta qismini cheklash orqali Yerevanga bosimni kuchaytirdi.
+Yaqin Sharqda yangi zarbalar. Tinchlik kelishuvi xavf ostidami? - (Video)
+Isroil janubiy Livanda zarbalarni davom ettirayotgan bo‘lsa-da, Hizbulloh bilan mojaroni kengaytirib yubormaslik uchun qisman otashkesim saqlanib turibdi. Shu bilan birga, AQSh va Eron o‘rtasidagi keskinlik ham kuchayib, yangi zarbalar almashinuvi kuzatilmoqda, hatto Kuvaytda aeroport Eron dronlari hujumiga uchragani xabar qilindi.
+Endi hamma erkak ota bo‘lishi mumkin: yashirin sperma qanday topiladi?
+Sun’iy intellektga asoslangan yangi texnologiya sperma hujayralari yo‘qligi aytilgan erkaklardagi sperma hujayralarini topadi va ko‘p yillar davomida farzand ko‘rishga harakat qilgan juftliklarga yana bir imkoniyat beradi.
+Bir vaqtda ikki erkakdan egizaklarga homilador bo‘lgan ayol: tibbiyot bu hodisani qanday izohlaydi?
+Insonlar orasida bunday holatning dunyo bo‘ylab atigi 20 ga yaqin holati ilmiy adabiyotlarda qayd etilgan.
+Rossiya – O‘zbekiston: Sankt-Peterburg Xalqaro Iqtisodiy forumi, O‘zbekistondagi AES loyihasi va Ukraina dron hujumlari
+Rossiyaning Sankt-Peterburg shahrida Xalqaro Iqtisodiy Forum o‘z ishini boshladi. 3-6 iyun kuni 29- marotaba o‘tkazilayotgan Xalqaro forumda juma, 5- iyun kuni Rossiya prezidenti Vladimir Putinning nutqi kutilmoqda. Forumda Jizzaxda Rossiyaning "Rosatom" shirkati bilan hamkorlikda qurilajak Atom Elektr stantsiyasi qurilishiga rasman start beriladi.
+Bouen: Tramp urush tugashini istayapti, ammo Eron chekinmayapti
+So‘rovlar va Ko‘rfazdagi ittifoqchilar bosimi Oq uyni kelishuv izlashga undamoqda. Eron esa buning evaziga yon berishlarni talab qilmoqda, deb yozadi BBC News xalqaro mavzular bo‘yicha muharriri Jeremi Bouen.
+O‘zbekiston va Markaziy Osiyoga Tolibon g‘oyalari sizib kiradimi?
+BBC O‘zbekning Diqqat BBC ruknida Tolibon g‘oyalari va siyosati O‘zbekiston doxil Markaziy Osiyo hududiga kirib kelishidan xavotirlar tahlil qilindi.
+Toqat qilib bo‘lmas jaziramada qanday jon saqlash kerak? Hindiston tajribasi
+May oyi hali tugamasidan Dehli shahrida havo harorati 45 dan oshdi, shifokorlar vaziyatni inson organizmi toqat qilolmaydigan harorat deb ta’riflamoqdalar.
+Putin Qozog‘istonda, YeOII, geosiyosat va migratsiya - dayjest
+Rossiya prezidenti Vladimir Putinning Qozog‘istonga tashrifi, YeOII sammiti va Moskvada migratsiya qoidalarining kuchaytirilishi Markaziy Osiyoda Rossiya ta’siri haqidagi bahslarni yana kuchaytirmoqda. Ostonada iqtisodiy va texnologik integratsiya muhokama qilinayotgan bir paytda, Rossiyadagi yangi cheklovlar millionlab mehnat muhojirlari hayotiga ham ta’sir qilishi mumkin.
+Britaniya razvedkasi: Rossiya Ukraina urushida qariyb yarim million harbiysidan ayrilgan
+Britaniyaning elektron razvedka va kiberxavfsizlik agentligi rahbari Ann Kist-Batler o‘zining ilk nutqida o‘z mamlakati duch kelayotgan tahdidlar haqida ham gapirdi.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46d0/live/60443de0-6265-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ab0/live/82bcf870-5eb5-11f1-9877-71c2729415b9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6704/production/_131227362_1021820919_0_0_1600_2238_1440x900_80_0_1_8357088c72b976ca58209c75bf4a2962.jpg.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/cd17/live/e7adf860-63d8-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5901/live/5c63b320-7285-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bdb4/live/cab79500-4956-11f1-91ca-0f2f4e61b132.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d15c/live/a02730a0-635c-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/c51b/live/43d125b0-63fa-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea11/live/39ab9410-60e1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b38b/live/bb0494a0-57b6-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c222/live/b6f3f5d0-3732-11f1-ba17-d34f2bc9d6da.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/4f58/live/58e5b4b0-2a08-11f1-a79a-77e93010d956.png.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/c7c9/live/8261d2b0-2a08-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7efb/live/7e7652c0-5fe1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c36/live/d5981cb0-60bc-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/88ce/live/b01681d0-6412-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/a65d/live/4f0b6d90-2a08-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a337/live/08099510-59e3-11f1-ad45-03463f64a221.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbcd/live/93df4d00-3a6c-11f1-9368-ddaac8cf7f1d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a16e/live/644977b0-618f-11f1-b927-d7e60ed16f70.jpg.webp
+  ... and 48 more

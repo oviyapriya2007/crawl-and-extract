@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/c5yje8pvg8jo
+TITLE      : What does TikTok's deal mean for America's users?
+SCRAPED    : 2026-06-11T14:54:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (74 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+What does TikTok's deal mean for America's users?
+The Chinese owner of TikTok, ByteDance, has struck a deal with US and global investors to operate its business in America, TikTok's boss told employees on Thursday.
+ByteDance has been under pressure from Washington to sell its US operations over national security concerns.
+As BBC Asia business correspondent Suranjana Tewari explains, it is still unclear what sort of experience TikTok users in the US will get.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6ccf/live/9389c750-1c8e-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5751/live/6c984b70-f2c3-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/294f/live/e6249600-e2da-11ef-a319-fb4e7360c4ec.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0465/live/ae6e80b0-f106-11ef-8c03-7dfdbeeb2526.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5f2e/live/f33e7350-2aa6-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/938c/live/68f1d6f0-d75f-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d174/live/8b14f280-4317-11f0-b6e6-4ddb91039da1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/58ac/live/623b16f0-1e2c-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f97c/live/3a7ea200-8830-11ef-81f8-1f28bcc5be15.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f484/live/7faa6ce0-5100-11ef-8f0f-0577398c3339.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/112e/live/80305120-dd5a-11ef-bc01-8f2c83dad217.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/28ff/live/3186bce0-d6af-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b3bb/live/70751da0-ed77-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ed7b/live/32686170-4cd2-11f0-86d5-3b52b53af158.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d97/live/1662a850-e7fa-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9b08/live/cce075b0-d781-11ef-9fd6-0be88a764111.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ade1/live/bb4364a0-294e-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ec39/live/39bfc6e0-0fcc-11f0-ba12-8d27eb561761.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d19b/live/d8a27ed0-dd43-11ef-a37f-eba91255dc3d.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

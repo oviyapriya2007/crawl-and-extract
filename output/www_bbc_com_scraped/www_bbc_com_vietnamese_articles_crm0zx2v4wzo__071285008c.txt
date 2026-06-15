@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/vietnamese/articles/crm0zx2v4wzo
+TITLE      : Đạt điểm thăng hoa: Khi cầu thủ 'hack' não thành công - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (86 words, 5 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+Đạt điểm thăng hoa: Khi cầu thủ 'hack' não thành công
+Đạt điểm thăng hoa: Khi cầu thủ 'hack' não thành công
+Được đăng
+Các cầu thủ bóng đá ngày nay chạy nhanh hơn bao giờ hết.
+Nhưng trong một trận đấu mà thắng thua có thể được quyết định chỉ trong tích tắc, các câu lạc bộ hàng đầu đang tìm đến khoa học thần kinh để hiểu cách cầu thủ suy nghĩ nhanh hơn, quyết định nhanh hơn và thi đấu hiệu quả hơn.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/aa89/live/4940fec0-62f2-11f1-b682-cf91850925ea.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.articles.crm0zx2v4wzo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acrm0zx2v4wzo]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%C4%90%E1%BA%A1t%2520%C4%91i%E1%BB%83m%2520th%C4%83ng%2520hoa%3A%2520Khi%2520c%E1%BA%A7u%2520th%E1%BB%A7%2520&#x27;hack&#x27;%2520n%C3%A3o%2520th%C3%A0nh%2520c%C3%B4ng]&amp;x11=[2026-06-10T11%3A31%3A02.381Z]&amp;x12=[2026-06-10T11%3A31%3A02.381Z]&amp;x13=[Sport~Football]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~ba6e1118-f874-054e-b159-b797c16e9250]&amp;x17=[Sport~Football]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b0db/live/0fbe0d50-6036-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/56c7/live/e361e660-6020-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8550/live/84d41d90-5f42-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee35/live/2c0a8a70-5f40-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8b/live/a80cfbc0-598d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d408/live/94056a30-64bf-11f1-8546-8f19e4fe30f4.jpg.webp

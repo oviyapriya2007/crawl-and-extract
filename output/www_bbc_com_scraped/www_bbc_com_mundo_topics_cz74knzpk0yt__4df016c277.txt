@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/cz74knzpk0yt
+TITLE      : Mujeres - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (626 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Mujeres
+"Mi abuela le practicó la ablación a mi hija a mis espaldas cuando solo tenía 6 meses": el ciclo sin fin de la mutilación genital en Colombia que una mujer lucha por terminar
+9 horas
+Lo que un avance contra la caída del cabello puede significar para mujeres como yo
+6 junio 2026
+Las denuncias por la falta de protección a las mujeres en Argentina tras el brutal asesinato de Agostina Vega
+5 junio 2026
+"Miraba dónde vivía y pensaba ¿cómo eso va a pasar?": el inesperado éxito de Yudi Heredia, la música cubana que conquistó a Rosalía y dirige la orquesta del Lux Tour
+5 junio 2026
+"A los 10 años me preparé para ser presa política": Marjane Satrapi, la autora que con 'Persepolis' mostró a través de una niña la transformación de Irán con la revolución islámica
+4 junio 2026
+Quién es María Montserrat Alvarado, la mexicana que es la primera mujer laica en dirigir un "ministerio" del Vaticano
+4 junio 2026
+"La primera innovación para partos desde los años 50": el revolucionario dispositivo creado por un mecánico argentino que se empezó a usar en Europa
+2 junio 2026
+El estremecedor caso de Agostina Vega, la adolescente de 14 años que fue asesinada y descuartizada en Argentina
+2 junio 2026
+"Mi hermano ahora es una persona completamente distinta": la metamorfosis del mexicano Temach para convertirse en la mayor estrella de la machosfera en América Latina
+29 mayo 2026
+Por qué las mujeres viven más que los hombres
+26 mayo 2026
+"La hipersexualización de los senos les causa ansiedad a muchas mujeres": lo que una socióloga descubrió al investigar sobre los pechos
+25 mayo 2026
+Por qué el divorcio en Japón separa a padres e hijos y cómo una reforma podría cambiarlo
+25 mayo 2026
+"Nervios de acero": Tammie Jo Shults, la piloto de combate que salvó la vida de 148 pasajeros
+23 mayo 2026
+El esperanzador ensayo pionero sobre la preeclampsia, la complicación del embarazo que mata a medio millón de bebés al año
+22 mayo 2026
+El trágico caso de Yulixa Toloza, la mujer que apareció muerta en una cuneta después de someterse a un procedimiento estético en Colombia
+21 mayo 2026
+"Salía de mi casa pensando en que podía encontrarme con una feminista que me iba a atacar": la historia de un joven que escapó de la machosfera
+21 mayo 2026
+Anna Jarvis, la mujer que inventó el Día de la Madre y se arrepintió
+10 mayo 2026
+"Voy a tener tantos bebés como mi cuerpo aguante": cómo la guerra empuja a las mujeres a convertirse en vientres de alquiler en Ucrania
+10 mayo 2026
+La mujer que tuvo quintillizos después de intentar quedarse embarazada durante 12 años
+9 mayo 2026
+La revolucionaria técnica que ayuda a encontrar "espermatozoides ocultos" y ofrece esperanza a hombres con infertilidad
+7 mayo 2026
+"Gané yo y ganamos todas": la celebración de la actriz argentina Thelma Fardín tras la ratificación de la condena a Juan Darthés por abuso sexual
+6 mayo 2026
+El misterio que rodea "La Llorona", uno de los himnos de México que Chavela Vargas hizo suyo
+2 mayo 2026
+Qué aprendí de las adolescentes tras hablar con 150 chicas de entre 13 y 17 años
+1 mayo 2026
+"Se quedó paralizado": cómo la policía logró atrapar en Paraguay a un asesino que cambió de identidad y llevaba más de 30 años prófugo de la justicia
+27 abril 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec0b/live/89e98ae0-6109-11f1-9134-bfd933b9750c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc85/live/1ef139d0-59ee-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46e0/live/32af6f50-581d-11f1-ab54-8b21c7b2a5d0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfd1/live/8909cad0-55e8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc3f/live/6dc8de20-59fb-11f1-861d-1fece425dd06.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6b5/live/c46073e0-3ca2-11f1-8e26-931170ebc0de.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b105/live/6964fe40-555a-11f1-bd3f-0d82fde7e36d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8765/live/385cd760-4a00-11f1-a9e7-0f8f590f205b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7ba/live/f60356e0-5e73-11f1-9bb7-93b44936b5cf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0456/live/9f64c560-37f6-11f1-a445-59df4d41808f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bac9/live/2a354db0-3cf0-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/901d/live/9a4ff710-4a35-11f1-a70d-c72ff4101914.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/761c/live/422c92b0-552e-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e30/live/49c4b750-5876-11f1-a538-954f58f0e8c5.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cz74knzpk0yt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acz74knzpk0yt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Mujeres]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c48/live/490cc1a0-396c-11f1-a650-6399b8700755.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c75/live/2488a6a0-4a15-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed01/live/2c3845a0-446f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0201/live/1197eb70-60fc-11f1-a319-33dd4bb4c954.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/98b4/live/98da9300-4962-11f1-bd52-e755d604ece4.png.webp
+  ... and 5 more

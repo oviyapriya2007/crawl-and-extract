@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/travel/destinations/central-america
+TITLE      : BBC Travel | Destinations | Central America
+SCRAPED    : 2026-06-11T15:26:29
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (770 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+DestinationsAfricaAntarcticaAsiaAustralia and PacificCaribbean & BermudaCentral AmericaEuropeMiddle EastNorth AmericaSouth AmericaMore Gallo pinto: Costa Rica rice and beansDeeply rooted in Costa Rican and Nicaraguan culture, this staple of rice and beans with a side of eggs gets a spicy kick from Salsa Lizano (a sauce similar to Worcestershire).15 Apr 2023TravelIs this the next smoothie trend?In southern Belize, a sweet and creamy heritage drink made from seaweed has become a symbol of the country's sustainable underwater farming initiatives.7 Jun 2022TravelGallo pinto: Costa Rica rice and beansDeeply rooted in Costa Rican and Nicaraguan culture, this staple of rice and beans with a side of eggs gets a spicy kick from Salsa Lizano (a sauce similar to Worcestershire).15 Apr 2023TravelIs this the next smoothie trend?In southern Belize, a sweet and creamy heritage drink made from seaweed has become a symbol of the country's sustainable underwater farming initiatives.7 Jun 2022TravelThe Maya's ingenious secret to survivalTikal was the economic and ceremonial hub of the Maya civilisation. But its stone palaces and temples would never have been constructed without mastery over one vital substance.10 Aug 2021TravelThe islands with a 'third gender'In the small indigenous territory of Guna Yala off Panama’s eastern coast, a flourishing ‘third gender’ community is defying stereotypes – and venerating women.15 Aug 2018TravelAn eerie portal to the Maya underworldIn Belize's ATM Cave, details of ancient Maya religious sacrifices come into focus as new research creates a picture of how rituals were used to re-enact the Maya creation story.The Maya's ingenious secret to survivalTikal was the economic and ceremonial hub of the Maya civilisation. But its stone palaces and temples would never have been constructed without mastery over one vital substance.10 Aug 2021TravelThe islands with a 'third gender'In the small indigenous territory of Guna Yala off Panama’s eastern coast, a flourishing ‘third gender’ community is defying stereotypes – and venerating women.15 Aug 2018TravelMore Central America travelThe end of the passive wellness retreatThe new generation of hotel spas is selling treatments that promise better sleep, lower stress and longer, healthier lives.The best countries for solo female travellersFrom Costa Rica's social surf towns to Norway's remote Arctic landscapes, new data and traveller insights reveal where solo female travellers feel most secure.The world's happiest countries for 2026 – and what they get rightResidents share what makes them happy - and how travellers can experience a taste of local life.Beat the winter blues with these escapesFrom a Maldivian island alliance to Peru's pisco heartlands, these warm-weather trips pair sunshine with soul-enriching experiences.Five of the best countries for expats in 2025From Panama's jungles to Vietnam's buzzing cities, these five countries offer expats the best mix of affordability, friendliness and quality of life.Costa Rica's nine-course meal in the skyIn Monteverde's misty cloud forest, a restaurant suspended in the canopy is offering one of Costa Rica's most immersive dining experiences.More travel19 Jul 2025Trekking Costa Rica's last wild frontierHow an isolated peninsula in Costa Rica is showing the world how to protect its wild places.19 Jul 20251 Jul 2025What it's like travelling to El Salvador's 'Bitcoin Beach'El Zonte, a quiet surf town on El Salvador's coast, draws travellers not just for its waves, but for a bold financial experiment playing out in real time.1 Jul 202515 Apr 2024The simple Costa Rican secrets to longevityCosta Rica is home to one of the five Blue Zones – regions of the world with populations that regularly live into healthy old age15 Apr 202428 Feb 2024Costa Rica's uniquely positive outlook on lifeCosta Rica's national saying "pura vida", which is associated with a sense of wellbeing, positivity and gratitude, is far more than just a simple catchphrase.28 Feb 202410 Jan 2024Sustainable travel destinations for 2024With huge numbers of travellers now seeking to travel more lightly and mindfully, these destinations are making sustainable travel easier this year.10 Jan 20245 Jan 2024The Americas' disappearing islandFor more than 100 years, the Indigenous Guna people have lived on a tiny Caribbean island. Now, they're poised to become some of the Americas' first climate change refugees.5 Jan 202428 Nov 2023The 2,000-year-old tamale few knowAn icon in its native land, the Guatemalan tamale is wrapped in a striking green banana leaf that gives way to an airy corn dumpling stuffed with spicy pork, peppers and olives.28 Nov 202316 Sep 2023A crowd-pleasing chicken soupPanama's version of the ubiquitous Latin American soup is a nostalgic panacea of poultry and produce that is both restorative and celebratory.16 Sep 202323 Aug 2023Five top countries for expats in 2023A new survey on living and working abroad has revealed the best countries for expats to live. From Malaysia to Mexico, residents explain what makes them love their new home.23 Aug 202312345
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hf7h5t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0llbhvk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gd5tq2.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lv0k2t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n8gj55.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06h3mt1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1376xn/p0mpf2cx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h3m4l1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cbrg97.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gv19y1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ch059g.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ffxqvv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n73fp2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09rhqhn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm4rbn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h31yzs.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hpzhml.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g821cl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lqxm6c.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

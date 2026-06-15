@@ -1,0 +1,35 @@
+URL        : https://www.bbc.com/audio/play/w3ct98bg
+TITLE      : BBC Audio | Witness History | The inspiration for Chekhov's Three Sisters
+SCRAPED    : 2026-06-11T15:28:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (320 words, 17 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Witness History
+Witness History
+The inspiration for Chekhov's Three Sisters
+11 June 2026
+11 minutes
+Available for over a year
+In 1897, Paul Shishkoff was 10 years old and living with his family in rural Russia.
+It was there he met the great Russian playwright, Anton Chekhov, who was resting after the end of Moscow's theatre season.
+During the long, hot summer, Paul became friends with Chekhov - accompanying him on rambles and fishing expeditions.
+In 1938, Paul spoke to the BBC about their friendship and how his family became the inspiration for one of Chekhov's most famous works - Three Sisters.
+BBC archivist Tariq Hussain, who discovered the incredible recording, tells the story. Produced by Jacqueline Paine.
+Eye-witness accounts brought to life by archive. Witness History is for those fascinated by and curious about the past. We take you to the events that have shaped our world through the eyes of the people who were there.
+For nine minutes every day, we take you back in time and all over the world, to examine wars, coups, scientific discoveries, cultural moments and much more.
+Recent episodes explore everything from how the Excel spreadsheet was developed, the creation of cartoon rabbit Miffy and how the sound barrier was broken.
+We look at the lives of some of the most famous leaders, artists, scientists and personalities in history, including: the moment Reagan and Gorbachev met in Geneva, Haitian singer Emerante de Pradines’ life and Omar Sharif’s legendary movie entrance in Lawrence of Arabia.
+You can learn all about fascinating and surprising stories, like the invention of a stent which has saved lives around the world; the birth of the G7; and the meeting of Maldives’ ministers underwater. We cover everything from World War Two and Cold War stories to Black History Month and our journeys into space.
+(Photo: Anton Chekhov in his garden in Yalta, 1902. Credit: Heritage Images via Getty Images)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkz1sj.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

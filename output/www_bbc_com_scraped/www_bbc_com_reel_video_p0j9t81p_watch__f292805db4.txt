@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0j9t81p/watch
+TITLE      : Shahmaran: The mythical symbol inspiring Turkish artists
+SCRAPED    : 2026-06-11T15:13:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (97 words, 3 lines)
+MEDIA      : 33 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Shahmaran: The mythical symbol inspiring Turkish artists
+The Shahmaran is a mythical figure that is popular in Turkish folklore. It is half woman, half snake and comes from the Persian words Shah and Maran, meaning 'the ruler of the snakes'. For some, it is seen as a sign of betrayal while for others it is a good luck symbol placed in houses to ward off evil spirits or bad luck.
+In Discovering the World's Culture, Nikki Bedi visits Mardin in South East Turkey to talk to local artist Nurettin Çakmak about how the symbol inspired his work.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p076m8sf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gzvt1d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dky77j.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08rnsfs.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06sk2zr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h0kr1v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  ... and 13 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

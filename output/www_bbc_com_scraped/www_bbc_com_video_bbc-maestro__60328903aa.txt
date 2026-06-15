@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/video/bbc-maestro
+TITLE      : BBC Maestro - Level up work, life, and creativity
+SCRAPED    : 2026-06-11T15:28:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (267 words, 1 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+BBC MaestroStephanie RomiszewskiGet a good night's sleep with Stephanie RomiszewskiJoin the world-leading sleep expert to bid goodnight to sleep anxiety and rediscover the joy of restful nights.See moreSteven BartlettLaunch your business with Steven BartlettJoin the youngest judge in Dragons' Den history and creator of Diary of a CEO as he shares 16 principles to make your business a success.See moreTim SpectorTransform your health with Professor Tim SpectorJoin health guru Tim Spector as he teaches you about the different aspects of gut health, nutrition and healthy eating habits.See moreMarco Pierre WhiteMaster the craft of cooking with Marco Pierre WhiteGo beyond recipes and uncover the art of cooking with the youngest chef ever to be granted three Michelin stars.See moreEvy PoumpourasLearn the art of influence with Evy PoumpourasUnderstand how to read people and build lasting confidence with former US Secret Service agent Evy Poumpouras.See moreOliver BurkemanSharpen your time management with Oliver BurkemanLearn practical time management skills that will give you more time for what's important with best-selling author Oliver Burkeman.See moreIsabel AllendeLearn the art of magical storytelling with Isabel AllendeJoin the bestselling author to learn the craft of extraordinary writing and become inspired by her masterpieces.See moreAgo PerroneMaster cocktail making with Ago PerroneShake up the party with cocktail-making techniques from one of the world's best mixologists, Ago Perrone.See moreEric VetroSing like the stars with Eric VetroLevel up your singing skills with the vocal coach behind stars like Ariana Grande and Sabrina Carpenter.See morePaula ScherElevate your design skills with Paula ScherJoin the creative mind behind iconic designs and album covers as she explains the rules of great graphic design.See more
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/raw/p0m26jby.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m20cyr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0mnq236.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m1ltpd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m1yz2t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m1ldf1.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/raw/p0m1z875.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m1ypwp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m1zjw3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m1zppz.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

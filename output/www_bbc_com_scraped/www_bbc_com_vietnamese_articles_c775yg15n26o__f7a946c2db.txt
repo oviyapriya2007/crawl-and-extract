@@ -1,0 +1,122 @@
+URL        : https://www.bbc.com/vietnamese/articles/c775yg15n26o
+TITLE      : Chủ nghĩa xã hội có gì ưu việt mà ông Tô Lâm quyết xây dựng? - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:56:38
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : good (3080 words, 87 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+Chủ nghĩa xã hội có gì ưu việt mà ông Tô Lâm quyết xây dựng?
+Khi Tổng Bí thư Tô Lâm đề nghị Hà Nội xây dựng thí điểm một xã hay phường "xã hội chủ nghĩa", đó không phải là một câu nói bâng quơ mà là một chỉ thị, và là chính sách.
+Thủ đô Hà Nội quyết định chọn hai phường và Lào Cai, một tỉnh miền núi, cũng chọn hai đơn vị cấp cơ sở để thí điểm.
+Hải Phòng không chọn một địa phương cụ thể, mà thực hiện với quy mô rộng hơn, với mục tiêu xây dựng chủ nghĩa xã hội gắn với con người xã hội chủ nghĩa.
+"Phải từ phạm vi cấp xã làm điểm, để rồi mới nhân rộng, làm tiếp và thậm chí khi phát triển ở mức cao hơn thì có những tỉnh hoặc thành phố xã hội chủ nghĩa," Ủy viên Bộ Chính trị Đoàn Minh Huấn, Giám đốc Học viện Chính trị quốc gia Hồ Chí Minh, nói trong phát biểu kết luận hội thảo "Xây dựng xã, phường xã hội chủ nghĩa trong kỷ nguyên phát triển mới – Những vấn đề lý luận và thực tiễn" diễn ra vào ngày 21/5.
+Kể từ Đổi mới 1986, tư duy kinh tế thị trường, vốn là đặc trưng cơ bản của chủ nghĩa tư bản, đã phát triển khá sâu và rộng ở Việt Nam, đưa đất nước từng gắn với chiến tranh trở thành một nền kinh tế năng động của khu vực.
+Thế nhưng, xuyên suốt gần bốn thập niên đó là một "sợi chỉ đỏ": định hướng xã hội chủ nghĩa.
+Trong giai đoạn Đổi mới 2.0, Tổng Bí thư Tô Lâm dường như quyết tâm biến chủ nghĩa xã hội từ một hệ tư tưởng thành một chương trình hành động.
+Vậy điều gì khiến một mô hình mà phần lớn thế giới xa lánh vẫn tiếp tục được theo đuổi?
+Từ 'tiến nhanh, tiến mạnh' đến 'quá độ'
+Nước Cộng hòa Xã hội chủ nghĩa Việt Nam đang trong cuộc đua để thực hiện điều mà các nhà lý luận của Đảng cho rằng "theo quy luật tiến hóa của lịch sử, loài người nhất định sẽ tiến tới chủ nghĩa xã hội".
+Quy luật này đã được ghi trong Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội năm 1991 – một văn kiện xác lập con đường đi của Việt Nam vào thời điểm hệ thống xã hội chủ nghĩa ở Đông Âu và Liên Xô sụp đổ.
+Các nhà lãnh đạo của Việt Nam vẫn cho rằng việc đi lên chủ nghĩa xã hội "phù hợp với xu thế phát triển của lịch sử", nhưng phải cần một thời kỳ quá độ.
+Trong thời kỳ đó, Đảng cho phép kinh tế thị trường – vốn là đặc trưng của chủ nghĩa tư bản – nhưng để không chệch hướng nên cần có "định hướng xã hội chủ nghĩa".
+Trong một chế độ do Đảng Cộng sản Việt Nam là lực lượng duy nhất lãnh đạo, mục tiêu xây dựng xã hội chủ nghĩa dường như là lựa chọn tất yếu.
+Sau khi Việt Nam thống nhất, Quốc hội Việt Nam đã đổi tên nước thành Cộng hòa Xã hội Chủ nghĩa Việt Nam vào tháng 7/1976.
+Đảng Cộng sản tổ chức Đại hội lần thứ 4 vào tháng 12/1976, với khẩu hiệu: "Cả nước tiến nhanh, tiến mạnh, tiến vững chắc lên chủ nghĩa xã hội".
+Để bắt tay vào xây dựng chủ nghĩa xã hội, chính quyền đã thực hiện một loạt các cuộc cải tạo công thương nghiệp, bắt đầu từ giới tư bản người Hoa rồi mở rộng ra các doanh nghiệp khác.
+Hệ quả là nền kinh tế thị trường ở miền Nam đã hoàn toàn bị xóa bỏ và kinh tế kế hoạch, đặc trưng của xã hội chủ nghĩa, chiếm lĩnh.
+Cho đến Đại hội 5 diễn ra vào năm 1982, khẩu hiệu vẫn thể hiện quyết tâm: "Tất cả vì Tổ quốc xã hội chủ nghĩa, vì hạnh phúc của nhân dân."
+Nhưng điều đó đã gây ra khủng hoảng.
+Nhưng hàng loạt sai lầm trong quản lý kinh tế đã tạo nên các cuộc khủng hoảng. Sản xuất đình đốn vì thiếu nguyên liệu cũng như thiếu thị trường trong khi đó lạm lạm phát tăng phi mã.
+Năm 1985 và 1986 là hai năm Việt Nam chứng kiến rơi vào vòng xoáy siêu lạm phát.
+IMF tính toán lạm phát Việt Nam năm 1986 là 453%, trong khi Ngân hàng Thế giới đưa ra con số 398%.
+Ở trong nước, các chuyên gia tính được lạm phát năm 1986 là 774%.
+Điều đó đã đặt Đảng Cộng sản vào tình thế phải đánh giá lại chính sách.
+Sau cái chết của Tổng Bí thư Lê Duẩn, Đảng đã đề ra chính sách Đổi mới. Kinh tế thị trường đã được đề cập đến, dù vẫn phải có "định hướng xã hội chủ nghĩa" – cụm từ hài hòa để tránh làm mếch lòng các nhà bảo thủ.
+Con đường tiến lên chủ nghĩa xã hội dường như đã gặp phải thách thức lớn nhất: hệ thống chủ nghĩa xã hội ở Đông Âu và Liên Xô sụp đổ vào cuối thập niên 1980, đầu thập niên 1990.
+Sự kiện này đã đặt các nhà lãnh đạo Việt Nam trước những do dự về con đường phía trước.
+Nhưng rồi, làn sóng đổi mới cấp tiến nhanh chóng bị chặn lại, và những người đưa ra chủ trương này đã bị truất phế, như Ủy viên Bộ Chính trị Trần Xuân Bách.
+Kinh tế thị trường và nỗi lo 'chệch hướng'
+Đảng Cộng sản tổ chức Đại hội 7 vào tháng 6/1991 và thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội, thay vì "tiến nhanh, tiến mạnh".
+Bản cương lĩnh đưa ra 6 đặc trưng của xã hội xã hội chủ nghĩa, gồm: do nhân dân làm chủ; nền kinh tế phát triển cao; văn hóa tiên tiến đậm đà bản sắc dân tộc; không có áp bức, bất công; làm theo năng lực, hưởng theo lao động; và có quan hệ hữu nghị và hợp tác với quốc tế…
+Thời điểm này, các chủ trương về Đổi mới mới được bắt đầu thực thi và khái niệm kinh tế thị trường được áp dụng trong thực tế trong khi lệnh cấm vận từ Mỹ vẫn chưa được gỡ bỏ.
+Cho dù thừa nhận kinh tế tư nhân, Đảng vẫn xác lập kinh tế quốc doanh đóng vai trò chủ đạo.
+Từ Đổi mới 1986 đến Cương lĩnh 1991 là một thời kỳ mà giới lý luận ở Việt Nam "tranh cãi liên miên", giữa kinh tế thị trường và nỗi sợ chệch hướng xã hội chủ nghĩa, theo Huy Đức, tác giả của bộ sách Bên thắng cuộc.
+Đại hội 7 cũng đã bầu ông Đỗ Mười làm tổng bí thư.
+Ông Đỗ Mười, từng là vị chủ tịch Hội đồng Bộ trưởng đã thành công trong việc đẩy lùi nạn siêu lạm phát trong thập niên 1980, là người được miêu tả luôn lo ngại về nguy cơ "chệch hướng".
+Văn kiện của Đại hội 7 ban đầu có tên "Chiến lược phát triển kinh tế xã hội đến năm 2000" đã được thêm "đuôi" để trở thành: "Xây dựng đồng bộ cơ chế thị trường có sự quản lý của nhà nước theo định hướng xã hội chủ nghĩa."
+Huy Đức dẫn lời Bộ trưởng Thương mại Lê Văn Triết thời đó kể rằng, trước việc mở cửa làm ăn với các nước tư bản, tại một số hội nghị, Tổng Bí thư Đỗ Mười đã lên tiếng cảnh báo: "Coi chừng mất định hướng, mất chủ nghĩa xã hội."
+Nhưng dân chúng đã chứng kiến những sự thay đổi trong đời sống khi nền kinh tế được cởi trói và mở cửa làm ăn với nước ngoài, đặc biệt sau khi Mỹ bình thường hóa quan hệ ngoại giao với Việt Nam vào năm 1995.
+Đầu tư nước ngoài gia tăng, số doanh nghiệp tư nhân thành lập trong nước cũng tăng theo.
+Chủ nghĩa tư bản đã không còn bị hắt hủi, còn giới lý luận của Đảng bàn nhau chuyện "kế thừa cái gì và bỏ qua cái gì".
+Đã có rất nhiều thay đổi trong các thể chế kinh tế, tạo ra nhiều thay đổi trong xã hội.
+Đến đại hội 11, Đảng Cộng sản đã bổ sung Cương lĩnh 1991 thêm hai đặc trưng của xã hội xã hội chủ nghĩa, gồm "dân giàu, nước mạnh, dân chủ, công bằng, văn minh" và "có nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo".
+Lãnh đạo Đảng thời điểm này là ông Nguyễn Phú Trọng, một nhà lý luận chính trị, và con đường đi lên chủ nghĩa xã hội tiếp tục được khẳng định là "phù hợp với xu thế phát triển của lịch sử".
+'Làm gì có cái thứ đó mà đi tìm'
+Năm 2013, Bộ trưởng Kế hoạch và Đầu tư Bùi Quang Vinh được mời đến Học viện Chính trị Quốc gia Hồ Chí Minh nói chuyện trước đông đảo người nghe là lãnh đạo của các địa phương.
+Một câu hỏi được cử tọa đưa ra: Thế nào là thể chế kinh tế thị trường định hướng xã hội chủ nghĩa?
+Ông Vinh đáp: "Chúng ta cứ nghiên cứu mô hình đó, mà mãi có tìm ra đâu. Làm gì có cái thứ đó mà đi tìm."
+Nhưng sự thừa nhận của ông Vinh không khiến cho giới lãnh đạo Việt Nam bớt đi nhiệt huyết và khát vọng xây dựng chủ nghĩa xã hội.
+Nhà lý luận Nguyễn Phú Trọng bày tỏ khát khao hoàn thiện mô hình xã hội chủ nghĩa riêng của Việt Nam.
+Cụm từ "kinh tế thị trường định hướng xã hội chủ nghĩa" đã được ông Trọng nhắc lại vào năm 2021 là "một đột phá lý luận rất cơ bản và sáng tạo của Ðảng ta".
+Theo ông, kinh tế thị trường là "nền kinh tế thị trường hiện đại, hội nhập quốc tế, vận hành đầy đủ, đồng bộ theo các quy luật của kinh tế thị trường, có sự quản lý của nhà nước pháp quyền xã hội chủ nghĩa, do Đảng Cộng sản Việt Nam lãnh đạo; bảo đảm định hướng xã hội chủ nghĩa, nhằm mục tiêu dân giàu, nước mạnh, xã hội công bằng, dân chủ, văn minh".
+"Đột phá sáng tạo" này dường như là cách Đảng muốn tạo ra sự khác biệt so với mô hình kiểu Trung Quốc.
+Trung Quốc, kể từ sau khi lãnh tụ Mao Trạch Đông qua đời, từ cuối thập niên 1970, đầu 1980 đã chuyển đổi mô hình từ kế hoạch hóa sang kinh tế thị trường – được gọi là chủ nghĩa xã hội đặc sắc Trung Quốc.
+Trung Quốc đã chứng kiến sự phát triển thần kỳ và đang nổi lên thành một cường quốc đối trọng với Mỹ.
+Trong ba quốc gia cộng sản còn lại, Cuba gặp khó khăn từ sức ép của chính quyền Mỹ, trong khi Triều Tiên mang dáng dấp của một quốc gia phong kiến cha truyền con nối, còn Lào thì bị coi là chịu ảnh hưởng nặng nề từ Trung Quốc và Việt Nam.
+Ưu việt hơn chủ nghĩa tư bản?
+Việt Nam hiện vẫn là quốc gia có mức thu nhập trung bình cao và đang có hoài vọng trở thành quốc gia phát triển, thu nhập cao vào năm 2045.
+Đó là năm kỷ niệm 100 năm thành lập nước Việt Nam dưới sự lãnh đạo của Đảng Cộng sản.
+Đó cũng là năm được xác định là "hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa" và kết thúc thời kỳ quá độ.
+Phần lớn những khát vọng xây dựng Việt Nam dân giàu, nước mạnh, hay nhà nước pháp quyền, cũng là những giá trị phổ quát mà các quốc gia tư bản chủ nghĩa từ châu Âu, châu Mỹ đến châu Á đã thực sự xây dựng được và làm tốt hơn Việt Nam.
+Vậy điều gì khiến cho mô hình xã hội chủ nghĩa trở nên "ưu việt" hơn, mà Đảng Cộng sản Việt Nam vẫn theo đuổi?
+Xung đột ý thức hệ tư bản – cộng sản dường như không được đề cập đến nhiều, nhưng các nhà lý luận Việt Nam vẫn đề cập đến các "vấn đề của chủ nghĩa tư bản hiện đại": phát triển nhưng không bền vững, "tự do, bình đẳng" nhưng không thực chất, chỉ là hình thức, và mâu thuẫn giữa lao động và tư bản ngày càng sâu sắc.
+Ở chiều ngược lại, theo các nhà lý luận của Đảng, chủ nghĩa xã hội có những giá trị tốt đẹp cho con người, phát triển bền vững cả kinh tế, xã hội và môi trường, không chỉ hiện tại mà còn cả tương lai.
+Ở trong chế độ đó, xã hội nhân ái, đoàn kết, hướng đến các giá trị tiến bộ, nhân văn, còn về chính trị thì quyền lực thật sự thuộc về nhân dân, theo bài viết Một số vấn đề lý luận và thực tiễn về chủ nghĩa xã hội và con đường đi lên chủ nghĩa xã hội ở Việt Nam của ông Nguyễn Phú Trọng hồi tháng 5/2021.
+"Phải chăng những mong ước tốt đẹp đó chính là những giá trị đích thực của chủ nghĩa xã hội và cũng chính là mục tiêu, là con đường mà Chủ tịch Hồ Chí Minh, Đảng ta và nhân dân ta đã lựa chọn và đang kiên định, kiên trì theo đuổi," ông Trọng đặt vấn đề.
+Các nhà lý luận của Đảng Cộng sản dường như đang muốn giải quyết những mâu thuẫn của chủ nghĩa xã hội và thị trường, một mặt nhấn mạnh đến tăng trưởng kinh tế (dân giàu, nước mạnh), mặt khác chú trọng đến "xã hội công bằng, dân chủ, văn minh".
+Nhưng ông Trọng vẫn chỉ dừng lại ở phần lý luận. Chưa có một kế hoạch hành động hay một mô hình nào được đưa ra thí điểm, cho đến thời điểm ông mất vào tháng 7/2024.
+Kể từ khi ông Tô Lâm trở thành nhà lãnh đạo cao nhất của Đảng vào tháng 8/2024, khái niệm "kỷ nguyên vươn mình" đã ra đời và được nhắc đến thường xuyên, trở thành một chủ đề trong Đại hội 14.
+Mục tiêu phú cường dường như đã trở thành một ưu tiên quan trọng nhất trong chương trình nghị sự của ông Tô Lâm, thể hiện qua việc yêu cầu phát triển kinh tế với tốc độ hàng năm từ 10% trở lên.
+Và, được đánh giá là con người thiên về hành động, ông cũng đã gợi ý Hà Nội lên kế hoạch xây dựng thí điểm xã, phường xã hội chủ nghĩa.
+Phát kiến của Việt Nam
+Ông Tô Lâm, trong buổi nói chuyện về việc triển khai nghị quyết phát triển kinh tế nhà nước vào tháng 2/2026, đã một vài lần nhắc đến cuộc tranh luận trước đây của ông với "các giáo sư ở Đại học Harvard" về "làm gì có thị trường tự do" để nhấn mạnh ý phải có sự can thiệp của nhà nước.
+Ông kể mình đã "nói với các giáo sư" rằng mô hình kinh tế thị trường có sự quản lý của nhà nước là "phát kiến" của Việt Nam.
+"Nhưng mà chúng tôi còn bận quá nhiều việc và thực tiễn, thành ra chưa nghiên cứu trở thành một luận thuyết về kinh tế của thế giới," ông Tô Lâm nói, cho biết thêm rằng "các giáo sư của Harvard cũng rất đồng tình, sẵn sàng để thảo luận về những vấn đề này".
+Sự can thiệp của nhà nước vào thị trường chính là đặc trưng mô hình kinh tế thị trường định hướng xã hội chủ nghĩa.
+Điều đó có nghĩa là Việt Nam từ bỏ mô hình cổ điển kế hoạch hóa tập trung, bao cấp, nhưng cũng không để thị trường tự do điều tiết hoàn toàn mà nhấn mạnh đến sự can thiệp của nhà nước.
+Chính quyền Việt Nam trong thời gian qua đã đề cập đến khái niệm nhà nước kiến tạo phát triển (developmental state), vốn là mô hình đã tạo ra những thành công cho các nền minh tế Đông Á như Hàn Quốc, Singapore, Đài Loan...
+Suốt thời gian điều hành chính phủ từ năm 2016-2021, "chính phủ kiến tạo" là cụm từ được Thủ tướng Nguyễn Xuân Phúc ưa dùng, cứ nhắc đi nhắc lại rất nhiều lần.
+Đến khi ông Phạm Minh Chính làm thủ tướng, cụm từ này đã hầu như bị quên lãng, thay vào đó là các chỉ thị, mệnh lệnh có vần có điệu, từ "vượt nắng, thắng mưa" đến "ba ca, bốn kíp"...
+Nhưng "nhà nước kiến tạo" đã xuất hiện trở lại, đặc biệt là khi ông Tô Lâm đưa ra nghị bộ tứ nghị quyết, là các chủ trương về phát triển kinh tế tư nhân, hội nhập quốc tế, đổi mới sáng tạo và cải cách thể chế.
+Trong nhiệm kỳ 2026-2031, Đảng Cộng sản sẽ tổng kết 40 năm Đổi mới và 40 năm thực hiện Cương lĩnh 1991.
+"Kỷ nguyên vươn mình" của ông Tô Lâm, với hàng loạt cải cách bộ máy nhà nước và chính quyền địa phương, được các định chế quốc tế như Ngân hàng Thế giới gọi là cuộc Đổi mới 2.0.
+Việc bắt đầu xây dựng chủ nghĩa xã hội từ cấp phường, xã dường như là bước khởi đầu để đến năm 2045 – như tuyên bố của ông Tô Lâm – kết thúc giai đoạn quá độ, để tiến lên chủ nghĩa xã hội.
+Theo lý luận của Karl Marx, chủ nghĩa xã hội chỉ là hình thái giai đoạn thấp và sẽ tiến lên hình thái cao hơn là chủ nghĩa cộng sản.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1de0/live/e9c25350-5e4f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a666/live/ba4fd060-5e55-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.articles.c775yg15n26o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac775yg15n26o]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Ch%E1%BB%A7%2520ngh%C4%A9a%2520x%C3%A3%2520h%E1%BB%99i%2520c%C3%B3%2520g%C3%AC%2520%C6%B0u%2520vi%E1%BB%87t%2520m%C3%A0%2520%C3%B4ng%2520T%C3%B4%2520L%C3%A2m%2520quy%E1%BA%BFt%2520x%C3%A2y%2520d%E1%BB%B1ng%3F]&amp;x11=[2026-06-02T09%3A25%3A26.127Z]&amp;x12=[2026-06-02T09%3A25%3A26.127Z]&amp;x13=[Vietnamese%2BCommunist%2BParty~Vietnam%2Bsociety~T%C3%B4%2BL%C3%A2m~Vietnam%2Bpolitics~Vietnam]&amp;x14=[0fa08493-cc07-44df-aa26-d248b10eee7d~1ed5e5d2-fb53-4ea2-a561-1c8228610be9~251a35dd-3d1e-4000-9dd5-f5459f5dfe73~70a07303-4001-4f1b-90b4-0c1350b10249~91836fb1-7094-472d-b0c1-066a9a03fb6c]&amp;x17=[Vietnamese%2BCommunist%2BParty~Vietnam%2Bsociety~T%C3%B4%2BL%C3%A2m~Vietnam%2Bpolitics~Vietnam]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7ea/live/5a9a0a20-421f-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7eea/live/c5071280-4455-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/80dc/live/f924dfb0-49ce-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1abb/live/814606f0-5e54-11f1-b682-cf91850925ea.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3ccd/live/9b58c0b0-64b1-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/29c7/live/e0ed31c0-6492-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1abb/live/814606f0-5e54-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/88da/live/fbe36820-59a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c3c0/live/5420af90-49e6-11f1-9921-0be54b6c608a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fcd2/live/254b5f90-64de-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/544b/live/bd5fd970-fa92-11f0-a15a-cda6c2562e5f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/496a/live/45b37f60-64ac-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9529/live/167f1600-5e53-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0a8e/live/4463d8f0-59ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 2 more

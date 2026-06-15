@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/portuguese/articles/cqj1l1y1r7ro
+TITLE      : Como é a vida em um dos lugares mais quentes e úmidos do planeta - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1757 words, 85 lines)
+MEDIA      : 39 images
+────────────────────────────────────────────────────────────
+
+'As manhãs e as noites não existem mais': como é viver em um dos lugares mais quentes e úmidos do planeta
+- Author, Soutik Biswas e Neetu Singh
+- Role, BBC News
+- Published
+- Tempo de leitura: 10 min
+Às 6h, o sol sobre o distrito de Banda parecia ter esquecido que o meio-dia ainda não havia chegado.
+A luz tinha o brilho intenso de uma tarde de verão. As sombras já encurtavam antes do café da manhã.
+Em maio, esse distrito poeirento do estado indiano de Uttar Pradesh passou dias no topo de um ranking nacional nada invejável: o lugar mais quente do país.
+As temperaturas ficaram entre 47ºC e 48ºC por mais de uma semana, algo extraordinário até mesmo para os padrões locais.
+O que chamou atenção, porém, foi a forma como as pessoas se adaptaram.
+Os mais de 2 milhões de habitantes de Banda, que dependem da agricultura, da construção, do transporte e de outros trabalhos ao ar livre, não tinham alternativa senão suportar o calor. Então, reorganizaram a vida em torno disso.
+A 30 quilômetros do centro do distrito, o mercado de hortaliças de Atarra fechava as portas antes que a maioria das cidades sequer despertasse por completo.
+Os agricultores chegavam ao amanhecer com tomates, abóboras, pimentas, limões e melões. Queriam vender rápido e voltar para casa antes que o calor se intensificasse.
+"Olhem o sol", disse Himanshu, comerciante em pé ao lado das caixas de tomates. "São apenas 6h15, mas parece que são 8h ou 9h."
+O calor encurtava a vida útil dos produtos tanto quanto encurtava o expediente do mercado. "Uma caixa de tomates precisa ser vendida hoje ou amanhã. Com esse clima, eles não duram."
+Onde antes a movimentação se estendia até o fim da manhã, agora começava a esvaziar às 8h. Às 10h, o mercado estava quase deserto.
+O mesmo horário reduzido rege quase tudo em Banda.
+Entre o céu incandescente e o solo escaldante, as pessoas fazem o que o jornalista polonês Ryszard Kapuściński observou certa vez em outra paisagem ardente da África: dedicar a energia à busca por "sombra e brisa".
+Pappu Verma é pedreiro e agora trabalha das 7h ao meio-dia e depois das 16h às 19h. As quatro horas no meio do dia são para esperar o pior do calor passar.
+"Ainda assim você tem que cumprir oito horas", afirma. "Trabalhe sem parar no sol ou pare e recomece, o pagamento é o mesmo."
+O descanso o livra de dores de cabeça e tontura provocadas pelo calor, mas estica o dia dele para 12 ou 13 horas. Se não fizesse assim, comenta dando de ombros, 'o que eu ganho seria gasto com remédio".
+Círculo vicioso
+Em um dia da semana passada, por volta das 14h, quando a temperatura em Banda chegou a 46ºC, três trabalhadoras se abrigaram embaixo de um caminhão-pipa em uma rodovia sobre a ponte do rio Ken para almoçar à sombra do chassi do veículo.
+Uma delas, Shanti Devi, caminha seis quilômetros até o trabalho todas as manhãs e mais seis na volta.
+O almoço dela era pão com cebola, sal e picles. "Se a gente levar legumes, estragam antes do meio-dia", explicou.
+Em seguida, soltou uma frase que poderia ser o lema da onda de calor de Banda.
+"Os pobres não podem se dar ao luxo de se preocupar com o calor."
+O abrigo delas sobre o Ken era apropriado. O rio está no coração da luta de Banda contra o calor.
+Pesquisadores afirmam que a extração de areia e o esgotamento das águas subterrâneas enfraqueceram a capacidade do rio de refrescar a paisagem ao redor, criando um círculo vicioso no qual a escassez de água e as temperaturas extremas se reforçam mutuamente.
+Os efeitos econômicos do calor são visíveis por toda parte.
+Os motoristas de tuk-tuk elétrico enfrentam tardes sem passageiros. Os comerciantes abrem antes do nascer do sol e fecham entre o meio-dia e as 16h. O número de clientes caiu pela metade. Vilarejos inteiros se refugiam em casa nas horas mais intensas, e só voltam a sair à noite.
+Os celulares vibram repetidamente com alertas do governo sobre uma forte onda de calor. "Fique alerta, seja cauteloso", advertem as mensagens.
+Os hospitais locais recebem um fluxo constante de pacientes vítimas do calor.
+"Desde que a temperatura se intensificou, recebemos entre 15 e 20 casos por dia, em sua maioria crianças e idosos", afirma K. Kumar, superintendente médico-chefe do Hospital Distrital da Mulher.
+"Os sintomas mais comuns são diarreia, vômito e febre."
+Calor úmido
+Essa experiência difícil em Banda é a expressão local de uma tendência mais ampla.
+Em toda a Índia, o calor vem chegando cada vez mais não apenas em forma de altas temperaturas, mas também como uma combinação de calor e umidade que pressiona ainda mais o corpo humano.
+Pesquisadores do clima consideram a planície indo-gangética — que se estende por boa parte do norte da Índia e inclui Uttar Pradesh — um dos pontos críticos emergentes do mundo para esse tipo de calor perigoso que combina temperatura alta e umidade.
+A densidade populacional, a umidade abundante e o grande número de trabalhadores ao ar livre se combinam para criar condições em que até o trabalho rotineiro pode ser arriscado.
+Uttar Pradesh é especialmente vulnerável devido à enorme população exposta às condições climáticas adversas, à dependência do trabalho ao ar livre e ao acesso limitado a sistemas de refrigeração para milhões de domicílios, segundo o centro de estudos Climate Trends.
+Cientistas dizem que as escolhas geográficas e de desenvolvimento da região se combinaram para piorar o quadro.
+Banda fica perto do Trópico de Câncer, latitude associada a alguns dos verões mais intensos do mundo.
+Os rios correm em níveis baixos e expõem leitos de areia, pedra e cascalho, que absorvem e irradiam calor.
+O concreto substituiu a vegetação. A cobertura de árvores caiu muito abaixo dos níveis recomendados.
+Um estudo da Universidade de Agricultura e Tecnologia de Banda concluiu que quase um sexto da densa cobertura florestal do distrito desapareceu entre 1991 e 2022, em grande parte por causa da expansão da mineração e da agricultura.
+Juntos, esses fatores tornaram Banda cada vez mais vulnerável ao calor extremo.
+Segundo Dinesh Sah, meteorologista da universidade, o distrito já registrou temperaturas entre 48ºC e 49ºC. Em 2024, o termômetro chegou a 49ºC em dois dias consecutivos.
+Mas o que tornou o episódio deste verão incomum foi sua persistência.
+"Por oito ou nove dias, as temperaturas de 47ºC a 48ºC se mantiveram sem interrupção", destaca o especialista. "Essa é a novidade."
+Prem Singh, agricultor da região, afirma que a onda anual de calor extremo não é nenhuma novidade e é essencial para as plantações. O que o preocupa é a intensidade crescente.
+Ele culpa a diminuição da cobertura de árvores, a mineração em larga escala, o aumento do uso de combustíveis fósseis e o uso crescente do ar-condicionado.
+"Isso tornou a vida mais difícil para os pobres, enquanto os ricos não foram tão afetados."
+O calor persiste muito depois do pôr do sol.
+"Parece que as manhãs e as noites não existem mais", afirma Sah.
+Às 7h ou 8h da manhã, já parece que é tarde.
+As temperaturas durante a noite ficam em torno de 30ºC. O resultado é uma população que nunca se refresca por completo.
+"Não sei se conseguirei suportar isso"
+No vilarejo de Achharaund, a 20 km da cidade de Banda, a luta não é tanto contra a temperatura, mas contra a falta de água.
+Um único poço fornece grande parte da água potável do vilarejo. Todos os dias, as mulheres formam fila com baldes sob um céu em chamas.
+Kranti Vishwakarma, de 18 anos, passa quatro ou cinco horas em busca de água para casa. Quando há cortes de energia à tarde, o alívio vem da sombra de uma árvore de nim.
+"Não temos geladeira nem ar-condicionado", relata. "Para nós, as árvores de nim fazem esse papel."
+Perto dali, uma senhora de 80 anos, chamada Chunubadi, estava sentada ao lado de um ventilador de mesa improvisado remendado com cordas. Funcionava com dificuldade, soprando ar seco e quente.
+"O suor seca", observa, enquanto vê as pás girarem, "mas, para um corpo velho, essas rajadas de calor são difíceis de suportar."
+Em seguida, faz uma reflexão mais sombria.
+"Nos meus 80 anos, nunca vi um calor como este. As pessoas mais velhas morrem em situações de frio ou calor extremos. Não sei se conseguirei suportar isso."
+Pelo vilarejo, os animais se viravam à sua maneira.
+Por volta do meio-dia, dezenas de búfalos estavam parados em um açude.
+Alguns pastores esperavam que eles saíssem da água.
+Ali conhecemos Rameshwar Yadav, de 60 anos, antigo professor de escola particular que hoje vive da criação de búfalos.
+Curiosamente, estava com roupas pesadas, mais adequadas para o inverno do que para um dia de verão a 46ºC, e tinha um xale enrolado na cabeça.
+"Usamos roupa grossa porque ela não deixa o calor do sol chegar ao corpo", explica.
+"O tecido grosso nos protege do sol e dos ventos quentes. Sim, faz suar, mas também evita que a gente adoeça."
+Como todos os outros moradores em Banda, Yadav se adaptou. Mas adaptação e alívio não são a mesma coisa.
+Uma mudança no tempo vinda do oeste finalmente trouxe tempestades de poeira e chuva. As temperaturas caíram entre 8 e 9 graus. O distrito voltou a respirar.
+Mas o alívio foi temporário.
+As rotinas que os moradores de Banda desenvolveram — começar a trabalhar antes do amanhecer, recolher-se em casa ao meio-dia, buscar sombra onde for possível — estão deixando de ser adaptações para se tornar uma necessidade.
+Risco de morte
+Um estudo de Piyush Narang e Ashok Gadgil, da Universidade da Califórnia em Berkeley, estima que Uttar Pradesh pode registrar mais de 8 mil mortes adicionais durante uma onda de calor intensa de cinco dias — mais do que muitos outros estados da Índia.
+O impacto recai de forma desproporcional sobre idosos, trabalhadores expostos ao calor ao ar livre e famílias sem acesso confiável à refrigeração.
+Os moradores de Banda, porém, parecem menos alarmados do que muitos cientistas do clima.
+Eles convivem com o calor há gerações.
+O que preocupa os pesquisadores não é o fato de o distrito ser quente, mas de estar ficando cada vez mais quente, por períodos mais longos, em uma paisagem que perde as árvores e a água que antes ajudavam a manter as temperaturas sob controle.
+As trabalhadoras que haviam se abrigado sob um caminhão-pipa na estrada pareciam ignorar o perigo.
+"Estamos acostumadas", disseram.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b389/live/13112a60-5d8d-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b467/live/a9e88ab0-5d8c-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/95f2/live/7d1f27c0-deeb-11f0-8ca2-cd495bb39f68.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/36ea/live/498aab70-5f90-11f1-936d-73eb385ab97d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/00bf/live/b68254f0-e293-11f0-839f-579243cf4345.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d374/live/b286ba40-5d8a-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b5fa/live/3da0c950-5d8f-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a876/live/37b09210-d1c0-11f0-9af0-d7cf64408750.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/65b6/live/76601910-5d8c-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7d97/live/1f2323f0-5d8b-11f1-9eb5-ab3a963c44d3.jpg.webp
+  ... and 19 more

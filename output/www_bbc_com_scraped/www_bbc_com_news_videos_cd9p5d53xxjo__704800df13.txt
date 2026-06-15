@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/cd9p5d53xxjo
+TITLE      : US soccer fans rally behind national team as roster revealed
+SCRAPED    : 2026-06-11T15:34:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (126 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Fans rally behind US men's national soccer team as World Cup roster revealed
+The BBC's Carl Nasman was at the US men's national team squad reveal in New York City on Tuesday, where he spoke with fans about this year’s World Cup.
+The last time the US hosted a World Cup was in 1994, when the tournament featured 52 matches across nine American cities. This year's tournament, co-hosted by the US, Canada and Mexico, has generated criticism over soaring ticket prices and concerns over lower-than-expected hotel bookings in several host cities.
+Ticket prices for the 19 July final at MetLife Stadium have reached nearly $8,000 (£5,900). Meanwhile, the American Hotel & Lodging Association has found that bookings are well below expectations in almost every host city.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5fa8/live/3fc67410-3a93-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/19ca/live/84fc7a50-5dc7-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/940b/live/9626b960-1bca-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/895c/live/b26d4160-ed95-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4ac1/live/1e4a1310-e6dc-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7ec0/live/cf80b5f0-651a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af2c/live/09dd2ec0-5bb3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9fbc/live/274cd820-5578-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a12/live/a82caa90-5a02-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b4a3/live/31405280-55fa-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3803/live/25879b90-442c-11f1-bd52-e755d604ece4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ca9/live/89af29a0-642d-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f714/live/6ee61750-48cb-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4330/live/f6569ae0-3be0-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1b3d/live/8e0056b0-27a5-11f1-934f-036468834728.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2b16/live/5bb86cf0-4fc9-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9256/live/991df9f0-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f38c/live/5524c710-52c3-11f1-89a3-d1f559421220.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

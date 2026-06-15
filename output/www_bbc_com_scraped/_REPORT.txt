@@ -1,0 +1,10 @@
+Pages scraped : 2003
+Failed        : 2
+Total time    : 377.5s (6.3 min)
+
+Text quality breakdown:
+  good    : 954
+  medium  : 634
+  low     : 312
+  minimal : 103
+  empty   : 0

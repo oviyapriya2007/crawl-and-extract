@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/cnq68q31g74t
+TITLE      : Donald Trump - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (454 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Donald Trump
+Maxaan ka ognahay diyaaradda helikobtar ee Mareykanka looga soo riday Marinka Hormuz?
+10 Juunyo 2026
+Trump oo lagu oriyay kadib markii uu booqday goob ciyaar lagu qabanayay
+9 Juunyo 2026
+Warbaahinta Israa'iil oo Trump ku dhaleeceeyay baaqiisii ku saabsanaa is-xakamaynta iyo ka fogaanshaha jawaab-celin degdeg ah
+9 Juunyo 2026
+Trump oo si lama filaan ah u joojiyay wareysiga NBC ka dib markii ay isugu dhaceen sheegashada 'doorashada la musuqmaasuqay'
+8 Juunyo 2026
+Sidee Tehran iyo Netanyahu u hor istaageen hamiga Trump?
+2 Juunyo 2026
+The Telegraph: Guul darrada Trump ee dagaalka Bariga dhexe waa guusha Erdogan
+2 Juunyo 2026
+Jeebka maku qaadan lahayd lacag uu ku sawiran yahay wajiga Trump?
+29 Maajo 2026
+Mareykanku ma ku duuli doonaa?: Waa maxay masiirka Cuba ka dib dacwaddii Raúl Castro?
+24 Maajo 2026
+Trump oo sheegay inuu joojiyay weerar cusub oo lagu qaadi lahaa Iran kadib codsi uga yimid dalalka Khaliijka
+19 Maajo 2026
+Maxay yihiin doonyaha yaryar ee Iiraan ee dhuunta u galay Maraakiibta Maraykanka?
+17 Maajo 2026
+Trump oo Soomaaliya ku daray liiska dalal wajahaya khatar amni
+13 Maajo 2026
+'Waxaan doorbidi lahaa inaan ku dhex dhuunto Mareykanka intii aan ku laaban lahaa Soomaaliya'
+9 Maajo 2026
+Maxaa ka soo kordhay dukmentiyada sirta ah ee ay sii daysay Pentagon-ka Maraykanka ee ku saabsan makhluuqaadka UFO?
+9 Maajo 2026
+Trump oo u sheegay Congress-ka xabbad joojinta in ay la macno tahay in aanu u baahnayn oggolaanshahooda dagaalka Iran
+2 Maajo 2026
+Madaxii hore ee FBI da oo lagu oogay dacwad ah in uu ku hanjabay qatar galinta nolosha Trump
+29 Abriil 2026
+Trump oo ka hadlay waxa uu dareemay markii la soo weeraray xafladii cashada ee uu goobjooga ka ahaa
+27 Abriil 2026
+Weriyaha BBC oo ka sheekeeyay wixii xalay ka dhacay qolka ay ka socotay xafladda weriyeyaasha Aqalka Cad
+26 Abriil 2026
+Iiraan-Hormuz: Go'doominta weligeed ma shaqeysay?
+21 Abriil 2026
+Maxay yihiin seddexda arrimood ee xuddunta u ah khilaafka soo dhex galay baadariga masiixiyiinta iyo Trump
+14 Abriil 2026
+Trump oo tirtiray sawirkiisa oo loo ekeysiiyay Ciise Masiix ka dib markii uu dhaleeceyn la kulmay
+14 Abriil 2026
+Maxaa ka jira in xaaska Trump ay xiriir la lahayd Jeffrey Epstein?
+10 Abriil 2026
+Trump oo ku hanjabay in caawa wax wayn dhici doonaan iyo Iran oo u jawaabtay
+7 Abriil 2026
+Maraykanku ma ku burburin karaa Iiraan hal maalin?
+7 Abriil 2026
+Maxaan ka ognahay hindisaha heshiiska ee loo soo bandhigay Iiraan iyo Mareykanka?
+6 Abriil 2026
+Bog
+1
+of
+12
+1
+2
+3
+4
+5
+6
+7
+12
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e658/live/a100a770-43f1-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e45a/live/ef22eae0-31e9-11f1-8794-099b3bc3f94e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7832/live/e02b90e0-4e14-11f1-bd2e-5b25b00aa23c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fa8/live/34556af0-375f-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97ed/live/f6126600-5ad9-11f1-8db2-c1599f6fe43e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/26ce/live/cba9b850-4594-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7abc/live/e242fd30-530c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/866a/live/32f8bb70-4ea8-11f1-bd52-e755d604ece4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cnq68q31g74t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acnq68q31g74t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Donald%2520Trump]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d56c/live/003160c0-3bed-11f1-983e-05cd62d1d57e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76e5/live/1a301e00-635f-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5af8/live/a97c1030-5e2f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b61f/live/1d8a3e10-41f8-11f1-bfb9-d715fdf49550.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/643f/live/0230b5d0-31be-11f1-a75b-73314c98464f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7964/live/23837be0-4b37-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/84c6/live/b3a428b0-644f-11f1-82fd-03c8c628732b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/301c/live/086324c0-5788-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86d1/live/baf29970-63ce-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08db/live/a5895d30-5db6-11f1-8b6d-5b89cbb85786.jpg.webp
+  ... and 5 more

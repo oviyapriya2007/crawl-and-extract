@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/serbian/lat
+TITLE      : Glavna stranica - BBC News na srpskom
+SCRAPED    : 2026-06-11T15:27:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1727 words, 94 lines)
+MEDIA      : 69 images
+────────────────────────────────────────────────────────────
+
+BBC News, na srpskom - Glavna stranica
+Najvažnije
+Data centar u Hrvatskoj: Sudar 'najveće investicije u istoriji' i želje jedne porodice da zadrži dom
+Panteon AI, najvljen kao investicija koja može dostići 50 milijardi evra, podrazumeva otkup zemlje u selu Pecka, na šta porodica Bajić ne želi da pristane.
+Srbija i MOL postigli 'kompromis' o prodaji NIS-a
+„Dan D" za dalju sudbinu NIS-a je 16. jun, kada ističe licenca OFAK-a za nesmetano funkcionisanje i za dogovor MOL-a i Gaspromnjefta.
+Bosna i Hercegovina - zemlja gde se više navija za komšiluk, nego za domovinu
+Uoči Mundijala, saradnik BBC-ja obišao je Mostar, Banjaluku i Sarajevo kako bi se uverio za koga će tamošnji stanovnici navijati. Odgovori su različiti.
+Amerika nastavila napade na Iran, Tramp kaže da Teheran 'predugo pregovara'
+Napad se dogodio nekoliko sati posle obećanja Trampa da će američke snage „snažno“ udariti Iran. Kao odgovor, Iran je napao američku vojnu imovinu u zemljama širom regiona.
+Pet mundijalskih bajki koje se pamte
+Kao i one koje su pisali najveći majstori žanra poput Hansa Kristijana Andersena ili braće Joakima i Vilhelma Grima, tako su i ove fudbalske bajke sadržale dramatične zaplete i razne emocije - od euforije do tuge i nazad.
+Zločin u Ribnikaru: Završne reči na suđenju Vladimiru i Miljani Kecmanović
+Sud je na početku postupka, na predlog tužilaštva, isključio javnost, ali su dozvolili publiku za završne reči. Izricanje presude zakazano je za 18. jun.
+Sedam načina da jedete zdravije
+Možda verujemo da kontrolišemo šta biramo da jedemo, ali naša čula stalno manipulišu onim što kupujemo i koliko konzumiramo. Evo kako da ih okrenete u vašu korist.
+Kako je Gaudijeva 'nemoguća' vizija postala najviša crkva na svetu
+Sto godina posle njegove smrti, centralni vrh crkve - toranj Isusa Hrista - završen je, i visok je 172,5 metara.
+NASA imenovala posadu Artemisa Tri: Šta je njena misija
+Četvorica astrounata neće sleteti na Mesec, ali će ići do niske Zemljine orbite, gde će pristati sa prototipom lunarne letelice tokom vežbe za sletanje u budućnosti.
+U toku
+Sastavi svih 48 reprezentacija na Mundijalu
+Pogledajte listu 1.248 fudbalera i selektora svih 48 nacionalnih timova koji će se nadmetati na Svetskom prvenstvu od 11. juna do 19. jula.
+Za Poljake 'banditi i ubice', za Ukrajince heroji: Kako je Zelenski naljutio Varšavu
+Poljska preti da će oduzeti državno odlikovanje predsedniku Ukrajine zbog imenovanja ukrajinske vojne jedinice po kontroverznim borcima iz Drugog svetskog rata.
+Neredi u Belfastu posle napada nožem: Zapaljene kuće, automobili i autobus
+Vlasti su pozvale na smirivanje situacije, a ulice Belfasta jutro posle nereda deluju apokaliptično.
+'Revolucija flamingosa': Protesti u Albaniji, Rama ne odustaje od kontroverznog projekta
+Vrlo je nejasno da li će protesti imati politički uticaj i hoće li dovesti do Ramine ostavke, kaže Redi Ametlari, albanski analitičar za BBC na srpskom.
+Pripremite se za El Ninjo, upozorava UN - mogao bi da bude najjači decenijama unazad
+Naučnici se plaše da bi pomešani efekti El Ninja i klimatskih promena izazvanih čovekovim delovanjem mogli preoblikovati vremenske prilike širom sveta.
+Svetsko prvenstvo u fudbalu 2026.
+Preuzmite raspored svih utakmica Mundijala
+Najveću svetsku fudbalsku smotru možete da pratite lakše ukoliko odštampate i zakačite raspored, vreme i mesto svih mečeva i zakačite ga na zid.
+'Mundijal nije naš, već njihov': Navijači koji ne mogu da dobiju američku vizu
+Navijači širom sveta kažu da se zbog zabrana putovanja u SAD i viznih propisa osećaju isključeno sa Svetskog prvenstva.
+BBC vodič kroz stadione Svetskog prvenstva u fudbalu 2026.
+BBC vas vodi kroz svih 16 stadiona u SAD, Kanadi i Meksiku na kojima će se ovog leta voditi najvažnije fudbalske bitke.
+Rat SAD i Irana i oko fudbala: Šta (ni)je dozvoljeno iranskim fudbalerima
+Iranski reprezentativci mogu da dođu u SAD na dan utakmice u grupnoj fazi Mundijala, ali odmah posle nje moraju da napuste Ameriku.
+Heroj Švedske sa Mundijala 1994. za BBC: 'Jugoslavija nam pokazala koliko smo jaki'
+Martin Dalin, jedan od najboljih strelaca u istoriji reprezentacije Švedske, u razgovoru za BBC premotava poglavlja fudbalskog vremeplova sa Mundijala 1994.
+Svetsko fudbalsko prvenstvo 2026: Raspored utakmica, rezultati i tabele
+Na Svetskom prvenstvu u SAD, Kanadi i Meksiku igraće 48 reprezentacija, najviše do sada. Utakmice će biti odigrane u 16 gradova.
+Sećanje na moj prvi Mundijal
+Novinari i novinarke redakcije BBC-ja na srpskom zakoračili su kroz životni i fudbalski vremeplov i podsetili svih golova i utakmica koje su im važni, ali otvorili i poneku ranu.
+Filmovi, serije i fudbal - 26 predloga za gledanje tokom Mundijala 2026.
+Nestrpljivo čekamo Mundijal, trajaće mesec i kusur dana - taman dovoljno da se fudbalska groznica prelije i na druge sfere života. Na primer, u svet filma i poneke serije.
+Od pletenica do minivala: Frizure koje su obeležile fudbalsku istoriju
+Od prepoznatljivih stilova Dejvida Bekama do upečatljivih i neobičnih izgleda poput Ronaldovog ili grupnih poteza kao kod reprezentacije Rumunije, frizure fudbalera su kroz istoriju često bile oblik ličnog izraza i postajale prepoznatljivi simboli pop kulture.
+Izbor BBC urednika
+Manastir u pančevačkoj rafineriji: 'Do ograde jedan svet, iza ograde drugi'
+Iako je istorija manastira Vojlovica u Pančevu verovatno duža od šest vekova, prethodnih pet decenija suživota sa rafinerijom nafte postao je njegov zaštitni znak.
+Sprega politike, policije i kriminala: Ima li kontrole 'trougla moći' u Srbiji
+Hapšenje dosadašnjeg šefa beogradske policije dodatno je podregajalo sumnje u saradnju policije i kriminala. Ko nadgleda rad MUP-a u Srbiji?
+Da li će Tivat postati novi pojam u rečniku proširenja Evropske unije
+Samit u Tivtu mogla bi da bude i svojevrsna raskrsnica balkanskih puteva koji vode ka Briselu.
+Roda se vratila Jeleni iz Idvora: 'Moj Roki je doveo i snajku'
+Jelena Kalin iz Idvora u južnom Banatu, vodič u muzeju Mihajlo Pupin, spašava povređene rode, a jedna koju je othranila pre tri godine, Roki, ovog proleća joj se vratila i dovela partnerku.
+Podgorička skupština 1918: Za jedne 'ujedinjenje', za druge 'aneksija', za sve - vekovni spor
+Odluka kojom je Crna Gora pripojena Srbiji, sa kojom će kasnije pristupiti Kraljevini Srba, Hrvata i Slovenaca, i danas izaziva podele.
+BBC na srpskom i na Jutjubu
+Aplikacije, AI, automobili: Da li je Kina lider u svetu tehnologije?
+DeepSeek, TikTok, CapCut, Shein, Temu, BYD, DJI, Huawei – kineska tehnologija je svuda, a u mnogim oblastima ova zemlja parira nekadašnjim liderima sveta visoke tehnologije. Sve to rezultat je ambicioznog plana koji je Kina postavila pre 10 godina. Projekat „Made in China 2025” imao je cilj da Kinu preobrazi iz svetske fabrike u svetskog inovatora. A prema mišljenju stručnjaka – u tome je većinom uspela. Kako je Kina to postigla i šta to znači za ostatak sveta i budućnost tehnološke dominacije?
+Referendum o nezavisnosti Crne Gore, 20 godina kasnije: Svedoci, vršnjaci i predsednici
+Crna Gora obeležila je 20 godina obnovljene nezavisnosti. Tim povodom pričali smo sa ljudima iz dva sela – jednog koje je 100 odsto bilo za nezavisnost i drugog koje je 100 odsto bilo za ostanak u zajednici sa Srbijom. Potom i sa vršnjacima referenduma, dvoje studenata rođenih 2006. godine. A na kraju i sa dvojicom visokih zvaničnika - bivšim predsednikom i premijerom Milom Đukanovićem, kao i aktuelnim predsednikom Jakovom Milatovićem.
+20 godina nezavisne Crne Gore: Milo Đukanović o referendumu, EU, Srbiji i ‘političkoj penziji’
+Crna Gora proslavlja 20 godina nezavisnosti. Tim povodom razgovaramo sa čovekom koji je više od tri decenije bio najdominantnija figura crnogorske politike – Milom Đukanovićem. O putu ka nezavisnosti, današnjim problemima i izazovima zemlje i regiona, Đinđiću, susretima sa Vučićem, kada je poslednji put bio u Beogradu i još mnogo čemu.
+Černobilj 40 godina kasnije: Mesto nuklearne katastrofe u ratnoj zoni
+Eksplozija u nuklearnoj elektrani u Černobilju 1986. dovela je do vanrednog stanja u oblasti javnog zdravlja širom Evrope i razotkrila duboke propuste sistema koji je bezbednost podredio politici. Rutinski bezbednosni test, izveden tokom noći tog 26. aprila, pretvorio se u najgoru nuklearnu nesreću u istoriji. Hiljade ljudi bilo je izloženo radijaciji - bez upozorenja i zaštite. A katastrofa je mogla biti izbegnuta. Černobilj se četiri decenije kasnije pretvorio u ratnu zonu.
+‘Vreme ne leči sve’: Kočani, godinu dana od tragedije u Severnoj Makedoniji
+Kočani nisu isti od 16. marta 2025. kada je u požaru u noćnom klubu stradalo 63 ljudi, mahom mladih. Te noći je u ovom mestu na istoku Severne Makedonije skoro svako izgubio nekoga. Reporterka BBC na srpskom posetila je roditelje žrtava i razgovarala sa svedokom nezapamćene tragedije u ovoj zemlji. Godinu dana kasnije, oni i dalje traže odgovore. U sudnicama, na ulicama, ali i jedni u drugima.
+Zanimljivo
+'Užareni beton i tropske noći': Beogradska ostrva toplote
+Ostrva toplote su klimatski fenomen gde je temperatura vazduha u određenim delovima grada viša nego u okolini, manje urbanizovanoj ili prirodnoj sredini.
+Idris Elba: 'Ne pokušavajte da napravite vouk Džejmsa Bonda'
+Britanska zvezda je rekla da neka publika ne bi prihvatila crnog glumca koji igra 007.
+Pornografija, nasilje i materijalizam: Šta smeta Kini u mikro dramama
+Mikro drame su postale popularne, ali su naišle na kritike zbog senzacionalističkog sadržaja.
+Sicilijanska svadba Due Lipe i Kaluma Tarnera, pevao im Elton Džon
+Pevačica Dua Lipa i glumac Kalum Tarner na Siciliji su organizovali zabavu za prijatelje, nekoliko dana pošto su se venčali u Londonu. U Palermu plakati protiv britanskog para i uzurpiranja grada.
+Spilbergov klasik o teoriji zavere iz 1977. i danas je relevantan
+Klasik Stivena Spilberga iz 1977. savršeno je dočarao nepoverenje u američku vladu koja krije informacije o neidentifikovanim letećim objektima od ljudi. Ključan je za razumevanje režiserovog nestrpljivo očekivanog novog filma 'Dan razotkrivanja'.
+Tragedija u Novom Sadu
+Šta smo videli i čuli na Slaviji tokom studentskog skupa
+Na bini pred krcatim trgom i okolnim ulicama ređali su se govornici koji su pričali o borbi protiv korupcije i kriminala, potrebi za nezavisnim sudstvom i samostalnim tužilaštvom, ali bez konkretnijih poteza.
+Žrtve pada nadstrešnice u Novom Sadu: 'Živeće kroz naše priče'
+Kroz priče i fotografije prisećamo se ljudi čiji su životi prekinuti padom nadstrešnice železničke stanice u Novom Sadu.
+'Zvučni top' na protestu u Beogradu: Gde smo godinu dana kasnije
+Iako su reagovale domaće i međunarodne institucije, i dalje nema odgovora na pitanje šta je prekinulo tišinu u centru Beograda 15. marta 2025. u 19 časova i 11 minuta.
+Moj dnevnik protesta: Koliko se Srbija promenila za godinu dana
+Godinu posle pada nadstrešnice obeležili su neki od najvećih protesta u istoriji Srbije, predvođeni studentima. Bio sam na većini, rekao bih i evo kako je to sve izgledalo.
+Slučaj nadstrešnica: Tri postupka, a potvrđeno pola jedne optužnice
+Tri istrage, tri postupka - 16 žrtava - ali potvrđena samo polovina jedne optužnice.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ade9/live/4f9e0560-6347-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/1693/live/82a63610-2a05-11f1-934f-036468834728.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/c0e8/live/4ca8d890-64b8-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f75a/live/21b83cf0-634d-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed2b/live/2426c000-5467-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0675/live/337f9570-60c1-11f1-8eb8-b52d96f4bfea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0db/live/0fbe0d50-6036-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a39/live/fb8e5d90-6354-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8ccc/live/0d686220-6497-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/63ff/live/68a46180-62fc-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b608/live/3da7f880-61b1-11f1-bd2b-bf85d34aede9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8979/live/7262e130-504e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/59c4/live/501cec60-5530-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3059/live/90229a90-6326-11f1-b31a-bb3d090df46a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e63e/live/0ceb2cd0-63dc-11f1-add6-53e983221998.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/783c/live/38b11990-5e93-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01fe/live/b7319ce0-6078-11f1-8ba8-b772d95cbb2a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/faec/live/221d5430-63f9-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c94a/live/61d1f2c0-5f44-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b2b/live/64322110-b004-11f0-ba75-093eca1ac29b.png.webp
+  ... and 49 more

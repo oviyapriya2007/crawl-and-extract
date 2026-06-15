@@ -1,0 +1,26 @@
+URL        : https://www.bbc.com/portuguese/articles/c5y5w29x2rro
+TITLE      : Epstein: o que se sabe sobre as vítimas brasileiras do criminoso sexual - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (148 words, 6 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+A rede oculta de Jeffrey Epstein no Brasil
+A promessa era de uma carreira internacional de modelo. Mas há evidências de que o destino final era, pelo menos algumas vezes, a mansão de Jeffrey Epstein.
+Quando tinha 16 anos, a gaúcha Gláucia Fekete escapou por pouco de embarcar para os Estados Unidos com um agente de modelos que, depois, acabaria acusado de aliciar menores de idade pra Epstein.
+Mas o repórter Luiz Fernando Toledo conversou com uma outra brasileira que de fato foi apresentada ao bilionário americano - e acabou tendo um relacionamento com ele.
+E esses são só alguns dos muitos indícios que a BBC News Brasil encontrou da atuação de Epstein no país desde que milhões de documentos sobre o caso foram divulgados nas últimas semanas.
+Neste vídeo, o repórter Luiz Fernando Toledo explica o que se sabe sobre os tentáculos de Jeffrey Epstein no Brasil.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4ed8/live/3342d190-1cc8-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a857/live/ab962cb0-5e26-11f1-8fc0-bf318edac38a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

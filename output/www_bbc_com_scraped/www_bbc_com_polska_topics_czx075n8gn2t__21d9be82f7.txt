@@ -1,0 +1,77 @@
+URL        : https://www.bbc.com/polska/topics/czx075n8gn2t
+TITLE      : Media - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (216 words, 48 lines)
+MEDIA      : 15 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Media
+1:17
+Wideo,
+BBC News Polska odsłania nową platformę społecznościową
+, Czas trwania 1,17
+29 maja 2026
+BBC chce odrzucenia pozwu Donalda Trumpa o zniesławienie na kwotę 5 mld dolarów
+13 stycznia 2026
+Trump składa pozew o zniesławienie przeciwko BBC na 5 mld dolarów
+16 grudnia 2025
+Gazety ostrzegają: Europa w 2026 roku stanie przed trzema wyzwaniami
+11 grudnia 2025
+Najbardziej osobliwe jarmarki bożonarodzeniowe w Europie według prasy
+4 grudnia 2025
+Trump zapowiada podjęcie kroków prawnych przeciwko BBC, pomimo przeprosin korporacji
+15 listopada 2025
+BBC przeprasza Trumpa za edycję Panoramy, ale odmawia wypłaty odszkodowania
+14 listopada 2025
+'Musimy walczyć o nasze dziennikarstwo': dyrektor generalny BBC
+11 listopada 2025
+Dyrektor generalny BBC Tim Davie oraz szefowa BBC News Deborah Turness rezygnują ze stanowisk
+9 listopada 2025
+Największy tabloid Węgier trafia w ręce sojusznika Orbana
+7 listopada 2025
+Jak chronić muzea przed kradzieżami? Prasa wyciąga wnioski z napadu w Luwrze
+30 października 2025
+Czy 'wojna z mediami' Trumpa może się powieść? Prasa jest podzielona.
+2 października 2025
+Po spotkaniu w USA prasa europejska z ostrożnym optymizmem patrzy na Ukrainę
+21 sierpnia 2025
+Wewnątrz szkolenia wspieranego przez Kreml: RT kształci dziennikarzy z Afryki
+14 lipca 2025
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/291a/live/afd9cda0-b560-11f0-b21a-99b56b1fa370.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9955/live/a80aed70-da2c-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c01f/live/c30374f0-d665-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ee1/live/a8fd0b40-f049-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/93c2/live/d4e49cb0-bf01-11f0-90b3-b57c162d3edc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/63c8/live/679d7360-bda9-11f0-b60e-f198118d6b27.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ae8/live/609b0a70-9f57-11f0-af95-eb0d48238f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c47c/live/5d65ff00-7e59-11f0-83cc-c5da98c419b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81c6/live/787d83b0-59cf-11f1-94f3-bd26b0dff349.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7b5/live/9a4c0290-d0eb-11f0-b0cc-cf4d0e5d41e2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/49e0/live/b162e9a0-c11c-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3076/live/cf0a2140-eedf-11ef-bd1b-d536627785f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0acf/live/f99f2110-c1cc-11f0-8669-5560f5c90fbe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9223/live/6f1c8270-bba6-11f0-a7cb-89e3637e20db.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.czx075n8gn2t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Aczx075n8gn2t]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Media]

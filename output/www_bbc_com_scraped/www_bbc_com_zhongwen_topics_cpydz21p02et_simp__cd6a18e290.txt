@@ -1,0 +1,123 @@
+URL        : https://www.bbc.com/zhongwen/topics/cpydz21p02et/simp
+TITLE      : 唐纳德·特朗普 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (97 words, 88 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+唐纳德·特朗普
+伊朗与美国难以维持停火的四大原因
+2 小时前
+《火影忍者》：美国总统特朗普使用动漫角色引发日本舆论反弹
+4 小时前
+分析：特朗普与内塔尼亚胡想重塑中东，但可能导致长久危机
+2026年6月10日
+美国军方称已袭击伊朗 回应直升机在霍尔木兹海峡遭击落
+2026年6月9日
+分析：特朗普需要结束这场战争，但伊朗不会退让
+2026年6月2日
+医生称报告显示特朗普健康状况极佳，美国总统体检是否已成公关活动
+2026年5月31日
+美国和伊朗是接近和平，还是正在滑向战争深渊？
+2026年5月29日
+伊朗谴责美国最新军事打击严重违反停火协议
+2026年5月27日
+特朗普指示谈判代表“不要急于与伊朗达成协议” 油价大幅下跌
+2026年5月25日
+美国起诉卡斯特罗后，古巴局势的三种可能
+2026年5月22日
+5:59
+视频,
+特朗普称不乐见“台独”，台湾民众怎么看？
+, 节目全长 5,59
+2026年5月21日
+美国起诉古巴前领导人劳尔・卡斯特罗涉犯谋杀罪
+2026年5月21日
+从“定义台独”到“有所收敛”的演说：赖清德如何论述台湾主权？
+2026年5月20日
+特朗普前脚离开，普京后脚抵京：两场访问背后的中国外交密码
+2026年5月20日
+解读“中美建设性战略稳定关系”：习近平新词反映两国关系现实境遇
+2026年5月19日
+特朗普称因波斯湾国家请求，取消对伊朗新一波攻击
+2026年5月19日
+秘密警察与政治宣传：在美国监视侨民的中国特工
+2026年5月18日
+特朗普结束访华后，中俄即宣布普京下周二起对中国进行国事访问
+2026年5月18日
+特朗普发出警告后，台湾仍坚称本身就是主权独立的国家
+2026年5月17日
+特朗普访华落幕：美中各取所需，台湾、关税等未解之事走向何方？
+2026年5月16日
+MAGA运动中的中国批评者如何看待特朗普的北京之行
+2026年5月16日
+特朗普与习近平举行峰会数小时后，告诫台湾不要宣布独立
+2026年5月16日
+特朗普访华结果分析：美国盯着3B，中国盯着3T，谁占了上风？
+2026年5月15日
+1:20:14
+视频,
+直播回放：特习会、参观天坛与中南海茶叙——二次特朗普访华行程全纪录
+, 节目全长 1,20,14
+2026年5月15日
+Page
+1
+的
+40
+1
+2
+3
+4
+5
+6
+7
+40
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7754/live/e233ead0-5c48-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a16c/live/d497f740-57a7-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68fb/live/10803dd0-507d-11f1-b637-39d6d94b351f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/303e/live/c129b180-54cd-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb8d/live/ec220820-5431-11f1-97ae-1b4b9bb4c9eb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b47/live/14febc40-5a9d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5920/live/b04ea7c0-64e1-11f1-bac9-d90357f227c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08db/live/a5895d30-5db6-11f1-8b6d-5b89cbb85786.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fde5/live/b21cc5d0-504d-11f1-a712-bdb9a88fa140.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68ff/live/376628f0-506f-11f1-8c42-ed39d04e1525.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be06/live/8e64c820-51c6-11f1-a719-87164179ee6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b3f/live/fab5e450-513f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/93cb/live/2dacec40-504c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf0c/live/1b858c40-50d1-11f1-8186-db3f37d9f863.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c3d/live/dc634240-553b-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d9b/live/262a2000-6550-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/671d/live/60e1c5b0-5428-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fa3/live/04d9f100-5335-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce71/live/6052f140-5109-11f1-b332-0d15aaaa8302.jpg.webp
+  ... and 5 more

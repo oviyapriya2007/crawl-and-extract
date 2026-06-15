@@ -1,0 +1,52 @@
+URL        : https://www.bbc.com/news/live/crm02jm1dezt
+TITLE      : Voting for committee conveners opens, FMQs and ministerial statement - BBC News
+SCRAPED    : 2026-06-11T15:18:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (540 words, 37 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+Our coverage comes to a closepublished at 15:52 BST 9 June
+That concludes our live coverage of the Scottish Parliament on Tuesday 9 June.
+We'll be back with FMQs from opposition party leaders on Thursday at 14:00.
+Thanks for joining us.
+Ahead of FMQs, Presiding Officer Kenneth Gibson announced that voting for the parliament's new committee chairs had begun
+John Swinney faced questions from backbench members during First Minister's Questions
+Opposition party leaders will get their chance to put questions to the first minister on Thursday afternoon
+After FMQs, Climate Action Secretary Gillian Martin delivered a statement on the Greenhouse Gas Emissions statistics for 2024
+Our coverage comes to a closepublished at 15:52 BST 9 June
+15:52 BST 9 JuneThat concludes our live coverage of the Scottish Parliament on Tuesday 9 June.
+We'll be back with FMQs from opposition party leaders on Thursday at 14:00.
+Thanks for joining us.
+Greenhouse Gas Emissions Statistics 2024 statementpublished at 15:09 BST 9 June
+15:09 BST 9 JuneClimate Action Secretary Gillian Martin will now deliver a statement on the Greenhouse Gas Emissions statistics for 2024.
+Scotland's planet-warming emissions have reduced but progress has continued to slow, the new figures show.
+The amount of greenhouse gases produced by the country in 2024 fell by 1% compared to the previous year.
+It is almost half of the reduction seen in 2023, when emissions fell by 1.9%.
+Backbench FMQs beginspublished at 14:38 BST 9 June
+14:38 BST 9 JuneWe now come to backbench FMQs, where First Minister John Swinney will answer questions from MSPs.
+General questionspublished at 14:13 BST 9 June
+14:13 BST 9 JuneWe now move to general questions and it looks like FMQs will be delayed beyond the anticipated start time of 14:30.
+We'll bring you the entire proceedings, so stick with us.
+Results of convener elections to be announced tomorrowpublished at 14:12 BST 9 June
+14:12 BST 9 JunePresiding Officer Kenneth Gibson has read out all the nominations to be convener of Holyrood's committees.
+As every nomination led to an objection from at least one MSP the election will be conducted by secret ballot.
+The elections will take place in Committee Room 5 located outside the chamber on the first floor.
+The polling station will be open from 2.30pm to 7.00pm tonight.
+The results will be announced in the chamber at the start of business on Wednesday afternoon.
+Election of conveners and general questionspublished at 14:04 BST 9 June
+14:04 BST 9 JuneBefore we get to backbench FMQs, the election of conveners will take place following Time for Reflection.
+Then general questions need to be asked, so we may come to FMQs a little later than the scheduled 14:30.
+You can watch all the proceedings here with us just press the watch live icon at the top of the page.
+Welcomepublished at 13:56 BST 9 June
+13:56 BST 9 JuneGood afternoon and welcome to our live coverage of First Minister's Questions on Tuesday 9 June.
+John Swinney will face questions from backbench MSPs for half an hour from around 14.30.
+This is part of an overhaul of FMQs instigated by Presiding Officer Kenneth Gibson.
+You can follow events in the chamber by clicking on the Watch live icon at the top of this page.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5d70/live/327f5060-631a-11f1-84c6-7f964ce6792b.jpg

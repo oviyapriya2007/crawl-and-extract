@@ -1,0 +1,115 @@
+URL        : https://www.bbc.com/uzbek/topics/cjgn7n7v3yjt/cyr
+TITLE      : Технология - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:49:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (343 words, 80 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Жорий саҳифа,
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Жорий саҳифа,
+Технология
+Технология
+Кимга ишонасиз, шифокоргами ё Chatbot сунъий интеллектга?
+5 июн 2026
+Энди ҳамма эркак ота бўлиши мумкин: яширин сперма қандай топилади?
+3 июн 2026
+Эрон учун Лего услубида сунъий интеллект видеоларни яратаётган шахс билан суҳбатлашдик. Мутахассисларга кўра, бу – кучли пропаганда
+21 май 2026
+"Марказий Осиёда рақамли қатағон кенгаймоқда"
+18 май 2026
+Хитой дунё бозорларини қандай эгалламоқда?
+18 май 2026
+Caravan Group иши Янги Ўзбекистон учун синовми? Кремл Ўзбекистонга таъсирини текширдими?
+24 апрел 2026
+Кремлнинг Интернет жиловини сиқишидан россияликлар норозилар
+24 апрел 2026
+Одамзод фазода озиқ-овқат етиштирмоқчи. Фақат қандай қилиб?
+20 апрел 2026
+АҚШ ва Хитой: Энди атом қуроли пойгаси ўрнида сунъий интеллект уруши бошланган. Ким ютади?
+17 апрел 2026
+Симсиз қулоқчинлар қанчалик зарарсиз?
+11 апрел 2026
+Киберхавфсизлик мутахассиси: Ўзбекистонда маълумот асосан ичкаридан сиздирилади, соҳани эса органдан чиққанлар бошқаради
+2 апрел 2026
+Сунъий идрок қандай қилиб Россия дезинформациясини янада қувватлантирмоқда?
+23 март 2026
+Эрон урушидан келаётган тасвирлар кўпи сохтами?
+14 март 2026
+Гўзаллик глобал иқтисодий кучга айланиши мумкин – Жанубий Корея буни эплади
+27 феврал 2026
+Сунъий интеллект ва одамни фарқлай оламизми?
+15 феврал 2026
+Ўзбекистон ва дунё: Энди инфлюенсерлик орқасидан доллар, доллар пул ишлаш қийин бўладими?
+8 феврал 2026
+Биз Хитой меҳмонхонасида секс билан шуғулландик, сўнг бу минглаб одамларга кўрсатилганини англадик (Видео)
+6 феврал 2026
+Ўзбекистон фуқаролари шахсий маълумотлари ўғирланди дейилмоқда: бу нега хавфли? Даркнет ўзи нима?
+3 феврал 2026
+Ҳукуматлар сирлари, йирик кучлар режалари: Дунёдаги энг кучли компютер сақланадиган махфий жойда
+2 феврал 2026
+Қурилишга ўтга чидамли модда кириб келмоқда – Бу қандай ишлайди?
+14 декабр 2025
+Олимлар инсон ҳужайраларидан қувват оладиган "тирик" компютерлар яратмоқда
+27 ноябр 2025
+Австралия 16 ёшдан кичик болаларга ижтимоий тармоқларни тақиқламоқда. Бундан Ўзбекистон ўрнак олиши мумкинми?
+24 ноябр 2025
+Янги "нефт" ёки Саудия ва БАА сунъий интеллект ёрдамида янада бойийдими?
+8 сентябр 2025
+Ўзбекистон: Лабубу жазаваси, Айдаркўлда туризм маркази, Sea Breeze тақдирини энди ким ҳал қилади?
+24 июл 2025
+саҳифа
+1
+...нинг
+5
+1
+2
+3
+4
+5
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/369b/live/5cca4d00-00f7-11f1-a8b8-bdd2c5f9bcad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9616/live/48ee9c10-e7fb-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0583/live/740dafc0-35db-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a036/live/320f3220-ec79-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0860/live/0f84c4e0-ebb6-11f0-bbde-4d6c2b8f31bb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/247c/live/c25fbc40-2e88-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b108/live/791f9a40-1eee-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a15/live/97061040-6317-11f0-b9e2-cfbce8d64ab1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbcd/live/93df4d00-3a6c-11f1-9368-ddaac8cf7f1d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7c4/live/070907f0-0352-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/696b/live/9ad35ff0-3591-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4890/live/c06b8ca0-3a29-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/684f/live/cfe405c0-1343-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0383/live/6d7ac7a0-3ff0-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be5d/live/66c7b110-3e43-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b94/live/62b4de80-52a8-11f1-9ab8-af14435162fc.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.topics.cjgn7n7v3yjt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acjgn7n7v3yjt]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/582f/live/96de67f0-e032-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d322/live/ec405a00-9f91-11f0-b9ae-cbef91e6ae73.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae0f/live/ccf0e300-1f57-11f0-b265-abe347419ae3.jpg.webp
+  ... and 5 more

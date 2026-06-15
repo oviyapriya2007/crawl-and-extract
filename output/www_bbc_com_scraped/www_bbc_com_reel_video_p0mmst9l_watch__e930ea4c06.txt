@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0mmst9l/watch
+TITLE      : These wildlife photos won funniest of the year
+SCRAPED    : 2026-06-11T15:35:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (67 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+These wildlife photos won funniest of the year
+The Nikon Comedy Wildlife Awards crowned the funniest animal photos of the year 2025. In its 11th year, Tom Sullam, co-founder of the CWPA, hopes to draw attention to conservation and animal welfare by using humour. This year's overall winner is Mark Meth-Cohn's high-fiving gorilla shot in the Virunga mountains in Rwanda.
+Video by Manuel Scheuernstuhl and Susan Pinchiaroli
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lv9dyv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lsb89f.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lk18bj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lq4wwb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lp0fhr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lg5wbb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lt05zd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m5qlkc.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mdddf8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

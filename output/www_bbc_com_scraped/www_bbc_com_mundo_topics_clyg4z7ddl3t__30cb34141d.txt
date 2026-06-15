@@ -1,0 +1,87 @@
+URL        : https://www.bbc.com/mundo/topics/clyg4z7ddl3t
+TITLE      : Elecciones presidenciales de Colombia de 2026 - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (346 words, 58 lines)
+MEDIA      : 15 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Elecciones presidenciales de Colombia de 2026
+"Es un honor darle mi apoyo": el polémico respaldo de Trump a Abelardo de la Espriella de cara a la segunda vuelta de las presidenciales en Colombia
+3 junio 2026
+Por qué Iván Cepeda denuncia que el gobierno de Ecuador interfirió en las elecciones de Colombia
+1 junio 2026
+En qué se parecen y en qué se diferencian la izquierda de Iván Cepeda y la de Gustavo Petro en Colombia
+1 junio 2026
+Cómo se compara la derecha que representa Abelardo de la Espriella con la que siempre gobernó Colombia
+1 junio 2026
+Qué necesitan De la Espriella y Cepeda para ganar en segunda vuelta y convertirse en presidente de Colombia
+1 junio 2026
+5 gráficos que muestran la Colombia que heredará el próximo presidente
+1 junio 2026
+Abelardo de la Espriella gana la primera vuelta con su nueva derecha y peleará la presidencia de Colombia frente a la izquierda de Iván Cepeda
+1 junio 2026
+Quiénes son los principales candidatos para presidir Colombia y suceder a Petro
+31 mayo 2026
+Así te lo contamos: De la Espriella y Cepeda pelearán por la presidencia de Colombia en segunda vuelta
+"El escenario se mexicanizó": cómo se transformó la violencia en Colombia y por qué sigue definiendo las elecciones
+27 mayo 2026
+Quiénes son los ganadores y los perdedores tras los resultados de las elecciones del domingo en Colombia
+9 marzo 2026
+Quiénes son los candidatos a la presidencia de Colombia y qué Congreso se encontrará el próximo mandatario tras los resultados de las legislativas
+9 marzo 2026
+Cómo la captura de Maduro y la turbulenta relación entre Trump y Petro influyen en Colombia a meses de las elecciones
+8 enero 2026
+Qué elecciones se celebran en América Latina en 2026 (y cuánto podría influir Trump en ellas)
+2 enero 2026
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/512d/live/6115d5a0-5d4a-11f1-80fe-8380fe311325.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f44e/live/43cc1390-5dce-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c895/live/d360cf60-e820-11f0-b8dc-b16f4ec0936c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d51f/live/274d5df0-5955-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.clyg4z7ddl3t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Aclyg4z7ddl3t]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Elecciones%2520presidenciales%2520de%2520Colombia%2520de%25202026]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6878/live/b1ced200-1b49-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0af/live/c023c530-5dcb-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80cf/live/84e233c0-5962-11f1-b1de-0d5db00809e5.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f898/live/83dc43a0-1be4-11f1-9a61-1b759d532334.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99ac/live/a1d062f0-5dad-11f1-a4c5-4b257c6c80eb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c882/live/adf97c20-ec9b-11f0-be98-fd0ce9c3379d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0aee/live/cb917270-5879-11f1-a7eb-b31524096734.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57e1/live/1ca92b70-5d58-11f1-a655-79fc8cc9f708.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/38ad/live/97650000-5d58-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aee4/live/4946ef20-5ef5-11f1-8b8c-6d33e1d5abb6.jpg.webp

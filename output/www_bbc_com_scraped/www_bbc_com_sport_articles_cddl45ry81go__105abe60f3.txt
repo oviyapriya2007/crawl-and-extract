@@ -1,0 +1,47 @@
+URL        : https://www.bbc.com/sport/articles/cddl45ry81go
+TITLE      : Sports quiz: How much do you know about major women's sporting events held in England? - BBC Sport
+SCRAPED    : 2026-06-11T15:45:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (158 words, 12 lines)
+MEDIA      : 35 images
+────────────────────────────────────────────────────────────
+
+What do you know about women's events in England?
+- Published
+England has hosted a lot of major women's sporting tournaments over the past 20 years - and the home side has enjoyed a lot of success in them.
+From T20 and ODI World Cups, the Women's Euros in football and World Cups in rugby league and union, netball and hockey - that's a lot of sporting action.
+What do you remember about these events? Test your knowledge in our quiz below.
+After more quizzes? Go to our dedicated Football Quizzes and Sports Quizzes pages and sign up for notifications to get the latest quizzes sent straight to your device.
+Women's T20 World Cup
+12 June to 5 July
+Ball-by-ball commentary on all 33 matches across BBC Sounds and the BBC Sport website and app, which also have live text commentary on selected games and video highlights.
+Play more quizzes
+- Published3 days ago
+- Published4 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/c976/live/ff420790-552e-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2b0f/live/82c50b10-64d1-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e5/live/38fcf5c0-641c-11f1-b1db-af71d47507d6.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/753b/live/3b5f3230-64ec-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  ... and 15 more

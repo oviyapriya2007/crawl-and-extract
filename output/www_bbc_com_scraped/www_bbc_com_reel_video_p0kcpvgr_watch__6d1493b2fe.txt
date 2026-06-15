@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0kcpvgr/watch
+TITLE      : The technology powering the iconic Sydney Opera House
+SCRAPED    : 2026-06-11T15:12:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (67 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The technology powering the iconic Sydney Opera House
+The Sydney Opera is one of the most instantly recognisable buildings in the world. It's an architectural marvel that plays host to some 2,000 shows and 11 million visitors each year. Now, at 51 years old, this UNESCO World Heritage-listed performing arts space is more sustainable than ever.
+This video is from BBC Click, the BBC’s flagship technology programme.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ml1hcn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ktkn7b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw101s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lgl26v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gsqhp0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hx7hv1.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0knz77c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kx8c6j.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ksktxt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h9f5zx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

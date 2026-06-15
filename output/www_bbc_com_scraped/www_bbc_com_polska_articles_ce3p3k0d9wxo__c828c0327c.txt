@@ -1,0 +1,71 @@
+URL        : https://www.bbc.com/polska/articles/ce3p3k0d9wxo
+TITLE      : 'Pierwsze na świecie' szczepienie z użyciem sztucznej inteligencji - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (731 words, 37 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+'Pierwsze na świecie' szczepienie zaprojektowane przez sztuczną inteligencję
+- Autor, James Gallagher
+- Stanowisko, Korespondent ds. zdrowia i nauki
+- Data publikacji
+- Czas czytania: 5 min
+Sztuczna inteligencja pomogła opracować „zupełnie nowe" szczepienie zdolne walczyć z szerokim spektrum wirusów i zapobiegać pandemiom, twierdzą naukowcy.
+Według badaczy z University of Cambridge to pierwszy przypadek w historii, gdy aktywny składnik szczepionki został w całości zaprojektowany przez sztuczną inteligencję, a następnie przetestowany na ludziach.
+Preparat ma chronić przeciw koronawirusom - w tym wszystkim wariantom Covid-19 - a także wirusom, które dziś zarażają zwierzęta, ale w przyszłości mogą wywołać kolejną pandemię.
+Badacze rozpoczęli już prace nad odrębnymi szczepionkami przeciw grypie i wirusowi Eboli.
+Szczepienia uczą organizm rozpoznawać infekcje, by pomóc mu skuteczniej z nimi walczyć.
+Ponieważ część wirusów mutuje, niektóre szczepionki szybko tracą skuteczność. To dlatego szczepienia przeciwko Covid-19 i grypie sezonowej wymagają regularnych aktualizacji.
+„Zawsze jesteśmy o krok w tyle," mówi prof. Jonathan Heeney z University of Cambridge.
+Dodaje, że jego zespół „stara się wyprzedzić sytuację" - i to na tyle, by zapewnić ochronę przed nowymi ogniskami choroby lub pandemiami.
+Jak działa nowe szczepienie?
+Szczepienia opracowuje się zwykle w oparciu o aktualny szczep wirusa.
+Tym razem naukowcy z Cambridge wykorzystali kody genetyczne pochodzące z różnych koronawirusów, zidentyfikowanych w ramach prewencyjnych badań nad potencjalnie groźnymi patogenami.
+Sztuczna inteligencja przeanalizowała kody genetyczne, a następnie zaprojektowała „superantygen". To substancja zdolna wzmocnić nasz układ odpornościowy do tego stopnia, by chronił przed całą rodziną wirusów – nawet w przypadku pojawienia się mutacji lub nowych infekcji przenoszonych ze zwierząt na ludzi.
+Antygeny to kluczowe składniki szczepień: to one instruują układ odpornościowy, co powinien zwalczać.
+Według Heeney'a to pierwszy przypadek w historii, gdy w badaniach klinicznych na ludziach wykorzystano antygen zaprojektowany przez sztuczną inteligencję.
+Korzyści z tej technologii „zaskoczyły nas wszystkich," powiedział Heeney. „To niesamowite, co możemy dzięki niej osiągnąć dla dobra ludzkości".
+„Chodzi o tworzenie szczepień, które ochronią nas nie tylko przed istniejącymi wirusami, ale też przed potencjalnymi przyczynami kolejnych epidemii lub chorób," tłumaczy Heeney.
+„To zasadnicza zmiana w podejściu do przygotowania do pandemii".
+By ocenić bezpieczeństwo nowego szczepienia, przeprowadzono badanie kliniczne z udziałem 39 osób. Oddzielne badanie - obejmujące około 200 uczestników - miało ustalić, jak silnie stymuluje ono układ odpornościowy.
+Wyniki opublikowano w czasopiśmie Journal of Infection. Choć wynika z nich, że wpływ szczepienia na układ odpornościowy był „niewielki", projekt budzi entuzjazm społeczności naukowej.
+Prof. Saul Faust, który przeprowadził część badań na University of Southampton, stwierdził, że pomysł wykorzystania sztucznej inteligencji do tworzenia szczepień „zdecydowanie ma potencjał".
+„Najciekawsze jest to, że ta technologia znacznie lepiej radzi sobie z opracowywaniem szczepionek na wypadek potencjalnych pandemii, [w których] wirusy ulegają mutacjom," powiedział prof. Faust w rozmowie z BBC News.
+Zespół z Cambridge bada już na zwierzętach uniwersalne szczepienia przeciwko grypie sezonowej, które nie wymagałyby corocznych aktualizacji. Kolejne badania na zwierzętach dotyczą szczepienia przeciwko ptasiej grypie H5N1. Opracowano je na wypadek, gdyby atakujący dziś ptaki wirus wywołał pandemię wśród ludzi.
+Naukowcy pracują też nad szczepionką przeciwko wirusowym gorączkom krwotocznym, w tym wirusom Ebola. (Obecną epidemię Eboli w Demokratycznej Republice Konga wywołał szczep wirusa, na który nie ma jeszcze szczepienia.)
+Prof. Andy Pollard - dyrektor Oxford Vaccine Group, który nie brał udziału w projekcie - ocenia, że nowy rodzaj szczepień dostarczył obiecujących wyników w badaniach na zwierzętach.
+„To fascynujące dane. Nikt nie przewidziałby, że uda się uzyskać takie reakcje immunologiczne," powiedział w rozmowie z BBC News.
+Zdaniem Pollarda prawdziwym sprawdzianem dla nowej technologii będą badania na ludziach. Układ odpornościowy myszy laboratoryjnych znacznie różni się od naszego, naznaczonego latami walk z infekcjami.
+Pollard ocenia, że narzędzia oparte na sztucznej inteligencji mogą doprowadzić do przełomu w badaniach nad szczepieniami. Jeśli będą w stanie trafnie przewidzieć reakcję układu odpornościowego na daną szczepionkę, mogą znacznie przyspieszyć rozwój medycyny i przyczynić się do „ratowania życia".
+Prof. Marian Knight, dyr. naukowa brytyjskiego Narodowego Instytutu Badań nad Zdrowiem i Opieką, powiedziała: „Niezwykły sukces badania nad 'superantygenem' zaprojektowanym przy użyciu sztucznej inteligencji to milowy krok ku zapewnieniu szerokiej i długotrwałej ochrony przed wirusami".
+Brytyjski minister nauki Patrick Vallance powiedział: „To kolejny naukowy sukces Brytyjczyków i doskonały przykład na to, że połączenie sztucznej inteligencji z naszym doświadczeniem badawczym pozwala opracować nowe metody leczenia".
+„Pierwsze badania na ludziach przyniosły pozytywne wyniki - dlatego praca ta może pomóc w szybszym opracowaniu szczepionek, co w dłuższej perspektywie przyniesie korzyści ludziom na całym świecie".
+Tekst został napisany i sprawdzony przez dziennikarzy BBC. Przy tłumaczeniu użyto narzędzi AI, w ramach projektu pilotażowego.
+Edycja: Joanna Kozłowska
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b87f/live/33638160-192c-11f0-869a-33b652e8958c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5399/live/5dceca40-6066-11f1-89f7-47e36b8faab0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/48b8/live/214b6940-604b-11f1-8640-4d9d14baae43.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/301a/live/22a44db0-5d86-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2a7f/live/ca9a5ee0-4ece-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ed7d/live/17dde430-13cc-11f1-b048-c9424b2cf5fd.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4d3f/live/d3d89e40-4956-11f1-91ca-0f2f4e61b132.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.ce3p3k0d9wxo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ace3p3k0d9wxo]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[&#x27;Pierwsze%2520na%2520%C5%9Bwiecie&#x27;%2520szczepienie%2520z%2520u%C5%BCyciem%2520sztucznej%2520inteligencji]&amp;x11=[2026-06-08T06%3A04%3A35.995Z]&amp;x12=[2026-06-08T06%3A04%3A35.995Z]&amp;x13=[Coronavirus%2Bpandemic~Coronavirus%2Bvaccines~Vaccination~Health~Medical%2Bresearch]&amp;x14=[5fe79b8d-56e5-4aff-8b05-21f9ad731912~67634070-62db-491e-8bb4-434f21123d6d~7e89ce05-b3da-4ead-b917-446e4c1a26c4~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2~eb277d57-53fc-4859-b210-778a1941dd7d]&amp;x17=[Coronavirus%2Bpandemic~Coronavirus%2Bvaccines~Vaccination~Health~Medical%2Bresearch]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7617/live/0a92d310-4d21-11f1-894d-1b54d8c2d924.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/65f1/live/9d18e0a0-6066-11f1-89f7-47e36b8faab0.jpg.webp

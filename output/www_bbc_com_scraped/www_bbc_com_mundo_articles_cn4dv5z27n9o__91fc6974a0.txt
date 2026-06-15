@@ -1,0 +1,52 @@
+URL        : https://www.bbc.com/mundo/articles/cn4dv5z27n9o
+TITLE      : Matan a 5 policías en Michoacán en vísperas de la inauguración del Mundial en México - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (377 words, 21 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+Matan a 5 policías en Michoacán en vísperas de la inauguración del Mundial en México
+- Autor, Redacción
+- Título del autor, BBC News Mundo
+- Fecha de publicación
+- Tiempo de lectura: 3 min
+Cinco policías mexicanos murieron a tiros y otros cinco resultaron heridos en el estado de Michoacán el miércoles, un día antes de que se celebre la inauguración del Mundial en Ciudad de México.
+Las autoridades locales informaron que los agentes fueron atacados por agresores desconocidos en una región indígena de Michoacán, en el oeste de México, afectada por la violencia de los carteles del narco.
+La camioneta en la que viajaban los funcionarios policiales fue acribillada a balazos, según las imágenes obtenidas por la agencia de noticias AFP.
+El ataque tuvo lugar en el municipio de Nahuatzen, una región habitada por el pueblo purépecha donde opera el poderoso Cartel Jalisco Nueva Generación (CJNG).
+Esta organización es conocida como el cartel más poderoso de México y uno de los grupos criminales más violentos del mundo.
+Su líder, Nemesio Oseguera Cervantes alias "El Mencho", murió en febrero durante una operación del ejército mexicano.
+Previamente, el asesinato del alcalde de Uruapan, Carlos Manzo, en noviembre de 2025 provocó una ola de rechazo y cuestionamientos contra el gobierno federal.
+Manzo, de 40 años, le había pedido al gobierno de la presidenta de México, Claudia Sheinbaum, apoyo para enfrentar al crimen organizado en Michoacán.
+Morelia, la capital del estado, se encuentra a 300 kilómetros tanto de Ciudad de México como de Guadalajara, dos de las ciudades que serán sede del Mundial 2026.
+El Departamento de Seguridad del estado afirmó que la policía busca a los autores del ataque.
+Por el momento, el gobierno de México insiste en que no hay ninguna amenaza contra la seguridad de los aficionados que acudan a los partidos de fútbol.
+México será anfitrión del Mundial junto con Canadá y Estados Unidos.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+También puedes seguirnos en YouTube, Instagram, TikTok, X, Facebook y en nuestro nuevo canal de WhatsApp.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.cn4dv5z27n9o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acn4dv5z27n9o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Matan%2520a%25205%2520polic%C3%ADas%2520en%2520Michoac%C3%A1n%2520en%2520v%C3%ADsperas%2520de%2520la%2520inauguraci%C3%B3n%2520del%2520Mundial%2520en%2520M%C3%A9xico]&amp;x11=[2026-06-11T02%3A12%3A55.328Z]&amp;x12=[2026-06-11T02%3A12%3A55.328Z]&amp;x13=[Violence%2Bin%2BMexico~Mexico~Drugs%2Btrade~Culture~Crime%2Band%2Bviolence%2Bin%2BLatin%2BAmerica~Latin%2BAmerica]&amp;x14=[3751e671-900f-48e1-983e-4fa6c63f30f1~3deb0e53-87ed-4c7d-97c8-d53b5ab50359~4b4cca1c-d458-4310-819e-dd48572b12c4~6a73afa3-ea6b-45c1-80bb-49060b99f864~b58f71c3-7470-4d1f-ac0a-b05ce8a5b57a~e0d04166-b92f-468e-9e68-d5f9330e6ae7]&amp;x17=[Violence%2Bin%2BMexico~Mexico~Drugs%2Btrade~Culture~Crime%2Band%2Bviolence%2Bin%2BLatin%2BAmerica~Latin%2BAmerica]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/faa7/live/03a7aba0-10d3-11f1-97cc-8b3c62c7814d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7d52/live/663bce20-653a-11f1-8930-2fc51b460c39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0e20/live/a7b0a930-6539-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/365d/live/74300870-b8e2-11f0-8cb9-9b84038595ed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp

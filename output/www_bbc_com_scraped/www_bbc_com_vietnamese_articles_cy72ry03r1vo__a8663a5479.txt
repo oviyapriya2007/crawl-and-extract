@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/vietnamese/articles/cy72ry03r1vo
+TITLE      : Vì sao virus từ động vật lây sang người ngày càng nhiều? - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (86 words, 5 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+Vì sao virus từ động vật lây sang người ngày càng nhiều?
+Vì sao virus từ động vật lây sang người ngày càng nhiều?
+Được đăng
+Các nhà khoa học dự báo đại dịch tiếp theo nhiều khả năng sẽ bắt nguồn từ một loại virus có nguồn gốc động vật. Các đợt bùng phát dịch bệnh kiểu này đang ngày càng xảy ra thường xuyên hơn.
+Vì sao điều đó đang diễn ra và bằng cách nào mà mầm bệnh có thể lây sang người?
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8550/live/84d41d90-5f42-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee35/live/2c0a8a70-5f40-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8a79/live/ddbe4530-5e8d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/cb0d/live/b47a06a0-5eba-11f1-8f3a-6f397d93ceb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.articles.cy72ry03r1vo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acy72ry03r1vo]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[V%C3%AC%2520sao%2520virus%2520t%E1%BB%AB%2520%C4%91%E1%BB%99ng%2520v%E1%BA%ADt%2520l%C3%A2y%2520sang%2520ng%C6%B0%E1%BB%9Di%2520ng%C3%A0y%2520c%C3%A0ng%2520nhi%E1%BB%81u%3F]&amp;x11=[2026-06-03T11%3A58%3A53.877Z]&amp;x12=[2026-06-03T11%3A58%3A53.877Z]&amp;x13=[Health]&amp;x14=[c4794229-7f87-43ce-ac0a-6cfcd6d3cef2]&amp;x17=[Health]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d408/live/94056a30-64bf-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8b/live/a80cfbc0-598d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2c96/live/bd99f610-5ec8-11f1-9a1b-293f5ae3cc4e.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

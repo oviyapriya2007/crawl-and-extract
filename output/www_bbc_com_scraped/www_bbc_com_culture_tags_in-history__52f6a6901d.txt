@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/in-history?page=5
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:51:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (362 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+In History22 Sep 2025How 'shocking' musical Hair escaped UK censorshipThe play was infamous for its nude scene, but other aspects were just as radical. In 1968, its director told the BBC how it had fallen foul of an outdated censorship law.22 Sep 202515 Sep 2025The tiny island seized by Britain to foil the USSRIn 1955, the British Empire planted the Union flag in its last piece of territory – a bleak, uninhabited rock. A Royal Navy commander told the BBC about securing Rockall.15 Sep 20258 Sep 2025How Goodfellas reinvented the gangster filmMartin Scorsese's crime epic was released 35 years ago. In 1990, the director and his stars, Robert De Niro and Ray Liotta, revealed its secrets to the BBC.8 Sep 20251 Sep 2025The 1957 homosexuality report that divided the UKWhen the Wolfenden Report was published 68 years ago this week, it pushed for decriminalising male homosexuality – but it also led to a crackdown on sex workers.1 Sep 202525 Aug 2025The man who turned The Beatles into superstarsBrian Epstein guided the Fab Four from the Cavern Club to global fame. When he died 58 years ago this week, the band was left suddenly adrift.25 Aug 202518 Aug 2025The CIA spy shot down over Russia in 1960On 19 August 1960, a Moscow court handed a US airman, Francis Gary Powers, a 10-year sentence. The BBC reported on what became a Cold War diplomatic disaster.18 Aug 202511 Aug 2025How a 2003 blackout brought New York to a haltOn 14 August 2003, 22 years ago this week, the electricity cut out for more than 50 million people in the US and Canada. The BBC was in New York City when the lights went out.11 Aug 20254 Aug 2025The shocking murders that sparked change in the USIn August 1964, three civil rights activists were found dead in the Deep South. The public's response provided the impetus for new civil rights legislation in America.4 Aug 202528 Jul 2025The F1 driver who survived a devastating crashThe F1 champion Niki Lauda had a near-fatal accident in Germany in August 1976. After defying all expectations, he told the BBC in 1977 how he willed himself to stay alive.28 Jul 20251...4567...11
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ly0hb2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lrv82r.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lx1kkt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m3lftq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m2x1xl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lzt1pt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lvmh0g.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ltcbpm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m1k100.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

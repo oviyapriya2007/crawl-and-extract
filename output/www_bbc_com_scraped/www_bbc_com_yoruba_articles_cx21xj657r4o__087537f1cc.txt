@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/yoruba/articles/cx21xj657r4o
+TITLE      : Taa ni Kingsley Chinda tó kúrò ní ẹgbẹ́ òṣèlú PDP lọ sí APC láti du ipò gómìnà ní ìpínlẹ̀ Rivers? - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (407 words, 16 lines)
+MEDIA      : 30 images
+────────────────────────────────────────────────────────────
+
+Ta ni Kingsley Chinda tó kúrò ní ẹgbẹ́ òṣèlú PDP lọ sí APC láti du ipò gómìnà ní ìpínlẹ̀ Rivers?
+Adari ẹgbẹ oṣelu to kere julọ nile igbimọ aṣojuṣofin, Kingsley Chinda, ti fi ẹgbẹ oṣelu PDP silẹ lati darapọ mọ ẹgbẹ oṣelu APC.
+Ninu lẹta kan ti Kingsley Chinda kọ sile ọhun lọjọ kẹtalelogun, oṣu Kẹrin, ọdun 2026 yii amọ ti wọn ka ninu ile ọhun lana ọjọ keji, oṣu Kẹfa, ọdun 2026 lo ti fidi ọrọ naa lede.
+Lẹyin to kuro ninu ẹgbẹ oṣelu PDP lo kọwe fi ipo silẹ gẹgẹ bii adari awọn ọmọ ẹgbẹ oṣelu to kere julọ ninu ile ọhun.
+Chinda, to jẹ korikosun minisita fun FCT, Nyesom Wike ni wọn ti fun ni tikẹẹti lati dije du ipo gomina ipinlẹ Rivers lọdun 2027.
+Bo tilẹ jẹ pe oun nikan lo n du ipo naa, ọgọrọ awọn ọmọ ẹgbẹ ọhun lo tu jade lati wa dibo wọn fun.
+Ohun to yẹ ki o mọ nipa ọkunrin naa ree
+Ọjọ kẹrinlelogun, oṣu Kẹta, ọdun 1966 ni wọn bi Chinda si idile Oloye Thompson Worgu Chinda ati Caroline Ihuchi Chinda.
+Chinda lọ sile ẹkọ St. Marks State School Elelenwo ko to tẹsiwaju ẹkọ rẹ nile ẹkọ Municipal Council School I, Orogbum.
+Nigba to kuro nibẹ, o lọ si Stella Maris College, Port Harcourt lọdun 1979 ko to tun lọ si Rivers State School of Basic Studies laarin ọdun 1984 si ọdun 1986.
+Lati ibẹ lo ti lọ si Rivers State University of Science & Technology, Nkpolu, Port Harcourt lati kẹkọọ nipa imọ ofin to si kawe jade pẹlu maaki '3rd class.'
+Fasiti lo ti bẹrẹ oṣelu lẹyin to darapọ mọ ẹgbẹ akẹkọọ National Association of Nigerian Students (NANS).
+Lọdun 2008, gomina ipinlẹ Rivers, Chibuike Rotimi Amaechi yan an gẹgẹ bii kọmiṣọna fun ọrọ ayika, lati asiko naa lo ti n goke agba ninu oṣelu ipinlẹ ọhun.
+Awọn mii to fi ẹgbẹ oṣelu kan silẹ lọ omiran nile aṣojuṣofin
+Anthony Adebayo Adepoju, to n ṣoju Ibarapa nipinlẹ Oyo kuro ni PDP lọ si APM, Adedeji Stanley Olajide to n ṣoju Ibadan North-West/Ibadan South kuro ni PDP lọ si APM nigba ti Makanjuola Sunday Ojo to n ṣoju Ogo-Oluwa/Surulere kuro ni PDP lọ si ẹgbẹ APM.
+Bakan naa, Najimdeen Oyeshina Oyedeji, to n ṣoju Iseyin/Itesiwaju/Kajola/Iwajowa; Folajimi Oyekunle, to n ṣoju Ibadan North; Abass Adekunle Adigun, to n ṣoju Ibadan North-East/Ibadan South-East ti gbogbo wọn wa lati ipinlẹ Oyo ni wọn ti kuro ni PDP lọ si APM.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3f66/live/eface7b0-60d6-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6169/live/a6127f30-655d-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1dcf/live/36b29d60-5e86-11f1-82d1-3f140356d043.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ed68/live/43961290-5e96-11f1-926a-77cd300adf90.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.cx21xj657r4o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acx21xj657r4o]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Taa%2520ni%2520Kingsley%2520Chinda%2520t%C3%B3%2520k%C3%BAr%C3%B2%2520n%C3%AD%2520%E1%BA%B9gb%E1%BA%B9%CC%81%2520%C3%B2%E1%B9%A3%C3%A8l%C3%BA%2520PDP%2520l%E1%BB%8D%2520s%C3%AD%2520APC%2520l%C3%A1ti%2520du%2520ip%C3%B2%2520g%C3%B3m%C3%ACn%C3%A0%2520n%C3%AD%2520%C3%ACp%C3%ADnl%E1%BA%B9%CC%80%2520Rivers%3F]&amp;x11=[2026-06-03T13%3A21%3A25.982Z]&amp;x12=[2026-06-03T13%3A21%3A25.982Z]&amp;x13=[Nigeria%2Bpolitics~All%2BProgressives%2BCongress~PDP%2B(People&#x27;s%2BDemocratic%2BParty)]&amp;x14=[7d65828a-85c1-41f4-96cf-c758da75e401~95ef5951-ee2e-44a8-a085-30b8864691e8~ec967b16-2b0d-49bb-8395-a4d68079a257]&amp;x17=[Nigeria%2Bpolitics~All%2BProgressives%2BCongress~PDP%2B(People&#x27;s%2BDemocratic%2BParty)]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8914/live/68a63d40-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  ... and 10 more

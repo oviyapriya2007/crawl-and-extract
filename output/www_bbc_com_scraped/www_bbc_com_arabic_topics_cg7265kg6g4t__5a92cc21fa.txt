@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/arabic/topics/cg7265kg6g4t
+TITLE      : السياحة - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (393 words, 85 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+عربي
+إذهب الى المحتوى
+رئيسية
+شاهد
+استمع
+أقسام
+رئيسية
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+السياحة
+السياحة في إسبانيا تسجل أرقاماً قياسية، ما هو دور اضطرابات الشرق الأوسط؟
+8 يونيو/ حزيران 2026
+هل يسعى المغرب لجذب السياح إلى الصحراء الغربية؟
+26 مايو/ أيار 2026
+هل تتأثر السياحة في تركيا بأزمة وقود الطائرات العالمية؟
+12 مايو/ أيار 2026
+فيروس هانتا: السفينة التي تشهد تفشياً تتجه إلى جزر الكناري
+7 مايو/ أيار 2026
+الرباط: ماذا نعرف عن المدينة الساحرة التي أغفلها ضجيج السياح؟
+31 مارس/ آذار 2026
+هل توشك أختام جوازات السفر على الاختفاء؟
+22 ديسمبر/ كانون الأول 2025
+معرض يتيح للمُهتمين خوض تجربة كارثة "تايتانيك"، فكيف بدت المغامرة؟
+20 ديسمبر/ كانون الأول 2025
+كيف ينتهي المطاف بحقيبتك المفقودة للعرض للبيع في ألاباما؟
+16 ديسمبر/ كانون الأول 2025
+ماذا سيُميّز السفر في عام 2026؟
+6 ديسمبر/ كانون الأول 2025
+كيف أعادت الفراشات الحياة البرية إلى أرض قاحلة؟
+24 نوفمبر/ تشرين الثاني 2025
+تفاصيل مذهلة عن فندق فاخر عمره 300 عام في النمسا يعمل بالطاقة المولدة من الأشجار
+22 نوفمبر/ تشرين الثاني 2025
+حفل زفاف داخل "مغارة جعيتا" يشعل غضب اللبنانيين: "ترف طبقي أم استهتار بمعلم طبيعي"؟
+4 نوفمبر/ تشرين الثاني 2025
+السيسي: المتحف المصري الكبير جاء نتيجة تعاون دولي واسع
+1 نوفمبر/ تشرين الثاني 2025
+من هو المصري الذي فاز برئاسة اليونسكو؟
+6 أكتوبر/ تشرين الأول 2025
+شواطئ مغلقة وبحر جائع: لماذا يبتلع بحر الإسكندرية ضيوفه كل صيف؟
+6 سبتمبر/ أيلول 2025
+سياح روس على شواطئ كوريا الشمالية قرب منصات الصواريخ
+24 أغسطس/ آب 2025
+سجن سائحين سعوديين في أذربيجان
+22 أغسطس/ آب 2025
+زيارة المعالم الطبيعية المهددة بالاختفاء بسبب تغير المناخ، قد تكون سبباً في تأخر الضرر، كيف ذلك؟
+15 أغسطس/ آب 2025
+الاستثمارات القطرية في "رأس علم الروم" المصرية تثير تفاعل مستخدمي وسائل التواصل الاجتماعي
+23 يوليو/ تموز 2025
+مصرع العشرات في غرق قارب سياحي بفيتنام
+20 يوليو/ تموز 2025
+تعرّف على الجانب الأجمل من إيطاليا الذي يجهله السياح
+9 يوليو/ تموز 2025
+6:11
+فيديو,
+الإعلامي السوري موسى العمر يعلن عن استثمارات ضخمة في جبل قاسيون على طريقة "بوليفارد" ويحدث جدلا واسعا
+, المدة 6,11
+20 يونيو/ حزيران 2025
+كيف يغيّر انتخاب الباباوات ملامح مدنهم ويجعلها وجهات سياحية؟
+17 مايو/ أيار 2025
+كيف تبدو الحياة في أسعد دولة في العالم؟
+19 أبريل/ نيسان 2025
+صفحة
+1
+من
+14
+1
+2
+3
+4
+5
+6
+7
+14
+التالي
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/75a3/live/882ede90-3279-11f0-96c3-cf669419a2b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1649/live/1907b780-6347-11f1-81a3-11c500fa26e7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/788c/live/1ec01330-c8dc-11f0-93a0-1fd8e814588c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/baae/live/aecf4b00-7f74-11f0-ab3e-bd52082cd0ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a151/live/7319ee50-5442-11f1-be9a-315565996c62.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/43d4/live/96307780-a2e3-11f0-ba2e-7d74c4f6f1cb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2531/live/73feae00-d035-11f0-9fb5-5f3a3703a365.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0843/live/68047b00-2d25-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94b3/live/043f69d0-b765-11f0-b8ce-31e36e4a3dbe.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8648/live/3b8ef470-4de5-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b99/live/d4c8d1b0-6538-11f0-beba-794555c26fe6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c281/live/d379d310-4df8-11f0-8c47-237c2e4015f5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e84d/live/c2acb5c0-7918-11f0-a975-cb151ca452f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/72e3/live/46bba0c0-49f6-11f1-a9e7-0f8f590f205b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5bb/live/657df160-bd3e-11f0-854c-f795c595bee6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/92c4/live/db6af3a0-1c7b-11f0-a455-cf1d5f751d2f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f4a/live/840e7f20-df47-11f0-b67b-690eb873de1b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.cg7265kg6g4t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg7265kg6g4t]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f26b/live/55d8b9d0-671b-11f0-8139-991899391ed8.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0008/live/22ec1920-dcf2-11f0-aae2-2191c0e48a3b.jpg.webp
+  ... and 5 more

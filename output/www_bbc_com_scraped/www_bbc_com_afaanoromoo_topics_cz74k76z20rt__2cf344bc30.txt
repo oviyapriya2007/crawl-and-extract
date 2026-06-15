@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cz74k76z20rt
+TITLE      : Yunaayitid Kiingidam - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (365 words, 81 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Yunaayitid Kiingidam
+US, UK fi Awustiraaliyaan diroonii bishaan jala deemu hojjechuufi
+31 Caamsaa 2026
+Raashiyaan bu'uuraalee misoomaa fi dimokiraasii keenya haleeluuf cimsitee hojjechaa jirti- UK
+27 Caamsaa 2026
+Ijoolleen dhiiraa lama shamarree waggaa 16 gudeedan maaliif akka hin hidhamne murtaa'e?
+24 Caamsaa 2026
+Tapha murteessaa Arsenaal v Barnilee, waancaa FA Cup, Siitii v Chelasii eegamu dabalatee tilmaamni kennameera
+15 Caamsaa 2026
+Arsenaal v West Haam, Liiverpuul v Chelsii eegaman dabalatee tilmaama Piriimer Liigii torban kanaa
+8 Caamsaa 2026
+Gosoota kaansarii 11 dargaggoota irratti dabalaa jiran - saayintiistonni sababoota isaa akeekaniiru
+3 Caamsaa 2026
+Everten v Maan Siitii, Arsenaal v Fuulhaam, Man Yunaayitid v Liiverpuul dabalatee tilmaama Piriimer Liigii
+1 Caamsaa 2026
+Tigist Maaraatoonii Landanitti riikardii cabsuuf akka yaadde BBC'tti dubbatte
+25 Ebla 2026
+Arsenaal v Niwukasil fi tilmaama Piriimer :Liigiifi taphoota FA Cup
+24 Ebla 2026
+Torban murteessaa Piriimer Liigii: Tilmaama Maan Siitii V Arsenaal fi kaan
+17 Ebla 2026
+Peep Gaardiyoolaan waa'ee Arsenaalii fi waancaa Piriimer Liigii mo'achuu maal jedhe?
+13 Ebla 2026
+Morkii Arsenaal-Cheelsiifi taphoota Piriimerliigii eegaman
+27 Guraandhala 2026
+Dhirsaafi niitiin doqdoqqeen Iraan qaxxaamuraa osoo jiranii qabaman waayee mana hidhaa biyyattii maal jedhu?
+20 Guraandhala 2026
+Fedhii saalqunnamtii dhabuuf testostirooniin fala ta'amoo hin ta'u?
+19 Guraandhala 2026
+Summiin raachaa mormituun Puutin, Aleeksii Naavaalnii, ittiin ajjeefame maali?
+17 Guraandhala 2026
+Awurooppaan qabsoof qophaawuu qabdi- MM UK Kiir Istaarmar
+15 Guraandhala 2026
+Abbaan qabeenyaa Maan Yunaayitid "godaantonni UK koloneeffataniiru" jechuun dheekkamsa kaase
+12 Guraandhala 2026
+Tilmaama Piriimer Liigii: Arsenaal v Sanderlaand, Yunaatid v Tootenhaam, Liiverpuul v Siitii, eenyu mo'a?
+6 Guraandhala 2026
+Sanadi yakkamaa saal-qunnamtii Eppistiin namoota siyaasaa UK fi Noorway raasaa jira
+2 Guraandhala 2026
+Tiraamp 'Chaayinaa waliin waliigaltee uumuun balaa itti fida' jechuun UK akeekkachiise
+30 Amajjii 2026
+Dubartii beekamtii ishee malee dhoksaan viidiyoo TikTok'f waraabamte, onlaayiniirratti salphatte
+24 Amajjii 2026
+Zahaa Hadiid: Arkiteektii jabduu Buufata Xiyyaaraa Bishooftuu duuba jirtu
+21 Amajjii 2026
+Iraan ollootashee yoo akeekkachiistu US loltootasheef ajaja dabarsite
+Shah hanga Ayaatollaa: Seenaa Warraaqsa Iraan duuba maaltu jira?
+15 Amajjii 2026
+Page
+1
+Keessaa
+34
+1
+2
+3
+4
+5
+6
+7
+34
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f234/live/ce9d5140-406f-11f1-aa6c-d18106efa60f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9f2/live/9f268240-09f3-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cz74k76z20rt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acz74k76z20rt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Yunaayitid%2520Kiingidam]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0891/live/b13d4110-5c1b-11f1-92d1-ab2daf594570.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8961/live/22088430-5736-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3f1/live/15103300-4394-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fc2/live/a4c47040-0a98-11f1-9640-7f85e4d0c189.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65a/live/718aeff0-078d-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ed4/live/817f6e60-3a21-11f1-9d5c-8ba507d7dbde.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c79/live/7eff62a0-0d10-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7df6/live/3ef0be10-504b-11f1-a712-bdb9a88fa140.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c90b/live/9b09a0d0-3fc6-11f1-b420-d1e4d9e88a70.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d553/live/316775e0-0000-11f1-a8b8-bdd2c5f9bcad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6579/live/958b0530-f5e4-11f0-a422-4ba8a094a8fa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0118/live/10a379f0-5954-11f1-a6fa-11d400c73a39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ffd/live/33803500-fd95-11f0-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b283/live/5347b470-36fd-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e079/live/3f13a420-452e-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f24/live/99a67690-f2d3-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d7b/live/708b0d20-13b7-11f1-801d-ed3cff6bf876.png.webp
+  ... and 5 more

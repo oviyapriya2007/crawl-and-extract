@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/reel/video/p0nr014q/watch
+TITLE      : US markets rise for second day as tech recovery continues
+SCRAPED    : 2026-06-11T15:33:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (60 words, 2 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+US markets rise for second day as tech recovery continues
+US stock markets have continued to rally at the open on Tuesday, as AI enthusiasm outweighs concerns over the Iran war. Samira Hussain spoke to Mackenzie Peterson, Vice President at AdvisorShares in Bethesda, Maryland, about the latest trillion-dollar IPO to be announced, OpenAI, and the timing of the market listing.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7sbcl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlxknm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np1tq9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk4z2f.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnkmxg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njmzn7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nj93z6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfb2v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhk5rq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm9411.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

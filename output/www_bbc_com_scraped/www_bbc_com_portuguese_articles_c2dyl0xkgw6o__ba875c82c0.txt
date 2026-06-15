@@ -1,0 +1,57 @@
+URL        : https://www.bbc.com/portuguese/articles/c2dyl0xkgw6o
+TITLE      : Sem seleção na Copa, chineses torcem por árbitro 'campeão de cartões vermelhos' - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (523 words, 22 lines)
+MEDIA      : 32 images
+────────────────────────────────────────────────────────────
+
+Sem seleção na Copa, chineses torcem por árbitro 'campeão de cartões vermelhos'
+- Author, Kelly Ng
+- Published
+- Tempo de leitura: 3 min
+Com a seleção da China novamente fora da Copa do Mundo de futebol, os torcedores chineses passaram a tratar um árbitro como o principal representante do país no torneio, que começa nesta quinta-feira (11/6).
+Como a China não conseguiu se classificar para disputar a Copa do Mundo dos Estados Unidos, muitos torcedores chineses adotaram o árbitro Ma Ning como seu representante na competição.
+O juiz de 46 anos inspirou memes virais e ganhou até patrocínio de grandes marcas da China, como as fabricantes de computadores e eletrônicos Hisense e Lenovo.
+Conhecido pelo estilo durão, Ma ganhou o apelido de "mestre dos cartões".
+Em uma partida em Xangai, em 2015, mostrou nada menos que nove cartões amarelos e três vermelhos — um recorde em sua carreira.
+Esta será a sua segunda participação em uma Copa. Há quatro anos, ele atuou como quarto árbitro, assessorando o juiz principal.
+Posts e discussões relacionados a Ma ganharam milhões de visualizações no RedNote e em outras redes sociais chinesas. Enquanto alguns usuários torcem por ele, outros lamentam a situação do esporte no país.
+"Temos Ma Ning. E vocês, têm quem?", escreveu um usuário no RedNote.
+"Outros países vão assistir às próprias seleções jogando, enquanto nós vamos assistir ao nosso árbitro distribuindo cartões", comentou outro usuário.
+Ma já se encontra em Miami, nos Estados Unidos, participando de um período de treinamento de dez dias para o corpo de arbitragem do campeonato. Ele está acompanhado de outros dois representantes chineses: Zhou Fei, árbitro assistente (conhecido popularmente como "bandeirinha"), e Fu Ming, árbitro assistente de vídeo (que atua no VAR, que revisa as decisões do juiz que está em campo).
+Tanto Zhou quanto Fu trabalham no apoio aos árbitros principais à beira do campo.
+Ma é credenciado como árbitro da FIFA desde 2011. Ele também leciona no Instituto de Esportes de Nanquim, na China continental.
+Para acompanhar a sua trajetória rumo à Copa, Ma criou uma conta no RedNote, plataforma chinesa semelhante ao Instagram, há duas semanas. Desde então, já acumulou 197 mil seguidores.
+Na primeira publicação na plataforma, Ma Ning aparece sacando um pequeno livro vermelho do bolso frontal da camisa de árbitro, uma referência ao nome chinês do RedNote e também à fama que ele tem de distribuir cartões vermelhos, punição que expulsa jogadores por faltas graves.
+Em outra publicação, Ma compartilhou um vídeo arrumando a mala e treinando na academia em preparação para a Copa do Mundo. O vídeo, acompanhado de música dramática, mostra um tablet da Lenovo entre outros produtos.
+"Assumo essa missão com confiança e tranquilidade. Copa do Mundo, aí vamos nós", escreve Ma na legenda.
+A China não consegue se classificar para a Copa do Mundo desde sua primeira participação no torneio, em 2002, quando foi eliminada ainda na fase de grupos sem somar nenhum ponto.
+Nas últimas duas décadas, o futebol chinês enfrentou crises financeiras e sucessivos escândalos de corrupção, que levaram jogadores, árbitros e dirigentes de clubes a serem punidos e proibidos de atuar no esporte por tempo indefinido.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a390/live/8e93bd20-63ea-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d833/live/17a247f0-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/179d/live/5435d1a0-6105-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/4821/live/a5d1ecd0-64e6-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/269c/live/5754b970-55c3-11f1-99e4-4d92e48ba181.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b974/live/c3eb3350-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3848/live/88350730-554f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  ... and 12 more

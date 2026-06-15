@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/articles/c4gyejvzx9eo
+TITLE      : Huge crowds throng Madrid streets as Pope holds open-air Mass
+SCRAPED    : 2026-06-11T13:51:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (496 words, 18 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Huge crowds throng Madrid streets for Pope's open-air Mass
+More than a million people lined the streets of Madrid on Sunday as Pope Leo XIV celebrated an open-air Mass in the Spanish capital, organisers said.
+He greeted the crowds as he made his way through the city in his popemobile on the second day of his official visit to the country, with King Felipe VI and Queen Letizia among the congregants for his morning service.
+Worshippers waved Spanish and Vatican flags and shouted "long live the Pope", while others threw petals upon his arrival at the Plaza de Cibeles.
+During his sermon, he urged those gathered to express their faith by helping others, saying God "identifies with the poor, the downtrodden, those who are alone and forsaken".
+He said they should not look at religion as "a museum of the past to be visited, but a school of faith from which to draw even today".
+Authorities mounted a major security operation for the Mass and subsequent procession through central Madrid.
+The streets were decorated with banners bearing the Pope's face and thousands of white and yellow carnations to match the Vatican flag's colours.
+Large crowds had similarly gathered in the city as he began his week-long trip on Saturday, where he praised the Spanish government's opposition to global conflicts and its support for migrants during a reception at the royal palace.
+"I have come to meet Jesus Christ through the words of the Pope," 30-year-old Marta Perez told the AFP news agency on Sunday. "He's come to do good, with all his love."
+Ana Milagros, 64, said the Pope was trying to "help all of us".
+"There is a lot of polarisation and differences in politics, in social matters, in the economy," she said.
+Late on Saturday, the pontiff was joined by some 500,000 congregants - most of whom were young people - for a prayer vigil near Real Madrid's Santiago Bernabeu stadium which stretched into the night.
+"In the face of the emptiness of indifference and compliance, before the violence of war and lies, you must be the sparks of a new humanity," he told those gathered.
+His remarks echoed those he delivered during his royal reception, in which he praised Spain's commitment to peace and its "faithful adherence to international law".
+The country's socialist Prime Minister Pedro Sánchez has clashed with US President Donald Trump over the US and Israel's war against Iran, and with Israel over the war in Gaza. The Chicago-born pope has also drawn criticism from the president over his anti-war views.
+His trip to Spain - the first by a pope in some 15 years - will also feature an unprecedented address before the Spanish parliament and a meeting with victims of sexual abuse within the Catholic Church.
+Pope Leo is also due to visit the Canary Islands with Prime Minister Sánchez later in the week, where they will honour thousands of migrants who have died trying to reach Europe.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0df7/live/2e648ce0-651b-11f1-b280-8babe0ebcc6b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7f8c/live/4e965730-6338-11f1-8268-5574e824c854.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a0a7/live/6ea58fa0-6419-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/754f/live/af8b0540-6252-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/131c/live/56c9b6a0-655d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c73/live/43765330-6344-11f1-b363-0978caabd15d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0bd8/live/cb8edd90-6241-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ce61/live/a900c290-6249-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

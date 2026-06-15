@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/in-history?page=2
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:52:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (352 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+In History30 Mar 2026The serial killer unmasked by his own writingThe Unabomber's campaign of violence had baffled investigators for almost two decades. The BBC reported on his arrest 30 years ago, when he "laid a trail to his own front door".30 Mar 202623 Mar 2026The WW2 general who outwitted his arch-rivalField Marshal Bernard Montgomery died 50 years ago. In 1968, he told the BBC about the Battle of El Alamein, and his German counterpart Erwin Rommel.23 Mar 202616 Mar 2026The shocking kidnap of a teenage newspaper heiressPatty Hearst was abducted by a revolutionary group in 1974, as reported by the BBC. But 50 years ago, on 20 March 1976, she was found guilty of siding with her captors.16 Mar 20269 Mar 2026The suburban spies who sold secrets to the USSRThe Portland spy ring trial began on 13 March 1961. The BBC reported on a Cold War tale of espionage, adultery, exorcism – and a deceptively ordinary-looking bungalow.9 Mar 20261 Mar 2026The Churchill speech that launched the Cold WarIn 1946, less than a year after the end of World War Two, Britain's wartime leader sounded an urgent warning about the Soviet threat to the West.1 Mar 202623 Feb 2026The darkness behind LS Lowry's famous city scenesIn 1957, the painter showed the BBC how he built up his pictures of industrial urban life from his imagination, and described the loneliness that informed them.23 Feb 202616 Feb 2026The mystery of stolen champion racehorse ShergarShergar was the world's most famous stallion. When armed men seized him from an Irish stud farm on 8 February 1983, the BBC reported on a sensational true crime saga.16 Feb 20269 Feb 2026The dazzling discovery of Tutankhamun's tombIn a BBC archive clip, archaeologist Howard Carter describes the moment on 12 February 1924 when he and his team became the first people in 3,300 years to meet the Egyptian boy king.9 Feb 20262 Feb 2026The policeman who inspired Al Pacino's SerpicoFrank Serpico was shot on 3 February 1971, after exposing corruption in the NYPD. The following year, the BBC reported on the "widespread" rot in the Big Apple's police force.2 Feb 202612345...11
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0my6k1q.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n0xhkn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2b9rv.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6fb9x.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n8z7cx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n52nlw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7lhr5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mzb8k4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n3hfvm.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

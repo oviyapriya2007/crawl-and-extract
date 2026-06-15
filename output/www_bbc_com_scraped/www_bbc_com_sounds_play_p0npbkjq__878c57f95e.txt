@@ -1,0 +1,37 @@
+URL        : https://www.bbc.com/sounds/play/p0npbkjq?at_mid=7bpOTGEK0c&amp;at_campaign=Football_Daily_Rick_and_Lloyds_Guide_To_The_World_Cup&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=sounds&amp;at_brand=p02nrsln&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Football_Daily_Rick_and_Lloyds_Guide_To_The_World_Cup&amp;at_bbc_team=BBC
+TITLE      : BBC Audio | Football Daily | Rick &amp; Lloyd's Guide To The World Cup
+SCRAPED    : 2026-06-11T15:45:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (162 words, 10 lines)
+MEDIA      : 13 images
+────────────────────────────────────────────────────────────
+
+Contains adult humour.
+Football Daily
+Rick & Lloyd's Guide To The World Cup
+Up next
+1 June 2026
+38 minutes
+Available for over a year
+Meet your Football Daily World Cup team. Rick Edwards and comedian Lloyd Griffith will be with you every day throughout the tournament from their base in Los Angeles, taking you along for the journey and bringing you closer to the biggest stories from this year's World Cup.
+Before they head off, the pair are joined by commentator Ian Dennis to find out what tournament life is really like. How do you live and work together for six weeks? How do you cope with the heat, time zones and changing routines? And what do they need to know about each other before they board the plane?
+With advice from a man who's covered major tournaments around the world, plus some revealing voice notes from their partners, Rick and Lloyd get ready for six weeks in the US together.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np2n9z.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqfjtv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqzzgx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqbkx9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnlqt1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3tgx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr8m1r.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npjp7t.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvjfk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npq9w5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqkddh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg.webp

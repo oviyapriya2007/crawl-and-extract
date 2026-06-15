@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/zhongwen/topics/c712zdkzz63t/simp
+TITLE      : 中东 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (93 words, 85 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+中东
+伊朗与美国难以维持停火的四大原因
+2 小时前
+分析：特朗普与内塔尼亚胡想重塑中东，但可能导致长久危机
+2026年6月10日
+美国军方称已袭击伊朗 回应直升机在霍尔木兹海峡遭击落
+2026年6月9日
+美伊在波斯湾地区互相打击，停火协议再受考验
+2026年6月7日
+霍尔木兹海峡封锁数月后 那些被困海上的船只和海员
+2026年6月3日
+分析：特朗普需要结束这场战争，但伊朗不会退让
+2026年6月2日
+光纤无人机：学自乌克兰战场，成了黎真主党攻击以色列的新武器
+2026年5月29日
+美国和伊朗是接近和平，还是正在滑向战争深渊？
+2026年5月29日
+伊朗谴责美国最新军事打击严重违反停火协议
+2026年5月27日
+特朗普指示谈判代表“不要急于与伊朗达成协议” 油价大幅下跌
+2026年5月25日
+特朗普称因波斯湾国家请求，取消对伊朗新一波攻击
+2026年5月19日
+“这可能是你最后一次听到我的声音”：战争以来伊朗政治处决激增
+2026年5月18日
+特朗普称伊朗终战提案“完全不可接受”，油价再度上涨
+2026年5月11日
+美国伊朗可能达成终战协议 油价股市作出快速反应
+2026年5月7日
+伊朗外长访华晤王毅，北京呼吁“尽快”重开霍尔木兹海峡
+2026年5月6日
+分析：霍尔木兹海峡的对峙，加剧了再次滑向全面战争的风险
+2026年5月6日
+伊朗称美国已回应最新的和平提案
+2026年5月4日
+分析：为什么阿联酋退出OPEC会带来深远影响？
+2026年4月29日
+伊朗战争：特朗普取消美国特使赴巴基斯坦会谈行程
+2026年4月26日
+伊朗资深议员：德黑兰永不放弃对霍尔木兹海峡的控制权
+2026年4月20日
+0:33
+视频,
+特朗普：伊朗不能“勒索”美国
+, 节目全长 0,33
+2026年4月19日
+在全球众多掌权者眼里，伊朗战争影响都有什么
+2026年4月19日
+特朗普推动的黎巴嫩停火令以色列惊讶
+2026年4月17日
+美伊冲突接下来会如何发展：四种可能情境
+2026年4月16日
+Page
+1
+的
+15
+1
+2
+3
+4
+5
+6
+7
+15
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a16c/live/d497f740-57a7-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/672a/live/34dc1b50-6189-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c63/live/e5a53b30-5a84-11f1-b721-e3714617440a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6404/live/84c40c90-4cad-11f1-8b87-73c96a3250ee.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b47/live/14febc40-5a9d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bf3/live/b707c190-3c38-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5920/live/b04ea7c0-64e1-11f1-bac9-d90357f227c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08db/live/a5895d30-5db6-11f1-8b6d-5b89cbb85786.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a58f/live/adaa6c70-39e4-11f1-9143-e9a58ec7f0cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e58e/live/67fef1b0-493d-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0843/live/2c878bb0-3beb-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0168/live/a60aab20-470d-11f1-8bd0-c9ca96b627c7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dab5/live/4aaca9d0-411e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b568/live/479e7760-498d-11f1-9cba-7526402c46eb.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b138/live/6fba9b00-5042-11f1-acce-79302838e29f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4fa/live/1d2d8520-4316-11f1-8d32-27ce5a537ca2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7d2/live/460834f0-5e9f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fa3/live/04d9f100-5335-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b309/live/8431d0d0-6429-11f1-a614-bb0f90cd931c.jpg.webp
+  ... and 5 more

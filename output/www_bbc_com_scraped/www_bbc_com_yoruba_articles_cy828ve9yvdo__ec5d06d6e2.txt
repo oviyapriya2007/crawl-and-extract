@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/yoruba/articles/cy828ve9yvdo
+TITLE      : Eku ò ké bí eku mọ́ ní Ekiti, 'èmi ló kàn' láti dá nǹkan padà bọ̀ sípò – Oluwadare Abejide, Olùdíje ADC fún ìbò gómìnà - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:51:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (235 words, 7 lines)
+MEDIA      : 8 images
+────────────────────────────────────────────────────────────
+
+Eku ò ké bí eku mọ́ ní Ekiti, 'èmi ló kàn' láti dá nǹkan padà bọ̀ sípò – Oluwadare Abejide, Olùdíje ADC fún ìbò gómìnà
+Ninu ifọrọ̀werọ BBC News Yoruba pẹlu Amofin Oluwadare Bejide to jẹ oludije fun ipo gomina ipinlẹ Ekiti labẹ aṣia ẹgbẹ oṣelu ADC, O ṣalaye pe aiṣedede ilana ati igbesẹ iṣejọba ni ipinlẹ Ekiti lo mu ki oun darapọ mọ igbesẹ lati dije fun ipo gomina ipinlẹ naa lati lee mu atunto ba igbayegbadun araalu nibẹ.
+O ni o ṣeni laanu pe ni gbogbo ilẹ Yoruba, ipinlẹ Ekiti nikan 'ni ipinlẹ ti ko si ileeṣẹ ẹyọkan ṣoṣo' bayii bi o ti wulẹ o mọ.
+"Bo ṣe n lọ yii, eku o ke bi eku mọ l'Ekiti, ẹyẹ o ke bi ẹyẹ, ọmọ eniyan o fọhun bi ọmọ eniyan; ilu le!"
+Ibo ti ko to ibo ni wọn n yí – Amofin Bejide
+Ninu ọrọ rẹ to sọ siwaju, Amofin Oluwadare Bejide ṣalaye pe lootọ awọn kudiẹkudiẹ maa n waye lati mu akude ba eto idibo sibẹ oun gbagbọ pe ko si ẹni ti yoo le tipasẹ eyi da oun ni agbo nu lasiko idibo sipo gomina to n bọ lọna ni ipinlẹ Ekiti.
+O ni ibo ti ko to ibo ni wọn n yi ati wi pe nigba ti araalu ba ti di ibo wọn lọpọ yanturu, ko si bi awọn kọlọrọsin oloṣelu kankan yoo ṣe lanfani lati yii da sigbo.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc21/live/33207bc0-6572-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9887/live/14867c50-60ae-11f1-9b5a-5531746793c9.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.cy828ve9yvdo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acy828ve9yvdo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Eku%2520%C3%B2%2520k%C3%A9%2520b%C3%AD%2520eku%2520m%E1%BB%8D%CC%81%2520n%C3%AD%2520Ekiti%2C%2520&#x27;%C3%A8mi%2520l%C3%B3%2520k%C3%A0n&#x27;%2520l%C3%A1ti%2520d%C3%A1%2520n%C7%B9kan%2520pad%C3%A0%2520b%E1%BB%8D%CC%80%2520s%C3%ADp%C3%B2%2520%E2%80%93%2520Oluwadare%2520Abejide%2C%2520Ol%C3%B9d%C3%ADje%2520ADC%2520f%C3%BAn%2520%C3%ACb%C3%B2%2520g%C3%B3m%C3%ACn%C3%A0]&amp;x11=[2026-06-05T09%3A49%3A00.346Z]&amp;x12=[2026-06-05T09%3A49%3A00.346Z]&amp;x13=[Nigeria~Politics~Nigeria%2Bpolitics~Ekiti%2Bstate]&amp;x14=[3d5d5e30-dd50-4041-96d5-c970b20005b9~75612fa6-147c-4a43-97fa-fcf70d9cced3~7d65828a-85c1-41f4-96cf-c758da75e401~b64a744d-66f9-4226-ae13-7088228bf1e5]&amp;x17=[Nigeria~Politics~Nigeria%2Bpolitics~Ekiti%2Bstate]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8e90/live/ff179820-5fe2-11f1-a292-23ac7fbac375.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc26/live/cebf0640-655f-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

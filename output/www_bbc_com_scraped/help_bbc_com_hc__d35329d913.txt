@@ -1,0 +1,24 @@
+URL        : https://help.bbc.com/hc
+TITLE      : BBC Help
+SCRAPED    : 2026-06-11T15:28:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (112 words, 1 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+Thank you for contacting BBC.com Support. By selecting “Start Chat”, you agree to start a conversation with a BBC virtual assistant powered by generative artificial intelligence. This assistant is designed to help with common questions related to your BBC account, subscription, and access to BBC services. You may be connected with a human support representative if your enquiry requires further assistance. Your chat transcript will be recorded for quality assurance, service improvements, and the training of AI systems. Please do not share sensitive personal information or any other data you do not wish to be recorded. To learn more about how the BBC handles your data, please review the BBC Privacy Policy
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://help.bbc.com/hc/theming_assets/01JSH9XVZMZXWDYQKC7FF94ZNF
+  https://help.bbc.com/hc/theming_assets/01JWF12MF8NKMAFWNF2M64T7GX
+  https://help.bbc.com/hc/theming_assets/01JWF3GGGXHGD9ERZM0M7JBVGJ
+  https://help.bbc.com/hc/theming_assets/01JWF3K29GKQ4J10VYGBH48P6J
+  https://help.bbc.com/hc/theming_assets/01JN6NCCKANGPQPE3KJ75JTMBJ
+  https://help.bbc.com/hc/theming_assets/01JR030TBY4GZB8WNZ94RSREWJ
+  https://help.bbc.com/hc/theming_assets/01JWF284Y4ZTTAJD16YY7PP5ZJ
+  https://help.bbc.com/hc/theming_assets/01JWF3MW30FJK3Q2QZ4KAHHR8Y
+  https://help.bbc.com/hc/theming_assets/01KNRMFXZ80W5XB3C4RHK2W8PN

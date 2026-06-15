@@ -1,0 +1,183 @@
+URL        : https://www.bbc.com/yoruba/topics/ckg021d87jlt
+TITLE      : Kò ṣe é má gbọ̀ ọ́? - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:51:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (396 words, 148 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ìròyìn
+Wò
+Ojú ewé to wà yìí,
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Ojú ewé to wà yìí,
+Kò ṣe é má gbọ̀ ọ́?
+Kò ṣe é má gbọ̀ ọ́?
+1:06
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,06
+10 Òkùdu 2026
+6:06
+Fídíò,
+"Òbí mi gbé mi sálọ sílé ọkọ tí ń kò mọ̀ tẹ́lẹ̀ àmọ́ a ti lo ọdún 48 pọ̀ nínú ìgbéyàwó, ojú rí tó"
+, Duration 6,06
+10 Ọ̀pẹ̀̀ 2025
+0:59
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 0,59
+30 Agẹmo 2025
+0:57
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 0,57
+29 Agẹmo 2025
+1:00
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 1,00
+28 Agẹmo 2025
+1:01
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 1,01
+25 Agẹmo 2025
+1:02
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 1,02
+24 Agẹmo 2025
+0:58
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 0,58
+23 Agẹmo 2025
+1:02
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 1,02
+22 Agẹmo 2025
+1:02
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 1,02
+21 Agẹmo 2025
+0:59
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 0,59
+18 Agẹmo 2025
+0:57
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 0,57
+17 Agẹmo 2025
+1:02
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,02
+16 Agẹmo 2025
+1:01
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,01
+15 Agẹmo 2025
+1:01
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,01
+14 Agẹmo 2025
+0:54
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 0,54
+8 Agẹmo 2025
+0:59
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 0,59
+7 Agẹmo 2025
+0:55
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 0,55
+4 Agẹmo 2025
+1:04
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,04
+3 Agẹmo 2025
+1:03
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,03
+2 Agẹmo 2025
+1:03
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,03
+1 Agẹmo 2025
+1:02
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,02
+30 Òkùdu 2025
+0:57
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 0,57
+27 Òkùdu 2025
+1:01
+Orin,
+Kò ṣeé má gbọ̀ọ́
+, Duration 1,01
+26 Òkùdu 2025
+Page
+1
+nínú
+10
+1
+2
+3
+4
+5
+6
+7
+10
+Tókàn
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f7f0/live/e0382af0-6d3f-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e909/live/7e6505c0-5816-11f0-9074-8989d8c97d87.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a719/live/f3595dc0-6637-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6476/live/0f70b3b0-63da-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c685/live/7869e300-d5a9-11f0-9709-a5a4035ac1d9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e568/live/b1bb65b0-6bb0-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1580/live/04f89d00-5744-11f0-9074-8989d8c97d87.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68c4/live/000466a0-5bfc-11f0-960d-e9f1088a89fe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e2b/live/4b3cf5d0-58d5-11f0-9074-8989d8c97d87.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae26/live/6d1fcaf0-6c7c-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff2a/live/6e212d20-5298-11f0-a2ff-17a82c2e8bc4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.topics.ckg021d87jlt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ackg021d87jlt]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[K%C3%B2%2520%E1%B9%A3e%2520%C3%A9%2520m%C3%A1%2520gb%E1%BB%8D%CC%80%2520%E1%BB%8D%CC%81%3F]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe27/live/3a19cb70-6e0b-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6291/live/e4a7b550-6313-11f0-b903-f515e3045d80.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9663/live/530c6460-617e-11f0-b5c5-012c5796682d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1eef/live/13c03140-6707-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c930/live/01057c60-60b1-11f0-a40e-a1af2950b220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4577/live/81889f20-67c8-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da3b/live/a8876620-55b6-11f0-960d-e9f1088a89fe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce38/live/0c490eb0-688c-11f0-89ea-4d6f9851f623.jpg.webp
+  ... and 5 more

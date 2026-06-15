@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/polska/topics/ced2z4nd9jxt
+TITLE      : Armenia - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (51 words, 21 lines)
+MEDIA      : 3 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Armenia
+Rząd Armenii o proeuropejskim kursie wygrywa wybory mimo presji ze strony Rosji
+9 czerwca 2026
+Armenia: wybory pod znakiem rosyjskiej presji na prozachodni rząd
+7 czerwca 2026
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.ced2z4nd9jxt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Aced2z4nd9jxt]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Armenia]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/353c/live/d82787d0-6185-11f1-b682-cf91850925ea.jpg.webp

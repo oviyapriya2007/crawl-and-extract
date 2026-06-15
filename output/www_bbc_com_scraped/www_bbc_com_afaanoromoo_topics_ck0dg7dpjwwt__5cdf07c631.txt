@@ -1,0 +1,180 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/ck0dg7dpjwwt
+TITLE      : Viidiyoo - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:21:04
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (420 words, 145 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Fuula kan ammaa,
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Fuula kan ammaa,
+Viidiyoo
+Viidiyoo
+0:40
+Viidiyoo,
+Waa'ee 'Kubbaa AI' Waancaa Addunyaaf qophaa'ee kana beektuu?
+, Turtii 0,40
+2 Waxabajjii 2026
+1:52
+Viidiyoo,
+Ajab! Saawwa muka afaaniin qabattee of hooqqattu daawwadhaa
+, Turtii 1,52
+22 Amajjii 2026
+10:52
+Viidiyoo,
+Ameerikaan dubbii Baha Giddu galeessaa duubaa hin dhabamtu, maaliif?
+, Turtii 10,52
+22 Waxabajjii 2025
+5:22
+Viidiyoo,
+Iraaniifi Israa'el keessaa dandeettii waraana biyya kamiitu caala cimaadha?
+, Turtii 5,22
+20 Waxabajjii 2025
+0:57
+Viidiyoo,
+BBC Afaan Oromoo YouTube irraan isiniif dhufeera
+, Turtii 0,57
+18 Waxabajjii 2025
+1:03
+Viidiyoo,
+Daa'ima hoomaa kanniisaa fuularra naquun biyya ajaa'ibe
+, Turtii 1,03
+9 Waxabajjii 2025
+2:09
+Viidiyoo,
+Waa'ee masjiida guddicha magaalaa Makkaa kana beektuu?
+, Turtii 2,09
+6 Waxabajjii 2025
+4:03
+Viidiyoo,
+Waa'ee Hajjii irratti dhugaawwan torba beekuu qabdan kunooti
+, Turtii 4,03
+5 Waxabajjii 2025
+6:20
+Viidiyoo,
+'Abjuun koo shaampiyoonaa addunyaa ta'uudha' - Daraaraa
+, Turtii 6,20
+31 Caamsaa 2025
+Maakiroon ummata duratti haadha warraan darbatamuu 'qoosaaf' malee lola miti jedhe
+27 Caamsaa 2025
+Haleellaa US Huutii Yaman jiru irratti geggeessaa jirtuun lammiileen Itoophiyaa hedduun du'an
+29 Ebla 2025
+1:14
+Viidiyoo,
+Aannan harree irraa oomishaaleen attamii akka hojjataman beektuu?
+, Turtii 1,14
+18 Ebla 2025
+1:27
+Viidiyoo,
+Kirkira lafaa cimaa Miyaanmaariitti namoota 1,7000 galaafateen booda jiraattoonni maal jedhu?
+, Turtii 1,27
+31 Bitooteessa 2025
+3:22
+Viidiyoo,
+Tiraamp sagantaa ifxaaraa qopheessuun hawaasa Muslimaa galateeffatan
+, Turtii 3,22
+28 Bitooteessa 2025
+1:31
+Viidiyoo,
+'Anaaf kubbaa miillaa caala amantiitu dursa'- taphataa Dangoo Otaaraa
+, Turtii 1,31
+28 Bitooteessa 2025
+1:12
+Viidiyoo,
+Dibata gogaa addeessu fayyadamtanii beektuu? Miidhaasaa hoo?
+, Turtii 1,12
+26 Bitooteessa 2025
+2:24
+Viidiyoo,
+Itoophiyaafi Ertiraan waraanatti seenuu maluu?
+, Turtii 2,24
+15 Bitooteessa 2025
+6:30
+Viidiyoo,
+Mormiiwwan dura-buutumaa dubartootaan geggeefaman kanneen beektuu?
+, Turtii 6,30
+8 Bitooteessa 2025
+2:08
+Viidiyoo,
+Uffanni Zeleniskii falmii kaase gatiin hangam akka ta'e beektuu?
+, Turtii 2,08
+5 Bitooteessa 2025
+3:15
+Viidiyoo,
+Abbootiin Gadaa Booranaa waggaa saddeettan gadaasaanii sirna akkamiin raawwatu?
+, Turtii 3,15
+22 Guraandhala 2025
+1:14
+Viidiyoo,
+'Aartii dhakaa kaabuu' dhageessanii beektuu?
+, Turtii 1,14
+17 Amajjii 2025
+2:07
+Viidiyoo,
+'Gabaan Istookii' Itoophiyaan waggaa 50 booda deebistee jalqabuun maaliif barbaachise?
+, Turtii 2,07
+15 Amajjii 2025
+2:56
+Viidiyoo,
+Namoota abidda LA'n miidhaman gargaaraa kan jiran Dr. Guddataa Hiniikkaa maal jedhu?
+, Turtii 2,56
+14 Amajjii 2025
+1:11
+Viidiyoo,
+Dureessi addunyaa maaliif siyaasa addunyaa 'borcaa' jiraa?
+, Turtii 1,11
+13 Amajjii 2025
+Page
+1
+Keessaa
+12
+1
+2
+3
+4
+5
+6
+7
+12
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8fbc/live/388a4b10-4dfc-11f0-8c47-237c2e4015f5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/828d/live/352182a0-1c2d-11f0-b1b3-7358f8d35a35.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0b2/live/f304ec30-3af5-11f0-96c3-cf669419a2b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f24f/live/1091fd20-4518-11f0-bace-e1270fc31f5e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cbb7/live/0c621f70-f6eb-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/64f8/live/28c77b70-d260-11ef-87df-d575b9a434a4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df09/live/394388f0-09a0-11f0-88b7-5556e7b55c5e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee7b/live/c53437b0-fc58-11ef-896e-d7e7fb1719a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0624/live/07d34920-d19e-11ef-9fd6-0be88a764111.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0133/live/347897b0-d4cc-11ef-9fd6-0be88a764111.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a25/live/52f39cd0-f9a2-11ef-8c03-7dfdbeeb2526.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/37b3/live/a3191950-d25c-11ef-87df-d575b9a434a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d8e/live/f5a1d420-018f-11f0-b50e-9d086302645f.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7e9/live/1732d390-4dbd-11f0-8c47-237c2e4015f5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5830/live/cfe069d0-412d-11f0-835b-310c7b938e84.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a33/live/dcdb0cc0-0b14-11f0-97d3-37df2b293ed1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86dc/live/dd3486e0-0e13-11f0-ba12-8d27eb561761.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b27/live/09704580-258b-11f0-b26b-ab62c890638b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5515/live/906476b0-1159-11f0-b234-07dc7691c360.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d60f/live/839ae810-5e83-11f1-b682-cf91850925ea.png.webp
+  ... and 5 more

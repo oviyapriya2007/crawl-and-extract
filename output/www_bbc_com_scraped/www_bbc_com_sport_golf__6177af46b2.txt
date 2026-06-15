@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/sport/golf
+TITLE      : Golf - Latest Scores, News, Videos &amp; Results - BBC Sport
+SCRAPED    : 2026-06-11T15:45:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (442 words, 81 lines)
+MEDIA      : 59 images
+────────────────────────────────────────────────────────────
+
+Golf
+Why Hull's US Open near-miss shows major win is close
+BBC golf correspondent Iain Carter examines Charley Hull’s US Open performance after she came close to landing a first major title.
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+Latest golf video
+'Gummy' fan Woad on second LPGA Tour title Video, 00:00:59
+England's Lottie Woad seals her second LPGA Tour title by winning the Kriger Queen City Championship. The 22-year-old shot a final-round 69 to finish on 12-under 268 in Cincinnati, holding off South Korea's Hae-ran Ryu. Following her victory, Woad was gifted a bag of gummy sweets, the treat she famously uses to fuel her rounds.
+- Attribution
+- Posted18 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted29 April
+- Attribution
+- Posted27 April
+- Attribution
+- Posted20 April
+- Attribution
+- Posted20 April
+- Attribution
+- Posted13 April
+- Attribution
+- Posted13 April
+More top stories
+Golf pals defy 17m-to-one odds with holes-in-one
+Rob Davis said it "was surreal" to see both balls in the hole after he and long-time playing partner David Lewis hit aces in the same round on the 15th hole at Royal Liverpool.
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted29 May
+- Attribution
+- Posted26 May
+How Rai became first Englishman to win US PGA in more than 100 years
+Reaction after Aaron Rai wins the Wannamaker Trophy, the first Englishman to do so since Jim Barnes more than 100 years ago.
+- Attribution
+- Posted18 May
+- Attribution
+- Posted18 May
+- Attribution
+- Posted30 April
+- Attribution
+- Posted16 April
+Never miss a moment
+Viewing this on mobile? Get the BBC Sport app to receive notifications and follow your team with My Sport
+Elsewhere on the BBC
+Add to your watchlist on iPlayer and subscribe on Sounds
+Commentator Ian Dennis shares what tournament life is really like
+Rick Edwards and comedian Lloyd Griffith get ready for six weeks in the US together
+Our latest podcasts
+The Chipping Forecast
+Join Andrew, Eddie and Iain for a golf show that doesn't take itself seriously.
+- AttributionBBC Sounds
+- AttributionBBC Sounds
+- Available for over a year
+- AttributionBBC Sounds
+- Available for over a year
+- AttributionBBC Sounds
+- Available for over a year
+- AttributionBBC Sounds
+- Available for over a year
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/946e/live/5b1a9750-6185-11f1-ac09-0de563e16e87.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3469/live/605521c0-3c9d-11f1-879d-1b2f5c3919b8.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cf28/live/a31b8630-44b7-11f1-bd52-e755d604ece4.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0897/live/e221ee40-60ce-11f1-862f-e3bcf1b4e54e.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/79f4/live/7ed466d0-5f69-11f1-94f2-15925644642f.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nd321l.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b513/live/fa3d1f50-62ad-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f37c/live/d42b73f0-454a-11f1-ac78-2112837ce2aa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c8d3/live/6d937cb0-6303-11f1-bf6e-993155c552d2.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f30c/live/849ed6d0-528b-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nhh00l.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8ea1/live/897b6c50-5e83-11f1-84f9-415a7794a502.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/699b/live/9fc258b0-5263-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c3d/live/6f44ee30-61fb-11f1-97a1-f7410493225c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fb4/live/7b27c970-6412-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nk9q2n.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/900a/live/48afebd0-503a-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nffjxd.jpg
+  ... and 39 more

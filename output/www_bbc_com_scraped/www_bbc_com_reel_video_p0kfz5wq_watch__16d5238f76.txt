@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/reel/video/p0kfz5wq/watch
+TITLE      : Mum saves baby seal with a clever trick
+SCRAPED    : 2026-06-11T15:44:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (51 words, 2 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Mum saves baby seal with a clever trick
+In Lake Baikal, a pup must take a treacherous underwater swim away from its birthplace. Luckily, its mother knows how to create air bubbles so that the baby can breath under the ice sheet. This extraordinary behaviour is unique to Lake Baikal seals.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np1tq9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kcjlr1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0klpfx9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kh9cjj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jfrc8h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kjwjj4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4s8kk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7sbcl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kbf3f4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfb2v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,118 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/ckdxnd888xdt
+TITLE      : Priimeer Liigii - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (342 words, 83 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Priimeer Liigii
+Maanchister Yuunaayitid Paawondii miliyoona 35niin Edersan mallattessisuuf waliigale
+3 Waxabajjii 2026
+0:40
+Viidiyoo,
+Waa'ee 'Kubbaa AI' Waancaa Addunyaaf qophaa'ee kana beektuu?
+, Turtii 0,40
+2 Waxabajjii 2026
+Arsenaal Kuruuppiifi Roojars mallatteessisuuf adamsuu eegale
+2 Waxabajjii 2026
+Penaalitii onnee deggartoota Arsenaal cabsitee PSG'tti seenaa horte
+31 Caamsaa 2026
+Karra eegaa Arsenaal Deeviid Raayaa: Imala milkii hanga 'filatamaa addunyaatti'
+29 Caamsaa 2026
+Imimmaaniifi kabaja - Peep Gaardiyoolaan yeroo gaggeeffame maal jedhe?
+25 Caamsaa 2026
+Tilmaama taphoota xumuraa Piriimerliigii Ingiliz Arsenaal shaampiyoonaa ta'uun mirkanaa'e
+23 Caamsaa 2026
+Afaan namni hundi dubbatu- kubbaan miillaa akkamiin addunyaa jijjiire?
+23 Caamsaa 2026
+Waancaa injifachuu keenya ilma kootu natti hime, ani tapha Siitiifi Bornimaaz hin ilaalle ture - Arteettaa
+22 Caamsaa 2026
+Namoonni beekamoon addunyaa waa'ee shaampiyoonummaa Arsenaal maal jedhan?
+21 Caamsaa 2026
+Qabxiilee murteessoo Arsenaal akka shaampiyoonaa tahan taasisan
+20 Caamsaa 2026
+Arsenaal Chaampiyoonaa Piriimer Liigii 2025/26 ta'e
+Waancaa mo'achuun nuuf mala- Deklaan Raayis
+19 Caamsaa 2026
+Saalaan sababa amalaafi 'ofittummaa' isaaf tapha dhumaarraa hir'ifamuu qaba - Ruunii
+18 Caamsaa 2026
+Tapha murteessaa Arsenaal v Barnilee, waancaa FA Cup, Siitii v Chelasii eegamu dabalatee tilmaamni kennameera
+15 Caamsaa 2026
+Sagaleen murteessaa fi VAR tapha Arsenaalii fi West Haam ifoomsame
+13 Caamsaa 2026
+Moriinihoon leenjisaa haaraa Riyaal Maadriid ta'uuf jiraa?
+13 Caamsaa 2026
+Kiristaal Paalaas hiree waancaa Piriimer Liigii Arsenaal fi Maanchister Siitii murteessaa?
+12 Caamsaa 2026
+Muddama daqiqaa afurii: Murtee VAR tapha West Haam VS Arsenaal irratti maaltu jedhame?
+11 Caamsaa 2026
+Arsenaal waancaaf, West Haam ammoo Liigicha keessa turuuf taphatu, maaltu eegama?
+Arsenaal v West Haam, Liiverpuul v Chelsii eegaman dabalatee tilmaama Piriimer Liigii torban kanaa
+8 Caamsaa 2026
+Taphattoonni Riyaal Maadirid wal lolanii mataa Vaalveerdee irra miidhaan gahe
+8 Caamsaa 2026
+Piriimer Liigii mo'achuun abjuu isaaniiti- Arsenaal Shaampiyoonsi Liigiis mo'achuufii?
+6 Caamsaa 2026
+Daqiiqota 13 Maanchister Siitii gatii kaffalchiisanii Arsenaaliif carraa banan
+5 Caamsaa 2026
+Page
+1
+Keessaa
+34
+1
+2
+3
+4
+5
+6
+7
+34
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7256/live/594c3200-5526-11f1-87e7-8195a3fea8aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd28/live/0ac18a80-490b-11f1-8237-ebfa98c56f94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/59f6/live/5117d740-4e16-11f1-823b-0da99605cfd0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/397e/live/5e1f1c70-5e5e-11f1-ab70-0bc47e9bde03.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e05/live/0ac70900-4fbf-11f1-b8fb-4972aa80fee8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb40/live/1acb6070-4e12-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a5d/live/0174ce70-5521-11f1-afdc-99d7412cf5ce.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/48e9/live/6c4e5110-54e2-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/55e8/live/0a7f1740-4aa0-11f1-859d-cdc2d74f1ea0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7df6/live/3ef0be10-504b-11f1-a712-bdb9a88fa140.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3c5/live/187b3030-4ca4-11f1-a52e-37ef6facf99b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a8a4/live/a359bed0-5238-11f1-a394-a98ef455fb7b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b04/live/6fa91520-55f0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e124/live/cd8aeaa0-5c6d-11f1-97bf-b32da8e5f462.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1466/live/93476ed0-534f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23f2/live/77c58230-4c85-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16e1/live/7d778ff0-4e94-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2be3/live/365d8e40-4aab-11f1-ac78-2112837ce2aa.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.ckdxnd888xdt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ackdxnd888xdt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Priimeer%2520Liigii]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d60f/live/839ae810-5e83-11f1-b682-cf91850925ea.png.webp
+  ... and 5 more

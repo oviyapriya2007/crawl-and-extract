@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/korean/topics/c340qr7z17dt
+TITLE      : 일본 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (314 words, 81 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+코리아
+내용 보기
+뉴스
+비디오
+라디오
+다운로드
+섹션
+뉴스
+국내
+북한
+세계
+건강·과학
+문화
+국내
+북한
+세계
+건강·과학
+문화
+일본
+북한 김정은, 왜 엄마를 공개하지 않을까…'제주에 뿌리 둔 재일교포 2세'
+2026년 6월 1일
+'봄이 두렵다'...일본 봄을 바꿔버린 1950년대의 선택
+2026년 5월 25일
+'적대국' 한국에서 '백년의 적' 일본 물리치고 우승컵 들어올린 북한 여자 축구
+2026년 5월 24일
+'빗속의 남북 여자축구 대결'...현장 분위기는 어땠나
+2026년 5월 20일
+이재명 대통령 고향 안동서 열린 한일 정상회담…'공급망·에너지 협력' 강조
+2026년 5월 19일
+'살상 무기 판매 가능'...일본, 2차대전 이후 유지해온 무기 수출 규제 완화
+2026년 4월 22일
+또 다른 세계 해상 물류 요충지 '말라카 해협'에 대한 우려가 커지는 이유
+2026년 4월 17일
+이재명 대통령, 3·1절 기념사에서 북한에 거듭 대화 손짓
+2026년 3월 1일
+트럼프 '상호관세 위법' 판결이 아시아 경제에 미칠 영향은?
+2026년 2월 24일
+'관광객이 너무 많네'…오버투어리즘에 대응하는 국가들의 파격 전략
+2026년 2월 22일
+피겨 차준환, 0.98점 차이로 아쉽게 최종 4위
+2026년 2월 14일
+일본 자민당의 '역사적 압승'…한국에는 어떤 의미일까?
+2026년 2월 9일
+일본 다카이치 총리, 조기 총선서 압승 확실시...헌법 개정 동력 얻을까
+2026년 2월 9일
+다카이치, 총선 압승 예상...일본 첫 여성 총리의 도박 성공?
+2026년 2월 8일
+일본 '후지산 도시' 벚꽃 축제 취소...무례한 관광객이 이유
+2026년 2월 6일
+'인생 대부분이 북한에 의해 망가졌다'...일본 법원 '북송사업' 피해 첫 인정
+2026년 1월 27일
+일본, 후쿠시마 사고 이후 첫 세계 최대 원전 재가동
+2026년 1월 22일
+한일정상회담: 한국, 중국과 일본 사이 '줄타기' 가능할까
+2026년 1월 13일
+이 대통령, 5일 시진핑 주석과 정상회담…중국은 무엇을 원하나?
+2026년 1월 2일
+인종차별 논란 불러일으킨 미스 핀란드의 '눈 찢기' 사진
+2025년 12월 18일
+편의점 양말이 일본에서 가장 '핫한' 기념품으로 떠오른 이유
+2025년 12월 14일
+일본의 '거대지진 주의보' … '큰 지진'이 온다는 의미일까?
+2025년 12월 10일
+일본 북부서 규모 7.5 지진 … 수십 명 부상
+2025년 12월 9일
+최초의 여성 총리 등장 … 일본에서 여성 경영진 비율이 높아질 수 있을까?
+2025년 12월 8일
+Page
+1
+/
+17
+1
+2
+3
+4
+5
+6
+7
+17
+다음
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f64/live/9f55bb00-cbaa-11f0-9b12-8751a987e19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/70fb/live/3b2cf2c0-04b1-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4012/live/e8e7dcf0-094c-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7198/live/75659290-3994-11f1-afdb-63f82099d974.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87b0/live/2e1e3780-3d7b-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/11f5/live/7dd81970-573a-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d134/live/d54005a0-d888-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/24ff/live/f5982130-536b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3768/live/ab0cacf0-daf6-11f0-ba46-255e14b70136.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/624b/live/e630ea00-565c-11ef-8f0f-0577398c3339.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/733b/live/b9e0c4c0-02a9-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d290/live/24181a60-1055-11f1-b156-e56668b8644e.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.topics.c340qr7z17dt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340qr7z17dt]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%EC%9D%BC%EB%B3%B8]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/74b5/live/2716d0d0-fb1f-11f0-95a7-23b039032098.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2af0/live/89038730-f038-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b483/live/59eee560-57bd-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/768c/live/4f9cf530-0f9b-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3fa/live/4a8f5190-f692-11f0-a14f-53ca5d79e0d5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/220c/live/f9f5bb20-e7a0-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/829f/live/c7d44940-1563-11f1-9542-e13ae05b288c.jpg.webp
+  ... and 5 more

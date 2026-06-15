@@ -1,0 +1,60 @@
+URL        : https://www.bbc.com/mundo/topics/c404v5z1k8wt
+TITLE      : Centroamérica cuenta - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (551 words, 25 lines)
+MEDIA      : 27 images
+────────────────────────────────────────────────────────────
+
+Centroamérica cuenta
+Destacados
+El "cazador de dictadores": "Siempre me agrada ver a un dictador esposado, pero no a cualquier costo"
+El abogado y autor Reed Brody, conocido como el “cazador de dictadores”, habló con BBC Mundo sobre su trayectoria y los desafíos para romper la impunidad y lograr justicia frente a regímenes autoritarios.
+"EE.UU. se beneficia de la estabilidad en América Latina, que se produce mediante el desarrollo y las clases medias. Debería promover eso en lugar de intervenciones"
+El periodista y escritor estadounidense, Stephen Kinzer, repasa las veces que Estados Unidos intervino en países de América Latina y cuáles fueron las consecuencias
+Rodrigo Rey Rosa y su novela inspirada en la megacárcel de Bukele: "Con el giro a la derecha en el mundo, estos centros de detención pueden volverse la norma"
+El premiado escritor guatemalteco dice en una entrevista que le preocupa que en América Latina vean como modelo la política de seguridad de El Salvador: “hay mucha gente ahí encerrada injustamente”.
+"Panamá no es un país inventado por EE.UU. para hacer un canal"
+"La rebelión infinita", la última novela histórica del escritor panameño Juan David Morgan, se lee como un intento de reconocer la deuda de su país con los pueblos originarios y también como una exploración de la identidad nacional.
+"Las luchas en Centroamérica contra las dictaduras nunca habrían sido posibles sin Costa Rica como lugar de refugio y libertad": Sergio Ramírez, novelista y exvicepresidente de Nicaragua
+El escritor nicaragüense Sergio Ramírez presenta su nueva novela, "La maldición de Ramfis", en la que el inspector Morales se lanza en una nueva aventura detectivesca que mezcla humor, acción y crítica política
+No te lo pierdas
+"Todos los que se han ido están aquí": por qué 1980 es un año clave para entender la crisis migratoria que conecta a Centroamérica y EE.UU.
+Jonathan Blitzer es periodista de The New Yorker y autor del libro "Todos los que se han ido están aquí".
+"A los 19 años los jóvenes empiezan a desarrollar una especie de rayos X en la mirada que puede ser durísima"
+El escritor argentino habla sobre su última novela, "Los nuevos", la historia de tres jóvenes de 19 años unidos por una amistad.
+"Cuando dos personas estamos escuchando la misma canción, nuestros corazones y nuestra actividad cerebral se sincronizan"
+El neuropsiquiatra y escritor mexicano Jesús Ramírez Bermúdez afirma que "somos el lienzo de la melancolía: en buena parte devenimos el resultado de nuestras nostalgias y anhelos".
+¿Desde cuándo Centroamérica se llama así? (y qué otros nombres ha tenido)
+La región que comprende Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá ha sido conocida de diferentes maneras, dependiendo de acontecimientos políticos, movimientos armados y su defensa ante invasiones al territorio.
+Joan Manuel Serrat: "No he esperado a tener 80 años para saber que todo pasa muy deprisa y que hoy eres fuego y mañana olvido"
+El cantautor catalán habló con BBC Mundo sobre su trayectoria y cómo ha sido marcada por el público y las vivencias en América Latina.
+"En Costa Rica hay un discurso de superioridad que es falso"
+El escritor costarricense Luis Chaves es uno de los poetas más importantes de su país y de América Latina. Ganador de diversos premios, en esta entrevista habla con BBC Mundo sobre Costa y su relación con Centroamérica.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5023/live/ad89ec00-4ef4-11f1-85df-7fe19d922bf1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79b1/live/4b3c3040-327a-11f0-9b62-af0dc41482a6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c404v5z1k8wt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404v5z1k8wt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Centroam%C3%A9rica%2520cuenta]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d6f/live/2bb35900-4963-11f1-8cde-350b393d70a2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb86/live/890cda40-49c2-11f1-a785-117ea7a54c3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6E2D/production/_129650282_gettyimages-583919996.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f0b/live/21ea8730-3768-11f0-bb0f-7bd1a66099a6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e5e/live/c8998310-82fb-11ee-82d0-c92f0cf2b2e0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/B917/production/_129738374_marciaaguiluz.-claurarodriguez.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/55f8/live/6e09edc0-3e7b-11f1-9c42-b7262844482d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc2d/live/cc4a7ad0-3495-11f0-8c0d-7fd09081d16a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5237/live/0dcb3ac0-323a-11f0-99e4-1f881fd90e09.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bae9/live/ca3566c0-34f3-11f0-8947-7d6241f9fce9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f8d3/live/31ab80b0-405f-11f1-9e1c-23c7652f241b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/55da/live/6a463f60-4cbb-11f1-8f0d-dd9d83a6a17f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f905/live/df1f8870-327a-11f0-9b62-af0dc41482a6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/AE8D/production/_129758644_gettyimages-1473823480.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fae9/live/c204cd10-3237-11f0-bbd7-d7ac0a5cd218.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8832/live/37f28fd0-5082-11f1-b65e-7792809e12cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5472/live/83793390-358b-11f0-9b2c-138cad92aeb3.jpg.webp
+  ... and 7 more

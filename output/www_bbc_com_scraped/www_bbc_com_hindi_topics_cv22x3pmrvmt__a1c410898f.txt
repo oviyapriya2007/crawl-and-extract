@@ -1,0 +1,235 @@
+URL        : https://www.bbc.com/hindi/topics/cv22x3pmrvmt
+TITLE      : पॉडकास्ट - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:05:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (444 words, 202 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+हिंदी
+सामग्री को स्किप करें
+साइन इन
+सेक्शन
+होम पेज
+भारत
+विदेश
+लाइव टीवी
+हेल्थ
+मनोरंजन
+करियर
+फ़ाइनेंस
+खेल
+विज्ञान-टेक्नॉलॉजी
+सोशल
+वीडियो
+मौजूदा पन्ना,
+पॉडकास्ट
+होम पेज
+भारत
+विदेश
+लाइव टीवी
+हेल्थ
+मनोरंजन
+करियर
+फ़ाइनेंस
+खेल
+विज्ञान-टेक्नॉलॉजी
+सोशल
+वीडियो
+मौजूदा पन्ना,
+पॉडकास्ट
+पॉडकास्ट
+कहानी ज़िंदगी की
+49:11
+ऑडियो,
+कहानी ज़िंदगी की
+, अवधि 49,11
+22 अगस्त 2025
+52:32
+ऑडियो,
+कहानी ज़िंदगी की
+, अवधि 52,32
+15 अगस्त 2025
+48:02
+ऑडियो,
+कहानी ज़िंदगी की
+, अवधि 48,02
+8 अगस्त 2025
+53:51
+ऑडियो,
+कहानी ज़िंदगी की
+, अवधि 53,51
+1 अगस्त 2025
+दिनभर: पूरा दिन,पूरी ख़बर (Dinbhar)
+19:48
+ऑडियो,
+दिनभर: पूरा दिन,पूरी ख़बर (Dinbhar)
+, अवधि 19,48
+10 जून 2026
+19:29
+ऑडियो,
+दिनभर: पूरा दिन,पूरी ख़बर (Dinbhar)
+, अवधि 19,29
+9 जून 2026
+19:51
+ऑडियो,
+दिनभर: पूरा दिन,पूरी ख़बर (Dinbhar)
+, अवधि 19,51
+8 जून 2026
+30:49
+ऑडियो,
+दिनभर: पूरा दिन,पूरी ख़बर (Dinbhar)
+, अवधि 30,49
+5 जून 2026
+द लेंस (The Lens)
+27:59
+ऑडियो,
+The Lens: मुकेश शर्मा के साथ
+, अवधि 27,59
+30 मई 2026
+26:28
+ऑडियो,
+The Lens: मुकेश शर्मा के साथ
+, अवधि 26,28
+23 मई 2026
+29:04
+ऑडियो,
+The Lens: मुकेश शर्मा के साथ
+, अवधि 29,04
+16 मई 2026
+34:32
+ऑडियो,
+The Lens: मुकेश शर्मा के साथ
+, अवधि 34,32
+9 मई 2026
+दुनिया जहान
+19:29
+ऑडियो,
+दुनिया जहान
+, अवधि 19,29
+9 जून 2026
+15:44
+ऑडियो,
+दुनिया जहान
+, अवधि 15,44
+25 मई 2026
+19:46
+ऑडियो,
+दुनिया जहान
+, अवधि 19,46
+11 मई 2026
+15:20
+ऑडियो,
+दुनिया जहान
+, अवधि 15,20
+20 अप्रैल 2026
+विवेचना
+13:16
+ऑडियो,
+विवेचना
+, अवधि 13,16
+19 अप्रैल 2026
+14:44
+ऑडियो,
+विवेचना
+, अवधि 14,44
+12 अप्रैल 2026
+14:46
+ऑडियो,
+विवेचना
+, अवधि 14,46
+5 अप्रैल 2026
+14:47
+ऑडियो,
+विवेचना
+, अवधि 14,47
+29 मार्च 2026
+INVESTIGATION: एक गहरी पड़ताल
+32:58
+ऑडियो,
+INVESTIGATION: एक गहरी पड़ताल
+, अवधि 32,58
+2 जून 2026
+52:50
+ऑडियो,
+INVESTIGATION: एक गहरी पड़ताल
+, अवधि 52,50
+30 अप्रैल 2026
+29:51
+ऑडियो,
+INVESTIGATION: एक गहरी पड़ताल
+, अवधि 29,51
+16 फ़रवरी 2026
+42:59
+ऑडियो,
+INVESTIGATION: एक गहरी पड़ताल
+, अवधि 42,59
+14 फ़रवरी 2026
+FIT ज़िंदगी
+4:44
+ऑडियो,
+FIT ज़िंदगी
+, अवधि 4,44
+27 फ़रवरी 2026
+3:19
+ऑडियो,
+FIT ज़िंदगी
+, अवधि 3,19
+19 फ़रवरी 2026
+3:42
+ऑडियो,
+FIT ज़िंदगी
+, अवधि 3,42
+13 फ़रवरी 2026
+3:48
+ऑडियो,
+FIT ज़िंदगी
+, अवधि 3,48
+6 फ़रवरी 2026
+कल्कि के साथ माई इंडियन लाइफ़
+30:51
+ऑडियो,
+कल्कि के साथ माई इंडियन लाइफ़
+, अवधि 30,51
+20 सितंबर 2023
+23:53
+ऑडियो,
+कल्कि के साथ माई इंडियन लाइफ़
+, अवधि 23,53
+4 अगस्त 2023
+23:55
+ऑडियो,
+कल्कि के साथ माई इंडियन लाइफ़
+, अवधि 23,55
+28 जुलाई 2023
+26:29
+ऑडियो,
+कल्कि के साथ माई इंडियन लाइफ़
+, अवधि 26,29
+21 जुलाई 2023
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/240xn/p09krv3t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0l03jmx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0nklxr8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0lyj2cd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0nk8vp4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0n10c1k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0lwxx7g.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0nq9t2v.png.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0lcbcp7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0nhkbdz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0n16f0b.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=hindi.topics.cv22x3pmrvmt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acv22x3pmrvmt]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%AA%E0%A5%89%E0%A4%A1%E0%A4%95%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F]
+  https://ichef.bbci.co.uk/images/ic/240xn/p09krvps.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0g4kvmx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0g1x7qx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0lvq8ss.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0gfffjc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0ltf8pw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0g35dmk.jpg.webp

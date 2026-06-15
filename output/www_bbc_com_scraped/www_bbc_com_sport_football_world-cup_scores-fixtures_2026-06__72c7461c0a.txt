@@ -1,0 +1,176 @@
+URL        : https://www.bbc.com/sport/football/world-cup/scores-fixtures/2026-06
+TITLE      : FIFA World Cup - Scores &amp; Fixtures - Football - BBC Sport
+SCRAPED    : 2026-06-11T14:53:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (239 words, 160 lines)
+MEDIA      : 2 images
+────────────────────────────────────────────────────────────
+
+BBC Homepage
+Skip to content
+Accessibility Help
+Sign in
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+More menu
+More menu
+Search BBC
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+Close menu
+BBC Sport
+Menu
+Home
+World Cup
+Football
+Cricket
+Formula 1
+Rugby U
+Tennis
+Golf
+Cycling
+Athletics
+More
+A-Z Sports
+American Football
+Athletics
+Basketball
+Boxing
+Cricket
+Cycling
+Darts
+Disability Sport
+Football
+Formula 1
+Gaelic Games
+Golf
+Gymnastics
+Horse Racing
+Mixed Martial Arts
+Motorsport
+Netball
+Olympic Sports
+Rugby League
+Rugby Union
+Snooker
+Swimming
+Tennis
+Full Sports A-Z
+More from Sport
+England
+Scotland
+Wales
+Northern Ireland
+News Feeds
+Help & FAQs
+FIFA World Cup
+Groups & Schedule
+Scores & Fixtures
+Tables
+Team Profiles
+Top Scorers
+Wallchart
+FIFA World Cup Scores & Fixtures
+Search
+Skip to content
+Skip to today
+Jun
+2025
+Jul
+2025
+Aug
+2025
+Sep
+2025
+Oct
+2025
+Nov
+2025
+Dec
+2025
+Jan
+2026
+Feb
+2026
+Mar
+2026
+Apr
+2026
+May
+2026
+Jun
+Today
+Jun
+Fixtures
+Jul
+2026
+Aug
+2026
+Sep
+2026
+Oct
+2026
+Nov
+2026
+Dec
+2026
+Jan
+2027
+Feb
+2027
+Mar
+2027
+Apr
+2027
+May
+2027
+Jun
+2027
+Scroll left
+Scroll right
+Predictor
+Group A
+Mexico versus South Africa kick off 20:00
+Mexico
+Mexico
+Mexico
+20:00
+20:00
+plays
+South Africa
+South Africa
+South Africa
+All times are UK and subject to change. BBC is not responsible for any changes.
+Back to top
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/mexico.06d335220e.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/south-africa.5d37a36afa.svg

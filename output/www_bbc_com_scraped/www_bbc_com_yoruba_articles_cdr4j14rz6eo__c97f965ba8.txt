@@ -1,0 +1,52 @@
+URL        : https://www.bbc.com/yoruba/articles/cdr4j14rz6eo
+TITLE      : Ìsọ̀rí tí orílẹ̀èdè kọ̀ọ̀kan wà ní ìdíje ife ẹ̀yẹ àgbáyé ọdún 2026 àti pápá tí wọn yóò ti gbá bọ́ọ̀lù - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : minimal (14 words)
+MEDIA      : 26 images
+────────────────────────────────────────────────────────────
+
+TBC
+NaN
+
+-
+
+NaN
+TBC
+
+(Àwọn pẹnáritì)
+
+NaN
+
+-
+
+NaN
+
+(Papa iṣere Los Angeles)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/581a/live/03d78150-63ed-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b348/live/dc461000-6362-11f1-8b15-6100cfbc3083.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/b469/live/d9616380-5b47-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1d0c/live/35249d90-5f3a-11f1-89a3-d1f559421220.png.webp
+  ... and 6 more

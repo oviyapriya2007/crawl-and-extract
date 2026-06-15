@@ -1,0 +1,126 @@
+URL        : https://www.bbc.com/portuguese/topics/c340q430z4vt
+TITLE      : Saúde - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (485 words, 91 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Página atual,
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Página atual,
+Saúde
+Ciência
+Tecnologia
+Saúde
+Diabetes tipo 5: a nova categoria da doença, que divide cientistas e médicos
+10 junho 2026
+'Vacina do Butantan contra dengue seria aprovada em qualquer lugar do mundo', diz ex-diretor da Anvisa
+10 junho 2026
+'Bumbum de Ozempic': novo medicamento pode reverter efeito colateral de canetas emagrecedoras
+9 junho 2026
+Como age a pílula que dá esperança contra um dos cânceres mais letais que existem
+8 junho 2026
+7:31
+Áudio,
+Em áudio | Os efeitos no corpo de passar muitas horas sentado e como combatê-los
+, Duration 7,31
+8 junho 2026
+Por que mulheres vivem mais do que os homens?
+7 junho 2026
+Cosmeticorexia: como meninas estão ficando obcecadas por skincare
+7 junho 2026
+'As manhãs e as noites não existem mais': como é viver em um dos lugares mais quentes e úmidos do planeta
+7 junho 2026
+Como os profissionais de saúde estão tratando o Ebola e se mantendo seguros
+7 junho 2026
+O sofrimento silencioso das crianças de Gaza que perderam capacidade de falar
+6 junho 2026
+'Mundo paralelo': as pessoas viciadas em sonhar acordadas
+6 junho 2026
+Marjane Satrapi faleceu 'de tristeza': é possível morrer pela perda da pessoa amada?
+6 junho 2026
+A espécie de peixe que vive sem machos há 100 mil anos
+6 junho 2026
+A vacina inédita desenvolvida por inteligência artificial
+5 junho 2026
+Como fui enganada por mulher que dizia ser uma adolescente de 12 anos com autismo : 'Dei carinho, afeto, comida. Não tinha como desconfiar'
+5 junho 2026
+O que uma descoberta revolucionária sobre queda de cabelo pode significar para mulheres como eu
+4 junho 2026
+O alerta de especialistas em calor sobre proibição de garrafas de água nos jogos da Copa: 'Risco de incidentes de saúde'
+4 junho 2026
+Musculação realmente pode ajudar a viver mais?
+3 junho 2026
+'Tinha me esquecido da sensação de estar ao ar livre': como é a primeira UTI instalada no terraço de um hospital
+3 junho 2026
+Lote de água Crystal é retirado do mercado após laudo identificar bactéria; entenda
+3 junho 2026
+Suspeita de Ebola é descartada em pacientes no Rio e em SP: o que se sabe
+2 junho 2026
+Quase 30% das mortes por influenza no Brasil em 2026 foram registradas nas últimas 2 semanas: 'Doença do meu filho progrediu rápido demais'
+1 junho 2026
+O que é a 'tarefa de seleção de Watson' — e por que ela é um dos problemas de lógica mais desconcertantes da história
+31 maio 2026
+Por que se manter em movimento é fundamental para a saúde e a felicidade das crianças
+31 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/710b/live/9b1e7d90-5db0-11f1-8132-9508271dd882.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bc6/live/e285b9d0-5ad3-11f1-aaf0-778732b8e0fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7426/live/5a2a1cb0-630d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb4d/live/fc8b5650-5f92-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f540/live/a288c270-5847-11f1-9fcc-95002e18ab8a.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c340q430z4vt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340q430z4vt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Sa%C3%BAde]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/254e/live/6381e030-6106-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94be/live/1c0808d0-601e-11f1-acdf-f9f4106f3b48.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/041a/live/b2f44b80-62a0-11f1-96bd-c1bed4b24e0c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d374/live/b286ba40-5d8a-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5973/live/ff036cb0-5b28-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/63d8/live/41431600-5b21-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fee8/live/ee6ccf60-604e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/457f/live/2fdf6ef0-5f3a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc23/live/d4daf6b0-5ed9-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff42/live/d7746b30-5cf5-11f1-b214-e766cd2606c4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0078/live/4feea0f0-6348-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6311/live/f3198a40-61dd-11f1-a211-b739dafd566d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4821/live/a5d1ecd0-64e6-11f1-a1ac-711fb29896f6.jpg.webp
+  ... and 5 more

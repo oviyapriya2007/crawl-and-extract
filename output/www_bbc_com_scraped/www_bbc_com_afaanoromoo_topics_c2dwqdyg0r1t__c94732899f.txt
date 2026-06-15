@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c2dwqdyg0r1t
+TITLE      : Afriikaa Kibbaa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:16
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (350 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Afriikaa Kibbaa
+Pireezidantiin Afrikaa Kibbaa tarkaanfii godaantota seeraan alaa irratti fudhatamu himan
+8 Waxabajjii 2026
+Maallaqni callaa pirezidaantiin Afrikaa Kibbaa soofaa keessa dhoksan dubbii tahe
+6 Waxabajjii 2026
+Poolisiin reeffa nama nyaatamee bishaan naachaan guutame keessa bu'ee baase
+4 Caamsaa 2026
+Itoophiyaan ajjeechaa lammiileerratti Afrikaa Kibbaatti raawwate balaaleeffatte
+30 Ebla 2026
+Baqattoonni Afrikaa Kibbaa yeroo hiriirri mormii gaggeeffamu suuqii akka cufan itti himame
+29 Ebla 2026
+'Itoophiyaan Maandeellaa leenjisuun ishee bu'uura michummaa keenyaati'- Afrikaa Kibbaa
+16 Guraandhala 2026
+Tibbana dhimma Hidha Haaromsaa fi Tiraampiin doorsifamuun maqaansaa kan ka'e Tireevar Nohaa eenyu?
+5 Guraandhala 2026
+US shaakala waraanaa biyyoonni michuushee hin taane taasisan akkamitti ilaalti?
+10 Amajjii 2026
+Shaakalli waraanaa biyyota BRICS,Itoophiyaan irratti hirmaatti jedhame, har'a eegala
+9 Amajjii 2026
+Maallaqni BRICS doolaraan dorgomuuf karoorfame maalirra gahe?
+26 Muddee 2025
+'Sanyiin keenya baduuf jedha' - Warra adii Afrikaa Kibbaa US'tti baqachuu fedhan
+22 Muddee 2025
+Dubartoonni Afrikaa Kibbaa miidhaa saalaa irratti mormiin guutuu biyyattiitti akka gaggeeffamu gaafatan
+21 Sadaasa 2025
+'Afrikaan Kibbaa warra adii waan cunqursituuf US yaa'ii biyyoota G20 achitti gaggeeffamurratti hin argamtu' - Tiraamp
+9 Sadaasa 2025
+Tiraamp baqattoota UStti eeyyama argatanii 7,500tti xiqqeessuun lammiilee adii Afrikaa Kibbaaf dursa kenne
+31 Onkololeessa 2025
+Himata shororkeessati hanga Ameerikaa, bu'aa ba'ii jireenyaaf hojii aartii- Artist Jaafaar Yusuuf
+25 Onkololeessa 2025
+Afriikaan Kibbaa abbootiif qixa haadholii eeyyamni da'uumsaa akka kennamu murteesite
+5 Onkololeessa 2025
+Faransaayitti ambaassaaddarri Afrikaa Kibbaa hoteela Paaaris cinaatti du'anii argaman
+30 Fuulbaana 2025
+Afrikaarraa biliyeenaroota qabaachuun biyyoota kamitu dursaa jira?
+6 Fuulbaana 2025
+Qonnaan bulaan dubartoota ajjeesuun foon isaanii booyyee nyaachise mana murtiitti dhiyaate
+4 Hagayya 2025
+Biyyoota Afrikaa saddeet albuudaan badhaadhan beektuu?
+2 Hagayya 2025
+Leenjii Nelsan Maandeellaa Itoophiyaatti fudhate yeroo yaadatamu
+18 Adooleessa 2025
+Lola hamaa pirezidantii lamaan duunillee dhaabuu dadhabe
+29 Waxabajjii 2025
+Biyyi Afriikaa meeshaa nikulaaraa qabdu turte kami, meeshicha eessa keesse?
+27 Waxabajjii 2025
+Seenaan daa'ima haadhasheen gurguramtee uummata qalbii cabsee, boossise
+30 Caamsaa 2025
+Page
+1
+Keessaa
+11
+1
+2
+3
+4
+5
+6
+7
+11
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8413/live/083c11e0-ed26-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac67/live/176a6c30-6bf7-11f0-8dbd-f3d32ebd3327.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/abfb/live/1c6a0b40-541a-11f0-8485-7bd50fa63665.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bf0c/live/937a6490-01e0-11f1-9900-f997a1d0e001.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9791/live/9e0a9df0-43ba-11f1-a5aa-c74cdbf526ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d89a/live/f0733fb0-4460-11f1-97e2-ede52d59c1ad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c2e/live/93af6790-9e25-11f0-928c-71dbb8619e94.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.c2dwqdyg0r1t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac2dwqdyg0r1t]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Afriikaa%2520Kibbaa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3393/live/3818ab40-4707-11f1-bd22-17beaec4bfbd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8af1/live/1ed12af0-51cf-11f0-a2ff-17a82c2e8bc4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/901d/live/e542c430-60f8-11f1-aff4-a3db1dd61875.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f01/live/8d180c60-a1c8-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d36/live/35ad7a50-edf4-11f0-8d2d-cb11b822919c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cbb4/live/acedcad0-b61c-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/236c/live/6fbad6e0-710b-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e31/live/7b2aa8f0-0b18-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c1c9/live/195cc270-e23c-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb35/live/6b71b6b0-631a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe83/live/90c6cf50-3cb9-11f0-aa24-d1c64c46ace6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/201b/live/88584d20-de9f-11f0-a8dc-93c15fe68710.jpg.webp
+  ... and 5 more

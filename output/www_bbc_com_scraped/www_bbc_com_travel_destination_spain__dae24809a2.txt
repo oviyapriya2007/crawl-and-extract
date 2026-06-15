@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/travel/destination/spain
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:51:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (307 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Spain4 days agoWhy travellers are exploring Europe after darkAs temperatures soar across Europe, travellers are skipping the hottest hours and discovering that the continent's best summer experiences happen after sunset.4 days ago8 days ago10 winning pictures from the World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.8 days ago15 May 2026José Andrés's top tips for enjoying tapasThe Michelin-starred chef helped bring tapas culture to the US, but there's nothing like enjoying them in Spain. Here are his tips for enjoying the beloved shared plates.15 May 202625 Feb 2026The five most anticipated hiking trails of 2026From a new path opening up a previously inaccessible part of the Canadian Rockies to the world's longest managed coastal trail, these new routes are sure to inspire.25 Feb 202619 Feb 2026Extreme ways countries are combatting overtourismAs global travel surges toward 1.8 billion arrivals, destinations are testing controversial new measures to control the crowds.19 Feb 202611 Feb 2026The best places to elope, according to expertsOnce furtive affairs, elopements now happen in spectacular destinations and have become an increasingly popular way for couples to embark on the adventure of marriage.11 Feb 20265 Sep 2025Paneer to poutine: Inside the world's local McDonald'sFrom paneer wraps in India to ski-through burgers in Sweden, photojournalist Gary He's new book McAtlas shows that the world's most global chain is also one of the most local.5 Sep 202523 Aug 2025A scenic train ride through Spain's 'bandit country'Mr Henderson's Railway takes passengers on a scenic journey from the Bay of Gibraltar through the stunning Andalusian countryside – and Spain's brigand past.23 Aug 202522 Aug 2025A journey to Europe's strangest train stationAbandoned for decades after war, fire and disaster, Spain's Canfranc station has reopened as a luxury hotel.22 Aug 202512345...12
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ly61v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n0cjf8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lyjky1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n1s6yz.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/raw/p0m16hdt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0npyph6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqcc2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl1tr1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n30ptp.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

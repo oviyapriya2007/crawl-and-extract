@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/reel/video/p0gs90gh/watch
+TITLE      : Mastic artichokes: The unique dish of 'Turkey's Tuscany'
+SCRAPED    : 2026-06-11T14:50:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (64 words, 2 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Mastic artichokes: The unique dish of 'Turkey's Tuscany'
+Known as 'Turkey's Tuscany', Urla in Izmir Province is rich with natural bounty, including olive groves and vineyards. The native mastic artichoke is beloved in this region. Chef Ozan Kumbasar from the Michelin-starred restaurant Vino Locale is breathing new life into the region's traditional cuisine and striving to protect local treasures grown right on his doorstep.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fd0f66.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gzhsdf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jmn58d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hgf174.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gq8354.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hs82g1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jsfx3l.jpg.webp
+  ... and 15 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

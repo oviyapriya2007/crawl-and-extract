@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/news/videos/c70vqv8p1jwo
+TITLE      : How did Heidi Klum become a living Met Gala sculpture?
+SCRAPED    : 2026-06-11T14:56:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (69 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+How did Heidi Klum become a living Met Gala sculpture?
+Celebrities arrived at the 2026 Met Gala with their take on this year's theme - costume art - where organisers asked attendees to experiment with the lavish and whimsical dress code.
+Prosthetic make-up designer Mike Marino reveals to the BBC how he created the show-stopping costume for Heidi Klum at what's often described as the biggest night in fashion.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d42/live/ec739c90-6371-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e3ba/live/745e6710-5ec8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e16d/live/3808a770-58a7-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3776/live/14a6e330-5877-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/69ef/live/c758b530-5ee4-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/aa95/live/e91b0070-5a15-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d50/live/5a8ec2d0-5905-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1a6/live/9f466470-5df4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e537/live/296e1af0-586c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/828e/live/c12a2290-5b63-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9256/live/991df9f0-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b800/live/fd48f800-5d84-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/129b/live/5fa94d50-5868-11f1-be4e-d7a885f34348.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a12/live/a82caa90-5a02-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a713/live/ba48b6b0-6443-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8bf/live/2d88d5b0-64d5-11f1-b7c0-7f8add30666b.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,47 @@
+URL        : https://www.bbc.com/mundo/topics/c9w71gjvwqwt
+TITLE      : Mundial de Fútbol 2026 - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (241 words, 12 lines)
+MEDIA      : 26 images
+────────────────────────────────────────────────────────────
+
+Mundial de Fútbol 2026
+Mundial 2026: calendario y resultados
+Consulta los partidos, los marcadores y las tablas en tiempo real y en el horario de tu país
+Destacamos
+¿Cómo les irá a las selecciones de América Latina y España en el Mundial? Estas son las predicciones de BBC Mundo
+La Copa del Mundo 2026 está por comenzar y en BBC Mundo hacemos un pronóstico informado para Argentina, Brasil, Colombia, Ecuador, España, México, Panamá, Paraguay y Uruguay.
+Cuál es la predicción del economista alemán que acertó el campeón del Mundial las tres últimas ediciones
+Joachim Klement, el economista alemán que ha acertado los ganadores de los últimos tres campeones del mundo, ha publicado su pronóstico para el Mundial de este año.
+"Prometo que arbitraré en la próxima Copa del Mundo": el referí somalí al que se le negó la entrada a EE.UU. es recibido como un héroe en su país
+Omar Artan estaba designado a ser el primer árbitro de Somalia en conducir un partido del Mundial, pero no pudo cumplir su sueño tras ser rechazado por las autoridades migratorias de EE.UU.
+Cambios en 10 segundos y otras 6 normas nuevas que se aplicarán en el Mundial 2026
+Este año se aprobaron una serie de medidas que buscan “optimizar el ritmo de los partidos y reducir las pérdidas de tiempo” y que se implementará en el Mundial de Fútbol que se celebrará en México, EE.UU. y Canadá. Te contamos algunas de ellas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0db/live/0fbe0d50-6036-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29f6/live/44c3ee70-64dc-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f1e/live/dddbc230-ced8-11f0-a892-01d657345866.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a97/live/7a0a35f0-2ed4-11f1-ade2-21c4f89d0ea3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f8cd/live/f42dfd80-64bc-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c842/live/81de2300-2221-11f1-ba1b-c11f35d24abc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0cc3/live/b0fd2ec0-52ef-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a51/live/39b35950-58eb-11f1-8409-e1d7d8df4ed8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c34a/live/a2848c80-59e3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ef0/live/b82bdc50-5ec0-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4184/live/cd2f9a00-5b56-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f1c/live/815665d0-d2d7-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2fb7/live/c256b820-64d9-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cc6/live/dc499430-52d4-11f1-a650-a94a8fc7de38.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/898d/live/fadbd8a0-60f2-11f1-89a3-d1f559421220.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c9w71gjvwqwt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac9w71gjvwqwt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Mundial%2520de%2520F%C3%BAtbol%25202026]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/179d/live/5435d1a0-6105-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d58/live/bc8c51f0-64ef-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ee3/live/19d6fc10-6410-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0062/live/3feb40c0-4d84-11f1-9f97-1fc5de2a2314.jpg.webp
+  ... and 6 more

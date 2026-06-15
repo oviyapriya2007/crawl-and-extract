@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/hindi/articles/cn94x8148l2o
+TITLE      : दार्जिलिंगः टॉय ट्रेन को 150 सालों में पहली बार मिली महिला टिकट कलेक्टर - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:04:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (116 words, 8 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+दार्जिलिंगः टॉय ट्रेन को 150 सालों में पहली बार मिली महिला टिकट कलेक्टर
+दार्जिलिंगः टॉय ट्रेन को 150 सालों में पहली बार मिली महिला टिकट कलेक्टर
+प्रकाशित
+यूनेस्को वर्ल्ड हेरिटेज का दर्जा प्राप्त दार्जिलिंग के करीब 150 साल पुराने दार्जिलिंग हिमालयन रेलवे ने पहली बार महिला टिकट एग्जामिनर नियुक्त किया है.
+इनका नाम है, सरिता योल्मो. उन्होंने हज़ारों घरेलू और अंतरराष्ट्रीय पर्यटकों को सफ़र कराने वाली रेलवे को दो महीने पहले ही जॉइन किया है.
+देश के सबसे मशहूर रेल सफ़र में गिने जाने वाले इस रूट पर टिकट कलेक्टर का काम करने का अनुभव कैसा रहा, सुनिए उनकी ज़ुबानी.
+रिपोर्ट, शूट और एडिटः देबलिन रॉय
+(बीबीसी हिन्दी के लिए कलेक्टिव न्यूज़रूम की ओर से प्रकाशित)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=hindi.articles.cn94x8148l2o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acn94x8148l2o]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%A6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%83%2520%E0%A4%9F%E0%A5%89%E0%A4%AF%2520%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A8%2520%E0%A4%95%E0%A5%8B%2520150%2520%E0%A4%B8%E0%A4%BE%E0%A4%B2%E0%A5%8B%E0%A4%82%2520%E0%A4%AE%E0%A5%87%E0%A4%82%2520%E0%A4%AA%E0%A4%B9%E0%A4%B2%E0%A5%80%2520%E0%A4%AC%E0%A4%BE%E0%A4%B0%2520%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A5%80%2520%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%2520%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A4%9F%2520%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0]&amp;x11=[2026-06-10T16%3A27%3A06.706Z]&amp;x12=[2026-06-10T16%3A27%3A06.706Z]&amp;x13=[Assam~Woman]&amp;x14=[8c6957f1-0a4a-418c-955c-52e36122b2a5~e45cb5f8-3c87-4ebd-ac1c-058e9be22862]&amp;x17=[Assam~Woman]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35c6/live/0745cad0-64a2-11f1-b1db-af71d47507d6.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b02e/live/daa2a270-64d1-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f7d7/live/23529ea0-64a3-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9864/live/654cc220-6559-11f1-8546-8f19e4fe30f4.jpg.webp

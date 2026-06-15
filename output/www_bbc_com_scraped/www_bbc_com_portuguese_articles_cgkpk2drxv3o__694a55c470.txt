@@ -1,0 +1,96 @@
+URL        : https://www.bbc.com/portuguese/articles/cgkpk2drxv3o
+TITLE      : Diabetes tipo 5: a nova categoria da doença, que divide cientistas e médicos - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1378 words, 58 lines)
+MEDIA      : 31 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Diabetes tipo 5: a nova categoria da doença, que divide cientistas e médicos
+- Author, Isabel Shaw
+- Role, Repórter de saúde, Serviço Mundial da BBC
+- Published
+- Tempo de leitura: 7 min
+Quando os médicos injetaram insulina em Noella Mukumbi pela primeira vez, eles acreditavam estar salvando sua vida. Mas a jovem de 30 anos, da República Democrática do Congo, conta que o tratamento a deixou com a impressão de estar morrendo.
+Mukumbi é cabeleireira e mãe de dois filhos. Ela foi diagnosticada com diabetes tipo 1 em 2023, mas havia algo que parecia não estar certo.
+Depois de começar a usar as injeções diárias de insulina, que é o tratamento padrão, a jovem começou a sentir tonturas e a perder o equilíbrio. Até que, um dia, ela caiu.
+"Eu estava arrumando as roupas das crianças, quando meu marido me encontrou no chão, gritando", conta ela ao Serviço Mundial da BBC.
+Três anos depois, especialistas disseram a ela que, provavelmente, ela teria diabetes tipo 5.
+O diabetes atinge mais de 830 milhões de pessoas em todo o mundo. A condição ocorre quando o corpo não consegue regular corretamente o açúcar no sangue usando insulina, o que torna seus níveis perigosamente altos.
+O tipo 5 é uma forma da doença que, segundo se acredita, surge após longos períodos de desnutrição, especialmente na infância e na adolescência.
+A Federação Internacional do Diabetes (FID) reconheceu o tipo 5 no ano passado. A entidade representa 251 associações nacionais do diabetes.
+Mas a Organização Mundial da Saúde (OMS) não reconhece esta condição. O órgão das Nações Unidas acredita que ainda não há evidências suficientes para indicar que se trate de uma forma separada da doença.
+Alguns cientistas acreditam que o tipo 5 pode atingir até 25 milhões de pacientes com diabetes e alertam que confundir esse tipo da doença com as outras formas pode causar danos.
+Meredith Hawkins, diretora do Instituto Global de Diabetes da Faculdade de Medicina Albert Einstein, nos Estados Unidos, acredita que os erros de classificação são "um problema generalizado" e causam mortes por tratamento inadequado com insulina.
+"Muitos dos jovens que encontramos não acordaram pela manhã", ela conta.
+'Constantemente cansada'
+O diabetes tipo 1 é uma condição autoimune, na qual o corpo para de produzir insulina. Já o tipo 2 é relacionado à resistência à substância.
+Mas os cientistas sugerem que o tipo 5 pode estar relacionado à subnutrição crônica, que prejudica o desenvolvimento do pâncreas, o órgão produtor da insulina.
+Estes pacientes ainda podem produzir insulina, mas não em quantidade suficiente. E podem ser sensíveis à substância, o que é incomum.
+Por isso, os tratamentos padrão podem nem sempre funcionar e, em alguns casos, podem fazer mal.
+No caso de Mukumbi, a própria dose padrão de insulina pode causar hipoglicemia (a redução perigosa dos níveis de açúcar no sangue), o que pode ser fatal.
+Como ocorre com as outras formas da doença, o tipo 5 pode gerar complicações sérias, como cegueira, insuficiência renal, lesões nervosas e feridas com cicatrização lenta, que podem exigir amputação.
+Como ela costuma afetar jovens gravemente abaixo do peso e com níveis muito altos de açúcar no sangue, é fácil confundir esta condição com o tipo 1. Os sintomas também podem ser muito parecidos.
+Mukumbi mora atualmente em Uganda e conta que foi exatamente esta a sua experiência. Ela era magra desde muito jovem e começou a se sentir mal depois do nascimento do seu segundo filho.
+"Minha boca estava sempre seca", segundo ela. "Eu bebia muita água e, mesmo à noite, acordava duas ou três vezes."
+Ela também perdeu peso rapidamente, caindo de 58 para 49 kg, e se sentia constantemente exausta. Estes sintomas são comuns no tipo 1.
+'Diabetes dos magros'
+O diabetes tipo 5 atinge particularmente pacientes em parte da Ásia e da África subsaariana, onde a desnutrição infantil segue disseminada. Mas estudos indicam que o diabetes também está aumentando entre pessoas abaixo do peso em outros países.
+Um estudo de 2023, baseado em dados de mais de 2,6 milhões de adultos nos Estados Unidos e publicado na revista Diabetes Care, encontrou aumento da incidência do chamado "diabetes dos magros", entre pessoas não obesas.
+Sophia Sharer, de Londres, acredita se enquadrar nestes critérios. Ela tinha 23 anos quando exames de sangue de rotina, inesperadamente, mostraram níveis de açúcar no sangue compatíveis com o diabetes.
+Sharer é jornalista e, hoje, tem 26 anos. Ela conta que passou grande parte da infância e da adolescência gravemente abaixo do peso, chegando a ser internada no hospital. E, quando começou a ganhar peso, aos 19 anos, começou a se sentir mal.
+"Eu costumava ter muita fome, tremer com muita rapidez e me sentia como se fosse desmaiar", relembra ela.
+Os exames descartaram diabetes tipo 1 e as formas genéticas mais raras da condição. Sharer conta que os médicos acabaram receitando tratamento para o tipo 2 "por falta de alternativa".
+Uma cientista envolvida na identificação do tipo 5 contou a ela que, provavelmente, ela apresentava algumas das características desta condição. Mas, como atualmente não há exame de diagnóstico reconhecido no Reino Unido, sua condição permanece sem confirmação.
+Novo reconhecimento
+Esta falta de exame para um diagnóstico definitivo explica, em parte, como esta condição é reconhecida internacionalmente.
+A OMS a identificou como "diabetes relacionado à desnutrição" em 1985, mas a retirou da classificação oficial 12 anos depois. Os médicos não conseguiam chegar a um acordo para definir se ela seria diferente do tipo 2.
+Com isso, a condição praticamente desapareceu dos principais livros médicos e das orientações clínicas.
+Em abril de 2025, a FID reconheceu formalmente a condição. Um estudo realizado por mais de 50 cientistas, publicado no ano passado na revista The Lancet, colaborou para o seu reconhecimento.
+A OMS declarou que as revisões do seu sistema de classificação, em 1999 e 2006, "não encontraram evidências científicas suficientes para justificar que esta devesse ser uma categoria separada".
+Mas a organização reconhece que sua classificação atual "não abrange as características clínicas de todos os casos de diabetes". E o tipo 5 poderá ser reintroduzido nas suas orientações no futuro, "desde que haja evidências de boa qualidade" para enquadrá-lo como uma categoria distinta.
+Seus apoiadores afirmam que o reconhecimento da FID, por si só, já ajuda os pacientes a receber tratamento mais adequado.
+"Pela primeira vez, haverá em breve um capítulo no DeGroot's Endocrinology", afirma Meredith Hawkins. Ela faz referência a um importante livro didático adotado por médicos de todo o mundo.
+'Eu me sinto mais forte'
+Diversos organismos internacionais importantes, como a OMS e a Associação Americana do Diabetes, além de outros cientistas, questionam se o tipo 5 realmente existe como condição independente.
+Um especialista em diabetes da Índia acredita que a condição designada com o nome de tipo 5 pode ser simplesmente uma forma de diabetes tipo 2 que ocorre em pessoas que estão abaixo do peso, ou uma variação do tipo 1, não uma doença distinta.
+"Se for tipo 5, diga-me, como você diagnostica?", questiona V. Mohan, presidente do Centro de Especialidades em Diabetes do Dr. Mohan, em Chennai, no sul da Índia. "Mostre-me um marcador."
+Sem contar com um único exame de diagnóstico, os médicos buscam padrões, como a desnutrição infantil, baixo peso corporal e reações incomumente fortes à insulina.
+A FID formou, agora, um grupo de trabalho para desenvolver critérios formais de diagnóstico e orientações de tratamento.
+Pesquisas iniciais indicam que alguns pacientes podem responder a uma melhor nutrição e remédios cuidadosamente administrados.
+Mas o financiamento permanece um grande desafio, em meio aos grandes cortes de ajuda internacional e dos orçamentos globais para a saúde, incluindo os principais doadores, como os EUA e o Reino Unido.
+Alguns pesquisadores receiam que esta condição possa se tornar mais comum em regiões afetadas pela guerra, fome e insegurança alimentar.
+"Parece que estamos à beira de uma crise alimentar global muito séria", segundo Hawkins. "Isso trará notícias muito ruins para a nova geração."
+Desde a revisão do seu diagnóstico, os médicos diminuíram a dose de insulina de Noella Mukumbi e receitaram a ela metformina, um comprimido usado com frequência para o tratamento do tipo 2.
+Ela conta que sua saúde melhorou radicalmente. Sua visão ficou mais clara e ela recuperou peso.
+"Eu me sentia muito fraca", ela conta. "Mas, agora, me sinto muito mais forte."
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ed03/live/f5e0af80-60eb-11f1-b134-8f27f5ee11a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/4821/live/a5d1ecd0-64e6-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f9db/live/cc1efd00-60eb-11f1-b134-8f27f5ee11a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/269c/live/5754b970-55c3-11f1-99e4-4d92e48ba181.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/23c5/live/dbc2bcf0-60f6-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3848/live/88350730-554f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b2d3/live/7e0bda20-5a9c-11f1-9626-f75d5d5577d2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  ... and 11 more
+
+[IFRAMES]
+  https://flo.uri.sh/story/3699047/embed?auto=1

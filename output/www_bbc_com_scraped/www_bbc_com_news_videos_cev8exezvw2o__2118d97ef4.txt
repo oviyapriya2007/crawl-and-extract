@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/cev8exezvw2o
+TITLE      : Pope Leo struggles to unveil plaque in Turkey
+SCRAPED    : 2026-06-11T15:48:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (89 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: Pope struggles to remove cloth covering plaque
+Pope Leo XIV struggled to unveil a plaque during his visit to an Istanbul church on Friday.
+The pontiff was seen tugging at the troublesome cloth in the Cathedral of the Holy Spirit, as he attempted to reveal the marble tablet commemorating his trip to Turkey.
+Church clergy and security staff joined in the tussle, but the white sheet stubbornly hung to the corner.
+The Pope arrived in Turkey on Thursday and will be heading to Lebanon's capital Beirut on Sunday.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/70c9/live/7d6478c0-5f8d-11f1-8859-9bdac757aab4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/86a9/live/697923c0-c716-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c7a1/live/7103b4e0-635e-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b5a9/live/e4100610-518d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e8ba/live/60e598c0-37f9-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a505/live/79eacee0-5085-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f064/live/deb32b40-5091-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8ebc/live/c794fe30-1de6-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd07/live/be063e00-5618-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f1d6/live/6752f700-55d9-11f0-9074-8989d8c97d87.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b89a/live/fd0d5d70-4fc1-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c02d/live/adb92850-5555-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f1e4/live/79ab3520-b024-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/36da/live/d5982940-c6d8-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0316/live/758830c0-634c-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a9a3/live/5c6bebe0-5613-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8467/live/a632e030-548d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d13d/live/6c13d1a0-5449-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7672/live/93a652d0-e1b0-11f0-b67b-690eb873de1b.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

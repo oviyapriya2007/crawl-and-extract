@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/cr5j4e4r3v9o
+TITLE      : Southern Lights timelapse filmed from SpaceX Dragon shuttle
+SCRAPED    : 2026-06-11T15:04:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (102 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: Southern Lights timelapse filmed from space
+A spectacular Southern Lights display has been captured on camera from space.
+Nasa astronaut Jessica Meir filmed the timelapse from onboard the SpaceX Dragon shuttle.
+The Southern Lights are just as common as the Northern Lights, and regularly take place over Antarctica, but relatively few people live in latitudes close to the South Pole, so they are not as well-known as their northern counterpart.
+These lights occur near the poles because Earth's magnetic field channels charged particles from the Sun toward those regions, where they collide with the atmosphere and create shimmering waves of colour.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1d72/live/93cb1130-2ec5-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1904/live/7ae31190-30c8-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f8eb/live/74dbd680-31fc-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/506c/live/b30cebe0-6309-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ee93/live/962c62b0-2f26-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4f88/live/9835e3e0-39d2-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9e02/live/94f53610-a45c-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0f35/live/ad152fc0-593d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/326f/live/689ccd40-247b-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/02c8/live/c03801b0-39f6-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/db24/live/b7f7c0b0-4afb-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9045/live/0f03e180-b020-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5987/live/f6c53a30-40cd-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/329c/live/e6c741d0-33c8-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4da4/live/a2bd3290-9f00-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9de3/live/eae252d0-321c-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1e36/live/1ff6faa0-5b5a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1a66/live/3eb56870-3420-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1d7f/live/1dafd5e0-2aeb-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/917b/live/863f8a00-f24d-11f0-b385-5f48925de19a.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

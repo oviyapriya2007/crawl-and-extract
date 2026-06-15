@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0m7cqjh/watch
+TITLE      : London museum brings war survivor stories to life
+SCRAPED    : 2026-06-11T14:55:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (60 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+London museum brings war survivor stories to life
+The Imperial War Museum in London has digitised thousands of recordings from their archives, which are being made more searchable with AI. Reporting for BBC Tech Now, Nick Kwek listens to survivor stories being brought to life thanks to new technology.
+This video is from Tech Now, the BBC's flagship technology programme.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw1102.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mzhq8v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ncmyvk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xk7n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n09hk5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njx5yg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2bmcb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2btf0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7sbcl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mn7wsc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cdnmn3z7mz6t
+TITLE      : Roman Catholic Church - BBC News
+SCRAPED    : 2026-06-11T15:48:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (274 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Roman Catholic Church12 hrs agoFireworks illuminate Barcelona's Sagrada Família during Pope visitPope Leo XIV says Barcelona's iconic Sagrada Família is a masterpiece of "stones, colours and light" during his visit to Spain.12 hrs ago5 days agoPope begins Spain visit with praise for country's opposition to war and support for migrantsOn the first day of his official seven-day tour of Spain, the Pope praises the country's "active commitment to peace and solidarity among peoples".5 days ago6 days agoFurther infant remains uncovered at former mother-and-baby homeExperts who are carrying out the dig at Tuam in County Galway have published their latest regular update.6 days ago1 Jun 2026Pope Leo honours dedicated Maidstone volunteerA woman from Maidstone is one of several people to receive an honour for their volunteering efforts.1 Jun 202624 May 2026Cathedrals march celebrates 'Mersey miracle'Liverpool's two cathedrals service takes place on the Christian festival of Pentecost Sunday.24 May 202617 May 2026Is this Italian Madonna a medieval Ipswich statue?English sailors are said to have given the statue to the people of Nettuno in 1550, say historians.17 May 202614 May 2026Catholic Church site in Edinburgh to be sold after nearly 200 yearsThe Gillis Centre Complex in Edinburgh will be sold by the Archdiocese of St Andrews & Edinburgh in September. 14 May 202630 Apr 2026Catholic schools to become academies in new strategyThe schools, which teach about 30,000 across north-west England, hope the move will boost standard.30 Apr 202628 Apr 2026Catholic priest jailed for sexually assaulting man at his church homeFather Stephen Baillie, who was the parish priest at St Joseph's Church in Clarkston, abused his victim after they had been on a night out together.28 Apr 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/473f/live/8e6e1370-61cb-11f1-8c97-a551be738222.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7496/live/f2165840-52cd-11f1-a138-8bc30d70ab4d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0e51/live/1592d7b0-23af-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5699/live/cbf7bfd0-5dd3-11f1-a574-05510226f57f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ae94/live/fd81db10-60e1-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/131c/live/56c9b6a0-655d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e065/live/0a522500-4eec-11f1-b640-47713d08220e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2254/live/ca940240-4486-11f1-86f6-afbce44c0b18.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f4ec/live/d0ef8890-4f6b-11f1-b797-599076ff87aa.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

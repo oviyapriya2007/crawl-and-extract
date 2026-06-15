@@ -1,0 +1,123 @@
+URL        : https://www.bbc.com/vietnamese/topics/c404v48n4d0t
+TITLE      : Donald Trump - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:55:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (549 words, 84 lines)
+MEDIA      : 25 images, 2 iframes
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Quảng cáo
+Donald Trump
+Ông Trump và Netanyahu 'muốn định hình lại Trung Đông nhưng giờ đang mất kiểm soát'
+một giờ trước
+Ông Trump tự nhận mình là Pikachu và Naruto, Tokyo nổi giận
+5 giờ trước
+Hạ viện chặn chiến tranh Iran: Nước Mỹ đang tự vấn thế nào là America First?
+9 tháng 6 năm 2026
+Bộ trưởng Chiến tranh Mỹ chỉ trích châu Âu trong bài phát biểu kỷ niệm ngày D-Day
+7 tháng 6 năm 2026
+Vì sao Việt Nam có thể bị Mỹ áp thuế liên quan đến 'lao động cưỡng bức'
+4 tháng 6 năm 2026
+Cuộc gọi 'điên rồ' giữa ông Trump và Netanyahu làm khó đàm phán Iran
+4 tháng 6 năm 2026
+Hạ viện Mỹ bỏ phiếu chấm dứt chiến tranh với Iran: động thái chỉ trích ông Trump
+4 tháng 6 năm 2026
+Ông Trump bổ nhiệm quan chức phụ trách nhà ở điều hành tình báo Mỹ
+3 tháng 6 năm 2026
+Hàng loạt nghệ sĩ bỏ show, ông Trump làm nhân vật chính tại sự kiện kỷ niệm 250 năm Mỹ lập quốc
+31 tháng 5 năm 2026
+Mỹ và Iran đang tiến gần đến hoà bình hay trượt dần về chiến tranh?
+29 tháng 5 năm 2026
+Vụ nổ súng gần Nhà Trắng: Nghi phạm bị bắn hạ, Mật vụ nói ông Trump an toàn
+24 tháng 5 năm 2026
+Ba kịch bản khủng hoảng Cuba có thể diễn ra sau khi Mỹ truy tố ông Raúl Castro
+23 tháng 5 năm 2026
+Ngoại trưởng Rubio nói Cuba là mối đe dọa đối với Mỹ, Havana cáo buộc ông 'nói dối'
+22 tháng 5 năm 2026
+Điều gì thực sự gắn kết Trung Quốc và Nga?
+19 tháng 5 năm 2026
+Ông Trump cảnh báo 'thời gian đang cạn dần' với Iran
+18 tháng 5 năm 2026
+Cảnh sát mật và tuyên truyền: Các đặc vụ Trung Quốc theo dõi kiều dân tại Mỹ là ai?
+17 tháng 5 năm 2026
+Đài Loan khẳng định độc lập sau cảnh báo của ông Trump
+17 tháng 5 năm 2026
+Mỹ đang lên kế hoạch truy tố hình sự cựu lãnh đạo Cuba Raúl Castro
+16 tháng 5 năm 2026
+Ông Trump cảnh báo Đài Loan 'không nên tuyên bố độc lập', chỉ vài giờ sau cuộc gặp với ông Tập
+16 tháng 5 năm 2026
+Thượng đỉnh Trump-Tập: 'Đạt được đồng thuận mới' và gì nữa?
+15 tháng 5 năm 2026
+'Hạm đội muỗi' của Iran đang thách thức Hải quân Mỹ tại Eo biển Hormuz
+15 tháng 5 năm 2026
+4:32
+Video,
+Trung Quốc đón ông Trump: 48 giờ quyết định quan hệ Mỹ - Trung
+, Thời lượng 4,32
+14 tháng 5 năm 2026
+Trump-Tập: 'luôn hòa hợp' và rủi ro 'bẫy Thucydides'
+14 tháng 5 năm 2026
+9:38
+Video,
+Cuộc gặp Trump – Tập sẽ định hình quan hệ Mỹ – Trung trong nhiều năm tới ra sao
+, Thời lượng 9,38
+13 tháng 5 năm 2026
+Page
+1
+của
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba3d/live/8787ceb0-63de-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4914/live/9ba8d540-5215-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.c404v48n4d0t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404v48n4d0t]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Donald%2520Trump]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c76c/live/ce1dcbe0-5024-11f1-b671-e9f5d6b2697c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc97/live/44d90680-5077-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b3f/live/fab5e450-513f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/112b/live/1309bbb0-4eb8-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb0d/live/b47a06a0-5eba-11f1-8f3a-6f397d93ceb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82e7/live/c3681e00-61ed-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4022/live/a4dbc9a0-5fdb-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e92f/live/667ded70-5cb9-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/28e7/live/a5721d30-55ca-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cda/live/90ae7af0-4f5e-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b95/live/ee25fd80-52c8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6bf/live/8d8a2c00-5f6e-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68ff/live/376628f0-506f-11f1-8c42-ed39d04e1525.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3273/live/0bb89f90-564f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7832/live/e02b90e0-4e14-11f1-bd2e-5b25b00aa23c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b47/live/14febc40-5a9d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 5 more
+
+[IFRAMES]
+  https://edigitalsurvey.com/l.php?id=INS-vt29-666188954&amp;v=7291&amp;x=1080&amp;y=600&amp;d=24&amp;c=null&amp;ck=1&amp;p=%2Fvietnamese%2Ftopics%2Fc404v48n4d0t&amp;fu=https%3A%2F%2Fwww.bbc.com%2Fvietnamese%2Ftopics%2Fc404v48n4d0t&amp;xdm=edr&amp;xdm_o=https%3A%2F%2Fwww.bbc.com&amp;xdm_c=edr0
+  https://cm.g.doubleclick.net/partnerpixels?gdpr=0&amp;gpp=DBABLA~BVQqAAAAAgA.QA&amp;gpp_sid=7&amp;url=https%3A%2F%2Fwww.bbc.com%2Fvietnamese%2Ftopics%2Fc404v48n4d0t

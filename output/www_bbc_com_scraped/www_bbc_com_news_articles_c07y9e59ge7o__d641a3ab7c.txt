@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/articles/c07y9e59ge7o
+TITLE      : Minister admits failings on housing asylum seekers at Crowborough
+SCRAPED    : 2026-06-11T13:51:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (431 words, 17 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Asylum minister admits failings over Crowborough
+The asylum minister has admitted failings over how the Crowborough military training camp was set up to temporarily house up to 540 male asylum seekers.
+Plans for the site in East Sussex have divided the local community since they were first announced last October.
+As he was questioned by MPs on Tuesday, Minister for Border Security and Asylum, Alex Norris, said he "deeply regretted" how things had played out.
+With the Home Office having been blamed for a breakdown in communication on the issue, Norris said: "We failed on Crowborough and the failure is mine."
+The minister told the Home Affairs Committee: "I've had along time to think about this and I regret deeply that parliamentary colleagues and council leaders found out through the news rather than from me and other senior officials about what was taking place.
+"That shouldn't have happened and it won't happen in the case of future sites," Norris said.
+But, while accepting that the Home Office had not got things right "in the initial stages" of setting up the camp, he added that he didn't agree with what critics, such as Wealden District Council (WDC), had said "about the process since".
+"WDC, along with the local community, have quite rightly wanted to know more at every point," said Norris.
+"But, while I appreciate there's a desire for an update daily, there isn't always more to tell."
+He added that he "strongly defends there being one single version of the truth, told candidly from the government to the public".
+A spokesperson for WDC said: "We recognise the significant national challenge of accommodating asylum seekers and the pressures this places on government to find solutions.
+"However, the lack of timely information, engagement and clear operational planning from the Home Office has made the situation more difficult for the council, local community and partner agencies to manage.
+"This approach continues to contribute to uncertainty and increased tension locally, which could be mitigated with earlier and more open communication," they added.
+WDC also recently said it had "uncovered details in court papers that two government departments have agreed between themselves to allow" the camp an option of remaining open until 2030, "despite repeated promises from the government it would be open for no longer than 12 months.
+The council said it would "continue to call for a more coordinated and transparent approach from the Home Office".
+Follow BBC Sussex on Facebook, X, and Instagram and listen to BBC Radio Sussex on Sounds. Send your story ideas to southeasttoday@bbc.co.uk or WhatsApp us on 08081 002250.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b600/live/89f55bb0-b7d9-11f0-abe6-7701fd351490.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d99/live/47120bf0-6412-11f1-9216-c3eba4acaf31.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9d8a/live/78f55a60-16f5-11f1-a694-e5c2b699acf9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a1cc/live/145139a0-641e-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a1e4/live/c92aaf00-64d7-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c85/live/b1e61f40-b3d1-11ef-a0f2-fd81ae5962f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0df7/live/2e648ce0-651b-11f1-b280-8babe0ebcc6b.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

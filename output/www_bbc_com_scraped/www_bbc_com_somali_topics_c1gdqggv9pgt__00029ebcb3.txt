@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/c1gdqggv9pgt
+TITLE      : Seynis - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (395 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Seynis
+Garaadka Macmalka ah oo markii ugu horraysay loo adeegsaday in uu sameeyo tallaal
+6 Juunyo 2026
+Ma dhici doontaa in bini'aadamku ay carruur ku dhalaan hawada sare?
+5 Juunyo 2026
+Muxuu seynisku ka sheegay sida qiyaamuha u dhacayo?
+20 Maajo 2026
+Muuqaal sir ahaa oo la shaaciyay oo ku saabsan xogta maqluuqaadka UFO's
+12 Maajo 2026
+Wasaaradda difaaca Maraykanka oo bilowday siidaynta faylal ku saabsan maqluuqaadka UFOs
+8 Maajo 2026
+Maxaa sababay in haween badan oo Afrikaan ah ay is caddeeyaan?
+7 Maajo 2026
+Ma run baa in dayaxu uu ka sii fogaanayo dhulka?
+4 Maajo 2026
+Afar faa'iido caafimaad oo ay leedahay in aad banaanka aado xilliga roobku da'ayo
+1 Maajo 2026
+Sir qarsaneed 49 milyan oo sano: god badalay fikirkii aan ka haysanay nolosha
+23 Abriil 2026
+Haweeneey uur u qaaday laba nin isku mar
+22 Abriil 2026
+Faa'iidada aadan ku baraarugsanayn ee maskaxdaadu ka hesho hurdada indha gaduudsiga maalintii
+19 Abriil 2026
+Dayax-gacmeed bani'aadam sida oo 50 sano ka dib dayaxa u kicitimay
+2 Abriil 2026
+Muxuu yahay dhagaxa qoslaya ee laga helay Ingiriiska?
+24 Febraayo 2026
+Xanuun dad badan ay la dhibban yihiin oo la ogaaday in soonku uu wax weyn ka taro
+22 Febraayo 2026
+Waxyaabahan samee haddii aad 30 jir ka weyn tahay
+9 Febraayo 2026
+Muxuu yahay geedka markaad cunto ay dadku kula noqanayaan kuwo yaryar?
+8 Febraayo 2026
+Maxaa ku dhacaya Maskaxda marka kubbadda lagu dhufto madaxa?
+29 Jannaayo 2026
+9 Siyaabood oo kaa caawinaya inaad firfircooni dareento 2026
+6 Jannaayo 2026
+Sababta qaar ka mid ah xayawaanku ay sun u cuni karaan ayagoon dhiman
+1 Jannaayo 2026
+Ma ogtaha fayraska ugu horreeya ee ilmaha ku dhaca marka ay dhashaan in uu u kor ugu qaado caafimaadkooda?
+26 Disembar 2025
+Maxaad ka xusuusataa dadka caanka ah ee geeriyooday 2025
+22 Disembar 2025
+Sidee shahwada deeq bixiyeyaal hidde sidaha kansarka leh ay ugu dhasheen carruur ku dhow 200
+12 Disembar 2025
+Afar goobood oo ku yaalla adduunka oo aan la ogolayn in cag la dhigo
+11 Disembar 2025
+Shan siyaabood oo aad si wacan ugu maarayn karto welwelka
+29 Nofembar 2025
+Bog
+1
+of
+8
+1
+2
+3
+4
+5
+6
+7
+8
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20b2/live/cb634c40-d6c1-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb96/live/741f3f30-8f17-11f0-9671-530d548ef31e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/77ae/live/739a6e20-5430-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97ca/live/292c6540-4afe-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfb5/live/87e13070-d790-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c383/live/6cb17790-3e58-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7074/live/4bef7c90-0fa6-11f1-8c21-737dbff6e7f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/119a/live/878697b0-d28a-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fdc4/live/ff397e80-fcba-11f0-9cef-8bca9a466aaa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfd1/live/860b06a0-413f-11f0-8a46-a5d782130fea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a407/live/c9db3000-0500-11f1-95ed-5b98410ce4f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8fd/live/5e6c7880-59d1-11f1-a86d-8bf9558fa476.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b57b/live/e61343a0-e7e3-11f0-b44a-2d5156cff513.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b58/live/c9b941e0-df29-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9407/live/72a6ac30-3bae-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8dd8/live/5dca0fd0-4e11-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cc2/live/1887d2f0-60f3-11f1-a1a9-f9b22d7f0b50.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9bf8/live/770d0810-44b8-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d571/live/2c03b2d0-04ce-11f1-9514-95fd47e955e5.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c1gdqggv9pgt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1gdqggv9pgt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Seynis]
+  ... and 5 more

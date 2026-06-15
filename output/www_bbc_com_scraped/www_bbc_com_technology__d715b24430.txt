@@ -1,0 +1,86 @@
+URL        : https://www.bbc.com/technology\
+TITLE      : BBC Technology | Technology, Health, Environment, AI
+SCRAPED    : 2026-06-11T14:53:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (357 words, 48 lines)
+MEDIA      : 66 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Listen
+The Interface
+TikTok’s Farlands turns doomscrolling into horror; and AI detectors changing how we write
+Watch
+SoFi Stadium's 360-degree double-sided infinity screen with immersive tech is redefining the fan experience.
+22 minutes agoExplore More
+The immersive venue putting World Cup fans pitchside
+The space tech solving the world's signal problem
+Can a fashion fix help smart glasses finally take off?
+The most innovative new cars unveiled at Beijing Auto Show 2026
+Instagram turns off privacy tech. What happens to your DMs?
+The new at‑home tech helping stroke survivors in recovery
+Norway's 'silent' cruise around the Oslofjord
+Inside the Nordic base key to Europe's orbital space race
+On the hunt for fatbergs beneath our streets
+Apple at 50: Devices that defined a generation
+How much screen time is too much for under fives?
+The video game bringing medieval Europe back to life
+From vineyards to farms, new tech is transforming crops
+The birthplace of the 20th century's brightest ideas
+The Finnish shipyard making the world's toughest icebreakers
+Lego's new smart brick
+Fixing fashion's erratic sizing problem
+The tactile tech giving deaf runners a fair start
+The new technology shaping the vehicles of tomorrow
+These futuristic screens help you navigate Tokyo
+The wearable tech that lets spectators feel the match
+Meet MOFO: will.i.am's rapping AI toy
+The world's most powerful X-ray lasers
+The gadgets set to change your daily health and wellness
+The lab recreating melting glaciers to forecast sea levels
+What's it like to meet your own avatar?
+BBC reporter tests AI anti-shoplifting tech
+How pop-up ads took over the internet
+The AI toys taking over Christmas shopping lists
+What does TikTok's deal mean for US users?
+Clair Obscur sweeps The Game Awards with nine wins
+How a tiny chip can hold information from your gut
+The coastal city fighting floods with smart sensors
+A virtual trip aboard the Titanic
+Behind the scenes of Hollywood's most daring car stunts
+The clean fuel that could change global shipping
+The immersive tech preparing doctors for lifesaving surgery
+The race to unlock nature’s hidden secrets
+How early filmmakers invented the internet’s funniest trend
+In case you missed it
+More
+...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ffd3/live/4fd303f0-644b-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw1102.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/514b/live/1dd0c530-60be-11f1-bca0-e975c953fcd1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mzhq8v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ml1hcn.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6e61/live/8661ed20-5297-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njhxdw.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6c5a/live/f1b853b0-64ea-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/57409e20-64ca-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f96a/live/727c08b0-643d-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ncmyvk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw101s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xk7n.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5f2e/live/f33e7350-2aa6-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4645/live/1b2bc0e0-dcbc-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n09hk5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njx5yg.jpg.webp
+  ... and 46 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,48 @@
+URL        : https://www.bbc.com/arabic/articles/cr7x59drp71o
+TITLE      : جدول جميع مباريات كأس العالم 2026 - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (125 words, 10 lines)
+MEDIA      : 28 images, 1 pdfs
+────────────────────────────────────────────────────────────
+
+حمّل الآن جدول مباريات كأس العالم 2026
+Published
+مدة القراءة: 1 دقائق
+هل ترغب في متابعة جميع أحداث كأس العالم 2026 ومعرفة مواعيد جميع المباريات بدقة؟
+يمكنك الآن تحميل مخطط حائط مجاني لكأس العالم 2026 ومتابعة البطولة من المباراة الافتتاحية وحتى المباراة النهائية.
+حمّل مخطط الحائط من هنا
+كل المباريات في جميع الملاعب
+احصل على الجدول، وسجّل النتائج خلال أيام البطولة، وقارن توقعاتك مع أصدقائك وعائلتك كل يوم في البطولة.
+سواء كنت تتابع كل المباريات أو تتباع فقط فريق بلدك أو فريقك المفضل، فإن جدول مباريات كأس العالم 2026 يمكن تعليقه على الحائط ليكون الرفيق الأمثل لهذا الحدث الكروي الضخم.
+تبدأ البطولة في 11 يونيو/حزيران 2026 وتختتم بالمباراة النهائية في 19 يوليو/تموز. ستُقام المباريات على 16 ملعباَ في ثلاث دول مضيفة: الولايات المتحدة، والمكسيك، وكندا.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/317e/live/30c04930-6344-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/1434/live/01f360d0-5e83-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/75b5/live/2bb4e0f0-5b7d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/7e25/live/177164e0-5445-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/569b/live/b087d560-630e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f03a/live/614e4240-551c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8ef0/live/5ef79750-616d-11f1-97ad-3183a30aa1ee.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ce52/live/3482cf50-64cc-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/776c/live/323b30d0-4ef5-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/5bfb/live/7842bf40-5e9e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/63c8/live/fe017800-5f44-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/c65d/live/b93cc4b0-4c78-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7a8d/live/0c678bb0-631d-11f1-84c6-7f964ce6792b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/aa29/live/8ede7aa0-634e-11f1-9ef5-8df0f6c3ec20.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/1b2d/live/7fbb5860-60fe-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/63b6/live/9566ab50-5f42-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/eadb/live/736286f0-6262-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/4783/live/8a49c370-5dc0-11f1-ae8d-59e8183471b2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9525/live/60b2bc80-64e9-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/2e6c/live/d0783420-601e-11f1-b682-cf91850925ea.jpg.webp
+  ... and 8 more
+
+[PDFS]
+  https://downloads.bbc.co.uk/worldservice/world-cup-2026/fifa_world_cup_wallchart_arabic.pdf

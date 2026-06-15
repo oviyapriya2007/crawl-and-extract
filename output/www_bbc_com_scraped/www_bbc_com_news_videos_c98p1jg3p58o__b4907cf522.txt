@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/videos/c98p1jg3p58o
+TITLE      : BBC reporter tests AI anti-shoplifting tech
+SCRAPED    : 2026-06-11T14:53:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (103 words, 6 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: BBC reporter tests AI anti-shoplifting tech
+Some major retailers and independent stores have introduced AI body scans, CCTV or facial recognition equipment to identify crimes, such as shoplifting on their premises.
+But civil liberty campaigners are warning the public are being put on "secret watchlists and electronically blacklisted" from their high streets.
+The government says while commercial facial recognition is legal, its use must comply with strict data protection laws and be used transparently.
+Watch as BBC's Jim Connolly puts the technology to the test at an independent Post Office.
+What are your thoughts on this topic? Let us know. Click here
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9edd/live/044bf3f0-7c27-11ef-8c1a-df523ba43a9a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4e5f/live/c9e24730-29e7-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9b08/live/cce075b0-d781-11ef-9fd6-0be88a764111.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4a4f/live/d2051650-5ae7-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b3bb/live/70751da0-ed77-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1b2/live/144e19a0-925a-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d174/live/8b14f280-4317-11f0-b6e6-4ddb91039da1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/86a9/live/697923c0-c716-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0465/live/ae6e80b0-f106-11ef-8c03-7dfdbeeb2526.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5f2e/live/f33e7350-2aa6-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4645/live/1b2bc0e0-dcbc-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/16a7/live/47fa2f90-506a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/33a2/live/3c56edd0-50a2-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6329/live/73cfc5e0-5a98-11ef-997c-711b7066309d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/08e4/live/38f1ac40-9304-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b277/live/3769bbf0-dfe0-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d20f/live/67b74e50-1c6f-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/68b1/live/ecf86750-bfba-11f0-ae46-bd64331f0fd4.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/938c/live/68f1d6f0-d75f-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ca6/live/3ab7f0f0-41fd-11f0-bace-e1270fc31f5e.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,62 @@
+URL        : https://www.bbc.com/sport/football/articles/cgjnd28w56po
+TITLE      : World Cup 2026: BBC TV schedule confirmed with Scotland and England fixtures - BBC Sport
+SCRAPED    : 2026-06-11T15:45:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (379 words, 24 lines)
+MEDIA      : 40 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+BBC to show Scotland's first World Cup game since 1998
+- Published
+The BBC will broadcast Scotland's first men's World Cup match since 1998, when they take on Haiti on 14 June, as well as their final group match against Brazil.
+England's second group match - against Ghana on 23 June - will also be shown on BBC, as well as their knockout fixtures in the last 32, last 16, and semi-final provided they reach those stages.
+England's other Group L matches - against Croatia and Panama - and Scotland's meeting with Morocco will be shown on ITV.
+The BBC will have three of the top four picks in the round of 16 and three of the top five picks in the round of 32.
+Both broadcasters will show the final.
+Defending champions Argentina will have their group meetings with Austria and Jordan shown live on the BBC.
+The BBC will also show two group matches apiece for 2022 finalists France, five-time champions Brazil, the Netherlands and Portugal.
+"We can't wait to bring you the Fifa Men's World Cup," said director of BBC Sport Alex Kay-Jelski.
+"From (hopefully) England knockout games live on BBC1 and iPlayer to Scotland's crunch matches with Haiti and Brazil to glamour games featuring Messi, Mbappe, Ronaldo, Yamal, Salah, Haaland, and more, we will bring you the drama and analysis of the moments that matter.
+"And the ones you can't stay up for, we will have you covered the next morning too."
+Niall Sloane, ITV director of sport, said: "We are proud to broadcast the FIFA World Cup here at ITV and ensure it stays free-to-air for the UK audience to enjoy all summer."
+The 2026 World Cup will be co-hosted by the United States, Canada and Mexico, the first time the tournament will be staged by three different nations.
+The opening match will take place on 11 June 2026 in Mexico City, with the final on 19 July in New Jersey.
+England and Scotland find out World Cup kick-off times
+- Published6 December 2025
+Plotting England and Scotland's routes through the World Cup
+- Published5 December 2025
+All you need to know about 2026 World Cup
+- Published5 December 2025
+World Cup 2026 group TV schedule
+- Published2 days ago
+- Published2 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2b0f/live/82c50b10-64d1-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a885/live/e1b4b9c0-fb39-11ef-aebe-31d55a7a4a12.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a9e/live/fe578ca0-0773-11f1-b5e2-dd58fc65f0f6.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/91b6/live/4a573810-8e3b-11f0-9cf6-cbf3e73ce2b9.jpg
+  https://ichef.bbci.co.uk/ace/standard/815/cpsprodpb/b2c7/live/922d6170-544c-11ef-aebc-6de4d31bf5cd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 20 more
+
+[IFRAMES]
+  https://flo.uri.sh/visualisation/29276423/embed?auto=1

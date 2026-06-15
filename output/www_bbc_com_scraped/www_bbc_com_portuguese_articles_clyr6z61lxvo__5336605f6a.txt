@@ -1,0 +1,24 @@
+URL        : https://www.bbc.com/portuguese/articles/clyr6z61lxvo
+TITLE      : Os efeitos no corpo de passar muitas horas sentado e como combatê-los - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (59 words, 4 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+Em áudio | Os efeitos no corpo de passar muitas horas sentado e como combatê-los
+Em áudio | Os efeitos no corpo de passar muitas horas sentado e como combatê-los
+Published
+Ficar sentado por longos períodos reduz fluxo sanguíneo e desregula metabolismo, além de diminuir a concentração e os níveis de energia; mas existem maneiras simples de minimizar danos.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8e8/live/19c69c80-630c-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.articles.clyr6z61lxvo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Aclyr6z61lxvo]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-br]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Os%2520efeitos%2520no%2520corpo%2520de%2520passar%2520muitas%2520horas%2520sentado%2520e%2520como%2520combat%C3%AA-los]&amp;x11=[2026-06-08T07%3A41%3A44.819Z]&amp;x12=[2026-06-08T07%3A41%3A44.819Z]&amp;x13=[Life~Occupational%2Bdisease~Health]&amp;x14=[0239ab33-1cfc-4f5d-babb-a8159711af3e~abd7ff64-f557-4b41-a3ac-d2ea65230eac~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2]&amp;x17=[Life~Occupational%2Bdisease~Health]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7426/live/5a2a1cb0-630d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8824/live/da6d1690-63ec-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8885/live/ed76fe70-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

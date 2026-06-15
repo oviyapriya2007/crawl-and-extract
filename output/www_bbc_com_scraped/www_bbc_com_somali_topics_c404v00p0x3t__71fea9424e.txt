@@ -1,0 +1,105 @@
+URL        : https://www.bbc.com/somali/topics/c404v00p0x3t
+TITLE      : Tallaal - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (371 words, 70 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Tallaal
+Garaadka Macmalka ah oo markii ugu horraysay loo adeegsaday in uu sameeyo tallaal
+6 Juunyo 2026
+Tallaalkii 'ugu horreeyay adduunka' oo ay naqshadeysay Garaadka Macmalka ah ee AI
+5 Juunyo 2026
+Saynisyahannada oo ogaaday in duumada ay waxyeello raaga u geysato maskaxda carruurta - malaariyada miyaa loo aaneynayaa?
+25 Abriil 2026
+Muxuu yahay cudurkan ay WHO ku sheegtay 'walaac caafimaad oo caalami ah'?
+15 Agoosto 2024
+Xanuunka halista ah ee ku dhaca beerka iyo qalabka lagu baaro ee markii ugu horreysay la geeyay Soomaaliya
+30 Luulyo 2024
+Shirkad tallaalka Corona soo saartay oo qiratay in waxyeello caafimaad uu leeyahay
+1 Maajo 2024
+Malaariyada talaalka loo helay dhibaato intee la eg ayay ku haysaa Soomaaliya?
+7 Oktoobar 2021
+Haddii lacag lagu siiyo ma qaadan lahayd tallaalka Covid-19?
+11 Juunyo 2021
+Erdogan oo sheegay in tallaalka uu soo saari doono dalkiisa la siin doono dhammaan adduunka
+8 Abriil 2021
+Suuqa-madow ee lagu kala iibsado tallaalka Covid-19!
+24 Maarso 2021
+3:44
+Cod,
+Dhakhtar Soomaali ah oo sharaxaya tallaalka AstraZeneca
+, Muddada 3,44
+16 Maarso 2021
+Halista laga sheegayo talaalka AstraZeneca maxaa ka jiro?
+16 Maarso 2021
+Muxuu yahay talaalka AstraZeneca ee maanta Soomaaliya la geeyay?
+15 Maarso 2021
+Soomaaliya: Tirada dadka u dhimanaya Covid-19 oo korortay
+15 Febraayo 2021
+Afar arrimood oo aad u baahan tahay in aad ka ogaato tallaalka Koroona ee la geynayo Soomaaliya
+8 Febraayo 2021
+WHO: Dalalka horumaray ha iska daayeen dhaqanka ah 'aniga aan u horreeyo'
+19 Jannaayo 2021
+Talaalka Karoonaha Australia ee keenay shakiga cudurka HIV/Aids
+14 Disembar 2020
+Dhibaatada "been abuurka qosolka leh" ee laga sameyay tallaalka Coronavirus
+1 Disembar 2020
+Dalkee loogu hor bilaabayaa tallaalka Corona haddii la helo, qiimuhu se waa imisa?
+11 Sebtembar 2020
+Tirada diyaaradaha loo baahanayo si tallaalka Corona loo gaarsiiyo caalamka oo dhan
+10 Sebtembar 2020
+Tallaalka Corona oo hakad la galiyay iyo dadkii lagu tijaabiyay oo ku xanuunsaday
+9 Sebtembar 2020
+Tallaalka corona ee Ruushka oo "waxtar yeeshay"
+7 Sebtembar 2020
+Tallaalka corona ee Ruushka uu soo saaray "oo hadda loo adeegsan karo daweyn"
+11 Agoosto 2020
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/72F5/production/_116892492_gettyimages-1227828659.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5399/live/5dceca40-6066-11f1-89f7-47e36b8faab0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/623D/production/_115994152_gettyimages-1229020108.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80D0/production/_117667923_main.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/DB20/production/_116569065_9ee38be1-b261-4274-8e9b-d53dbcfb9f3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/A301/production/_120892714_gettyimages-524511302.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4cda/live/0271f800-07a0-11ef-82e8-cd354766a224.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed82/live/1e344080-3f15-11f1-9aab-c976736c58b1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3F84/production/_114306261_loadingcargo.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1260C/production/_116867257_hi065587233.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/894a/live/49849540-5ade-11ef-997c-711b7066309d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76C9/production/_115690403_gateswide.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14B29/production/_117577748_d415a645-fc37-4a86-b9c9-74022398d200.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cc2/live/1887d2f0-60f3-11f1-a1a9-f9b22d7f0b50.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c404v00p0x3t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404v00p0x3t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Tallaal]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0985/production/_118873420_mediaitem118873419.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f66/live/6d0c0c60-4e49-11ef-b44d-7922ace2f155.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8EB1/production/_114292563_e7eb873a-168e-4f22-a7b7-4152bef66e5f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/E8A4/production/_116865595_gettyimages-1299773327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/106F3/production/_114251376_002f9f8c-62fa-4552-b839-b9159f5b21a9.jpg.webp
+  ... and 4 more

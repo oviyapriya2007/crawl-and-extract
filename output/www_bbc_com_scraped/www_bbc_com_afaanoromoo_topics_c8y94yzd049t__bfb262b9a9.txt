@@ -1,0 +1,108 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c8y94yzd049t
+TITLE      : Baha Jidduugalaa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (278 words, 74 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Fuula kan ammaa,
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Fuula kan ammaa,
+Baha Jidduugalaa
+Jajjaboo
+Baha Jidduugalaa
+KALLATTIIN
+,
+Ameerikaa fi Iraan haleellaa walirratti eegalan guyyaa lammaffaaf itti fufan
+Iraan buufatawwan waraanaa US biyyoota Galoo Galaanaa keessa jiran haleelte
+Dirooniin galaanarraa garee balallii helikoptera waraanaa Ameerikaa kuftee baraarte
+9 Waxabajjii 2026
+Israa'el fi Iraan wal-haleelunsaanii Iraan wal-tajjii mariirratti cimtee akka baatu taasisaa?
+9 Waxabajjii 2026
+Haleellaan tibbana Iraan taasifte tarsiimoo waraanaa haaraa ishee mul'isinnaa?
+9 Waxabajjii 2026
+US fi Iraan Galoo Galaanaa keessatti walitti dhukaasan
+6 Waxabajjii 2026
+Waldhabdeen Tiraampiifi Neetanyaahuu marii Iraan danqaa?
+4 Waxabajjii 2026
+Iraan dhaabbileen waraanaa Ameerikaarra hanga himameen ol miidhaa geessisuu BBCn mirkaneesse
+2 Waxabajjii 2026
+Tiraamp maaliif Turkiin 'Waliigaltee Abrhaam'tti akka makamtuuf dhiibbaa gochaa jiraa?
+1 Waxabajjii 2026
+Tiraamp dhimma waliigaltee Iraanirratti gorsitootasaa waliin Waayit Haawusitti wal-gahus 'murtee dhumaa' hin ibsin hafe
+30 Caamsaa 2026
+Dirooniiwwan xixiqqoo Hezbollaa waraana Israa'el qoraa jiran
+29 Caamsaa 2026
+Waliigalteen Abirahaam Tiraamp biyyoonni akka mallatteessan barbaadan maali?
+28 Caamsaa 2026
+Israa'el haleellaa Hezboollaa irratti taasiftu cimsitee itti fufti- Neetanyahuu
+26 Caamsaa 2026
+Xiyyaarota waraanaa US yeroo waraanaa Iraan barbadeessite ilaalchisee gabaasni haaraan bahe
+26 Caamsaa 2026
+Ruubiyoon Iraan waliin waliigalteerra ga'uun ni danda'ama jedhe, Iraan ammoo carraan milkaa'uu dhiphaa ta'uu ibsite
+IJOO
+25 Caamsaa 2026
+Mariin Iraan waliin taasisan milkaa'aa jiraachuu Maarkoo Ruubiyoo hime
+Ameerikaafi Iraan dhimmoota ijoorratti waliigaluu baatanis lachuu mariin jijjiirama agarsiisaa jiraachuu himu
+IJOO
+21 Caamsaa 2026
+Iraan US irra deebiin haleellaan "waraanni Bahaa Giddugaleessaan ala baha,'' jechuun akeekkachiifte
+IJOO
+18 Caamsaa 2026
+Page
+1
+Keessaa
+23
+1
+2
+3
+4
+5
+6
+7
+23
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a958/live/5de4cd60-598e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f24/live/60e41c40-5831-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c2f/live/f74b3a70-5452-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e83f/live/9cb0d640-5aa3-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/daad/live/11cc2be0-55b9-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/020e/live/794f30f0-5771-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/688f/live/f6ec14a0-5ff1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30a3/live/f1b1f320-615d-11f1-bfda-c9f8eddb7197.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05ad/live/e36320c0-6403-11f1-aa5c-5fd45cb1088c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebdf/live/c889b160-6395-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.c8y94yzd049t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac8y94yzd049t]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Baha%2520Jidduugalaa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebff/live/03853de0-59c1-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d385/live/20d8eb10-5879-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d10c/live/6800e1d0-6339-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c63/live/e5a53b30-5a84-11f1-b721-e3714617440a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f155/live/9136a770-5b77-11f1-b93a-99fdf449fe40.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8cd6/live/89c09680-583f-11f1-9fcc-95002e18ab8a.jpg.webp

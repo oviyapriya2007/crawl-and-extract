@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/reel/video/p0hdsm37/watch
+TITLE      : Striking images of women in the Black Panther Party
+SCRAPED    : 2026-06-11T15:18:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (97 words, 6 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Striking images of women in the Black Panther Party
+Comrade Sister: Women in the Black Panther Party (ACC Art Books, 2022) shows rarely seen images of the women that were the backbone of the party.
+''The portrayals were very handsome young men with black leather jackets, berets, and guns; the women were rarely shown", explains Ericka Huggins, former party member, activist and educator.
+Her essays, combined with Stephen Shames' unique access and stricking photography, offer a radically different picture of the militant black power organisation.
+Produced by Anna Bressanin and Tom Heyden
+Pictures courtesy of Stephen Shames
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06d1m80.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07phpmj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06v8p6b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07cvkpg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08zg8xh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06pjdbx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06473d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k7w1d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07cvgt2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  ... and 15 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

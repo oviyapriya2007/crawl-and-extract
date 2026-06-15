@@ -1,0 +1,114 @@
+URL        : https://www.bbc.com/vietnamese/topics/cez1ey7nzj3t
+TITLE      : Kinh tế - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (526 words, 79 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Trang hiện nay,
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Trang hiện nay,
+Kinh tế
+Thể thao
+Kinh tế
+Siêu dự án sông Hồng: Nghi vấn lặp lại sai lầm Thủ Thiêm
+9 giờ trước
+Robot hình người sắp tiến ra chiến trường?
+9 tháng 6 năm 2026
+Trung Quốc siết chặt nội dung gợi dục, bạo lực và chủ nghĩa vật chất
+5 tháng 6 năm 2026
+Bộ Công an khởi tố gần 100 người về tội vi phạm sở hữu trí tuệ trong tháng 5
+4 tháng 6 năm 2026
+Vì sao Việt Nam có thể bị Mỹ áp thuế liên quan đến 'lao động cưỡng bức'
+4 tháng 6 năm 2026
+Ông Tô Lâm chỉ đạo xây xã phường xã hội chủ nghĩa: Giống và khác gì mô hình Mác-Lênin?
+3 tháng 6 năm 2026
+Dự án Sông Hồng: Người dân mất nhà đất cho một cuộc đại phẫu thần tốc ở thủ đô
+1 tháng 6 năm 2026
+Cuba đón mùa lúa năng suất chưa từng có nhờ 'tình bạn chân thành' của Việt Nam
+31 tháng 5 năm 2026
+BMW: robot hình người là tương lai ngành ô tô
+31 tháng 5 năm 2026
+Mỹ chính thức điều tra Việt Nam về vi phạm sở hữu trí tuệ
+30 tháng 5 năm 2026
+Hàng giả, hàng nhái vẫn tràn lan bất chấp chính quyền nói ra tay trấn áp
+30 tháng 5 năm 2026
+Các hãng xe toàn cầu vất vả cạnh tranh với Trung Quốc
+29 tháng 5 năm 2026
+Việt Nam - Thái Lan: Ai sẽ thắng trong cuộc đua hóa rồng?
+28 tháng 5 năm 2026
+Samsung đầu tư 1,5 tỷ USD xây nhà máy kiểm thử chip tại Việt Nam
+28 tháng 5 năm 2026
+VinFast chuyển nợ 7 tỷ USD: lo ngại tính minh bạch và quản trị doanh nghiệp
+27 tháng 5 năm 2026
+'Kỷ nguyên mới' xăng E10: Liệu người dân Việt Nam đã sẵn sàng?
+27 tháng 5 năm 2026
+Chiến sự Iran khuấy đảo tiền tệ toàn cầu: Đồng tiền nào lên ngôi?
+27 tháng 5 năm 2026
+Việt Nam và Indonesia 'chịu đòn giáng từ chiến sự Iran nặng nhất tại Đông Nam Á'
+25 tháng 5 năm 2026
+Thấy gì qua phiên đấu giá hai túi Hermès của bà Trương Mỹ Lan?
+24 tháng 5 năm 2026
+Thái Lan siết quy định miễn visa, du khách Việt Nam ảnh hưởng ra sao?
+23 tháng 5 năm 2026
+VinFast bị bang Bắc Carolina kiện: hai bên nói gì?
+22 tháng 5 năm 2026
+Phía sau cao điểm trấn áp vi phạm bản quyền phần mềm ở Việt Nam
+21 tháng 5 năm 2026
+Tàu chở dầu Iraq tiếp tục hướng đến Việt Nam sau khi bị Hải quân Mỹ giữ lại 5 ngày
+19 tháng 5 năm 2026
+Phú Quốc thành đại công trường APEC 2027: có gì đáng chú ý?
+18 tháng 5 năm 2026
+Page
+1
+của
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9681/live/af6faa00-5278-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/37f0/live/66d233b0-57f2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d78/live/f2f74de0-5387-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc2f/live/6f7e8fa0-5fe9-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cez1ey7nzj3t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acez1ey7nzj3t]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Kinh%2520t%E1%BA%BF]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5e8/live/f939ab00-5a47-11f1-8d7c-61e7f5f32f93.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff5c/live/dcb27b60-5d99-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4022/live/a4dbc9a0-5fdb-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d23/live/dd2f4b80-5b33-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01fe/live/b7319ce0-6078-11f1-8ba8-b772d95cbb2a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22aa/live/c73148e0-5ce8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/161e/live/8143bd90-54ff-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c2f/live/48e23e10-4dd7-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b7f7/live/55fb5dc0-5bd3-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5186/live/39d50240-55a2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc7e/live/07d89260-55a3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f19/live/08a5a250-5693-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/496a/live/45b37f60-64ac-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2be5/live/410aaf40-55ef-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a8e/live/4463d8f0-59ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 5 more

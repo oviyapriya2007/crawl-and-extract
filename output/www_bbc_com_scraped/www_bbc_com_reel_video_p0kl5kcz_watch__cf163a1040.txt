@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/reel/video/p0kl5kcz/watch
+TITLE      : The WW2 experiment to make pigeon-guided missiles
+SCRAPED    : 2026-06-11T15:00:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (76 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The WW2 experiment to make pigeon-guided missiles
+During World War Two, psychologist B F Skinner tried to use pigeons to guide missiles towards enemy ships. His study proved it was possible, and it was finally recognised at the 2024 Ig Nobel Prize awards.
+But how did the 'crackpot idea' even come about? We spoke to Skinner's daughter, Julie Vargas, to learn more about the history of the study 'Pigeons in a Pelican'.
+Video by Darryl Laiu
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kr32ny.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6kkz4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jx5sh2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kttmll.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k4xxl9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0j2fhvd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jg5n89.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l7ym7b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lvdt0p.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

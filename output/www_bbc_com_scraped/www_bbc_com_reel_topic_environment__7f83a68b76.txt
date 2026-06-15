@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/reel/topic/environment
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:44:04
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (254 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Earth1 hr agoThe astronomers living in a Bond villain lairDaniel Craig's James Bond battled a malign villain here. But Chile's futuristic Residencia is actually home to astronomers.1 hr ago3 days agoSouthern Lights timelapse filmed from spaceThis occurrence of aurora australis, or Southern Lights, was captured by NASA astronaut Jessica Meir.3 days ago3 days agoWatch: Southern Lights timelapse filmed from spaceThis occurrence of aurora australis, or Southern Lights, was captured by Nasa astronaut Jessica Meir.3 days ago3 days agoA mother tiger on a fierce hunt to feed her cubsWhile three grown-up tiger cubs take a leisurely bath, their mother must find food for the entire family.3 days ago3 days agoInside the hidden world of rhino romanceWatch two rhinoceroses involved in a game of 'kiss and chase'.3 days ago3 days agoMeet the mudskipper: The remarkable fish that lives on landThe mudskipper is a small fish that can leap with a flick of its tail.3 days ago3 days agoWatch rare Gobi bear's reaction to finding waterThe critically endangered Gobi bear undertake arduous journeys of up to 100 miles to find water.3 days ago4 days agoWhen deep sea creatures rise to the surfaceWhen photographer Jialing Cai plunged into the ocean in the dead of night, she found creatures of the deep had risen up to meet her.4 days ago7 days agoThe world's most trafficked wild mammalPangolins caught up in the illegal trade can be saved, but require huge amounts of care to rehabilitate. These trafficked pangolins were returned to the wild – and are now thriving.7 days ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq429f.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cf96/live/b9dbcd80-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr1fc8.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6484/live/1d8cf1b0-636c-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nptxkf.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

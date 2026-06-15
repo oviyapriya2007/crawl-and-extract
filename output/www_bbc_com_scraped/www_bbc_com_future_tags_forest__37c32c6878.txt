@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/future/tags/forest
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:17:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (254 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Forest31 May 2026The real story of the Amazon's 'lost city'This sprawling ancient metropolis in the jungle of Ecuador has revealed a unique form of urbanism. The BBC visits the site for the story of this mysterious civilisation.31 May 202619 May 2026The 1950s blunder causing mass allergies in JapanA decision made 70 years ago to reforest vast swathes of Japan with just two kinds of tree has come back to haunt the country.19 May 202629 Apr 2026Global forest loss slows but El Niño fires could threaten progressThe loss of tropical rainforests eased last year, according to new analysis, but scientists warn they are still disappearing rapidly.29 Apr 202611 Apr 2026What is Trump doing with the US Forest Service?The Trump administration has announced it will move the service's headquarters to Utah and restructure the agency.11 Apr 20267 Apr 2026Millionth tree is planted in Humber ForestThe planting ceremony marks a milestone for the community project that was started in 2022.7 Apr 20266 Apr 2026Urgent action to save birds 'that define Britain'We are witnessing nature falling silent amid a dramatic decline of native birds, experts say.6 Apr 202611 Mar 2026New woodland planned to boost biodiversityForestry England says the new wood in Gateshead will boost biodiversity and capture carbon.11 Mar 202617 Jan 2026New woodland begins to take root near townForestry England is planting a mixture of trees and shrubs near Hatherleigh in Devon.17 Jan 202616 Jan 2026First trees planted in living artwork woodlandLuke Jerram's installation will take more than a century to fully come to life. 16 Jan 202612345...14
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1288/live/dcb6d990-3507-11f1-ba51-4930b617bc5b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np07gg.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e511/live/11fc24f0-326c-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5d8b/live/115971c0-f2f1-11f0-bfc4-f3d4a0db4be4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6cb5/live/51be1d40-43ed-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nly7ch.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/94de/live/b90ee060-1c74-11f1-a7bf-efb6e72f87e6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d14c/live/1f59b320-f2b5-11f0-885c-ef5f6008fb41.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b51e/live/fb7efe00-2dcf-11f1-81bb-67cb1e48bfd4.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

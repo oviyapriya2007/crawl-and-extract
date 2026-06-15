@@ -1,0 +1,102 @@
+URL        : https://www.bbc.com/vietnamese/articles/cr45z6l0997o
+TITLE      : Thế vận hội Mùa đông 2026: Eileen Gu gây tranh cãi thế nào - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:56:38
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : good (2195 words, 68 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+Eileen Gu - nàng 'công chúa tuyết' gây tranh cãi
+- Tác giả, Katie Falkingham
+- Vai trò, Phóng viên BBC Sport tại Livigno
+- Được đăng
+- Thời gian đọc: 9 phút
+Bất cứ nơi nào Eileen Gu đến, người hâm mộ của cô sẽ theo sát. Báo chí cũng vậy.
+Với năm huy chương – và cơ hội giành thêm một huy chương nữa vào ngày thứ Bảy – cô là vận động viên trượt tuyết tự do nữ Olympic được vinh danh nhiều nhất trong lịch sử.
+Nhưng cô cũng là người vượt ra ngoài khuôn khổ môn thể thao của mình, một siêu sao toàn cầu 22 tuổi với tài khoản ngân hàng khiến bạn lóa mắt.
+Trung Quốc đã phải lòng "công chúa tuyết" của họ tại Thế vận hội Bắc Kinh 2022, nơi cô, với tư cách là gương mặt đại diện của Thế vận hội, đã hoàn thành xuất sắc nhiệm vụ.
+Cô trở thành nhà vô địch Olympic trẻ nhất môn trượt tuyết tự do với huy chương vàng nội dung big air (nhảy dốc) và halfpipe (máng chữ U) ở tuổi 18, và là người đầu tiên giành được ba huy chương tại cùng một kỳ Thế vận hội mùa đông khi cô giành thêm huy chương bạc ở nội dung slopestyle (địa hình biến hóa).
+Cuối năm đó, cô được tạp chí Time bình chọn là một trong 100 người có ảnh hưởng nhất thế giới.
+"Tôi chỉ thích trở thành người giỏi nhất. Tôi luôn muốn làm được điều đó," Gu nói tại Thế vận hội Milan-Cortina, nơi cô bổ sung thêm hai huy chương bạc vào bộ sưu tập Olympic của mình.
+"Khi còn học mẫu giáo, tôi muốn giỏi toán nhất, rồi tôi muốn vào trường trung học tốt nhất, đạt điểm SAT cao nhất, rồi vào trường đại học tốt nhất, và trở thành vận động viên trượt tuyết giỏi nhất có thể.
+Sau đó, tôi muốn tham gia mọi nội dung thi đấu, và cuối cùng muốn giành chiến thắng tất cả. Khi đã nếm trải cảm giác đó, nó rất dễ gây nghiện."
+Dù trên đường trượt tuyết hay ngoài đời, Gu đều là người xuất sắc trong mọi lĩnh vực.
+Sinh ra và lớn lên ở California, có cha là người Mỹ và mẹ là người Trung Quốc, cô theo học trường tư thục ở San Francisco và hiện đang tạm nghỉ học tại Đại học Stanford, nơi cô theo học chuyên ngành quan hệ quốc tế và trước đó từng học vật lý lượng tử.
+Cô cũng nói tiếng Quan thoại trôi chảy và khi còn nhỏ thường nghỉ hè ở Bắc Kinh.
+"Đôi khi tôi cảm thấy như mình đang gánh vác trọng trách của hai quốc gia trên vai," Gu nói hồi đầu Thế vận hội 2026.
+Năm 2019, ở tuổi 15, cô đã chuyển lòng trung thành thể thao từ Mỹ sang Trung Quốc, với mong muốn "truyền cảm hứng cho hàng triệu thanh thiếu niên ở Bắc Kinh – quê hương của mẹ tôi" trước Thế vận hội 2022.
+Dù lý do cô đưa ra là gì, đó là một quyết định mang lại lợi lộc lớn.
+Vào tháng 12, Forbes xếp Gu là vận động viên nữ có thu nhập cao thứ tư trong năm 2025, chỉ sau các tay vợt Coco Gauff, Aryna Sabalenka và Iga Swiatek.
+Nhưng không giống như ba người kia, chỉ một phần nhỏ trong thu nhập 23,1 triệu đô la năm ngoái của cô đến từ tiền thưởng trong môn thể thao của mình – khoảng 100.000 đô la.
+Thay vào đó, thu nhập của cô đến từ các hợp đồng quảng cáo với các thương hiệu như Red Bull, Porsche và Tiffany & Co, đồng thời cô cũng từng trình diễn thời trang cho Louis Vuitton và Victoria's Secret và ký hợp đồng với công ty người mẫu IMG.
+Cũng có thông tin vào năm 2025, theo Wall Street Journal, rằng Gu và một vận động viên khác sẽ được Cục Thể thao thành phố Bắc Kinh trả tổng cộng 6,6 triệu đô la.
+Tổng cộng, hai vận động viên này được cho là đã nhận được gần 14 triệu đô la trong ba năm qua từ cục này.
+Nhưng quyết định thi đấu cho Trung Quốc của cô cũng vấp phải nhiều chỉ trích, không chỉ vì cạnh tranh giữa hai nền kinh tế lớn nhất thế giới là Mỹ và Trung Quốc, mà còn vì chính quyền độc đoán của Đảng Cộng sản Trung Quốc bị cáo buộc có hồ sơ nhân quyền kém – điều mà Bắc Kinh phủ nhận.
+Sự phẫn nộ ban đầu đã lắng xuống, nhưng lại bùng lên một lần nữa tại Thế vận hội này.
+Vào đầu Thế vận hội, vận động viên trượt tuyết tự do người Mỹ Hunter Hess đã lên tiếng về hành động của Cơ quan Thực thi Di trú và Hải quan Hoa Kỳ (ICE) và những căng thẳng đang diễn ra ở Mỹ.
+Vào tháng 1, y tá chăm sóc đặc biệt Alex Pretti, 37 tuổi, và người đồng hương Minnesota tên Renee Good, 37 tuổi, đều bị các nhân viên ICE giết trong thành phố này, châm ngòi cho các cuộc biểu tình rộng khắp.
+Khi được hỏi việc đại diện cho Hoa Kỳ có ý nghĩa gì, Hess nói: "Hơi khó một chút."
+"Chỉ vì tôi mặc cờ Mỹ không có nghĩa là tôi đại diện cho tất cả những gì đang diễn ra ở Mỹ."
+Tổng thống Donald Trump đã đáp trả bình luận của Hess bằng cách gọi anh là "kẻ thua cuộc thực sự", và Gu là một trong số những vận động viên đã công khai bảo vệ Hess và những người từng lên tiến khác.
+"Là người từng bị cuốn vào vòng xoáy tranh cãi, tôi cảm thấy tiếc cho các vận động viên," cô nói.
+Nhưng điều đó đã khiến những người chỉ trích cô tức giận, bởi vì Gu đã chọn lên tiếng chống lại Trump nhưng chưa bao giờ chỉ trích Trung Quốc.
+Cựu cầu thủ NBA Enes Kanter Freedom gọi cô là "kẻ phản bội", nói thêm rằng cô "sinh ra ở Mỹ, lớn lên ở Mỹ, sống ở Mỹ và chọn thi đấu chống lại chính đất nước mình và cho quốc gia vi phạm nhân quyền tồi tệ nhất hành tinh – Trung Quốc".
+"Bạn không thể tận hưởng các quyền tự do của công dân Mỹ trong khi lại đóng vai trò là một công cụ PR toàn cầu cho Đảng Cộng sản Trung Quốc," anh viết trên X.
+Khi được tạp chí Time hỏi về hồ sơ nhân quyền của Trung Quốc, trong một cuộc phỏng vấn được đăng tải vào tháng 1, cô đã trả lời: "Tôi không phải là chuyên gia về vấn đề này.
+Tôi chưa nghiên cứu. Tôi nghĩ đây không phải việc của tôi."
+Một 'quan điểm nực cười' và 'những quyết định đáng thất vọng'
+Gu có 2,6 triệu người theo dõi trên Instagram, thu hút 11,7 triệu lượt thích trên TikTok, và tại Công viên Tuyết Livigno trên dãy Alps của Ý, không vận động viên nào có nhiều người hâm mộ đến cổ vũ hơn cô.
+Khoác lên mình màu đỏ của Trung Quốc, người hâm mộ xếp kín hàng ghế đầu khu vực cổ vũ, treo những lá cờ in hình khuôn mặt của Gu trên hàng rào, và ăn mừng mỗi lượt đấu của cô như thể vừa giành được huy chương vàng Olympic.
+Sau mỗi lượt đấu, Gu, người luôn đầy quyết tâm và kỷ luật, tìm đến mẹ mình, bà Yan, để xem lại video trên điện thoại.
+Bà Yan, được cho là một nhà đầu tư mạo hiểm thành công, người đã một mình nuôi dạy con gái, được cấp thẻ tác nghiệp tại Thế vận hội và là người đầu tiên Gu chia sẻ niềm vui chiến thắng.
+Trong trận chung kết nhảy dù mạo hiểm hôm thứ Hai, bà Yan được nhìn thấy đang theo dõi cùng với cựu Chủ tịch Ủy ban Olympic Quốc tế Thomas Bach.
+Sau các cuộc thi, Gu là người mà mọi phương tiện truyền thông đều muốn phỏng vấn.
+Cô lịch sự và nhã nhặn đáp ứng yêu cầu khi từ từ đi qua khu vực phỏng vấn nhanh.
+Nhưng chính từ một cuộc họp báo hồi đầu tuần này, những phát biểu của cô với một nhà báo đã lan truyền rộng rãi, khi cô được hỏi liệu cô có cảm thấy hai huy chương bạc của mình thực chất là hai huy chương vàng bị mất hay không.
+"Tôi là vận động viên trượt tuyết tự do nữ được vinh danh nhiều nhất trong lịch sử. Tôi nghĩ đó đã là câu trả lời rồi," cô đáp.
+"Tôi nên nói điều này như thế nào nhỉ? Giành được huy chương tại Thế vận hội là một trải nghiệm thay đổi cuộc đời đối với mọi vận động viên. Làm được điều đó năm lần thì khó hơn gấp bội vì mỗi huy chương đều khó khăn như nhau đối với tôi nhưng kỳ vọng của mọi người khác lại tăng lên, phải không?
+"Vì vậy, thành thật mà nói, tôi nghĩ việc gọi đó là hai huy chương bị mất là một quan điểm khá nực cười.
+"Tôi đang thể hiện khả năng trượt tuyết tốt nhất của mình, tôi đang làm những điều mà theo đúng nghĩa đen là chưa từng được thực hiện trước đây, vì vậy tôi nghĩ điều đó là quá đủ rồi. Nhưng cảm ơn bạn."
+Trước thềm Thế vận hội, Gu đã trả lời phỏng vấn với các tạp chí danh tiếng như Vogue và Time, nhưng chính những bài báo trên truyền thông Thụy Sĩ mới có khả năng làm dấy lên thêm sự cạnh tranh khốc liệt ở đỉnh cao của môn thể thao này.
+Có thông tin cho rằng huấn luyện viên của vận động viên trượt tuyết người Thụy Sĩ Mathilde Gremaud đã rời đội để gia nhập đội của Gu ngay trước thềm Thế vận hội, giống như ông này đã làm bốn năm trước đó tại Bắc Kinh 2022.
+Tại Thế vận hội đó, Gremaud đã vượt qua Gu để giành huy chương vàng nội dung slopestyle, trong khi Gu giành chức vô địch nội dung big air còn Gremaud giành huy chương đồng nội dung này.
+Lần này, Gremaud lại giành huy chương vàng slopestyle, Gu giành huy chương bạc, trong khi ngôi sao người Thụy Sĩ rút lui khỏi nội dung big air sau một cú ngã, còn Gu tiếp tục về đích ở vị trí thứ hai.
+Trước trận chung kết big air và do đã lọt vào vòng này, Gu đã đăng lên Instagram để nêu vấn đề về lịch thi đấu.
+Là nữ vận động viên duy nhất tranh tài ở cả ba nội dung trượt tuyết tự do, cô sẽ bỏ lỡ một ngày tập luyện halfpipe trọn vẹn.
+Sau khi kháng cáo lên Liên đoàn Trượt tuyết và Trượt ván quốc tế (FIS) để xin thêm cơ hội tập luyện, cô nói rằng cô đã bị từ chối.
+"Quyết định này khiến tôi thất vọng vì dường như trái ngược với tinh thần Thế vận hội," cô nói.
+"Việc dám là vận động nữ duy nhất thi đấu ở ba nội dung không nên bị trừng phạt. Việc lọt vào chung kết ở một nội dung không nên gây bất lợi cho tôi ở nội dung khác."
+BBC Sport được biết rằng Gu đã được chọn vào nhóm 10 vận động viên – gồm 5 nam và 5 nữ – được mời tham dự một buổi tập thử nghiệm nội dung halfpipe, trong khi việc có ba buổi tập chính thức là nhiều hơn mức thông thường (hai buổi) trước các kỳ World Cup.
+Trong một tuyên bố, FIS nói với BBC Sport: "Đối với các vận động viên chọn thi đấu ở nhiều bộ môn và/hoặc nhiều nội dung, xung đột đôi khi là không thể tránh khỏi."
+Gu rất nghiêm túc với Thế vận hội lần này đến nỗi cô đã mang theo 21 đôi ván trượt đến Livigno, bảy đôi cho mỗi nội dung.
+Khi BBC Sport hỏi cô thường mang bao nhiêu ván trượt đến một cuộc thi, cô trả lời là hai hoặc ba.
+Trong buổi tập halfpipe, cô thể hiện phong độ xuất sắc và giành quyền vào chung kết hôm thứ Bảy ở vị trí thứ năm, sau Zoe Atkin của Anh, cũng là sinh viên Đại học Stanford, người đứng đầu bảng xếp hạng.
+"Đây là trận chung kết Olympic thứ sáu của tôi. Tôi tự hào về tỷ lệ thành công 100%," Gu nói với BBC Sport.
+"Đó không phải là điều dễ dàng. Thế vận hội bộc lộ cả những điều tốt đẹp nhất và tồi tệ nhất ở con người.
+"Tôi thực sự tự hào về khả năng chịu đựng áp lực đó."
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/496a/live/45b37f60-64ac-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.articles.cr45z6l0997o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acr45z6l0997o]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Th%E1%BA%BF%2520v%E1%BA%ADn%2520h%E1%BB%99i%2520M%C3%B9a%2520%C4%91%C3%B4ng%25202026%3A%2520Eileen%2520Gu%2520g%C3%A2y%2520tranh%2520c%C3%A3i%2520th%E1%BA%BF%2520n%C3%A0o]&amp;x11=[2026-02-21T08%3A49%3A22.201Z]&amp;x12=[2026-02-21T08%3A49%3A22.201Z]&amp;x13=[Milan%2Band%2BCortina%2B2026~Sport~China~Winter%2BOlympics~Winter%2BSports~Woman]&amp;x14=[1f762f36-fac9-42aa-a654-7ee0dd624e4d~4063f80f-cccc-44c8-9449-5ca44e4c8592~6892384e-1966-4c03-9ce3-f694a8f9f69e~8ffc564e-5a37-4f6b-bcec-01124da58681~ce88dce3-fe00-4344-aedd-84ff5ff42cd7~e45cb5f8-3c87-4ebd-ac1c-058e9be22862]&amp;x17=[Milan%2Band%2BCortina%2B2026~Sport~China~Winter%2BOlympics~Winter%2BSports~Woman]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1bf1/live/7dbbff70-58ba-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1abb/live/814606f0-5e54-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/88da/live/fbe36820-59a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c3c0/live/5420af90-49e6-11f1-9921-0be54b6c608a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/80dc/live/f924dfb0-49ce-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7ea/live/5a9a0a20-421f-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/943d/live/e418c2c0-0dac-11f1-9fe5-57999fe11004.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/29c7/live/e0ed31c0-6492-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fcd2/live/254b5f90-64de-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0a8e/live/4463d8f0-59ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3ccd/live/9b58c0b0-64b1-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7841/production/_123158703_gettyimages-1363484784.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7eea/live/c5071280-4455-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5dd6/live/32231a20-0334-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9b7b/live/c6d17db0-0dac-11f1-9fe5-57999fe11004.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/706A/production/_123187782_gettyimages-1238289788.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

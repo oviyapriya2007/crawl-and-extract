@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/business/companies
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:17:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (280 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Companies11 hrs agoMike Ashley's Frasers offers £1.73bn to buy all of Hugo BossThe retail group already owns just over a quarter of the German fashion brand but wants to buy the rest of it.11 hrs ago11 hrs agoI'd have vetoed foreign sale of UK tech giant, says Business SecretaryPeter Kyle's comments come as the government sets out how it would back British technology companies.11 hrs ago1 day ago'Iconic' Australian BBQ chain goes out of business after almost 50 yearsBarbeques Galore will close dozens of stores across the country with the loss of about 500 jobs.1 day ago1 day agoBeauty Pie LED mask ad banned over misleading anti-wrinkle claimThe mask is not "clinically proven to reduce wrinkles in four weeks", the advertising watchdog finds.1 day ago1 day agoKalshi to make some users reveal job details to tackle insider tradingAfter issues with insider trading, the prediction betting platform is adding new rules.1 day ago1 day agoWorld's largest chipmaker does not rule out price rises as costs increaseIn a rare interview, a senior executive at TSMC discusses the AI boom, the geopolitics of chips and what it means for the price of electronics.1 day ago2 days agoDriving test booking rules tightened after thousands of no showsLearner drivers can only swap their test to the three centres nearest to their original booking.2 days ago3 days agoM&S launches new traineeship for 1,000 young people The scheme aims to tackle the "growing challenge" of young people not in employment, education, or training. 3 days ago6 days agoWe need to stop AI developing without humans, says Anthropic co-founderJack Clark tells BBC's Newsnight AI could get to the point where it develops without human input. 6 days ago...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ffd3/live/4fd303f0-644b-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a3d/live/8e087880-6568-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/506f/live/1d372a80-6472-11f1-a7ee-45f1eea2366f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8351/live/77446c20-64bf-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e698/live/f5bbf290-63e2-11f1-a3a0-bfd230095adb.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0073/live/e8e49210-6424-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac8b/live/20912f60-63cc-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2bb4/live/57ade640-6256-11f1-be00-fb33099ec41d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f663/live/f9d74be0-602c-11f1-95b8-61705f259545.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

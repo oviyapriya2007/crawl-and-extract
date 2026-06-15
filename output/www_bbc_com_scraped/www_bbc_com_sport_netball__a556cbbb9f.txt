@@ -1,0 +1,79 @@
+URL        : https://www.bbc.com/sport/netball
+TITLE      : Netball - Super League, World Cup &amp; Quad Series news - BBC Sport
+SCRAPED    : 2026-06-11T15:45:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (165 words, 44 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+Netball
+Former England captain Guthrie wins seat in Jersey election
+Serena Guthrie won Commonwealth gold as part of the England netball team in 2018.
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted5 days ago
+- Posted1 June
+- Attribution
+- Posted31 May
+- AttributionBBC Sport
+- Available for 18 days
+- Attribution
+- Posted28 May
+Netball video
+- Attribution
+- Posted13 December 2025
+- Attribution
+- Posted6 July 2025
+- Attribution
+- Posted25 June 2025
+- Attribution
+- Posted15 June 2025
+- Attribution
+- Posted7 June 2025
+More netball news and features
+Pulse snatch extra-time victory over Dragons
+London Pulse emerge with a 67-66 win over LexisNexis Dragons in the Netball Super League having been taken to extra time.
+- Attribution
+- Posted24 May
+- AttributionBBC Sport
+- Available for 12 days
+- Attribution
+- Posted9 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted19 May
+- Attribution
+- Posted4 May
+- Attribution
+- Posted14 April
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fa7d/live/83bff500-4be7-11f1-acd0-7d42bb4af0b4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/34a9/live/44947c70-61db-11f1-a211-b739dafd566d.png
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e4f8/live/faafc200-4a10-11f0-84b6-6bf0f66205f1.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/76d5/live/c9110540-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2c97/live/f76982a0-5367-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d9e1/live/2ea44ed0-47ec-11f1-ac78-2112837ce2aa.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6957/live/58103980-509a-11f1-8eb4-7bbd1eefc905.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1a26/live/63c39e50-57a9-11f1-a727-615a9ca1d3c6.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhtncc.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/76de/live/846936f0-6128-11f1-9658-afec9ca6ef86.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae70/live/5200a150-5c53-11f1-998d-a9332a228e20.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d0a3/live/f34ed410-500a-11f0-8c47-237c2e4015f5.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fbf7/live/697f2b60-d776-11f0-aae2-2191c0e48a3b.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/678a/live/d13c3cd0-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4dd4/live/a0548c70-5aa3-11f0-b5c5-012c5796682d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6eff/live/d5db8580-59f1-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e301/live/241d3460-3715-11f0-8947-7d6241f9fce9.jpg
+  ... and 4 more

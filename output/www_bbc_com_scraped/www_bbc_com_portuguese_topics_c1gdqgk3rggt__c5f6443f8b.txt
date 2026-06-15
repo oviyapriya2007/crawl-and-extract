@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/portuguese/topics/c1gdqgk3rggt
+TITLE      : Literatura - BBC News Brasil
+SCRAPED    : 2026-06-11T15:43:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (506 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Literatura
+'Playboy dos pobres': os quadrinhos eróticos esquecidos de dois dos maiores poetas do Brasil, Alice Ruiz e Paulo Leminski
+10 junho 2026
+No centenário de Marilyn Monroe, por que mistério ainda ronda sua morte?
+1 junho 2026
+O livro que deu origem a filme com Wagner Moura e conta a história que levou ao indiciamento de Raúl Castro
+27 maio 2026
+O livro de Agatha Christie que foi eleito o melhor romance policial de todos os tempos
+27 maio 2026
+'Panamá não é um país inventado pelos EUA para construir um canal'
+23 maio 2026
+'Quando as pessoas ouvem a mesma música, nossos corações e nossa atividade cerebral se sincronizam'
+22 maio 2026
+O dia em que Guimarães Rosa escapou da morte porque saiu para comprar cigarro
+13 maio 2026
+O fenômeno Carla Madeira, que domina as redes e divide leitores com seus livros: 'Literatura não é manual'
+12 maio 2026
+A assombrosa história da espanhola que planejou 'filha perfeita' e depois a matou
+27 abril 2026
+O que é a leitura profunda e por que ela faz bem para o cérebro
+25 abril 2026
+Como foi a negociação para 'ressuscitar' Sherlock Holmes, o detetive mais famoso da literatura universal
+24 abril 2026
+'Minha babá era espiã da KGB e descobri que envenenou seu marido no sofá onde me dava leite'
+14 abril 2026
+A extraordinária vida de Richard Burton, explorador inglês que falava 26 línguas, percorreu o Brasil e se infiltrou em Meca, proibida para não muçulmanos
+14 abril 2026
+A verdadeira identidade da autora do best-seller 'A Empregada', Freida McFadden
+9 abril 2026
+'Brasil é o país da comédia, das historinhas novelescas, fazer terror não é fácil': a escritora brasileira finalista de um dos mais importantes prêmios do mundo
+7 abril 2026
+'A história da Igreja Católica, em grande parte, é a história da perversão do cristianismo', diz escritor espanhol
+30 março 2026
+O encontro que ajudou sem-teto a se tornar escritor best-seller após 27 anos nas ruas
+24 março 2026
+'Nada como o tédio para escrever': a misteriosa Agatha Christie em rara entrevista à BBC
+14 fevereiro 2026
+Por que 'O Morro dos Ventos Uivantes' já é o filme mais controverso do ano
+7 fevereiro 2026
+Quem foi Adonias Filho, o esquecido 'Dostoiévski brasileiro'
+6 fevereiro 2026
+'Nós dinamarqueses nunca tratamos o povo da Groenlândia como iguais. São nossa colônia, dinamarqueses de segunda classe'
+28 janeiro 2026
+'Ser ou não ser: eis a questão': o que está por trás da famosa frase de Shakespeare?
+14 janeiro 2026
+Família da escritora Chimamanda Ngozi acusa hospital de negligência por morte de filho de 21 meses
+10 janeiro 2026
+Nelson Rodrigues: o 'imoral' da literatura brasileira que era um conservador na vida privada
+2 janeiro 2026
+Página
+1
+de
+11
+1
+2
+3
+4
+5
+6
+7
+11
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc18/live/24c215c0-fafb-11f0-8d99-4d63080b9583.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d738/live/4e7c57f0-5581-11f1-90c6-8f1050a3fec2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/269c/live/5754b970-55c3-11f1-99e4-4d92e48ba181.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b62b/live/0f6d1650-33c4-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67d4/live/4f96cc10-43cf-11f1-bf3e-3d07e81b01ce.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19f2/live/c2649980-e753-11f0-b67b-690eb873de1b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fda/live/3bbbaa40-343d-11f1-b9ad-1b2c6d3e9278.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c1gdqgk3rggt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1gdqgk3rggt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Literatura]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4261/live/2713a010-423a-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8376/live/f17d4730-552b-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8c/live/870cecc0-4ebe-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/190f/live/b4df89c0-0466-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee0b/live/0e2ce9e0-3cf3-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b864/live/f25b0d10-27c5-11f1-ac18-87607d10fbfe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a603/live/c29f4010-fd21-11f0-a8b8-bdd2c5f9bcad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d5f/live/a85378d0-ee5c-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fc0/live/e9eab6c0-4a62-11f1-a4c0-1961880a461f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4dd/live/e1db0db0-2698-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cd7/live/685432c0-fc7f-11f0-b9c1-0d3cbd49d190.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd22/live/2b1e0b40-2d32-11f1-8c7a-d7713554a96a.png.webp
+  ... and 5 more

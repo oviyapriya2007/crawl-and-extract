@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/news/live/c70y4pppp4wt
+TITLE      : Belfast knife attack latest: 12 police officers injured in latest disorder after - follow live - BBC News
+SCRAPED    : 2026-06-11T15:25:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (101 words, 6 lines)
+MEDIA      : 32 images
+────────────────────────────────────────────────────────────
+
+'Paramilitary organisations not involved', loyalist activist sayspublished at 10:48 BST
+Loyalist activist Jamie Bryson claims "it's not loyalist paramilitary organisations" behind this week's disorder.
+"The leaderships of the organisations have been clear, they’re not taking any part in this, they’re not encouraging anybody to take any part in this," Bryson tells Good Morning Ulster.
+"I think the police would confirm that."
+He says the situation "would be a lot different" if they were involved, "because what you’re actually seeing is the absence of orchestration, the absence of coordination and you simply see the wild west now".
+"This is just absolute chaos.”
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/b7b07d6d-2cf3-4c88-a94b-75f238bed699.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/29ac/live/bc101f80-645f-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/0301ceb9-2591-457f-9223-e2a395609fae.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr718f.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/b109ef6b-bb56-48f5-a88e-f701de849168.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/285b/live/48058280-64a8-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5ac6/live/452eec60-6578-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/f5f893cb-7d7a-4dae-a089-4bae1f402bb7.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/5e06cbc7-e1fe-4c7b-a32d-d091e4b620c9.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4c88/live/6c083e40-6573-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr3kb3.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c038/live/31be2780-64c0-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr86dt.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/52b7b7ac-4ebe-4128-ba37-b75f165aef1f.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/7937ceda-4ee7-4b67-9143-4f060c73e5bf.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a79f/live/79ccd560-6567-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/2c6dcd43-e378-4542-ad5c-bc1d721cd6b1.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/af42/live/67de6cb0-655d-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr4px6.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/ab0dd59c-a2ea-4b2f-a9fd-092b9e7e5411.jpg.webp
+  ... and 12 more

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/reel/video/p0hg5g04/watch
+TITLE      : The legendary soprano making a difference
+SCRAPED    : 2026-06-11T15:12:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (79 words, 4 lines)
+MEDIA      : 28 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The legendary soprano making a difference
+Dame Kiri Te Kanawa has enjoyed one of the longest careers in operatic history. The New Zealand soprano is a favourite of the UK Royal Family – and became a household name when she sang at the wedding of King Charles and Princess Diana.
+Now, the music legend says she is dedicating her time to training the next generation of singers.
+Watch the full programme on BBC News channel starting 9 March 2024.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dpbtf9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g3b1qq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gytpq5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cpxd5c.jpg.webp
+  ... and 8 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,57 @@
+URL        : https://www.bbc.com/weather/search
+TITLE      : BBC Weather
+SCRAPED    : 2026-06-11T15:04:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (68 words, 48 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+BBC Homepage
+Skip to content
+Accessibility Help
+Your account
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+More menu
+More menu
+Search BBC
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+Close menu
+BBC Weather
+Menu
+Home
+Weather Warnings
+Flood Warnings
+Monthly Outlook
+Coast and Sea
+Help
+BBC Weather
+Find a forecast
+location-search
+Search

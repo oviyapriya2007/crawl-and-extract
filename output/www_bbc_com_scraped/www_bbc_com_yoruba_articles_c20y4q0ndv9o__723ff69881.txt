@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/yoruba/articles/c20y4q0ndv9o
+TITLE      : Ikọ̀ ọmọ ogun Isreali ṣekúpa olórí Hamas, Abu Karim - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (322 words, 15 lines)
+MEDIA      : 29 images
+────────────────────────────────────────────────────────────
+
+Ikọ̀ ọmọ ogun Isreali ṣekúpa olórí Hamas, Abu Karim
+Ikọ ologun ilẹ Isreali, 'Israel Defence Forces' (IDF), ti kede pe oun ti ṣekupa Sakr Abu Karim, olori ikọ ogun Hamas kan, ninu ikọlu to waye laipẹ yii.
+Ọjọ Aiku, ọjọ keje oṣu Kẹfa ọdun 2026 ni ikọ ologun Israeli sọ eyi di mimọ loju opo X wọn ti wọn ti kede.
+Ikọ ologun IDF ninu atẹjade naa, ṣalaye pe Abu Karim tawọn ṣẹṣẹ pa yii, wa lara awọn aṣiwaju to dọgbọn wọ agbegbe Kisufim, lasiko ikọlu ti wọn ṣe si Israel lọjọ keje, oṣu Kẹwaa ọdun 2023.
+Wọn fi kun un pe bi ogun naa ṣe n lọ lọwọ, Abu Karim ṣe ikọlu si ikọ ologun Israeli.
+Alaye Israeli lori iku Abu Karim
+This article contains content provided by X. We ask for your permission before anything is loaded, as they may be using cookies and other technologies. You may want to read X cookie policy and privacy policy before accepting. To view this content choose 'accept and continue'.
+End of X post
+Gẹgẹ bi ikọ ologun IDF ṣe ṣalaye, wọn ni laipẹ yii ni Abu Karim tun ba wọn lọwọ si igbedide ikọ ologun Hamas, ati pe awọn gbọ pe o n ba wọn tọju nnkan ija rẹpẹtẹ si ibugbe rẹ.
+Yatọ si eyi, ikọ ologun Israeli tun sọ pe awọn pa oṣiṣẹ Hamas miran, ẹni to n ṣe bii ogbufọ fun wọn.
+"Ni gbogbo igba ogun naa, Abu Karim lewaju ikọlu si IDF. "Laipẹ yii lo tako igbiyanju eto jogunomi, pẹlu bo ṣe fẹẹ gbe Hamas dide pada.
+"Yatọ si eyi, o tun n ko obitibiti nnkan ija ogun pamọ sile rẹ.
+"Bakan naa la tun pa agbesunmọmi kan to maa n ri si ibaraẹnisọrọ fun wọn ninu ikọlu yii."
+Bẹẹ ni ikọ ologun Israeli, IDF, kọ ọ soju opo X wọn.
+Lasiko ti a pari iroyin yii, Hamas ko ti I fesi si iṣẹlẹ to pa Abu Karim naa.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/591c/live/baad6a80-6257-11f1-be00-fb33099ec41d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e92a/live/14cf2220-622f-11f1-a720-81e5bd02846b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.c20y4q0ndv9o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac20y4q0ndv9o]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Ik%E1%BB%8D%CC%80%2520%E1%BB%8Dm%E1%BB%8D%2520ogun%2520Isreali%2520%E1%B9%A3ek%C3%BApa%2520ol%C3%B3r%C3%AD%2520Hamas%2C%2520Abu%2520Karim]&amp;x11=[2026-06-07T11%3A03%3A51.464Z]&amp;x12=[2026-06-07T11%3A03%3A51.464Z]&amp;x13=[Hamas~Israel~Israel%2B%26%2Bthe%2BPalestinians]&amp;x14=[49de5cf0-9dce-4531-8c57-33eb5e5d2df3~84b77b58-6acb-4074-8733-c237a0687641~a2ada86c-5450-4055-ad81-ef6bc0b922cc]&amp;x17=[Hamas~Israel~Israel%2B%26%2Bthe%2BPalestinians]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  ... and 9 more

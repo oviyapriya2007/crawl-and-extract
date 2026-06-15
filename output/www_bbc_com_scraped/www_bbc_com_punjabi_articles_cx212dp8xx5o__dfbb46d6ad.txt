@@ -1,0 +1,26 @@
+URL        : https://www.bbc.com/punjabi/articles/cx212dp8xx5o
+TITLE      : ਈਰਾਨੀ ਡਰੋਨ ਵੱਲੋਂ ਕੁਵੈਤ ਦੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਹਵਾਈ ਅੱਡੇ 'ਤੇ ਕੀਤੇ ਗਏ ਹਮਲੇ ਦੇ ਪਲ ਕੈਮਰੇ ਵਿੱਚ ਹੋਏ ਕੈਦ - BBC News ਪੰਜਾਬੀ
+SCRAPED    : 2026-06-11T15:18:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (105 words, 6 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+ਈਰਾਨੀ ਡਰੋਨ ਵੱਲੋਂ ਕੁਵੈਤ ਦੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਹਵਾਈ ਅੱਡੇ 'ਤੇ ਕੀਤੇ ਗਏ ਹਮਲੇ ਦੇ ਪਲ ਕੈਮਰੇ ਵਿੱਚ ਕੈਦ ਹੋ ਗਏ
+ਈਰਾਨੀ ਡਰੋਨ ਵੱਲੋਂ ਕੁਵੈਤ ਦੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਹਵਾਈ ਅੱਡੇ 'ਤੇ ਕੀਤੇ ਗਏ ਹਮਲੇ ਦੇ ਪਲ ਕੈਮਰੇ ਵਿੱਚ ਕੈਦ ਹੋ ਗਏ
+ਪ੍ਰਕਾਸ਼ਿਤ
+ਈਰਾਨੀ ਡਰੋਨ ਵੱਲੋਂ ਕੁਵੈਤ ਦੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਹਵਾਈ ਅੱਡੇ 'ਤੇ ਕੀਤੇ ਗਏ ਹਮਲੇ ਦੇ ਪਲ ਕੈਮਰੇ ਵਿੱਚ ਕੈਦ ਹੋ ਗਏ। ਸਥਾਨਕ ਅਧਿਕਾਰੀਆਂ ਮੁਤਾਬਕ, ਇਸ ਹਮਲੇ ਵਿੱਚ ਇੱਕ ਵਿਅਕਤੀ ਦੀ ਮੌਤ ਹੋਈ ਹੈ, ਜਦਕਿ 60 ਤੋਂ ਵੱਧ ਲੋਕ ਜ਼ਖ਼ਮੀ ਹੋਏ ਹਨ।
+ਹਮਲੇ ਦੀਆਂ ਕੁਝ ਤਸਵੀਰਾਂ ਸੀਸੀਟੀਵੀ ਫੁਟੇਜ ਵਿੱਚ ਵੀ ਰਿਕਾਰਡ ਹੋਈਆਂ ਹਨ। ਇਸ ਹਮਲੇ ਕਾਰਨ ਯਾਤਰੀ ਟਰਮੀਨਲ ਨੂੰ ਕਾਫ਼ੀ ਨੁਕਸਾਨ ਪਹੁੰਚਿਆ ਹੈ।
+ਬੀਬੀਸੀ ਲਈ ਕਲੈਕਟਿਵ ਨਿਊਜ਼ਰੂਮ ਵੱਲੋਂ ਪ੍ਰਕਾਸ਼ਿਤ
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=73&amp;p=punjabi.articles.cx212dp8xx5o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acx212dp8xx5o]&amp;x2=[responsive]&amp;x3=[news-punjabi]&amp;x4=[pa]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A8%88%E0%A8%B0%E0%A8%BE%E0%A8%A8%E0%A9%80%2520%E0%A8%A1%E0%A8%B0%E0%A9%8B%E0%A8%A8%2520%E0%A8%B5%E0%A9%B1%E0%A8%B2%E0%A9%8B%E0%A8%82%2520%E0%A8%95%E0%A9%81%E0%A8%B5%E0%A9%88%E0%A8%A4%2520%E0%A8%A6%E0%A9%87%2520%E0%A8%85%E0%A9%B0%E0%A8%A4%E0%A8%B0%E0%A8%B0%E0%A8%BE%E0%A8%B8%E0%A8%BC%E0%A8%9F%E0%A8%B0%E0%A9%80%2520%E0%A8%B9%E0%A8%B5%E0%A8%BE%E0%A8%88%2520%E0%A8%85%E0%A9%B1%E0%A8%A1%E0%A9%87%2520&#x27;%E0%A8%A4%E0%A9%87%2520%E0%A8%95%E0%A9%80%E0%A8%A4%E0%A9%87%2520%E0%A8%97%E0%A8%8F%2520%E0%A8%B9%E0%A8%AE%E0%A8%B2%E0%A9%87%2520%E0%A8%A6%E0%A9%87%2520%E0%A8%AA%E0%A8%B2%2520%E0%A8%95%E0%A9%88%E0%A8%AE%E0%A8%B0%E0%A9%87%2520%E0%A8%B5%E0%A8%BF%E0%A9%B1%E0%A8%9A%2520%E0%A8%B9%E0%A9%8B%E0%A8%8F%2520%E0%A8%95%E0%A9%88%E0%A8%A6]&amp;x11=[2026-06-04T16%3A35%3A05.896Z]&amp;x12=[2026-06-04T16%3A35%3A05.896Z]&amp;x13=[Iran~Kuwait~Middle%2BEast]&amp;x14=[511accd7-6ee6-4dfb-8e2b-b236be8cb14c~5c7ca471-4f83-4b44-a064-ccec0272aea0~dc27493c-d8e8-4fe2-9fbd-150564b5b959]&amp;x17=[Iran~Kuwait~Middle%2BEast]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a6d/live/1f287210-575f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e930/live/b217cd10-61c2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3777/live/ca546550-5b3c-11f1-b682-cf91850925ea.png.webp

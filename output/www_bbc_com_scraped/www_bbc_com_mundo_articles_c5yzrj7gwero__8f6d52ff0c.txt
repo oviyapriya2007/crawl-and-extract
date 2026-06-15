@@ -1,0 +1,63 @@
+URL        : https://www.bbc.com/mundo/articles/c5yzrj7gwero
+TITLE      : "Me encanta la inflación": Trump asegura que no le preocupa el alza de precios del 4,2% en EE.UU., la cifra más alta en 3 años - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (879 words, 33 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+"Me encanta la inflación": Trump asegura que no le preocupa el alza de precios del 4,2% en EE.UU., la cifra más alta en 3 años
+- Autor, Archie Mitchell
+- Título del autor, Periodista de Negocios, BBC
+- Fecha de publicación
+- Tiempo de lectura: 5 min
+Donald Trump dijo este miércoles que "le encanta la inflación" que registra Estados Unidos tras saberse que los precios aumentaron en mayo al ritmo más rápido de los últimos tres años.
+El presidente estadounidense afirmó que las "cifras eran excelentes" al ser consultado sobre los datos de la Oficina de Estadísticas Laborales (BLS, por sus siglas en inglés), que mostraban un incremento de los precios del 4,2% en mayo con respecto al mismo mes del año anterior.
+Este aumento —que pasó del 3,8% de abril— se debió en gran medida al alza de los costos de la energía a raíz de la guerra de Estados Unidos e Israel contra Irán.
+Desde la Casa Blanca, Trump declaró: "Me encanta. Las cifras fueron excelentes. ¿Saben qué? Realmente me encanta la inflación".
+Se trata del tercer mes consecutivo en que aumenta el Índice de Precios al Consumidor (IPC), mientras los hogares sienten cada vez más la presión derivada de la guerra.
+Una mayor inflación aumenta la probabilidad de que la Reserva Federal de EE.UU., equivalente al banco central de otros países, suba las tasas de interés en un intento por frenar el gasto.
+La inflación es la más alta desde abril de 2023, cuando EE.UU. aún lidiaba con las consecuencias de la crisis energética provocada por la invasión de Rusia a Ucrania.
+En general, las facturas de energía -incluyendo el gas y la electricidad- fueron casi un 25% más elevadas en mayo que un año antes, siendo la gasolina la principal responsable de gran parte de este aumento inflacionario.
+Según datos independientes de la Asociación Estadounidense del Automóvil (AAA, por sus siglas en inglés), el precio medio del galón de gasolina regular (equivalente a 3,7 litros) es actualmente de US$4,15, un fuerte incremento frente a los US$2,98 del 28 de febrero, fecha en la que el presidente Donald Trump ordenó ataques contra Irán.
+Como respuesta a dichos ataques, Irán ha bloqueado de facto el estratégico estrecho de Ormuz -vía por la que suele transitar cerca de una quinta parte del petróleo y el gas mundiales-, lo que ha provocado un fuerte repunte de los precios.
+Otros precios que impactaron en el aumento inflacionario fueron los billetes de avión, el cuidado personal y médico, el ocio y las comunicaciones.
+El IPC es una medida de cuánto han subido los precios en un mes determinado en comparación con el mismo mes del año anterior.
+El objetivo de inflación a largo plazo de la Reserva Federal es del 2%.
+Efectos políticos
+El aumento de la inflación en mayo refleja el desafío que enfrentan el presidente Trump y los republicanos de cara a las elecciones de mitad de mandato de noviembre.
+Los economistas han advertido que, incluso con una resolución rápida del conflicto, recién el 2027 podría restablecerse el flujo normal de productos a través del estrecho de Ormuz.
+Esto plantea la posibilidad de que los estadounidenses acudan a las urnas bajo la presión de precios considerablemente más altos, tras una campaña de 2024 en la que Trump prometió que reducir la inflación sería el eje central de su agenda.
+Trump declaró anteriormente que no piensa "ni un poco" en el costo de la vida que afrontan los estadounidenses en el contexto de la guerra, subrayando que "no podemos permitir que Irán tenga un arma nuclear, eso es todo".
+Una inflación más elevada también plantea un desafío para Kevin Warsh, el nuevo gobernador de la Reserva Federal, frente a la decisión sobre los tipos de interés que deberá tomar el organismo la próxima semana.
+Cuando la inflación se sitúa significativamente por encima del objetivo de la Reserva Federal, el organismo suele optar por subir los tipos de interés.
+Esto, a su vez, eleva los costos de financiación y restringe la circulación de dinero en la economía, lo que limita nuevas subidas de precios y permite controlar la inflación.
+Antes del nombramiento de Warsh, Trump instó en repetidas ocasiones al predecesor de este, Jerome Powell, y a la Fed a recortar las tasas de interés.
+Los economistas prevén que las tasas se mantengan en su nivel actual -entre el 3,5% y el 3,75 %- el próximo mes, aunque advirtieron que nuevas pruebas de una inflación persistente podrían obligar a la Reserva Federal a aplicar una subida.
+Stephen Brown, economista jefe para Norteamérica de Capital Economics, afirmó que el aumento registrado en mayo no era, por sí solo, suficiente para dar argumentos a la Reserva Federal para elevar las tasas de interés.
+Sin embargo, Isaac Stell, gestor de inversiones de la firma Wealth Club, señaló que una subida de las tasas de interés es "la conclusión más lógica a partir de los datos de hoy, combinados con las cifras de empleo excepcionales de la semana pasada".
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1c74/live/5096bbb0-2d2d-11f1-a36a-2bc3523bb833.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2cfd/live/d95a7490-64dd-11f1-be97-f5a29a245ab1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8473/live/42e13a60-5918-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a0ba/live/b90ec890-3fcf-11f1-8d04-6f63ea2b2d4b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1bbd/live/729d0bb0-64e1-11f1-bac9-d90357f227c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

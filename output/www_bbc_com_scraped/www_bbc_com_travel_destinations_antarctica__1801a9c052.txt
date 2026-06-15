@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/travel/destinations/antarctica
+TITLE      : BBC Travel | Destinations | Antarctica
+SCRAPED    : 2026-06-11T15:31:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (664 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+DestinationsAfricaAntarcticaAsiaAustralia and PacificCaribbean & BermudaCentral AmericaEuropeMiddle EastNorth AmericaSouth AmericaMore The ultimate solo adventure?Spanish adventure athlete Antonio de la Rosa attempted to row alone through the roughest seas on the planet to Antarctica. Very little went according to plan.20 Mar 2023TravelThe Antarctic ghost town left in ruinsNot only is Deception Island littered with lore and history, it's also one of the only places on the planet where ships can sail directly into the centre of a submerged caldera.13 Mar 2022TravelThe ultimate solo adventure?Spanish adventure athlete Antonio de la Rosa attempted to row alone through the roughest seas on the planet to Antarctica. Very little went according to plan.20 Mar 2023TravelThe Antarctic ghost town left in ruinsNot only is Deception Island littered with lore and history, it's also one of the only places on the planet where ships can sail directly into the centre of a submerged caldera.13 Mar 2022TravelHow to become a better travellerThe celebrated writer reflects on how this once-in-a-lifetime experiment of global stillness can teach us to see the world with new eyes.12 Jun 2020TravelWhat will happen to the 7th continent?While Covid-19 might be a major concern for the Antarctic tourist industry, it could be good news for the region itself.13 Oct 2020TravelA world isolated from life by 1,400kmA rugged land of glaciers, mountains and fjords, South Georgia is one of the remotest places on Earth.How to become a better travellerThe celebrated writer reflects on how this once-in-a-lifetime experiment of global stillness can teach us to see the world with new eyes.12 Jun 2020TravelWhat will happen to the 7th continent?While Covid-19 might be a major concern for the Antarctic tourist industry, it could be good news for the region itself.13 Oct 2020TravelAntarcticaAre you cut out for living and working in Antarctica?Jobs are available on the icy continent for chefs, plumbers, carpenters and even hairdressers.Travelling to the ends of the earth aged eightYuam said his favourite place so far has been Antarctic and next he is keen to explore Egypt.Landscape beneath Antarctica's icy surface revealed in unprecedented detailScientists believe the map could shed light on how Antarctica's vast ice sheet will respond to climate change.Wildlife researcher spends Christmas counting penguinsPeter Watson says "life is pretty basic here, but at the same time, utterly charming".Captain Scott Antarctic expedition skis for saleA set of skis and poles from Captain Scott's Antarctic expedition are set to be auctioned.'I spent Christmas having a beer in South Pole' Having reached the South Pole, Ian Hughes is now climbing the highest mountain in Antartica.More travel1 Jan 2026The £3m race to save polar explorer Shackleton's villaThe building was used as a base by Shackleton while he orchestrated the famous rescue of his stranded crew1 Jan 202631 Dec 2025Amputee on cusp of completing climbing challengeHari Budha Magar set himself the challenge of climbing the highest mountain on all seven continents.31 Dec 202524 Dec 2025'Freezing Antarctica is my home for Christmas'Radio operator Michael Young from Esh Winning, prepares for Christmas Day 10,000 miles away.24 Dec 202522 Dec 2025Hunting for new deep-sea creatures at the edge of the worldDr Michelle Taylor's team make history as they film a rare colossal squid for the first time ever.22 Dec 202518 Dec 2025Disabled adventurer 'gutted' to ditch South Pole bidDarren Edwards says he and his team are not moving quick enough to make it to the South Pole.18 Dec 202518 Dec 2025Will Smith visits Antarctica with ex-rugby star in seven-continent adventureRugby player turned explorer Richard Parks guided the Fresh Prince of Bel Air around the world's coldest continent. 18 Dec 202511 Dec 2025Disabled adventurer starts South Pole challengeDarren Edwards aims to break a record for the longest sit-ski to the South Pole.11 Dec 202517 Nov 2025Adventurer aims to break South Pole world recordDarren Edwards is set to undertake an epic challenge by sit-skiing 137 miles (222km) to the pole. 17 Nov 202511 Nov 2025Carnivorous 'death-ball' among odd deep-sea findsThe unusual creature lurks more than two miles (3.2km) deep in a trench in the Southern Ocean.11 Nov 202512345...11
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6fa9/live/626bea30-e571-11f0-ba54-8fbe6487c557.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6de9/live/22a643f0-dbe9-11f0-bce9-9911fb88a2c3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6845/live/c3b4a340-be4d-11f0-bf8d-d144875d3ae7.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/87c1/live/10bf7a60-cade-11f0-9e07-03807f90fdcf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c61e/live/e3847990-dcfa-11f0-b936-bbd75bfb2f25.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2596/live/bf02eb50-dbf7-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2273/live/cd1d2170-e63c-11f0-a76c-07ff70ccfd82.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3af6/live/07d1a8d0-ec8d-11f0-9eec-7d519643d981.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/de18/live/84ceec30-0808-11f1-b56b-bf8bb0174edb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0f8srfk.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/10c2/live/f7b08a60-eaf3-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08tsgrd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0bswj3s.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7989/live/c8e61930-f24a-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p074kgh9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1b42/live/c340b5f0-d66e-11f0-9fb5-5f3a3703a365.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08czy2f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d75/live/867139a0-c17f-11f0-be56-f12785bd2327.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a269/live/ff448b90-f797-11f0-b385-5f48925de19a.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

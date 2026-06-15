@@ -1,0 +1,87 @@
+URL        : https://www.bbc.com/somali/topics/cjgn7ggddwzt
+TITLE      : Kubadda cagta - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (245 words, 59 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Kubadda cagta
+Koobka Adduunka 2026 – Kulamada & Natiijada
+Ha moogaan goolasha: Tebinta tooska ah, jadalka iyo natiijada
+La soco tebinta tooska ah
+Wararka ugu waaweyn
+Messi iyo Ronaldo: xifaaltanka bedelay taariikhda kubadda cagta
+6 Saacadood ka hor
+FIFA oo ka hadshay diidmada uu Mareykanka u diiday Cumar Cartan inuu galo dalkooda
+8 Saacadood ka hor
+Cumar Cartan oo baaqa u diray dhalinyarada Soomaaliyeed iyo waxa xiga ee u qorsheysan
+10 Juunyo 2026
+Cumar Cartan oo markii ugu horeysay ka hadlay safarkiisii Maraykanka
+9 Juunyo 2026
+Garsooraha Soomaaliyeed Cumar Cartan oo loo diiday in galo dalka Maraykanka
+8 Juunyo 2026
+Dal Yar oo Afrikaan ah si weyna ugu riyoonaya Koobka Adduunka
+8 Juunyo 2026
+Xiddigaha caanka ah ee Afrika ee ciyaari doona Koobka Adduunka 2026
+6 Juunyo 2026
+Yaa dhaliyay goolkii ugu horreeyay ee Koobka Adduunka iyo kii ugu dambeeyay?
+5 Juunyo 2026
+Man City oo tixgalinaysa tallaabo sharci ah kadib sheegashada Haaland
+4 Juunyo 2026
+Falanqayn: Maxaa xalay helay Arsenal ka dib Finalkeedii labaad ee Horyaalka Yurub?
+31 Maajo 2026
+Waa kuwee cayaartoyda ugu da'da weyn ee ka soo muuqan doona koobka adduunka
+25 Maajo 2026
+Taageerayaasha Arsenal, Liverpool, Man-United iyo Chelsea maxay ka dheheen tegista Pep Guardiola?
+24 Maajo 2026
+Bog
+1
+of
+5
+1
+2
+3
+4
+5
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cjgn7ggddwzt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acjgn7ggddwzt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Kubadda%2520cagta]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87fe/live/ec5a7760-6402-11f1-aa5c-5fd45cb1088c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0b6/live/0db1bd00-64e0-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d1d/live/b15ec6f0-5ff9-11f1-a129-231866914bc9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d97/live/9c00edb0-56b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0b0/live/cfa46710-6197-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bfa1/live/09d05390-5dce-11f1-ad28-eda8e494639c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2168/live/857012d0-5f6b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2ad/live/bdc2e8f0-5ca6-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c3c/live/7f657ff0-635e-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff44/live/39552aa0-5383-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7656/live/c761d9e0-64ab-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/045d/live/563f4c50-60fc-11f1-b682-cf91850925ea.png.webp

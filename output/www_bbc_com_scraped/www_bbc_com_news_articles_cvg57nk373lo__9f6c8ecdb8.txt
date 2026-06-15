@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/news/articles/cvg57nk373lo
+TITLE      : Pakistan air strikes in Afghanistan kill 26 as tensions re-ignites
+SCRAPED    : 2026-06-11T13:45:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (358 words, 16 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Pakistan launches deadly air strikes in Afghanistan, reigniting tensions
+Pakistan has launched deadly air strikes along its border with Afghanistan, breaking months of relative calm in the restive region.
+Information Minister Attaullah Tarar said 26 militants had been killed in "calibrated strikes" on four targets. Afghanistan's Taliban government said 13 people, mostly children, were killed in Pakistani strikes in three provinces.
+Pakistan has long accused Afghanistan of harbouring terrorists who carry out attacks on its soil, a claim the Taliban government rejects.
+In February, clashes between the two countries left dozens of people dead. In March a Pakistani strike on a drug rehabilitation centre in Kabul killed hundreds.
+The two countries had agreed a ceasefire last October following weeks of deadly clashes.
+Tarar said Wednesday's strikes had been a response to "recent terrorist incidents in Pakistan" and had targeted "hideouts and safe havens" near the border, including a training centre and an ammunition cache.
+The bombardment came a day after an attack on security forces near Peshawar, in which the Pakistani government said at least six officers were killed.
+"Pakistan has always strived for maintaining peace and stability in the region, but at the same time the safety and security of our citizens remains our top priority," Tarar said.
+Earlier Taliban government spokesman Zabihullah Mujahid said that 11 children, one woman and one elderly man had been killed in Pakistani strikes in the provinces of Kunar, Khost and Paktika.
+He also said that 14 women and children were injured in the Pakistani bombing.
+Afghanistan has repeatedly said its territory is not being used to threaten other countries.
+The clashes in late February involved an offensive by Afghanistan's Taliban government on Pakistani military bases near the border.
+Pakistan responded by bombing targets in Kabul, and the provinces of Kandahar and Paktika - Afghan provinces close to its 2,600km (1,615-mile) border.
+On 16 March, a Pakistani air strike hit the Omid Drug Rehabilitation Hospital in Kabul, killing at least 269 people, according to a UN report.
+It was the deadliest single attack in Afghanistan's recent history, including 20 years of war between the Taliban, and Nato and Afghan republic forces.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c4dd/live/90e5dc80-6484-11f1-a405-07dfe6333f53.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d4c9/live/ac92fa40-60fa-11f1-a727-c142e0d3837a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0069/live/9ab01860-bfd0-11f0-b880-bdabe65471f0.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2544/live/e1b301d0-6329-11f1-b1df-ebbb1d0d8a09.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/93a5/live/ac2cfa10-64ab-11f1-9c89-85486d952f7c.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/20bc/live/0357daf0-63f6-11f1-a912-830c48c544bf.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

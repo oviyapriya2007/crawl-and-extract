@@ -1,0 +1,130 @@
+URL        : https://www.bbc.com/portuguese/topics/c1gdqg5rgzkt
+TITLE      : Alemanha - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (476 words, 95 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Alemanha
+'Achava que minha família tinha resistido a Hitler, até descobrir que meu bisavô era nazista'
+30 maio 2026
+11:07
+Vídeo,
+Por que países querem atrair jovens para as Forças Armadas
+, Duration 11,07
+26 maio 2026
+1:55
+Vídeo,
+Joanna Maranhão relata xenofobia contra filho na Alemanha: 'É muito cruel'
+, Duration 1,55
+20 maio 2026
+Suíça vai divulgar arquivos secretos sobre Mengele, o 'Anjo da Morte' nazista que morreu no Brasil
+16 maio 2026
+Ex-nadadora Joanna Maranhão sobre xenofobia contra o filho na Alemanha: 'Não é para ser realidade na vida de uma criança de 6 anos'
+15 maio 2026
+Turista ganha indenização após perder 'corrida por espreguiçadeiras' em hotel na Grécia
+11 maio 2026
+4 momentos em que Trump gerou tensão e cometeu gafes ao se reunir com líderes mundiais
+7 maio 2026
+Por que Trump mandou retirar 5 mil soldados americanos da Alemanha
+2 maio 2026
+Alemanha cria mecanismo de busca para saber se ancestrais eram nazistas
+15 abril 2026
+O cofre nos EUA que guarda toneladas de barras de ouro de vários países – e por que europeus querem tirá-las de lá
+12 abril 2026
+Homens com menos de 45 anos podem precisar de autorização militar para deixar a Alemanha por mais de 3 meses
+5 abril 2026
+Por que a Alemanha busca trabalhadores imigrantes — e onde está encontrando
+29 março 2026
+Como a ameaça da Rússia forçou a Alemanha a enfrentar tabu sobre forças militares
+28 março 2026
+Por que líderes europeus têm dificuldade em adotar uma posição unificada sobre o Irã
+3 março 2026
+Pressão de Trump e aumento da militarização provocam divisões na Europa
+17 fevereiro 2026
+O espetacular roubo multimilionário na Alemanha que ninguém notou
+15 fevereiro 2026
+Fanta: a ligação do refrigerante com a Alemanha durante o nazismo
+3 fevereiro 2026
+Países europeus fazem reunião de emergência após Trump ameaçar com tarifas por oposição à anexação da Groenlândia
+18 janeiro 2026
+Trump anuncia tarifas sobre Dinamarca, Reino Unido e outros 6 países europeus que enviaram tropas à Groenlândia
+17 janeiro 2026
+União Europeia aprova acordo com Mercosul: o que acontece agora?
+9 janeiro 2026
+A ação dos ladrões para roubar 30 milhões de euros de banco na Alemanha: 'É como no filme 'Onze Homens e um Segredo''
+30 dezembro 2025
+O sombrio passado nazista da 'terra do Papai Noel'
+24 dezembro 2025
+Como uma mala antiga revelou uma fortuna familiar perdida sob o nazismo
+22 dezembro 2025
+1:00
+Vídeo,
+Lula sobre Merz: 'Foi ao Brasil, mas cabeça não saiu de Berlim'
+, Duration 1,00
+26 novembro 2025
+Página
+1
+de
+16
+1
+2
+3
+4
+5
+6
+7
+16
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af57/live/37a56380-fbba-11f0-a47f-d352a7d9988a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6805/live/1e2b8d50-5081-11f1-b637-39d6d94b351f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b7ff/live/73820fb0-0395-11f1-a0ef-03774d8753d9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81bc/live/4b1e6ec0-231f-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c3f3/live/c71d5dc0-ed81-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99aa/live/c7576500-9f69-11ee-bfae-69a5ba61884c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4461/live/1a65f260-cb01-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de19/live/8fa852a0-587f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23f0/live/6fbaea60-4f98-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c1gdqg5rgzkt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1gdqg5rgzkt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Alemanha]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b2c/live/f37f8f20-3848-11f1-acc5-135ce9d317ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3361/live/74a6e9f0-f329-11f0-8e42-51b387dac743.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1a1/live/000dc8f0-aa7e-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e2a4/live/b279f5c0-53d6-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9794/live/527f9bf0-45c3-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/753f/live/909e7470-e5aa-11f0-b84b-6d40b6925787.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d05/live/295794f0-17ae-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9420/live/1be43240-4ad7-11f1-941e-d3689d7c57f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4ce/live/85c83cd0-0bd8-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/04e7/live/ec4a7e00-305e-11f1-ba49-5da6d3e5ad3c.jpg.webp
+  ... and 5 more

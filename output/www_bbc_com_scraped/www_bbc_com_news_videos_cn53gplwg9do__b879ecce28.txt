@@ -1,0 +1,217 @@
+URL        : https://www.bbc.com/news/videos/cn53gplwg9do
+TITLE      : Doctor Who's Colin Baker tours as Sherlock Holmes
+SCRAPED    : 2026-06-11T15:17:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (535 words, 179 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Skip to content
+British Broadcasting Corporation
+Register
+Sign In
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+Home
+News
+US & Canada
+UK
+UK Politics
+England
+N. Ireland
+N. Ireland Politics
+Scotland
+Scotland Politics
+Wales
+Wales Politics
+Africa
+Asia
+China
+India
+Australia
+Europe
+Latin America
+Middle East
+In Pictures
+BBC InDepth
+BBC Verify
+Football 2026
+Business
+World of Business
+Technology of Business
+NYSE Opening Bell
+Technology
+Artificial Intelligence
+Intelligence Revolution
+AI v the Mind
+Tech Now
+Health
+Culture
+Film & TV
+Music
+Art & Design
+Style
+Books
+Entertainment News
+Arts
+Arts in Motion
+Travel
+Destinations
+Africa
+Antarctica
+Asia
+Australia and Pacific
+Caribbean & Bermuda
+Central America
+Europe
+Middle East
+North America
+South America
+World’s Table
+Culture & Experiences
+Adventures
+The SpeciaList
+Earth
+Science
+Natural Wonders
+Climate Solutions
+Sustainable Business
+Green Living
+Sport
+Audio
+Podcast Categories
+Radio
+Audio FAQs
+Video
+BBC Maestro
+Discover the World
+Live
+Live News
+Live Sport
+Site search
+Home
+News
+Sport
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Audio
+Video
+Live
+Weather
+Newsletters
+Doctor Who's Colin Baker tours as Sherlock Holmes
+13 April 2026
+Doctor Who
+Epsom
+Hastings
+Share
+Save
+Explore More
+'You're the Obi-Wan for me' - Two Star Wars fans get married
+'Lost' Doctor Who episodes discovered
+Non-smoker diagnosed with lung cancer at 37 demands 'urgent action'
+Hastings Pier owner 'plans to offload' landmark
+Major road project opens nine years late
+Seal of approval: Couple's magic mammal encounter
+'This walk has saved my life'
+Matt Smith on a Doctor Who return... and Prince Harry
+Viagra trial brought to TV by Doctor Who's Davies
+Doctor Who fan's out of this world Christmas display
+Catherine Tate: Doctor Who is best job I've ever had
+The real places with starring role in Doctor Who
+'We found love in our Doctor Who Shop'
+BBC Breakfast invaded by the Daleks
+'I've lost 50 friends to drug overdoses' - ex user
+Doctor Who trailer drops for fans at Christmas
+'Drama school in Glasgow taught me everything I know'
+'Life saver' art project gets £93k funding
+'Rental prices make me feel pushed out of my town'
+Doctor Who star David Tennant on reprising his role
+Why May's elections will be different in Surrey
+Surrey
+Finnish duo win wacky wife-carrying race
+Surrey
+Years of council tax rises to come, leader warns
+Surrey
+Man jailed for murdering wife after child's new evidence led to retrial
+Surrey
+'I don't want pavement parking endangering my child'
+Surrey
+Man's body found outside property
+Surrey
+Pharmacist warns industry at 'breaking point'
+Surrey
+Teen nursery worker sentenced for child rape and abuse
+Surrey
+'I push through pain of epilepsy to raise awareness'
+Surrey
+Council visited wrong home before Sara Sharif's murder
+Surrey
+Family 'desperate' for details around PC's death
+Surrey
+What next for the regeneration of a Surrey estate?
+Surrey
+'Private scans missed my son's brain abnormalities'
+Surrey
+Hospital performs 10,000th robotic surgery
+Surrey
+Teenage nursery worker convicted of child rape
+Surrey
+Couple 'stuck in unsellable home' over service fee
+Surrey
+Sir Brian May helps plant daffodils in Surrey
+Surrey
+Migrant avoids prison after three sexual assaults
+Surrey
+Bonfire burnt down ahead of fundraising event
+Surrey
+Love Island star vying for FA Cup glory
+Surrey
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/42ab/live/65ce64a0-c53c-11f0-9b68-57906bffd3ed.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/549E/production/_127726612_p0dhp6yk.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5337/live/36073cd0-f096-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac77/live/f8ce1800-51d7-11f0-8485-7bd50fa63665.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/33e9/live/fa948cb0-ae88-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6c2c/live/bbe8a3b0-be42-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/146B4/production/_132163638_p0h1y3zx.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cd6a/live/706ff140-c94b-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8c79/live/ac761610-9def-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7A2A/production/_131847213_tate_bbc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d2be/live/6f56abc0-1bce-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/26c0/live/1255a7f0-c3d1-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d2c7/live/52ea0b10-ed72-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/228a/live/b2612220-c150-11f0-8669-5560f5c90fbe.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/db2c/live/aa698f70-b012-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/11E02/production/_132681237_matt_smith1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/272D/production/_131792001_p0gvhv7d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b0b2/live/422a0470-1c74-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/18417/production/_131815399_p0gvrwhr.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e96b/live/46dc3850-f9e1-11ef-8c03-7dfdbeeb2526.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

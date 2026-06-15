@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/news/articles/cdrprznrnjyo
+TITLE      : Thanksgiving service held for former Deputy First Minister Lord Wallace
+SCRAPED    : 2026-06-11T15:18:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (431 words, 22 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Thanksgiving service held for former Deputy First Minister Lord Wallace
+A thanksgiving service has taken place at Dunblane Cathedral for Scotland's first Deputy First Minister, Lord Wallace.
+The former Scottish Liberal Democrat leader died in January at the age of 71.
+He had undergone a procedure at the Royal Infirmary of Edinburgh but suffered complications afterwards.
+Politicians including former First Minister Lord McConnell and former Presiding Officer Lord Steel joined family and friends of Lord Wallace at the cathedral, where he had been a member of the choir.
+Lord McConnell, who was the leader of the Scottish Labour Party from 2001 to 2007, described Lord Wallace as "honest, loyal and reliable" and one of most significant Scottish political figures of the late 20th and early 21st centuries.
+Nicol Stephen, who succeeded Lord Wallace as both leader of the Scottish Liberal Democrats and deputy first minister, gave a eulogy in which he said his mentor had developed strong friendships with politicians of all parties.
+He said: "Jim embodied the very best of politics - courteous, collegiate, consensual but always with a strong and persuasive voice.
+"He combined kindness with humility, authority with deep humanity."
+Stephen credited Lord Wallace with helping to deliver free personal care for the elderly and the abolition of student tuition fees.
+"He held things together at a time when the new Scottish Parliament was being tested to its very limits," he said.
+"He did an outstanding job."
+Who was Lord (Jim) Wallace?
+Jim Wallace was born in Annan, Dumfries and Galloway, and went to Annan Academy before attending Cambridge and Edinburgh universities.
+He became MP for Orkney and Shetland in 1983, and joined the Scottish Parliament in 1999 as MSP for Orkney.
+As deputy first minister, he covered Scotland's top job on several occasions, including stepping in following the death of First Minister Donald Dewar and the resignation of Henry McLeish.
+He stepped down as an MSP in 2007 and was appointed to the House of Lords.
+He sat on Sir Kenneth Calman's commission on devolution, which recommended extending Holyrood's powers.
+A popular Lib Dem figure, he campaigned with his successor Alex Cole-Hamilton as recently as 2024.
+After his legal training he became a barrister in 1979, practising mainly in civil law cases, and was appointed QC in 1997.
+Wallace was brought up in the Church of Scotland - in which his accountant father was an elder - and religion and politics were inter-related interests and influences throughout his life.
+In 2021, he took on the role of Moderator of the General Assembly of the Church of Scotland.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b70b/live/029a47a0-60d2-11f1-9284-2da808dd96ee.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7b98/live/e2cc3b30-60d2-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1c40/live/254ad300-c951-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e7a9/live/f2618dc0-6573-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d08b/live/336de010-64d0-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fb0e/live/ad0c1bf0-655a-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0129/live/90bf5620-60bd-11f1-bca0-e975c953fcd1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/afd8/live/51060db0-63f3-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ef81/live/ef683e90-0676-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4664/live/d80c3f10-60be-11f1-bca0-e975c953fcd1.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

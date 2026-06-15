@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/zhongwen/articles/crelzy140yno/simp
+TITLE      : 《火影忍者》：美国总统特朗普使用动漫角色引发日本舆论反弹 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (38 words, 18 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+《火影忍者》：美国总统特朗普使用动漫角色引发日本舆论反弹
+- Author, 森来实（Kurumi Mori）
+- Role, BBC驻东京记者
+- Published
+- 阅读时间: 2 分钟
+日本对美国总统特朗普（Donald Trump，川普）在社群媒体贴文中使用热门动漫与漫画角色的的行为，出现了愈来愈强烈的反弹声浪。
+自今年3月以来，不满情绪便已酝酿。当时一些动漫粉丝们开始注意到，这位总统不仅使用日本知名动漫角色的图像，甚至有一次还将自己描绘成这些角色，例如日本漫画与动画《火影忍者》中的鸣人（Naruto）、《精灵宝可梦》的皮卡丘（Pikachu）和游戏王（Yu-Gi-Oh!）等。
+目前已有将近2万人在线上连署请愿，主张特朗普并未体现这些角色的价值观，且将它们用于政治目的，可能侵犯创作者的权利。
+宝可梦（Pokémon） 国际公司已谴责特朗普使用其形象。BBC已联络其他版权持有者和白宫寻求回应。
+这份呼吁特朗普和白宫尊重日本漫画的请愿书，最初于3月发起，当时有几则贴文引起部分粉丝注意。
+白宫官方X帐号曾发布影片，将美国对伊朗的军事打击画面与《游戏王》和《七龙珠》（Dragon Ball）的片段剪接在一起。在此之前一天，该帐号还发布一张图片，上面写着“让美国再次伟大”（Make America Great Again），背景似乎是一张取自《宝可梦 波克比亚（Pokopia）》电子游戏的画面截图。
+请愿书在特朗普于周六在“真相社交”（Truth Social）上分享一段影片后再度引起关注，影片中他将自己描绘成“漩涡鸣人”（Naruto Uzumaki）——这部以年轻忍者努力成为村长为主题的热门动漫与漫画的主角。
+连署请愿的人和网上其他粉丝认为，这些角色向全球观众传达了勇气、友情与坚持不懈的重要性，而特朗普如此使用它们，违背了创作者的初衷。
+一名神奈川县居民铃木奈奈（Nana Suzuki，音译）发起了这份请愿。她是一位34岁的自认动漫与漫画狂热粉丝，在接受BBC采访时表示，她觉得自己必须采取行动。
+“《游戏王》的作者高桥和希在冲绳试图拯救海中溺水者后不幸去世，”铃木说。“高桥老师那高贵的精神——一个试图拯救他人的人，以及他作品所传达的讯息——竟被用在军事脉络中，而他已无法亲自发声，这让我深感悲痛。”
+因此，她希望提供一个平台，让有相同挫折感的人能表达意见，并显示有多少人关心尊重日本创作者及其作品。
+不过，也有一小群粉丝对特朗普使用这些图像不以为意。譬如，一位X用户觉得这“很搞笑”，认为这只会让《火影忍者》获得更多国际知名度，称之为世界上最好的免费宣传。另一位用户则说：“与其批评这段影片，我更为日本漫画席卷全球感到自豪，甚至连美国总统都知道鸣人。”
+宝可梦国际公司表示，白宫未经许可使用其形象。“我们并未参与该影片的制作或散布，”宝可梦发言人史拉凡蒂·戴夫（Sravanthi Dev）表示。他又说，“我们的使命是让世界团结在一起，这一使命与任何政治观点或议程无关。”
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3991/live/d8682b90-04c5-11f1-90c8-9b55d3744a66.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.crelzy140yno.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acrelzy140yno]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%E3%80%8A%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E3%80%8B%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE%E4%BD%BF%E7%94%A8%E5%8A%A8%E6%BC%AB%E8%A7%92%E8%89%B2%E5%BC%95%E5%8F%91%E6%97%A5%E6%9C%AC%E8%88%86%E8%AE%BA%E5%8F%8D%E5%BC%B9]&amp;x11=[2026-06-11T05%3A18%3A18.979Z]&amp;x12=[2026-06-11T05%3A18%3A18.979Z]&amp;x13=[Entertainment~Film~Japan~Society~Culture~Politics~Donald%2BTrump~United%2BStates~Television]&amp;x14=[1c3b60a9-14eb-484b-a750-9f5b1aeaac31~2611f753-ece7-47ea-9782-f912bc1e4088~3f53c272-5b8f-4a4f-99de-a857d6726c5b~5307a8d9-f620-40f5-92d4-f99c919a6ffa~6a73afa3-ea6b-45c1-80bb-49060b99f864~75612fa6-147c-4a43-97fa-fcf70d9cced3~78080d81-2849-497e-bc3a-bf364626456b~82857f8e-8134-462a-bb32-b7b14f4eab75~c85b2a53-395d-4055-829a-f042f4d3ec0d]&amp;x17=[Entertainment~Film~Japan~Society~Culture~Politics~Donald%2BTrump~United%2BStates~Television]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/934f/live/0e85c760-2bc7-11f0-b26b-ab62c890638b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d6c8/live/2c8b1990-3f81-11f0-bd50-3fddfb5eed43.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7B19/production/_102731513_img_5650.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5115/live/db707b90-6496-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/57a1/live/6c623300-6550-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5172/live/03c2dd60-982c-11ef-b6b0-f17636916de7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0e60/live/2d8f5a40-5830-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2d9b/live/262a2000-6550-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee27/live/699f8ef0-60ce-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5db9/live/8f499a10-63b2-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ecf6/live/32bc89e0-64ae-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3a80/live/357b5b10-5e74-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c6a0/live/9c2c4e70-5ffd-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/B588/production/_107927464_kgf1e4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp

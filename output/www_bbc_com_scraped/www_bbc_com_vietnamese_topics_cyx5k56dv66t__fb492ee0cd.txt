@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/vietnamese/topics/cyx5k56dv66t
+TITLE      : Hoàng Sa - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:56:21
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : good (553 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Hoàng Sa
+Việt Nam phản đối Trung Quốc cải tạo Đá Hải Sâm, Bắc Kinh nói 'không có gì tranh cãi'
+25 tháng 3 năm 2026
+Thủ tướng Lý Cường đến Việt Nam sau vụ Trung Quốc tấn công tàu cá: Biển Đông ở đâu trên bàn nghị sự?
+10 tháng 10 năm 2024
+Trung Quốc nói đã 'đuổi' tàu khu trục Mỹ áp sát Hoàng Sa
+11 tháng 5 năm 2024
+50 năm Hải chiến Hoàng Sa: Lễ 'quốc gia' và một tượng đài dang dở
+25 tháng 1 năm 2024
+Du lịch Hoàng Sa, hơn 300.000 lượt người Trung Quốc đã tới thăm
+23 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Hoàng Sa, bao giờ lấy lại?
+22 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Ngư dân Việt Nam tại ngư trường Hoàng Sa trước dân quân biển Trung Quốc
+22 tháng 1 năm 2024
+Hoàng Sa giữa những phản bội và trung thành
+20 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Chủ quyền Hoàng Sa và luật pháp quốc tế
+20 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Việt Nam có thể làm gì với vị thế là nước yếu hơn?
+19 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Chiến thuật vùng xám của Bắc Kinh và cơ hội để đưa Trung Quốc ra tòa quốc tế
+19 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: 'Vấn đề chủ quyền lãnh thổ không của riêng ai'
+19 tháng 1 năm 2024
+8:08
+Video,
+50 năm Hải chiến Hoàng Sa: Con gái tử sĩ VNCH nói gì?
+, Thời lượng 8,08
+19 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: ‘Gia đình chưa bao giờ cất đi di ảnh của ba’
+19 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: ‘Cả hai miền Nam-Bắc đều đã bị đồng minh phản bội’
+18 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Hành trình đi tìm gia đình tử sĩ VNCH
+18 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Chuyện từ một quán cà phê
+18 tháng 1 năm 2024
+8:20
+Video,
+50 năm Hải chiến Hoàng Sa: Một lịch sử đầy xung đột
+, Thời lượng 8,20
+17 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Mao Trạch Đông, Chu Ân Lai đã hành động như thế nào?
+17 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Câu chuyện ứng xử với 74 tử sĩ và các di sản VNCH
+17 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: 'Ukraine và Đài Loan là bài học cho Việt Nam'
+16 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Bài học lớn cho Việt Nam
+16 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: Ai sẽ cùng hẹn ‘Năm sau đến Hoàng Sa’?
+15 tháng 1 năm 2024
+50 năm Hải chiến Hoàng Sa: 'Việt Nam Cộng Hòa đã bị hy sinh'
+15 tháng 1 năm 2024
+Page
+1
+của
+2
+1
+2
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cebd/live/cd2511f0-b67d-11ee-bc2f-cb5579b90709.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebab/live/4ed3dc70-b900-11ee-bc2f-cb5579b90709.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d3f/live/84f99e70-b540-11ee-beb5-e1400df560f2.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cyx5k56dv66t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acyx5k56dv66t]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ho%C3%A0ng%2520Sa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4610/live/b9c82470-b51b-11ee-8f07-bbfdfa890097.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8fd9/live/094dcea0-b67f-11ee-bc2f-cb5579b90709.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/98b3/live/644a9f10-b358-11ee-8f07-bbfdfa890097.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81fd/live/a4ae7920-b856-11ee-80d5-7dd61d48011b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa0e/live/ffee6570-b360-11ee-beb5-e1400df560f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/319b/live/78650740-b459-11ee-8f07-bbfdfa890097.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae5b/live/a2d08170-b360-11ee-beb5-e1400df560f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a2d3/live/7890f250-bb35-11ee-ace0-c35c1b4f6d82.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf41/live/2be86ec0-2761-11f1-a79a-77e93010d956.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f64f/live/72e7d550-b6a1-11ee-beb5-e1400df560f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82c8/live/8df5cc10-b5b8-11ee-beb5-e1400df560f2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d25c/live/e84f7d50-86b9-11ef-83dd-fbf1b9732cf0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/664b/live/28159db0-b2a4-11ee-8f7c-ebb916a0d642.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7898/live/4cb7fe60-b37b-11ee-bc2f-cb5579b90709.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c7d9/live/1afe54f0-b5ce-11ee-a49f-4bef181b5184.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b22/live/8f20ef90-0f52-11ef-bee9-6125e244a4cd.jpg.webp
+  ... and 5 more

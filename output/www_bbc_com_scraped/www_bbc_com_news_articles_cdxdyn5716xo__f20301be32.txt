@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/news/articles/cdxdyn5716xo
+TITLE      : At least 15 dead after deadly clashes in Pakistan-administered Kashmir
+SCRAPED    : 2026-06-11T15:28:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (666 words, 28 lines)
+MEDIA      : 6 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Thousands march in Pakistan-administered Kashmir as clashes kill at least 15
+At least 15 people - 11 civilians and four security officers - have been killed in clashes between protesters and security forces in Pakistan-administered Kashmir, local authorities say.
+The Joint Awami Action Committee (JAAC) - a collective of activist groups - called on people to march to the regional capital Muzaffarabad to protest against the reservation of 12 seats for refugees in upcoming elections.
+Authorities responded by accusing the group of sedition, banning it and ordering action against its leaders.
+However, this has not deterred thousands of people from joining the march, leading to clashes with security forces in different parts of the region.
+Local officials say that a massive convoy of protesters - more than 10,000 by official estimates - are four kilometres (2.4 miles) outside the city of Rawalkot.
+The Poonch district commissioner of Pakistan-administered Kashmir Sardar Waheed Khan told BBC Urdu that security officials were patrolling the area to ensure law and order, while residents had been told not to leave their homes.
+He added that the convoy of protesters would not be allowed to pass through Rawalkot to go to Muzaffarabad.
+BBC Urdu reporters say that local mosques are broadcasting announcements asking people not to leave their homes.
+There are fears of further violence but Khan said that rule of law "would be ensured".
+Helicopters have also been flying surveillance flights in the state capital Muzaffarabad as well as in Rawalkot.
+What has led to the violence?
+BBC Urdu reports that the situation first escalated in Rawalakot earlier this week when protesters and security forces clashed.
+Officials told the BBC that another three people had died in clashes in the city of Kotli on Tuesday.
+At least 50 people have been injured in the clashes and the number of dead is expected to rise.
+Amnesty International said in a statement on Tuesday that the "violent and sweeping crackdown" on the protests, which includes "an internet shutdown, mass arbitrary arrests, and deadly use of force", "continues an alarming deterioration of human rights in the region".
+But despite the violence, the march to Muzaffarabad is still continuing, and the JAAC has also called for a general strike. An uneasy silence has now blanketed the city, with streets empty, businesses shuttered and police on patrol.
+It's unclear if these businesses were closed because of safety concerns, or if they were going on strike in solidarity with the JAAC.
+One trader in Muzaffarabad told BBC Urdu that they had closed their shop not because of any organisation but out of their own free will. They said they would continue striking until their demands were met or an end to the strike was announced.
+Why are people protesting?
+The reservation of the 12 seats for Kashmiri refugees - who do not live in Pakistan-administered Kashmir - in the local legislative assembly election coming up in July has been a contentious issue in the region. It effectively bars people who live inside Pakistan-administered Kashmir from contesting the seats.
+The JAAC has called for the abolition of the reserved seats, arguing that all the seats in the legislature must go to those who actually reside in the region.
+But the authorities banned the group on 5 June under anti-terrorism laws, claiming that the group "engaged in terrorism" and behaved "in a manner prejudicial to the peace and security of the State", local media reported.
+The Supreme Court of Pakistan-administered-Kashmir also ruled that the seats are constitutionally protected and cannot be altered through administrative measures, political agreements, or public pressure, according to a detailed advisory opinion issued on a presidential reference.
+Pakistani-administered Kashmir is a semi-autonomous region with its own regional government.
+Kashmir has been a source of conflict between India and Pakistan for more than 70 years.
+Delhi and Islamabad both claim the Himalayan region in full, and have fought two wars and a limited conflict over Kashmir.
+Today, each of the neighbours control only parts of it.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/54c4/live/bec37aa0-655a-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3e2a/live/44b6eb20-6555-11f1-8d7e-ad7b338182d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b592/live/64617a00-64a4-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c4dd/live/90e5dc80-6484-11f1-a405-07dfe6333f53.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ae97/live/1e6870f0-6556-11f1-96b7-ade3a5c64d14.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1954/live/d014be90-64d8-11f1-b1db-af71d47507d6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,67 @@
+URL        : https://www.bbc.com/portuguese/articles/c9v2pek18zjo
+TITLE      : Como age a pílula que dá esperança contra um dos cânceres mais letais que existem - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (880 words, 32 lines)
+MEDIA      : 32 images
+────────────────────────────────────────────────────────────
+
+Como age a pílula que dá esperança contra um dos cânceres mais letais que existem
+Por muito tempo, as chances de sobreviver ao câncer de pâncreas têm sido extremamente baixas.
+Entre os pacientes diagnosticados com câncer pancreático metastático entre 2015 e 2021, cerca de 97% morreram em até cinco anos após o diagnóstico.
+O câncer de pâncreas é tão letal, em parte, porque não existem exames eficazes de detecção e porque a doença raramente provoca sintomas perceptíveis em seus estágios iniciais. Quando um paciente apresenta sinais, como icterícia (amarelamento da pele) ou dor abdominal, o câncer muitas vezes já se espalhou para outros órgãos.
+Como oncologista gastrointestinal e pesquisador especializado em ensaios clínicos de fases iniciais, vejo de perto a necessidade urgente de tratamentos mais eficazes para pacientes com câncer de pâncreas. Por décadas, acreditava-se ser impossível atingir com sucesso o principal mecanismo responsável pela maioria dos casos dos cânceres de pâncreas.
+Mas essa visão está mudando rapidamente graças a um novo medicamento capaz de inibir a principal proteína que impulsiona o câncer de pâncreas, quase dobrando a taxa de sobrevida de pacientes com formas avançadas da doença.
+Tumores 'intratáveis'
+Historicamente, o tratamento padrão para câncer pancreático avançado dependeu da quimioterapia, com medicamentos potentes desenvolvidos para destruir células que se dividem rapidamente. Embora a quimioterapia possa retardar a progressão da doença, sua eficácia costuma ser limitada pela capacidade das células cancerígenas do pâncreas de desenvolver resistência a esses medicamentos.
+A força do câncer de pâncreas está em sua genética. Mais de 90% dos tumores pancreáticos são impulsionados por mutações em um gene chamado KRAS. Esse gene codifica proteínas que funcionam como interruptores, ativando e desativando o crescimento celular.
+Quando o KRAS sofre mutação, o interruptor fica permanentemente "ligado", fazendo com que as células cancerígenas se multipliquem sem controle.
+Por décadas, cientistas consideraram o KRAS "impossível de atingir com medicamentos". A superfície da proteína é extremamente lisa e não possui as cavidades moleculares que os remédios tradicionais precisam para se conectar e desligar esse mecanismo.
+Como os tratamentos existentes não conseguiam agir sobre essa proteína, o combate ao câncer de pâncreas se apoiou principalmente em drogas tóxicas, mais parecidas com instrumentos de impacto amplo do que com terapias precisas.
+A quimioterapia tenta controlar a doença destruindo células em larga escala, o que também provoca danos importantes a tecidos saudáveis e causa diversos efeitos colaterais.
+O que é o daraxonrasib?
+Um novo medicamento chamado daraxonrasib representa um avanço importante no tratamento do câncer pancreático metastático.
+O daraxonrasib é administrado por via oral, uma vez ao dia. Em vez de se ligar diretamente ao KRAS, ele se conecta a uma molécula chamada ciclofilina A, presente nas células e responsável por ajudar proteínas a adquirirem sua estrutura tridimensional final.
+Esse complexo proteico então consegue se ligar ao KRAS ativo e bloquear os sinais que estimulam a multiplicação das células cancerígenas.
+A empresa responsável pelo desenvolvimento do medicamento, a Revolution Medicines, apresentou em 31 de maio de 2026 os resultados de um estudo clínico de fase 3 com 500 pacientes com câncer pancreático metastático que já haviam recebido tratamento anteriormente.
+Em comparação com a quimioterapia padrão, o daraxonrasib quase dobrou a sobrevida geral, que passou de 6,7 meses para 13,2 meses após o diagnóstico.
+No total, o medicamento reduziu em 60% o risco de morte entre pacientes com câncer pancreático metastático.
+O efeito colateral mais comum foi uma erupção intensa na pele, registrada em mais de 86% dos pacientes do estudo.
+Os participantes também apresentaram com frequência estomatite — inchaço doloroso e feridas dentro da boca —, além de diarreia, náusea e vômitos.
+Ainda assim, os pacientes que receberam daraxonrasib tiveram probabilidade muito menor de interromper o tratamento por causa de efeitos adversos graves em comparação com aqueles submetidos à quimioterapia. Eles também relataram melhora na qualidade de vida e redução da dor.
+Próximos passos para o daraxonrasib
+Ao conseguir atingir a mutação genética responsável pela grande maioria dos casos de câncer de pâncreas, os pesquisadores demonstraram que essa doença antes considerada "impossível de tratar" pode, sim, responder à terapia dirigida.
+O próximo passo imediato é a análise regulatória do medicamento. Com os dados agora oficialmente publicados, a Revolution Medicines pretende solicitar a aprovação formal do remédio junto à Food and Drug Administration (FDA, uma espécie de Anvisa americana) e a outros órgãos reguladores ao redor do mundo.
+Como o câncer pancreático avançado é notoriamente difícil de tratar, terapias inovadoras que demonstram ganhos relevantes de sobrevida frequentemente recebem análise prioritária ou acelerada.
+O prazo para que o daraxonrasib chegue aos pacientes dependerá do processo de avaliação das autoridades regulatórias. Se aprovado, o medicamento poderá começar a ser usado em clínicas nos próximos meses.
+No cenário mais amplo do desenvolvimento de medicamentos, esse avanço pode marcar uma mudança importante no tratamento do câncer de pâncreas.
+A expectativa é que novos estudos passem a testar combinações de inibidores de KRAS com outros remédios, numa tentativa de impedir que os tumores desenvolvam resistência ao tratamento.
+Se o daraxonrasib confirmar os resultados observados até agora, ele poderá abrir caminho para terapias mais precisas, personalizadas e eficazes contra o câncer de pâncreas nos próximos anos.
+Este artigo foi publicado originalmente no site de notícias acadêmicas The Conversation e republicado sob licença Creative Commons. Leia aqui a versão original (em inglês).
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3373/live/668d6160-6349-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0078/live/4feea0f0-6348-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8745/live/b8a8f710-650c-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/17c3/live/de213d70-00ac-11ef-8fbb-975a5f7e9af9.jpg.webp
+  ... and 12 more

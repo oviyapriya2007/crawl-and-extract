@@ -1,0 +1,126 @@
+URL        : https://www.bbc.com/mundo/topics/cr50y726vxwt
+TITLE      : Violencia doméstica - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (630 words, 91 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Violencia doméstica
+Las denuncias por la falta de protección a las mujeres en Argentina tras el brutal asesinato de Agostina Vega
+5 junio 2026
+Kristil fue asesinada por su acosador: ¿podrían haberla salvado las compañías de redes sociales?
+25 mayo 2026
+La carta que escribí a mi hija muerta después de perdonar al hombre que la mató
+10 mayo 2026
+"Mi padre me pedía perdón y me daba un alfajor después de abusar de mí": el testimonio de Sara Martínez, la hermana del joven uruguayo condenado por matar a su padre
+29 abril 2026
+Mi exmarido dijo que mi futuro estaría lleno de tristeza y soledad, y luego mató a nuestros hijos
+31 marzo 2026
+Concursos, revistas de moda y reclutadores: las estrategias que contempló Jeffrey Epstein para atraer jóvenes y menores en Brasil
+4 febrero 2026
+"La maternidad es cuidar a alguien que sabemos que puede morir en cualquier momento": la novela de la argentina Ariana Harwicz en la que se basa la película Die my love
+7 noviembre 2025
+Gisèle Pelicot regresa a los tribunales tras el juicio que la convirtió en un ícono y destrozó a su familia
+4 octubre 2025
+"A lo mejor la ira y la tristeza nos van a llevar a sociedades más elevadas"
+22 mayo 2025
+"Mi marido me confesó que me drogó y me violó durante años"
+14 mayo 2025
+Un algoritmo de la policía española dijo que Lina solo corría un "riesgo medio". Luego fue asesinada
+6 mayo 2025
+El violentómetro, el invento de una mexicana que ayuda a personas de todo el mundo a identificar los signos de violencia
+29 abril 2025
+"Mi padre debería morir en prisión": entrevista de la BBC con Caroline Darian, la hija de Dominique Pelicot, el hombre que drogó a su esposa para que decenas de desconocidos la violaran
+11 enero 2025
+La doble vida de Dominique Pelicot, condenado a 20 años de prisión por drogar a su esposa Gisèle para que decenas de hombres la violaran
+20 diciembre 2024
+Condenan a cadena perpetua al padre y a la madrastra de Sara Sharif por el asesinato de la niña de 10 años en Reino Unido
+17 diciembre 2024
+"Morirás solo como un perro": el tenso intercambio entre Dominique Pelicot, el hombre acusado de drogar a su esposa para que otros la violaran, y su hija
+21 noviembre 2024
+"Ha sido el juicio de la cobardía": el testimonio final de Gisèle Pelicot, la mujer francesa drogada por su esposo y violada por más de 50 hombres
+19 noviembre 2024
+"Pensaba que era un rey": las controvertidas fiestas que llevaron a la caída del rapero Sean "Diddy" Combs
+18 octubre 2024
+"Mi pareja me golpeaba y me prohibía ir al baño": los hombres que denuncian el abuso que sufren de parte de sus mujeres a pesar del tabú
+18 octubre 2024
+“Me hice abogada para salvar a mi madre de una acusación injusta de asesinato”
+15 octubre 2024
+Muere la atleta olímpica Rebecca Cheptegei días después de ser quemada por su expareja
+5 septiembre 2024
+"Mi exnovio me dejó en silla de ruedas y sin un ojo, pero ahora voy a competir en unos Juegos Paralímpicos"
+29 agosto 2024
+La denuncia por violencia de género contra el expresidente de Argentina Alberto Fernández, a quien la exprimera dama acusa de "terror psicológico"
+9 agosto 2024
+Un político de alto perfil, una astróloga y un brutal asesinato que podría cambiar a un país
+13 julio 2024
+Página
+1
+de
+7
+1
+2
+3
+4
+5
+6
+7
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e12a/live/6ffb63f0-6b70-11ef-91f9-250beb868bcc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a59/live/7eb529f0-bc21-11f0-a3fb-c387d09c1fd2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b52c/live/167b5960-56e8-11f1-9a8a-7f19b8da2fdb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fa02/live/bf8a6040-889b-11ef-b6b0-c9af5f7f16e4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc2d/live/cc4a7ad0-3495-11f0-8c0d-7fd09081d16a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ea0/live/56269040-0fd3-11f1-960c-add00f2a4c6f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7695/live/034bd670-8977-11ef-81f8-1f28bcc5be15.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/731e/live/39d48440-24fd-11f0-8f57-b7237f6a66e6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c73/live/cb01f9e0-cffb-11ef-94cb-5f844ceb9e30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cbe3/live/2fd6a110-65f6-11ef-8c32-f3c2bc7494c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/efa8/live/991fbb70-8d92-11ef-9e59-cb2545fca64d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9219/live/02bb1160-1a98-11ef-baa7-25d483663b8e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec0b/live/89e98ae0-6109-11f1-9134-bfd933b9750c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2af1/live/a2e40900-54fc-11ef-a5fd-917e9ba89738.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2fd8/live/8c83ce40-a7a7-11ef-b630-0b0ca60f802f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97de/live/b07f0f90-b93f-11ef-a0f2-fd81ae5962f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c05/live/593febc0-bec9-11ef-9dc0-e7f8e9894bb7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e40b/live/909c5b70-1eeb-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fbc2/live/2b813f50-1b11-11f0-96f2-e507ceb83400.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fa81/live/b88f8240-a125-11f0-909f-795e864c8891.jpg.webp
+  ... and 5 more

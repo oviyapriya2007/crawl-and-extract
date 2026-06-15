@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/cr5pl7jevyro
+TITLE      : ‘Long live Raúl!’ - Castro’s supporters in Cuba rally in his defence
+SCRAPED    : 2026-06-11T13:50:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (98 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+‘Long live Raúl!’ - Castro’s supporters in Cuba rally in his defence
+The Cuban government hosted a rally in support of former president Raúl Castro after the US indicted him over the downing of two civilian airplanes 30 years ago. The charges against him include conspiracy to kill US nationals, murder and destruction of an aircraft.
+The rally took place outside the US embassy in Havana, where thousands of Cubans waved flags and chanted "Long Live Raúl". The 94-year-old was not present.
+The BBC’s Will Grant spoke to supporters at the pro-government rally, including Castro’s daughter, Mariela Castro.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b800/live/fd48f800-5d84-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4fac/live/f411cc10-6060-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b0cf/live/f08a89a0-602a-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e3ba/live/745e6710-5ec8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a9a3/live/5c6bebe0-5613-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/40b5/live/ddd28080-4944-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9256/live/991df9f0-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/910c/live/f8f0a900-5060-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ce93/live/5e6676c0-4f99-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e4c1/live/55600810-3f4b-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4069/live/874153f0-3ffc-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d42/live/ec739c90-6371-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ca9/live/89af29a0-642d-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/50d6/live/db12fec0-5b81-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8bf/live/2d88d5b0-64d5-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d13d/live/6c13d1a0-5449-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/69ef/live/c758b530-5ee4-11f1-b682-cf91850925ea.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

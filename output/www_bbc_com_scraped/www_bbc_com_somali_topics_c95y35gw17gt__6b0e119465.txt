@@ -1,0 +1,126 @@
+URL        : https://www.bbc.com/somali/topics/c95y35gw17gt
+TITLE      : Kenya - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (464 words, 91 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Kenya
+Mahadhada laga dhaxlay dagaalladii ka dhacay Muqdisho
+7 Juunyo 2026
+Muxuu Ruto maanta ka yiri dugsiyada quraanka lagu barto?
+1 Juunyo 2026
+Sheekada cajiibka ah ee haweeneydan: 'Waxaan leeyahay labo xubin taran'
+22 Maajo 2026
+5:13
+Cod,
+Mandheera: Faahfaahin kasoo baxaysa dhacdo naxdin leh oo lagu laayay dad rayid ah
+, Muddada 5,13
+11 Maajo 2026
+Kenya oo la tacaalaya joojinta qalalaasaha iyadoo cabsi laga qabo in rabshado siyaasadeed ay sii kordhayaan
+3 Maajo 2026
+Shaqaale sheegay in ay arkeen isticmalayaasha ookiyaalaha Meta oo galmo samaynaya iyo shirkadda oo muran ka dhexeeyo
+30 Abriil 2026
+Waa kuma Maxamed Warsame oo loo xushay in uu xubin ka noqdo Guddiga Adeegga Garsoorka Kenya?
+30 Abriil 2026
+Nin la sheegay inuu dhintay oo maalin ka dib markii la aasay dib ugu soo laabtay gurigiisa
+30 Abriil 2026
+3:40
+Cod,
+Waddada isku xirta Nairobi iyo Gaarisa oo rabshado u xiran maalintii labaad
+, Muddada 3,40
+29 Abriil 2026
+"Ha i toogan, waxaan ahay Muslim" – Sheekada kabtan markab Indooniisiyaan ah oo burcad-badeed Soomaali ah afduubtay
+29 Abriil 2026
+Askari Maraykan ah oo la dacweeyay kadib markii uu ku guuleystay $400,000 ah oo ahayd sharadka in la xari doono Maduro
+25 Abriil 2026
+Madaxweynaha Kenya oo ka caraysiiyey dadka Nayjeeriya ka dib markii uu ku "jeesjeesay" sida ay ugu hadlaan af-Ingiriiska
+24 Abriil 2026
+'Waxay ii sheegeen inuu dhintay': Carruurta ku dhalatay meel u dhow saldhigga ciidanka Ingiriiska waxay ogaadeen runta ku saabsan aabbeyaashood
+20 Abriil 2026
+3:57
+Cod,
+Dhegeyso: Soomaalida Kenya oo ka walaacsan amni-darro laga soo sheegay xaafadda Islii
+, Muddada 3,57
+2 Abriil 2026
+Is casilaadda Laftagareen kadib maxaa u dambeyn doona Koofur Galbeed?
+30 Maarso 2026
+Hal cayayaan oo qiimahiisu gaaray $220: Tahriibinta cusub ee ka ganacsiga duurjoogta
+29 Maarso 2026
+Meydad, u badan dhallaan, oo laga soo saaray xabaal-wadareed laga helay Kenya
+25 Maarso 2026
+Dalka Kenya oo dadka cayilan ay u weecnayaan qaab ay degdeg miisaanka ku dhimi karaan?
+24 Maarso 2026
+Suudaanta Koofureed: 'Dab ayaa samada ka yimid kadibna gubay iyaga' - Nolosha qarka u saaran dagaalka sokeeye
+19 Maarso 2026
+Shabakado tahriibiya qudhaanjada oo faro kulul ku haya Kiiniya
+12 Maarso 2026
+Ehelka ganacsade Soomaali ah oo Nairobi lagu afduubtay oo BBC-da la hadlay
+12 Maarso 2026
+Maxaad ka taqanaa nuucyada suxuurta ugu caansan Afrika?
+24 Febraayo 2026
+Kenya oo sheegtay inay ka hortageen weerarar ay damac sanaayeen al-shabaab iyo halka ay ka geysan rabeen
+19 Febraayo 2026
+Muxuu doonayey ninkan ku soo orday madaxweynaha Kenya markii uu Wajeer ka khudbaynayey
+13 Febraayo 2026
+Bog
+1
+of
+26
+1
+2
+3
+4
+5
+6
+7
+26
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c4ac/live/5fd5ced0-3fee-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0531/live/efbee7f0-38e8-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a64e/live/56c84ac0-1e06-11f1-801d-ed3cff6bf876.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5655/live/6b4a7ae0-5dd0-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b5b/live/00cc1880-43a0-11f1-a886-afa88c1499c0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fa3/live/fdb37c30-0d4c-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c995/live/2467f1e0-282c-11f1-b289-fd2d6419405a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba45/live/2a7371e0-4474-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d4c/live/5d00ffe0-434f-11f1-b55d-0f258dce1735.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c95y35gw17gt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac95y35gw17gt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Kenya]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7e7a/live/1e7a66d0-1dcf-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/550b/live/ae748d90-6291-11f1-88d1-efdbd2057b53.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a68c/live/635b5ba0-3fb8-11f1-b61b-1d0ccf7b6022.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee8c/live/cff9d340-2c53-11f1-824a-573867676f63.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ee2/live/0b9507a0-5402-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d45d/live/e0493b50-44ae-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90ee/live/111877e0-43d4-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e0f8/live/6667a3d0-089a-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f63b/live/49272250-1ddf-11f1-b78b-695aa1f5fbef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4adb/live/8226b1f0-1bc4-11f1-801d-ed3cff6bf876.png.webp
+  ... and 5 more

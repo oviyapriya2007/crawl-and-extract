@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/audio/brand/p0lwvsnc
+TITLE      : BBC Audio | The Wayne Rooney Show
+SCRAPED    : 2026-06-11T13:51:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (162 words, 23 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The Wayne Rooney Show
+Wayne Rooney and friends talk World Cup drama, crazy England moments & behind the scenes tales with football's biggest names.
+Episodes (82 available)
+Can Scotland shock the world? Wayne Rooney thinks they can!
+44 mins
+Walcott, Defoe and Wayne revisit England's most controversial call-up.
+38 mins
+The gloves are off as Wayne meets Bolt, Ginge and Danny Dyer...
+38 mins
+Wayne's Team of the Year revealed. Which big names miss out?
+29 mins
+Sir Alex’s secret pursuit of Rooney? Wayne meets David Moyes to reveal all.
+41 mins
+Wayne reacts to West Ham’s relegation and gives out his end of season awards
+32 mins
+Wayne Rooney on how Tuchel got Maguire, Foden and Palmer decisions WRONG.
+34 mins
+Wayne Rooney on Pep’s potential City exit, and is it Maresca next?
+22 mins
+Wayne Rooney’s honest verdict on Mo Salah's latest Liverpool outburst.
+43 mins
+Jordan Pickford on Everton, England and World Cup dreams with Wayne Rooney.
+31 mins
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lxths6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

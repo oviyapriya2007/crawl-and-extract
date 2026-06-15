@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/sport/football/articles/c7v9l92pvqyo
+TITLE      : World Cup quiz: How well do you remember these opening games? - BBC Sport
+SCRAPED    : 2026-06-11T15:45:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (110 words, 15 lines)
+MEDIA      : 39 images
+────────────────────────────────────────────────────────────
+
+World Cup quiz: How well do you remember these opening games?
+ByAdam Millington
+BBC Sport journalist
+- Published
+The World Cup kicks off on Thursday as Mexico host South Africa at 20:00 BST in Mexico City.
+With the start of the tournament fast approaching, it is time to test your knowledge of previous opening games.
+After more quizzes? Go to our dedicated Football Quizzes and Sports Quizzes pages and sign up for notifications to get the latest quizzes sent straight to your device.
+Related topics
+Play more quizzes
+- Published1 April
+- Published5 days ago
+- Published4 days ago
+- Published6 days ago
+- Published19 May
+- Published3 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/9d29/live/de86cc00-536e-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/753b/live/3b5f3230-64ec-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/6bd1/live/9b57d130-63ff-11f1-8546-8f19e4fe30f4.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/815/cpsprodpb/0a4e/live/03550690-cbad-11f0-a892-01d657345866.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e5/live/38fcf5c0-641c-11f1-b1db-af71d47507d6.png
+  ... and 19 more

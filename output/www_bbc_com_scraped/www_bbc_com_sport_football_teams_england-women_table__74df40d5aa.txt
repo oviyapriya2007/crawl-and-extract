@@ -1,0 +1,208 @@
+URL        : https://www.bbc.com/sport/football/teams/england-women/table
+TITLE      : England Tables and Standings - Football - BBC Sport
+SCRAPED    : 2026-06-11T15:45:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1042 words, 180 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+England Tables
+FIFA Women's World Cup
+Skip to table keyMatch Participants:- England, Position 1, Points 9
+Group D
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 3 | 3 | 0 | 0 | 8 | 1 | 7 | 9 | - No Result
+- No Result
+- No Result
+- Result Win
+- Result Win
+- Result Win
+| |
+2 Denmark | 3 | 2 | 0 | 1 | 3 | 1 | 2 | 6 | - No Result
+- No Result
+- No Result
+- Result Win
+- Result Loss
+- Result Win
+|
+3 China | 3 | 1 | 0 | 2 | 2 | 7 | -5 | 3 | - No Result
+- No Result
+- No Result
+- Result Loss
+- Result Win
+- Result Loss
+|
+4 Haiti | 3 | 0 | 0 | 3 | 0 | 4 | -4 | 0 | - No Result
+- No Result
+- No Result
+- Result Loss
+- Result Loss
+- Result Loss
+|
+Key
+- Position 1, 2 : 8th Finals
+UEFA Women's Euro
+Skip to table keyMatch Participants:- England, Position 2, Points 6
+Group D
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+1 France | 3 | 3 | 0 | 0 | 11 | 4 | 7 | 9 | - No Result
+- No Result
+- No Result
+- Result Win
+- Result Win
+- Result Win
+|
+| 3 | 2 | 0 | 1 | 11 | 3 | 8 | 6 | - No Result
+- No Result
+- No Result
+- Result Loss
+- Result Win
+- Result Win
+| |
+3 Netherlands | 3 | 1 | 0 | 2 | 5 | 9 | -4 | 3 | - No Result
+- No Result
+- No Result
+- Result Win
+- Result Loss
+- Result Loss
+|
+| 3 | 0 | 0 | 3 | 2 | 13 | -11 | 0 | - No Result
+- No Result
+- No Result
+- Result Loss
+- Result Loss
+- Result Loss
+|
+Key
+- Position 1, 2 : Quarter-finals
+Women's WC Qualification Europe
+Skip to table keyMatch Participants:- England, Position 2, Points 15
+Group 3
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+1 Spain | 6 | 5 | 0 | 1 | 21 | 3 | 18 | 15 | - Result Win
+- Result Win
+- Result Loss
+- Result Win
+- Result Win
+- Result Win
+|
+| 6 | 5 | 0 | 1 | 13 | 5 | 8 | 15 | - Result Win
+- Result Win
+- Result Win
+- Result Win
+- Result Loss
+- Result Win
+| |
+3 Iceland | 6 | 2 | 0 | 4 | 3 | 12 | -9 | 6 | - Result Loss
+- Result Loss
+- Result Win
+- Result Loss
+- Result Win
+- Result Loss
+|
+4 Ukraine | 6 | 0 | 0 | 6 | 2 | 19 | -17 | 0 | - Result Loss
+- Result Loss
+- Result Loss
+- Result Loss
+- Result Loss
+- Result Loss
+|
+Key
+- Position 1 : World Cup
+- Position 2, 3, 4 : Play-off
+UEFA Women's Nations League
+Skip to table keyMatch Participants:- England, Position 2, Points 10
+Group 3
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+1 Spain | 6 | 5 | 0 | 1 | 21 | 8 | 13 | 15 | - Result Win
+- Result Loss
+- Result Win
+- Result Win
+- Result Win
+- Result Win
+|
+| 6 | 3 | 1 | 2 | 16 | 6 | 10 | 10 | - Result Draw
+- Result Win
+- Result Win
+- Result Loss
+- Result Win
+- Result Loss
+| |
+3 Belgium | 6 | 2 | 0 | 4 | 9 | 16 | -7 | 6 | - Result Loss
+- Result Loss
+- Result Loss
+- Result Win
+- Result Loss
+- Result Win
+|
+4 Portugal | 6 | 1 | 1 | 4 | 5 | 21 | -16 | 4 | - Result Draw
+- Result Win
+- Result Loss
+- Result Loss
+- Result Loss
+- Result Loss
+|
+Key
+- Position 1 : Semi-finals
+- Position 3 : Relegation Play-off
+- Position 4 : Relegation
+UEFA Women's Euro Qualifying
+Skip to table keyMatch Participants:- England, Position 2, Points 11
+Group 3
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+1 France | 6 | 4 | 0 | 2 | 8 | 7 | 1 | 12 | - Result Win
+- Result Win
+- Result Win
+- Result Loss
+- Result Win
+- Result Loss
+|
+| 6 | 3 | 2 | 1 | 8 | 5 | 3 | 11 | - Result Draw
+- Result Win
+- Result Loss
+- Result Win
+- Result Win
+- Result Draw
+| |
+3 Sweden | 6 | 2 | 2 | 2 | 6 | 4 | 2 | 8 | - Result Draw
+- Result Loss
+- Result Win
+- Result Win
+- Result Loss
+- Result Draw
+|
+| 6 | 1 | 0 | 5 | 4 | 10 | -6 | 3 | - Result Loss
+- Result Loss
+- Result Loss
+- Result Loss
+- Result Loss
+- Result Win
+|
+Key
+- Position 1, 2 : Final Tournament
+- Position 3, 4 : Play-off
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/france.7d9a8d85b4.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/iceland.9088e773fc.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/china.6cd8271550.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/haiti.cfab5f0d0e.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/england.59b13579db.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/wales.35c3bd70a7.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/belgium.2b9535a4ce.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/spain.0d18be31be.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/portugal.fe97143f6c.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/republic-of-ireland.97f6f794f9.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/ukraine.83b5879431.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/denmark.50b2c1e190.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/sweden.72816bae81.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/netherlands.b0e7f91903.svg

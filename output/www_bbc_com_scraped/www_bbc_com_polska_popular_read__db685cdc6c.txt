@@ -1,0 +1,52 @@
+URL        : https://www.bbc.com/polska/popular/read
+TITLE      : Najczęściej czytane - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (144 words, 37 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Najczęściej czytane
+1
+Nastolatka odnawia z dziadkiem myśliwiec z czasów zimnej wojny
+2
+Szwajcaria otworzy tajne akta dotyczące Josefa Mengele – 'Anioła Śmierci' z Auschwitz
+3
+Ukraina jest globalnym centrum surogacji — ale to może się wkrótce skończyć
+4
+Czy podnoszenie ciężarów może wydłużyć nam życie?
+5
+Zełenski pod presją, by zakończyć spór z Polską o nazwanie jednostki wojskowej na cześć UPA
+6
+'Ivanka do domu!': jak plan budowy kurortu powiązany z rodziną Trumpa wywołał protesty w Albanii
+7
+Zamordowany polsko-brytyjski student Henry Nowak 'nie zmarł godnie' — twierdzi rodzina
+8
+Rząd Francji pod presją po morderstwie 11-letniej Lyhanny
+9
+Rodzina apeluje o pomoc w znalezieniu polskiego dawcy komórek macierzystych przed kolejną transfuzją
+10
+Jak Korea Północna wzbogaciła się dzięki Rosji
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.popular.read.page&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[list-datadriven]&amp;x8=[simorgh-nojs]&amp;x9=[Najcz%C4%99%C5%9Bciej%2520czytane]&amp;x11=[2026-06-11T05%3A28%3A00Z]&amp;x12=[2026-06-11T09%3A28%3A00Z]

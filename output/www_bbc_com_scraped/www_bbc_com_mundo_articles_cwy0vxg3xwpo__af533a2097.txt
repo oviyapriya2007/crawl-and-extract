@@ -1,0 +1,94 @@
+URL        : https://www.bbc.com/mundo/articles/cwy0vxg3xwpo
+TITLE      : El "arquitecto de Dios": así imaginó Gaudí la Sagrada Familia, la iglesia más alta del mundo y una maravilla de la ingeniería - BBC News Mundo
+SCRAPED    : 2026-06-11T14:59:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1515 words, 59 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+El "arquitecto de Dios": así imaginó Gaudí la Sagrada Familia, la iglesia más alta del mundo y una maravilla de la ingeniería
+- Autor, Martha Henriques
+- Título del autor, BBC.com
+- Fecha de publicación
+- Tiempo de lectura: 8 min
+En junio de 1926, un anciano con ropa desaliñada fue atropellado por un tranvía al cruzar la calle de camino a la iglesia. Unos días más tarde, falleció en un hospital para indigentes.
+El hombre era Antoni Gaudí, quien llegaría a ser conocido como "el arquitecto de Dios".
+Gaudí dejó tras de sí una tarea titánica. Murió en medio de la construcción de la Sagrada Familia, una iglesia emblemática y altísima situada en Barcelona, al noreste de España.
+Desde la distancia, la iglesia se eleva sobre el horizonte de la ciudad como un gigantesco ser orgánico erizado. De cerca, luce aún más como un ser vivo. Las fachadas, hipnóticamente detalladas y que representan escenas bíblicas, parecen brotar de la piedra.
+Pensada para continuar mucho después de su muerte, la construcción de la Sagrada Familia planteó retos extraordinarios a quienes continuaron la obra.
+Los bocetos y maquetas de Gaudí fueron destruidos durante la Guerra Civil Española en 1936, lo cual dejó a sus sucesores con escaso material para trabajar.
+En su momento se pensó que las altísimas torres eran demasiado altas para sus cimientos y vulnerables al viento.
+Sin embargo, 100 años después de su muerte, el pináculo central de la iglesia, la Torre de Jesucristo, se yergue completa a 172,5 metros. Esto convierte a la Sagrada Familia en la iglesia más alta del mundo.
+Y para celebrar el centenario, el papa León XIV presidirá este viernes una misa en la iglesia y bendecirá la recién culminada torre de Jesucristo, la más elevada del lugar.
+Inspiración antigua
+Como joven arquitecto católico, inmensamente ambicioso y devoto, Gaudí tenía dos objetivos, afirma Gijs van Hensbergen, historiador del arte y biógrafo de Gaudí.
+"Crear, en primer lugar, una Biblia en piedra, que es la Sagrada Familia. Pero también corregir todos los errores de los estilos arquitectónicos anteriores".
+Para ello, tendría que recurrir a una de las maravillas del mundo antiguo, el Arco de Taq Kasra en la antigua ciudad de Ctesifonte, en el actual Irak, un imponente ejemplo temprano de una estructura extremadamente estable denominada arco catenario.
+Gaudí estaba convencido de que el arco catenario le permitiría corregir lo que él consideraba un elemento molesto de las catedrales de su época.
+Para sostener sus techos abovedados, las grandes iglesias neogóticas se apoyaban en arbotantes —dedos de piedra que se extendían desde las paredes superiores hacia los niveles inferiores—. Gaudí los consideraba "muletas" para sostener un edificio que no podía soportar su propio peso.
+En su lugar, recurrió al arco catenario para las 18 torres del edificio. Si se basaban en esta forma, las torres podrían soportar su propio peso.
+"Era claramente alguien fascinado por las matemáticas, pero siempre porque era obra del Creador", afirma Van Hensbergen. Gaudí creía que la gravedad y el arco catenario eran inventos divinos.
+"Eso, para él, lo habría convertido en un maravilloso leitmotiv, por así decirlo, un guiño a Dios como el gran arquitecto".
+A medida que se desarrollaban sus conocimientos sobre estructuras y fuerzas, se sintió más seguro para eliminar las bóvedas y los arcos de la basílica que no eran estructuralmente necesarios.
+"Rediseñó el templo tres veces", dice Liam Duff, ingeniero estructural que dirige un equipo que trabaja en la Sagrada Familia en la firma de ingeniería Arup.
+Utilizó columnas ramificadas y despojadas en el interior de la nave, el espacio central de la iglesia. Inspirándose en la naturaleza, las columnas se construyeron para parecerse a árboles, con sus ramas extendiéndose hacia arriba para soportar el peso del techo y las torres superiores.
+Desde la nave de la iglesia, iluminada por los tonos naranjas y rojos que se filtran a través de las vidrieras del oeste, las columnas en forma de árbol dan la ilusión de ingravidez.
+Torres pesadas
+A pesar del diseño sencillo y económico de las torres, la construcción de una de las más altas supuso un enorme desafío: era demasiado pesada.
+La Torre de la Virgen María mide 138 metros de altura, sólo superada en altura por la Torre central de Jesucristo, de 172,5 metros.
+Cuando se estaba construyendo la Torre de la Virgen María, se comprendió que las columnas situadas debajo se verían sobrecargadas por su peso si se construía utilizando métodos tradicionales de mampostería o en hormigón armado con revestimiento de piedra.
+Una solución fue una estructura interna de acero para sostener la torre, revestida con paneles de hormigón más finos para aligerar la carga de la torre. Con este plan, la Sagrada Familia contrató en 2014 los servicios de un equipo de ingenieros estructurales de la empresa Arup, del Reino Unido.
+"La Sagrada Familia es un lugar legendario, ¿no?", dice Steve McKechnie, ingeniero estructural de Arup que participó en el proyecto desde sus inicios. "Es algo en lo que uno soñaría con participar y simplemente se nos presentó la oportunidad".
+Los ingenieros de Arup tuvieron una idea radical para abordar el peso de la torre.
+Sugirieron prescindir por completo de la estructura de acero y del hormigón armado. En su lugar, propusieron utilizar una capa más fina de piedra tensada con tendones de acero internos. Fue un cambio significativo con respecto al plan anterior.
+"Fue un cambio muy grande", afirma McKechnie. "Hubo un momento en el que pensamos que nuestros servicios no iban a ser necesarios, y el proyecto quedó en suspenso".
+Afortunadamente eso cambió, dice McKechnie.
+La teoría detrás de la idea de los paneles de piedra pretensados es que la piedra se vuelve extremadamente resistente si se comprime, pero si se hace lo contrario a la compresión y se intenta separarla, se agrieta fácilmente bajo la tensión y pierde resistencia.
+Cuando el viento sopla contra una torre y la empuja hacia atrás, somete a tensión el lado de barlovento de la torre. Esta tensión pone a la torre de piedra en riesgo de sufrir grietas y daños.
+La forma del arco catenario ayuda a mantener la piedra en compresión utilizando la propia masa de la torre. Pero el uso de paneles pretensados internamente con tendones de acero añade aún más compresión, lo que la hace más resistente.
+Con este diseño, cuando sopla el viento, se produce muy poca tensión en el lado donde sopla el viento.
+Los tendones situados encima y entre las ventanas también ayudaron a pretensar zonas que, de otro modo, podrían ser propensas a agrietarse. Esto era importante, ya que los diseños de Gaudí estaban llenos de ventanas para iluminar la basílica que se encuentra debajo.
+La Torre de la Virgen María y otras cinco torres centrales, incluida la Torre de Jesucristo, se completaron con el uso de paneles de piedra pretensados.
+"Gaudí se habría emocionado mucho con las posibilidades" de estas nuevas tecnologías, cree Van Hensbergen.
+El arquitecto experimentó con diferentes métodos en la Torre de San Bernabé de la Fachada de la Natividad, que se culminó mientras estaba vivo.
+Comenzó en la parte inferior con arenisca extraída de la cercana montaña de Montjuïc, cuyo color varía sutilmente del gris al beige, verde, ocre, dorado, morado y rojo. En la parte superior, utilizó cemento Portland.
+"Era un material nuevo en Barcelona en aquella época", dice Duff.
+Sus experimentos dieron sus frutos. "Es impresionante conocer la calidad de la construcción de la época de Gaudí", indica Fernando Villa, director de tecnología e innovación de la Sagrada Familia.
+La iglesia de Gaudí, aún sin terminar
+Mientras dignatarios como el papa León XIV se reúnen para celebrar el centenario de la muerte de Gaudí, la construcción de la iglesia aún está lejos de haber concluido. Entre otras áreas, la Fachada de la Gloria, la principal de la iglesia, aún está por terminar.
+Incluso tras su finalización, las tecnologías modernas ayudarán a mantener el edificio. Los cambios en el viento, la temperatura y el movimiento del edificio con el paso del tiempo pueden provocar la proliferación de grietas tanto en el interior como en el exterior de la iglesia, afirma Villa.
+Anteriormente, la Sagrada Familia dependía de escaladores para inspeccionar las grietas y fallas del edificio, una tarea que requería dos años para revisar cada parte de la basílica. Hoy se utilizan drones e inteligencia artificial para detectar grietas que requieren atención.
+"Una vez que hayamos entrenado a la IA, será posible escanear toda la basílica en un mes", explica Villa.
+Lejos de ser un monumento inamovible de piedra, la Sagrada Familia responde a los elementos casi como un ser vivo. Este movimiento y evolución constantes reflejan el diseño orgánico de la iglesia de Gaudí, dice Villa.
+"La naturaleza es su maestra".
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+También puedes seguirnos en YouTube, Instagram, TikTok, X, Facebook y en nuestro nuevo canal de WhatsApp.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.cwy0vxg3xwpo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acwy0vxg3xwpo]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[El%2520%22arquitecto%2520de%2520Dios%22%3A%2520as%C3%AD%2520imagin%C3%B3%2520Gaud%C3%AD%2520la%2520Sagrada%2520Familia%2C%2520la%2520iglesia%2520m%C3%A1s%2520alta%2520del%2520mundo%2520y%2520una%2520maravilla%2520de%2520la%2520ingenier%C3%ADa]&amp;x11=[2026-06-09T15%3A44%3A11.302Z]&amp;x12=[2026-06-09T15%3A44%3A11.302Z]&amp;x13=[Antoni%2BGaud%C3%AD~Architecture~Barcelona~Sagrada%2BFam%C3%ADlia]&amp;x14=[1c2776cf-96cd-4b38-b0c7-dd8ee6ff59c8~79c661d6-a712-407f-8cc7-0f8cdc6d533f~b35bd965-8edb-4bc8-ba1c-47eca67d9fb5~ce21c855-ecf5-436f-89e9-923fd0664190]&amp;x17=[Antoni%2BGaud%C3%AD~Architecture~Barcelona~Sagrada%2BFam%C3%ADlia]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/384b/live/0121e4b0-5acd-11f1-824c-2d27d300392d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/cf5a/live/6fa61720-6352-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/740d/live/0ad669e0-6419-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6478/live/6d5bed80-63a9-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7620/live/8a1f1aa0-634a-11f1-af69-59dea63f0f30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/befc/live/6e770cd0-632d-11f1-a3f6-0f405eeda939.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5a16/live/2d3fe2c0-6349-11f1-af69-59dea63f0f30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/254e/live/6381e030-6106-11f1-9134-bfd933b9750c.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0ba1/live/ee6da750-4e06-11f1-af71-df17d50570e5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b671/live/be35a930-634f-11f1-9ef5-8df0f6c3ec20.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  ... and 4 more

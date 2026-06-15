@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/news/articles/c75ylq71z2no
+TITLE      : 100-year-old from Worcester goes viral for his care home dancing
+SCRAPED    : 2026-06-11T14:55:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (354 words, 17 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+100-year-old goes viral for his care home dancing
+A 100-year-old man from Worcestershire has gone viral for his dance videos, with more than 1.5m views on social media.
+Bernard Gilbert, who lives at Fernhill House Care Home in Worcester, began dancing in the 1940s, aged 16, after he broke his leg playing rugby.
+Despite being reluctant to swap the pitch for the ballroom, he went on to win awards and even became a dance teacher at the age of 74.
+"I love the dancing, once I get on the floor I forget everything, I just concentrate on what I'm doing," he said. "It brings me alive."
+Speaking to the BBC about how his dance career started, Gilbert said: "I broke my leg and the bone healed up but the muscles didn't.
+"I went to the doctors and they gave me all sorts of exercises but it didn't make a difference.
+"Then they said, 'go dancing' and I said, 'what, me? Go dancing?' but my friend dragged me there.
+"I didn't go in, I stood at the doorway and halfway through the lesson the teacher got so fed up she came and dragged me in.
+"She said, 'clear off or come in'. So I went in and I loved it."
+Gilbert began teaching when his wife, and dance partner, passed away 26 years ago.
+Asked if she was a natural dancer like him, Gilbert said: "Not really, no. The ballroom dancing, she did, because she used to hang onto me all the time."
+He added: "I think it's very good dancing because not only is it physically good for you, it's also mentally good too.
+"You have to remember things, you can't just pick it up because you have to concentrate on what you're doing."
+Tania Skerrit, from Berkley Care Group, the home's operator said: "When he gets up and we put that music on that really changes him, he's a completely different person.
+"You can see it relaxes him and he has a big smile on his face. That's what we love."
+Follow BBC Hereford & Worcester on BBC Sounds, Facebook, X and Instagram.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f7dc/live/e50392d0-5ffc-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e2d6/live/9a3ff590-6420-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e921/live/097d1100-6501-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/51df/live/ecc27e60-64ba-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2447/live/a9e831e0-4dfc-11f1-aa1a-0d2841b91bc2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0d8f/live/eb3f2f70-641a-11f1-9216-c3eba4acaf31.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

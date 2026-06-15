@@ -1,0 +1,62 @@
+URL        : https://www.bbc.com/portuguese/articles/c79yz74jxvwo
+TITLE      : Copa do Mundo de 2026: barrado nos EUA, 'melhor árbitro da África' é recebido como herói na Somália - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (722 words, 27 lines)
+MEDIA      : 33 images
+────────────────────────────────────────────────────────────
+
+Barrado nos EUA para a Copa, 'melhor árbitro da África' é recebido como herói na Somália
+- Author, Elizabeth Botcherby
+- Role, Da BBC Sport
+- Published
+- Tempo de leitura: 4 min
+O árbitro Omar Artan — que estava prestes a se tornar o primeiro somali a apitar uma partida de Copa do Mundo, mas teve sua entrada negada nos EUA — desembarcou nesta quarta-feira (10/06) em Mogadíscio, na Somália, onde foi recebido como herói.
+Na chegada, ele prometeu que vai participar da Copa do Mundo de 2030.
+O árbitro de 34 anos — que foi eleito melhor juiz africano em 2025 — teve sua entrada negada no Aeroporto Internacional de Miami na segunda-feira, apesar de possuir um passaporte diplomático e um visto americano de entrada única.
+Nenhuma razão foi dada pelas autoridades de imigração dos EUA, mas a Somália é um dos vários países em uma lista de proibição de viagens do governo de Donald Trump. A Fifa confirmou que Artan não estará mais na Copa do Mundo, que começa nesta quinta.
+Aterrissando no Aeroporto Internacional Aden Adde, em Mogadíscio, ele foi recebido por funcionários do governo e representantes da Federação Somali de Futebol, além de outros árbitros e moradores locais.
+Espera-se que Artan participe de um evento público no Estádio de Mogadíscio no final da tarde de quarta-feira e assista a uma partida de futebol.
+“Gostaria de agradecer aos funcionários, ministros, parlamentares e a todos. Quero agradecer ao meu país e ao meu povo pelo apoio. Com o incentivo que recebi aqui, sei que vou conseguir mais apoio fora [do aeroporto]”, disse Artan.
+“Tudo está predestinado. A Fifa me apoiou e esteve em contato comigo até eu chegar emMogadíscio. Prometo que vou apitar na próxima Copa do Mundo. Somália, em todos os lugares, eu estou te avisando.”
+Centenas de pessoas se reuniram no Aeroporto de Mogadíscio. Alguns na multidão carregavam faixas com mensagens de apoio, enquanto outros usavam chapéus feitos especialmente com fotos do árbitro, que rapidamente se tornou um ícone em sua terra natal. Ele também foi recebido por celebridades de redes sociais, que tiraram fotos com o árbitro.
+11 horas de entrevista
+Artan foi um dos 52 árbitros selecionados para a Copa do Mundo.
+No entanto, seu sonho desmoronou quando ele tentou viajar para a Flórida. Artan disse ao New York Times que foi entrevistado pela imigração por 11 horas e ficou detido por várias horas antes de embarcar em um voo de volta para Istambul, na Turquia.
+Falando à BBC, Andrew Giuliani, que lidera a Força-Tarefa da Casa Branca para a Copa do Mundo, disse: "Embora eu não possa entrar em detalhes, posso dizer que foi a decisão certa da alfândega e da patrulha de fronteira e eu apoio essa decisão".
+Não é possível apitar apenas partidas no Canadá ou no México, já que todos os árbitros precisam passar por treinamento, preparação e segurança na Flórida.
+Trump impôs uma proibição total de entrada, sob qualquer categoria de visto, para 12 países, incluindo a Somália, em junho de 2025.
+Dois dias antes do sorteio da Copa do Mundo, em dezembro de 2025, Trump chamou atenção por comentários feitos sobre a Somália antes de uma operação planejada de fiscalização migratória em Minnesota, que possui uma grande comunidade somali.
+"Com a Somália, que mal é um país, você sabe, eles não têm nada", disse ele. "Eles apenas ficam andando por aí matando uns aos outros. Não há estrutura."
+Trump disse que os imigrantes somalis deveriam "voltar para de onde vieram" e que os EUA estariam no "caminho errado se continuarmos recebendo lixo em nosso país".
+Ao chegar em casa, Artan encorajou os jovens da Somália a não perderem a esperança em seu país diante do que aconteceu.
+"Vamos todos defender a honra da Somália. Todos pertencemos à Somália, seja ela boa ou ruim", disse.
+"Essa bandeira é nossa, assim como o passaporte — vamos defendê-la. Os jovens não deveriam se desmoralizar com seu país. Apesar de isso acontecer comigo, ainda defenderei minha nação. Quero continuar minha jornada a partir daqui e incentivar os jovens a fazerem o mesmo."
+- Usamos inteligência artificial para traduzir esta reportagem, originalmente escrita em inglês. O texto foi revisado por um jornalista da BBC antes da publicação. Saiba mais aqui sobre como a BBC está usando a inteligência artificial (link para texto em inglês).
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b974/live/c3eb3350-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1c3c/live/7f657ff0-635e-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1c1a/live/58ef1470-64a9-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a4e2/live/ba248940-64b9-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ecb6/live/7c4b0290-64a8-11f1-9c89-85486d952f7c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8745/live/b8a8f710-650c-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 13 more

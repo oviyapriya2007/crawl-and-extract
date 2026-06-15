@@ -1,0 +1,75 @@
+URL        : https://www.bbc.com/polska/articles/cm2p4p8lr15o
+TITLE      : Nastolatka pomaga dziadkowi odnawiać myśliwiec z zimnej wojny - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (694 words, 40 lines)
+MEDIA      : 21 images
+────────────────────────────────────────────────────────────
+
+Nastolatka odnawia z dziadkiem myśliwiec z czasów zimnej wojny
+- Autor, Holly Phillips
+- Relacja z, Binbrook, Lincolnshire
+- Data publikacji
+- Czas czytania: 5 min
+Wiele 16-letnich dziewczyn spędza weekendy ze znajomymi lub przeglądając TikToka. Grace woli spędzać wolny czas ubrudzona farbą i smarem, pracując przy myśliwcu z czasów zimnej wojny.
+Dołącza do swojego dziadka Chrisa - byłego mechanika RAF - na terenie dawnej bazy w Binbrook, niedaleko Market Rasen w Lincolnshire, gdzie wspólnie przywracają do życia fragment historii lotnictwa.
+Samolot, który odnawiają, to Lightning XR724: dwusilnikowy myśliwiec przechwytujący zaprojektowany do zwalczania radzieckich bombowców, który po raz pierwszy wzbił się w powietrze w 1965 roku.
+Ponad 60 lat po jego pierwszym locie Grace i Chris mają nadzieję, że do końca roku uda im się uruchomić oba silniki maszyny.
+Pochodząca z Grimsby Grace mówi: „To coś naprawdę magicznego: mieć swój udział w tym samolocie i w tym, jak działa."
+Dodaje: „Próbujemy sprawić, by wyglądał i działał jak w czasie, gdy był jeszcze na służbie".
+Grace odwołuje plany i robi „dosłownie wszystko", by pomóc przy renowacji odrzutowca - od skrobania farby ze skrzydeł po czyszczenie części.
+„Wielu 16-latków nigdy nawet nie dotknęło samolotu Lightning ani go nie widziało. Samo to doświadczenie jest naprawdę niesamowite."
+Zaledwie kilka tygodni temu Grace weszła do wnętrza samolotu, by pracować przy jednym z silników.
+„Nie można niczego upuścić, bo mogłoby wpaść do silnika i go uszkodzić," mówi Grace. „Na początku bardzo bałam się wejść do środka, ale potem było już w porządku.
+„Naprawdę chciałam tego spróbować, bo kto w wieku 16 lat może powiedzieć: 'Byłam wewnątrz wlotu powietrza w Lightningu?'"
+Grace zaczęła odwiedzać zabytkowy samolot razem z dziadkiem w 2021 roku.
+„Zobaczyłam go w akcji i to było naprawdę fajne… zaczęłam się nim bardzo interesować," mówi Grace.
+„Fajnie jest po prostu wyjść i coś z nim robić… kiedy do niego przyjeżdżam, pokazuje mi nagrania z czasów wojny i opowiada, jak wtedy było.
+„Nauczył mnie o tym bardzo dużo. Dzięki temu sama się tym zainteresowałam."
+Chris, główny inżynier projektu, mówi: „To dla mnie nostalgiczne: pracowałem przy tym samolocie jako młody lotnik między 18. a 23. rokiem życia. Teraz przekazuję część wiedzy i pasji mojej wnuczce."
+Pracę w bazie RAF Binbrook rozpoczął w wieku 18 lat. Niespełna pięć lat później zaczął pracować przy samolotach Lightning.
+W 2019 roku - po latach podróży po świecie i pracy przy samolotach - przejeżdżał obok Binbrook i zobaczył stojący na zewnątrz samolot Lightning. Jak mówi, maszyna „wyglądała trochę smutno... i na zaniedbaną".
+Chris zaangażował się w jej renowację: dziś współprowadzi cały projekt.
+„Po pięciu latach samolot wygląda naprawdę świetnie," mówi 64-latek.
+Samolot Lightning XR724 był wykorzystywany podczas zimnej wojny do pełnienia dyżurów szybkiego reagowania (QRA). Pierwszy lot odbył 10 lutego 1965 roku.
+„Błyskawicznie wysyłano go do akcji o każdej porze dnia i nocy. Przechwytywał samoloty i eskortował je poza [brytyjską] przestrzeń powietrzną," mówi Chris.
+Samolot wycofano ze służby w 1991 roku.
+Maszyna, która przez większość swojej służby stacjonowała w bazie RAF Binbrook, została ponownie uruchomiona w czerwcu 2025 roku - pierwszy raz od 18 lat - po naprawie jednego z silników.
+Od tego czasu kilka razy uruchomiono ją publicznie. W jednym z pokazów uczestniczył były motocyklista wyścigowy i prezenter Guy Martin.
+Grace mówi, że chciałaby w przyszłości znaleźć pracę w Królewskich Siłach Powietrznych (RAF) lub firmie BAE Systems - międzynarodowym koncernie z branży lotniczej, zbrojeniowej i cyberbezpieczeństwa.
+Przyznaje, że jej zainteresowanie samolotami i lotnictwem zaczęło się dzięki pracy przy Lightningu.
+„Niewiele o tym wiedziałam, dopóki po raz pierwszy tu nie trafiłam," mówi.
+„Na początku było to po prostu coś, co robiłam z dziadkiem, ale potem zaczęłam angażować się coraz bardziej."
+Chris mówi, że jest dumny z tego, że Grace idzie w jego ślady.
+Oboje - wraz z resztą zespołu ze stowarzyszenia Lightning Association - mają nadzieję naprawić górny silnik samolotu do końca tego roku.
+„Wiem, że nie było mnie tutaj, gdy samolot wrócił do Binbrook i kiedy Lightning był jeszcze na służbie," mówi Grace.
+„Ale jeszcze niedawno nie wyglądał tak dobrze - był po prostu stary i bardzo zardzewiały. Teraz prezentuje się świetnie. To ogromna różnica."
+Tekst został napisany i sprawdzony przez dziennikarzy BBC. Przy tłumaczeniu użyto narzędzi AI, w ramach projektu pilotażowego.
+Edycja: Kamila Koronska
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/de53/live/c13a51f0-58be-11ef-9bb2-430c3a314589.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c937/live/96065860-5fdf-11f1-a292-23ac7fbac375.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.cm2p4p8lr15o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acm2p4p8lr15o]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Nastolatka%2520pomaga%2520dziadkowi%2520odnawia%C4%87%2520my%C5%9Bliwiec%2520z%2520zimnej%2520wojny]&amp;x10=[england]&amp;x11=[2026-06-07T06%3A54%3A12.519Z]&amp;x12=[2026-06-07T06%3A54%3A12.519Z]&amp;x13=[Lincolnshire~Cold%2BWar~Military%2Baircraft~Flight%2Bengineering~Binbrook~Royal%2BAir%2BForce]&amp;x14=[1204b128-5dce-461a-984f-a6ae20baed90~2bf6a241-3569-428f-8268-767e9d3b5e16~312119ee-8044-466a-a884-bebd44549f17~4b075b43-231b-46bc-af3b-3bf8259beeed~4f08bba9-d472-4eea-881e-0deaa06d3c2d~cc635bab-e098-4095-a338-2d97b60eaef6]&amp;x17=[Lincolnshire~Cold%2BWar~Military%2Baircraft~Flight%2Bengineering~Binbrook~Royal%2BAir%2BForce]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8c1c/live/9b568a50-ecae-11f0-ae8e-9b7561ed1466.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2043/live/875c77e0-64ad-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3c87/live/4b521ae0-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0de4/live/4e6e5d80-55ea-11f1-9d25-db25c0e2fcc3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4720/live/be9e1460-f6e5-11f0-895d-e36f1af03bf3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/93ef/live/7e137a70-55ea-11f1-b851-ed1f362c74c1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3848/live/e1133140-1249-11f1-8b22-397efaf8a324.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b191/live/d5d85a90-416e-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9e2b/live/b01147c0-5516-11f1-9e5e-fb37d8c40e64.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  ... and 1 more

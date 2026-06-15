@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/articles/c8d2j352yjmo
+TITLE      : Overdue Norfolk library book returned 77 years late
+SCRAPED    : 2026-06-11T15:18:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (346 words, 19 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Overdue library book returned almost 77 years late
+A library book borrowed in October 1949 has finally been returned, almost 77 years after it was due back.
+The book - The Devil Held the Aces, by Patrick Doncaster - was handed in to a member of Norfolk County Council's mobile library service last week after being found in an attic.
+Pictures posted on Facebook showed the book was from the Mile Cross branch in Norwich and was stamped with the date 10 October 1949.
+The council said at that time the fine for an overdue book was 1d per week (known then as a penny), which adjusting for inflation is estimated to be £800 today - but it would be waiving the fine on this occasion.
+Nowadays the fine for an overdue book taken out by an adult is 20p per day and capped at £5.60 after 28 days.
+The rules at the front of this particularly overdue book stated that items were issued for 14 days.
+The library spokesperson said two eager readers had reserved the book since its return.
+'Welcome it home'
+Will Buhler, mobile libraries manager at the council, said: "This return definitely caught us by surprise, but in the very best way.
+"We like to think it's had quite the life wherever it's been tucked away, whether that's an attic box or a well-loved bookshelf.
+"It's lovely to finally welcome it home."
+The wartime work The Devil Held the Aces was the first novel published by author and journalist Doncaster.
+The library service said: "This isn't the first time we've had a book returned to us after many years, though."
+In 2018, it had a Peter Rabbit book returned that was 49 years overdue.
+Shortly after that, it said a book was found under floorboards during a house renovation that had been due in November 1928.
+"It really is a good thing we don't charge interest on our fines," they added.
+Do you have a story suggestion for Norfolk? Contact us below.
+Follow Norfolk news on BBC Sounds, Facebook, Instagram and X.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f6e8/live/0a8dcd80-61bb-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/35a0/live/2b12cd10-aacf-11f0-b3ae-23ecbe68f6fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/385e/live/f87386d0-6345-11f1-81a3-11c500fa26e7.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d91c/live/9a3bd5c0-6342-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5348/live/80618100-63ff-11f1-b1db-af71d47507d6.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

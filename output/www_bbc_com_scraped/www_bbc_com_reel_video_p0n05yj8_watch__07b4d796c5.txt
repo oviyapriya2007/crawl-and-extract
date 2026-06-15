@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0n05yj8/watch
+TITLE      : These futuristic screens help you navigate Tokyo
+SCRAPED    : 2026-06-11T14:54:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (71 words, 3 lines)
+MEDIA      : 34 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+These futuristic screens help you navigate Tokyo
+In Tokyo, BBC journalist Paul Carter joins Finnish Deaflympian Sara-Elise Ruokonen to test transport tech that makes the city more navigable for everyone.
+They start with a transparent translation screen that turns speech into text to help deaf and international visitors ask for directions and at Deaflympics Square, see an AI-powered display that transforms train station sounds into text, sign language, and visual onomatopoeia.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ky4vs4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jjd5ks.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jbv15z.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n024sq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jbtx45.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jj1w6n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jjntzt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n1fdh7.jpg.webp
+  ... and 14 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

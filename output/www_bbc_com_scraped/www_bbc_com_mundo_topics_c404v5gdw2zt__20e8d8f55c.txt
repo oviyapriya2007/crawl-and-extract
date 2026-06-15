@@ -1,0 +1,130 @@
+URL        : https://www.bbc.com/mundo/topics/c404v5gdw2zt
+TITLE      : Perú - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (631 words, 95 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Perú
+Elecciones en Perú: Roberto Sánchez supera a Keiko Fujimori por un estrecho margen en el reñido recuento de votos para la presidencia
+10 junio 2026
+Quiénes son Roberto Sánchez y Keiko Fujimori y qué puede decidir la carrera por presidir el inestable Perú
+7 junio 2026
+"Si tuviera dinero, me iría del país": cómo la inseguridad y la inestabilidad política son los factores que más motivan a los votantes en las elecciones en Perú
+7 junio 2026
+La autoridad electoral de Perú confirma que Keiko Fujimori y Roberto Sánchez disputarán la presidencia del país el 7 de junio
+17 mayo 2026
+7:35
+Video,
+EN VIDEO: Cómo el narco usa el oro para lavar dinero | Especial de BBC Mundo
+, Duración 7,35
+1 mayo 2026
+Por qué más de una semana después de las elecciones en Perú aún no se sabe quiénes pasan a la segunda vuelta
+21 abril 2026
+Elecciones en Perú: Keiko Fujimori encabeza la ajustada carrera y el izquierdista Roberto Sánchez escala a la segunda plaza que da acceso al balotaje
+15 abril 2026
+El izquierdista Roberto Sánchez escala a la segunda posición en el recuento electoral en Perú y se perfila como rival de Keiko Fujimori en el balotaje
+15 abril 2026
+Cómo las crisis políticas llevaron a Perú a tener una "economía zombi" y acabaron con el mito de su crecimiento sin límites
+12 abril 2026
+Caso Noelia Castillo: los 9 países del mundo donde la eutanasia es una práctica legal (y cuál es la situación en América Latina)
+27 marzo 2026
+Por qué en Argentina se habla de Perú como una referencia para la economía
+25 marzo 2026
+Qué se sabe del accidente de un avión militar que dejó al menos 69 muertos en el sur de Colombia
+24 marzo 2026
+Al menos 69 muertos tras estrellarse un avión de la Fuerza Aérea Colombiana con 126 personas a bordo en el sur del país
+24 marzo 2026
+Los 3 hermanos que lograron la hazaña de remar 15.000 km desde Perú a Australia
+20 marzo 2026
+Muere a los 87 años Alfredo Bryce Echenique, el escritor que retrató con acidez a la élite de Perú en "Un mundo para Julius"
+10 marzo 2026
+Cuál es la presencia de China en Perú (y la ofensiva del gobierno de Trump para revertirla)
+27 febrero 2026
+Por qué Perú se convirtió en el país más inestable políticamente de América Latina en el siglo XXI (y cómo solucionarlo)
+20 febrero 2026
+Quién es José María Balcázar, el polémico nuevo presidente de Perú, defensor del matrimonio infantil y acusado de corrupción
+19 febrero 2026
+Por qué fue destituido José Jerí, el séptimo presidente de Perú en 10 años (y qué pasa ahora a dos meses de las elecciones)
+18 febrero 2026
+El Congreso de Perú destituye a José Jerí, el séptimo presidente en 10 años (y a solo dos meses de las elecciones)
+17 febrero 2026
+"Perú es una república en el papel y en las leyes, pero psicológicamente nos seguimos conduciendo como una colonia"
+29 enero 2026
+Qué elecciones se celebran en América Latina en 2026 (y cuánto podría influir Trump en ellas)
+2 enero 2026
+Muere una persona y decenas resultan heridas en un choque de trenes en Machu Picchu
+31 diciembre 2025
+"No ha sido una reparación porque los culpables siguen libres": Azul Rojas, la mujer trans que logró una sentencia histórica tras ser torturada por 3 policías en Perú
+26 diciembre 2025
+Página
+1
+de
+28
+1
+2
+3
+4
+5
+6
+7
+28
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3eeb/live/66783610-6325-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c895/live/d360cf60-e820-11f0-b8dc-b16f4ec0936c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0a3/live/75b4a560-27ab-11f1-9089-39d9725da55d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/91ff/live/23f6fbe0-232f-11f1-a786-bd0fecd3af67.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c105/live/b49802f0-44b0-11f1-9caf-0fcd4fb68138.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5af6/live/08464670-36e5-11f1-9232-4b9563be44e7.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c404v5gdw2zt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404v5gdw2zt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Per%C3%BA]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf40/live/3302cb80-e687-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b62/live/06797340-1c9a-11f1-8f3c-8366692412b1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e0c/live/89b34d70-0cfb-11f1-a5ba-235333f36ff5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7627/live/6fdf46e0-27ba-11f1-a99f-3d93ae42327b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5df/live/30fb42c0-61f9-11f1-84e9-173a64a8e10a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c9ef/live/0600ee90-29e5-11f1-81d4-f1e3c77fafb4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3558/live/891ff9e0-26e0-11f1-908d-0f187797fc2f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7e2b/live/72c15a60-366f-11f1-a169-f7f3edc44bf8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e3e/live/df3a0950-3d1b-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2218/live/ebed9340-b9b5-11f0-b36f-77c5dd7af2c8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d92/live/49058c80-0db8-11f1-a954-b3152d2d59e8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e61/live/de5198a0-610b-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b93b/live/7d166c20-0e75-11f1-9acc-6bf6c7adf476.jpg.webp
+  ... and 4 more

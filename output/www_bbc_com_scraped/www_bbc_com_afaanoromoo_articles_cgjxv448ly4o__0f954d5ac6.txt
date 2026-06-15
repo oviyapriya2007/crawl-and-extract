@@ -1,0 +1,45 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/cgjxv448ly4o
+TITLE      : Gareen Biyyaalessaa Iraan viizaa US argate - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (220 words, 12 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+Gareen Biyyaalessaa Iraan viizaa US argate
+Gareen Biyyaalessaa Iraan Waancaa Addunyaaratti hirmaatu viizaa US argachuusaa aanga'oonni Waashingitan mirkaneessan.
+Gareen Iraan viizaa keessummeessitoota dorgommichaa keessaa tokko kan taate kan US kan argatan wayita dorgommichi eegaluuf guyyootni shan hafaniifi dorgommiin jalqabaa garee Iraan dachee UStti godhamuuf guyyoonni 10 hafanittidha.
+Morkiin jalqabaa garee Iraan guyyaa 10 booda Los Anjelesitti Niiw Ziilaand waliin godhama.
+''Viizaan Iraan dorgommii Waancaa Addunyaarratti akka hirmaattu gargaaru, kan atileetotaa, garee deeggarsaaf barbaachisaniifi kanis kennameera'' jedhan aanga'oonni.
+Dabaluun gareen Iraan carraa kana akka hin taanetti itti dhimma bahuun shororkeessitoota dhoksanii gara Yunaayitiid Isteets akka galchan hin hayyamnu jedhaniiru.
+Federeeshiniin Kubbaa Miilaa Iraan isa US viizaa kennuu ibsite ilaalchisee ammatti yaada hin kennine.
+Gareen kubbaa miilaa biyyaalessaa Iraan waancaa kubbaa miilaa addunyaa Ameerikaa, Kanaadaafi Meeksikoo waliin qopheessan irratti hirmaachuuf viizaan Ameerikaa waan jalaa tureef Meeksikootti imaluufi qajeelee ture.
+Maddi Oduu Iraan garee biyyaalessaa kana eeruun akka gabaasetti taphattoonnifi miseensonni garee viizaa Meeksikoo waan argataniif Sambata dhufu Turkii irraa ka'anii garas imalu jedhamee ture.
+Ramaddii G jalatti Beeljiyeem, Masriifi Niiw Ziilaand waliin kan tarreefame gareen biyyaalessaa Iraan Ameerikaatti waan taphatuuf viizaan biyyattii isa barbaachisa.
+Iraan taphni jalqabaa lamaan Niiw Ziilaandiifi Beeljiyeem waliin taasiftu Ameerikaa Loos Anjelisitti kan adeemsiftu yoo tahu Masrii waliin ammoo Siyaatilitti wal-geessi.
+Ameerikaan biyya addunyaa jalqabaa dorgommii idila addunyaa gaggeessitu irratti garee biyya waliin waraanatti jirtu ofitti simattee taati.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3a6e/live/d52d0df0-6100-11f1-ae0d-afcc10479766.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ba77/live/147a86a0-6178-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/688f/live/f6ec14a0-5ff1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.cgjxv448ly4o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acgjxv448ly4o]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Gareen%2520Biyyaalessaa%2520Iraan%2520viizaa%2520US%2520argate]&amp;x11=[2026-06-06T07%3A37%3A55.270Z]&amp;x12=[2026-06-06T07%3A37%3A55.270Z]&amp;x13=[Sport~Iran~Fifa~United%2BStates~Football~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~511accd7-6ee6-4dfb-8e2b-b236be8cb14c~82660f42-77a5-414f-a7a7-586b1c3b7d79~82857f8e-8134-462a-bb32-b7b14f4eab75~ba6e1118-f874-054e-b159-b797c16e9250~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Sport~Iran~Fifa~United%2BStates~Football~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/12e8/live/a8042ac0-6033-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp

@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/punjabi/articles/ckgp3dk4pjyo
+TITLE      : ਪੰਜਾਬ ਸਥਾਨਕ ਚੋਣਾਂ: ਜੇਤੂ ਉਮੀਦਵਾਰਾਂ ਨੇ ਇੰਝ ਮਨਾਇਆ ਜਸ਼ਨ - BBC News ਪੰਜਾਬੀ
+SCRAPED    : 2026-06-11T15:18:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (116 words, 9 lines)
+MEDIA      : 7 images
+────────────────────────────────────────────────────────────
+
+ਪੰਜਾਬ ਸਥਾਨਕ ਚੋਣਾਂ: ਜੇਤੂ ਉਮੀਦਵਾਰਾਂ ਨੇ ਇੰਝ ਮਨਾਇਆ ਜਸ਼ਨ
+ਪੰਜਾਬ ਸਥਾਨਕ ਚੋਣਾਂ: ਜੇਤੂ ਉਮੀਦਵਾਰਾਂ ਨੇ ਇੰਝ ਮਨਾਇਆ ਜਸ਼ਨ
+ਪ੍ਰਕਾਸ਼ਿਤ
+ਪੰਜਾਬ ਵਿੱਚ ਸਥਾਨਕ ਚੋਣਾਂ ਦੀਆਂ ਵੋਟਾਂ ਦੀ ਗਿਣਤੀ ਜਾਰੀ ਹੈ ਤੇ ਹੁਣ ਤੱਕ ਆਮ ਆਦਮੀ ਪਾਰਟੀ ਸਭ ਤੋਂ ਅੱਗੇ ਚੱਲ ਰਹੀ ਹੈ।
+ਉੱਥੇ ਹੀ ਸ਼੍ਰੋਮਣੀ ਅਕਾਲੀ ਦਲ ਅਤੇ ਕਾਂਗਰਸ, ਆਜ਼ਾਦ ਉਮੀਦਵਾਰਾਂ ਤੋਂ ਪਿੱਛੇ ਚੱਲ ਰਹੇ ਹਨ।
+ਪੰਜਾਬ ਦੀਆਂ ਵੱਖ-ਵੱਖ ਥਾਵਾਂ ਤੋਂ ਜੇਤੂ ਉਮੀਦਵਾਰਾਂ ਦੇ ਸਮਰਥਕਾਂ ਵੱਲੋਂ ਜਸ਼ਨ ਮਨਾਏ ਜਾਣ ਦੀਆਂ ਤਸਵੀਰਾਂ ਸਾਹਮਣੇ ਆ ਰਹੀਆਂ ਹਨ।
+ਕਿਤੇ ਢੋਲ ਦੀ ਥਾਪ 'ਤੇ ਜੇਤੂ ਉਮੀਦਵਾਰਾਂ ਦੇ ਸਮਰਥਕਾਂ ਵੱਲੋਂ ਨੱਚ ਟੱਪ ਕੇ ਜਸ਼ਨ ਮਨਾਇਆ ਜਾ ਰਿਹਾ ਹੈ ਤੇ ਕਿਤੇ ਪਟਾਕੇ ਚਲਾਏ ਜਾ ਰਹੇ ਹਨ।
+ਜੇਤੂ ਉਮੀਦਵਾਰਾਂ ਨੇ ਜਿੱਤ 'ਤੇ ਆਪਣੇ ਸਮਰਥਕਾਂ ਦਾ ਧੰਨਵਾਦ ਕੀਤਾ ਹੈ।
+ਬੀਬੀਸੀ ਲਈ ਕਲੈਕਟਿਵ ਨਿਊਜ਼ਰੂਮ ਵੱਲੋਂ ਪ੍ਰਕਾਸ਼ਿਤ
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e930/live/b217cd10-61c2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4820/live/538a0de0-5b4a-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3777/live/ca546550-5b3c-11f1-b682-cf91850925ea.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=73&amp;p=punjabi.articles.ckgp3dk4pjyo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ackgp3dk4pjyo]&amp;x2=[responsive]&amp;x3=[news-punjabi]&amp;x4=[pa]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A8%AA%E0%A9%B0%E0%A8%9C%E0%A8%BE%E0%A8%AC%2520%E0%A8%B8%E0%A8%A5%E0%A8%BE%E0%A8%A8%E0%A8%95%2520%E0%A8%9A%E0%A9%8B%E0%A8%A3%E0%A8%BE%E0%A8%82%3A%2520%E0%A8%9C%E0%A9%87%E0%A8%A4%E0%A9%82%2520%E0%A8%89%E0%A8%AE%E0%A9%80%E0%A8%A6%E0%A8%B5%E0%A8%BE%E0%A8%B0%E0%A8%BE%E0%A8%82%2520%E0%A8%A8%E0%A9%87%2520%E0%A8%87%E0%A9%B0%E0%A8%9D%2520%E0%A8%AE%E0%A8%A8%E0%A8%BE%E0%A8%87%E0%A8%86%2520%E0%A8%9C%E0%A8%B6%E0%A8%A8]&amp;x11=[2026-05-29T10%3A38%3A24.782Z]&amp;x12=[2026-05-29T10%3A38%3A24.782Z]&amp;x13=[Punjab~Election%2BCommission%2Bof%2BIndia~Aam%2BAadmi%2BParty~Bhagwant%2BMann]&amp;x14=[23b55a8e-f58c-404a-92ba-426dc5d00fee~65000661-1eca-471d-b397-c9781c687d79~8ded4f06-7fc2-499c-ad0a-4110f0b93b2f~e3906b25-cdcf-46ac-9caf-b2a13c217bba]&amp;x17=[Punjab~Election%2BCommission%2Bof%2BIndia~Aam%2BAadmi%2BParty~Bhagwant%2BMann]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a6d/live/1f287210-575f-11f1-8b8c-6d33e1d5abb6.jpg.webp

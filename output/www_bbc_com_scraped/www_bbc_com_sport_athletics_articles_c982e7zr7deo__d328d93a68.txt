@@ -1,0 +1,49 @@
+URL        : https://www.bbc.com/sport/athletics/articles/c982e7zr7deo
+TITLE      : Ja'Kobe Tharp sets 110m hurdles world record at NCAA championships - BBC Sport
+SCRAPED    : 2026-06-11T15:31:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (207 words, 14 lines)
+MEDIA      : 34 images
+────────────────────────────────────────────────────────────
+
+'Not on my bingo chart' - Tharp smashes 110m hurdles record
+- Published
+Ja'Kobe Tharp broke the 110m hurdles world record during heats at the American college championships on Wednesday.
+The 20-year-old, from Auburn, Alabama, clocked 12.75 seconds at the National Collegiate Athletic Association (NCAA) event in Eugene, Oregon.
+The previous record of 12.80 was set by fellow American Aries Merritt in Brussels in September 2012.
+Current Olympic champion Grant Holloway set the previous collegiate record of 12.98 in 2019.
+Tharp is the first athlete to set a world record at the NCAA championships in 50 years.
+His previous best was 13.01 and although he came into the meet expecting to beat that, he did not expect to take more than a quarter of a second off that mark and set a world record.
+"I knew I was ready to drop something crazy," he told reporters.
+"I knew what I was capable of, but I didn't know about that.
+"It wasn't on my bingo chart for this meet, not at all. I'm speechless, seriously."
+Tharp will compete in the final on Friday, when he aims to become the first hurdler since Holloway in 2019 to win a second straight NCAA title.
+Related topics
+- Published3 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/981/cpsprodpb/47d6/live/db16c1c0-6565-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f19/live/f3a494a0-637c-11f1-b868-41bbfe599898.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/683/cpsprodpb/27e9/live/e20da430-6295-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  ... and 14 more

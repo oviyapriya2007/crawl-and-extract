@@ -1,0 +1,73 @@
+URL        : https://www.bbc.com/zhongwen/articles/cvg57924klno/simp
+TITLE      : 国足无缘世界杯，裁判马宁成为中国球迷追捧对象 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (30 words, 40 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+# 国足无缘世界杯，裁判马宁成为中国球迷追捧对象
+
+**Article Information**
+
+- Author, 黄思琪（Kelly Ng）
+
+- Published
+- 阅读时间: 2 分钟
+
+世界杯将于周四（6月11日）开幕。由于中国国家队再度无缘世界杯，中国足球迷转而将一名裁判视为国家在本届赛事中的“代表人物”。
+
+46岁的马宁因为网络迷因爆火而走红，也吸引了包括科技公司联想（Lenovo）和电子巨头海信（Hisense）等中国大型品牌的赞助。
+
+马宁以执法风格严厉著称。2015年在上海的一场比赛中，他共出示了9张黄牌和3张红牌——这成为他裁判生涯的一个里程碑，也让他获得“卡牌大师”的绰号。
+
+这将是他第二次参与世界杯，四年前他在卡塔尔世界杯首次亮相，担任第四官员，在场边协助主裁判。
+
+与马宁相关的话题在小红书及其他中国社交媒体平台上已累积数百万浏览量，有些网民为他加油打气，也有人对中国体育的现况感到惋惜。
+
+一位小红书用户写道：“我们有马宁，你们有谁？”
+
+另一人则表示：“别的国家可以看自己的球队比赛，而我们只能看裁判出牌。”
+
+目前马宁正在迈阿密参加为期10天的裁判培训营，同行的还有另外两位中国代表——助理裁判周飞以及视频助理裁判傅明。
+
+周飞和傅明的职责都是在场边协助主裁判工作。
+
+马宁自2011年起已获国际足联（FIFA）认证为裁判，他同时也在南京体育学院任教。
+
+为了记录即将到来的世界杯之旅，他在两周前开设了小红书帐号（类似Instagram的平台），目前已迅速累积19.7万名追踪者。
+
+他在平台上的第一则贴文展示自己从裁判制服胸前口袋拿出一本“小红书”，既呼应平台名称，也象征他以出示红牌闻名——红牌代表球员因严重犯规被逐出场。
+
+之后的一则贴文则是一段影片，内容包括他整理行李和在健身房锻鍊，为世界杯任务做准备。影片配上富有戏剧性的音乐，当中也出现了联想平板等产品。
+
+他在贴文中写道：“自信、偷窥，赴这场如期之约。世界杯，我们来了。”
+
+自2002年首次参加世界杯以来，中国队便未再成功晋级；当年他们在小组赛中出局，未得一分。
+
+过去20多年间，中国足球一直受到资金危机与普遍腐败的困扰，导致部分球员、裁判与俱乐部管理人员被终身禁赛。
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.cvg57924klno.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acvg57924klno]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%E5%9B%BD%E8%B6%B3%E6%97%A0%E7%BC%98%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%8C%E8%A3%81%E5%88%A4%E9%A9%AC%E5%AE%81%E6%88%90%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%90%83%E8%BF%B7%E8%BF%BD%E6%8D%A7%E5%AF%B9%E8%B1%A1]&amp;x11=[2026-06-10T05%3A39%3A18.369Z]&amp;x12=[2026-06-10T05%3A39%3A18.369Z]&amp;x13=[Sport~China~Football~Asia~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~6892384e-1966-4c03-9ce3-f694a8f9f69e~ba6e1118-f874-054e-b159-b797c16e9250~ba90754a-9033-4e9c-990b-d1139e5070a3~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Sport~China~Football~Asia~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f015/live/d2e52270-2c4a-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b0db/live/0fbe0d50-6036-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d833/live/17a247f0-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5115/live/db707b90-6496-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ff79/live/3a826050-60c6-11f1-80e9-dd3de3da8ef3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9644/live/2ae90fa0-6016-11f1-8599-9bb939e0da6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a390/live/8e93bd20-63ea-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0e60/live/2d8f5a40-5830-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee27/live/699f8ef0-60ce-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5db9/live/8f499a10-63b2-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ecf6/live/32bc89e0-64ae-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3a80/live/357b5b10-5e74-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d0c8/live/56467c10-c94d-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/20fb/live/3abb52a0-4f57-11f1-8477-5bdfd2412ea9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c6a0/live/9c2c4e70-5ffd-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp

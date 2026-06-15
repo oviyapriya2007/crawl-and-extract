@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c008ql15vvxt
+TITLE      : Belfast - BBC News
+SCRAPED    : 2026-06-11T15:01:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (275 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Belfast31 mins agoGovernment to 'intensify' crackdown on illegal migrants in NIAccording to a UK government source, the Home Office is ramping up immigration enforcement efforts.31 mins ago1 hr agoTwelve police officers injured and 16 arrests made on second night of NI violenceAnother night of disorder saw water cannon used to disperse protesters who returned to the streets of Northern Ireland.1 hr ago3 hrs agoBelfast: Water cannon fired during second night of disorderPolice fire water cannon at crowd in Glengormley3 hrs ago10 hrs agoWater cannon fired in latest disorder after Belfast knife attackRiot police came under sustained attack from a group throwing bricks, bottles and pieces of wood at a major roundabout to the north-west of Belfast.10 hrs ago13 hrs agoWhat we know about Belfast attack and disorderHouses across the city have been set on fire following a knife attack earlier this week.13 hrs ago15 hrs agoMan in court charged with attempted murder over Belfast attackHadi Alodid is charged with attempted murder, possession of a knife in a public place and threats to kill an NHS worker.15 hrs ago15 hrs agoI will never get over watching my home of 13 years burn downA night of disorder in Belfast saw people forced to flee their homes, in protests that followed a knife attack in the north of the city.15 hrs ago15 hrs agoLeaders condemn 'appalling' violence and disorder on Belfast streetsLeaders in Northern Ireland react to disorder that broke out on Tuesday evening.15 hrs ago16 hrs agoHow a knife attack sparked a night of violence in BelfastBBC Verify mapped some of the violent disorder that took place in Belfast and elsewhere in Northern Ireland. 16 hrs ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/430f/live/22d4ffd0-64c7-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/91a7/live/943bbc30-655e-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a2b/live/cb031580-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3389/live/67ce7710-6571-11f1-b034-6181319b209d.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/27c6/live/0abaeac0-655a-11f1-8ee9-c5adb8299401.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5805/live/b728a330-650d-11f1-b671-296779147873.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f33e/live/bbfdc0a0-64ba-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/37f1/live/13b4d980-6495-11f1-9b73-836cb1c926b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b803/live/057c2ec0-64ec-11f1-8e1d-bbbb1017d210.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

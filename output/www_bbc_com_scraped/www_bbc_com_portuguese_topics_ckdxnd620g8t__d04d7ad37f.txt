@@ -1,0 +1,130 @@
+URL        : https://www.bbc.com/portuguese/topics/ckdxnd620g8t
+TITLE      : Cultura - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (509 words, 95 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Cultura
+'Playboy dos pobres': os quadrinhos eróticos esquecidos de dois dos maiores poetas do Brasil, Alice Ruiz e Paulo Leminski
+10 junho 2026
+Backrooms: como surgiu a ideia para o perturbador filme que se tornou um dos maiores sucessos de 2026
+6 junho 2026
+Marjane Satrapi faleceu 'de tristeza': é possível morrer pela perda da pessoa amada?
+6 junho 2026
+Quem foi Catulo da Paixão Cearense, o violeiro que traduziu o popular para a elite
+5 junho 2026
+No centenário de Marilyn Monroe, por que mistério ainda ronda sua morte?
+1 junho 2026
+15:08
+Áudio,
+Em áudio | 'Os Lusíadas': a obra que 'fundou' a língua portuguesa há 450 anos
+, Duration 15,08
+1 junho 2026
+O livro de Agatha Christie que foi eleito o melhor romance policial de todos os tempos
+27 maio 2026
+'Hipersexualização dos seios traz ansiedade para mulheres': o que uma socióloga descobriu ao estudar o tema
+26 maio 2026
+A piloto de combate com 'nervos de aço' que salvou a vida de 148 passageiros
+24 maio 2026
+Como um império bilionário da moda virou palco de uma disputa familiar e de uma acusação de homicídio
+23 maio 2026
+O que as séries de TV não mostram de quem vive de OnlyFans
+23 maio 2026
+'Panamá não é um país inventado pelos EUA para construir um canal'
+23 maio 2026
+'Quando as pessoas ouvem a mesma música, nossos corações e nossa atividade cerebral se sincronizam'
+22 maio 2026
+'Saía de casa pensando que podia ser atacado por uma feminista': como jovem escapou da machosfera
+22 maio 2026
+Como foi o último 'The Late Show', de Stephen Colbert, que pôs fim a décadas de programa, com Paul McCartney
+22 maio 2026
+1:20
+Vídeo,
+Tony Ramos: 'Não me convidem para propaganda de jogo, não aceitarei'
+, Duration 1,20
+21 maio 2026
+1:09
+Vídeo,
+'Fui processado por uma juíza', diz Antonio Fagundes após proibir entrada de atrasados no teatro
+, Duration 1,09
+21 maio 2026
+Rosana Paulino, a filha de faxineira que se tornou artista plástica mundialmente reconhecida: 'Não acredito em fazer dinheiro e sair do país'
+21 maio 2026
+As denúncias de estupro que fizeram reality show sobre casais virar caso de polícia
+20 maio 2026
+Antonio Fagundes volta às novelas e lembra tempos de galã: 'Nunca me considerei um homem bonito'
+20 maio 2026
+Corpos de mergulhadores italianos são localizados nas Maldivas, e operação de resgate será nos próximos dias
+19 maio 2026
+'Há cobrança para que a gente faça arte política': Adriana Varejão critica rótulo imposto a artistas latinos
+17 maio 2026
+O que foi a Revolução Cultural e como ela moldou a história da China há 60 anos?
+17 maio 2026
+3 formas agradáveis de manter o cérebro jovem por mais tempo
+16 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35b2/live/e11dcd20-5d8b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10d0/live/9140ca70-59d3-11f1-a86d-8bf9558fa476.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a24/live/8cef05c0-4f0d-11f1-bbd7-4dd9e7da3820.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a25d/live/94e6e570-50c7-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8c/live/870cecc0-4ebe-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0456/live/9f64c560-37f6-11f1-a445-59df4d41808f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/628f/live/2ae641b0-54ab-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/269c/live/5754b970-55c3-11f1-99e4-4d92e48ba181.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/24d0/live/5b477b00-53a0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec8a/live/e46b9940-503d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82bc/live/570c4ee0-55fc-11f1-9773-43c89bcb1e91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/254e/live/6381e030-6106-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9493/live/cdc5f790-55b9-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/761c/live/422c92b0-552e-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fc0/live/e9eab6c0-4a62-11f1-a4c0-1961880a461f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8376/live/f17d4730-552b-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a54e/live/ce042a60-59dd-11f1-b9b7-274764de012f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfb8/live/6a8e5c10-55a7-11f1-9f36-1dfd3d7f0f3a.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.ckdxnd620g8t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ackdxnd620g8t]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Cultura]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71e3/live/09bb4240-4de6-11f1-9cc8-93479330ab4b.jpg.webp
+  ... and 5 more

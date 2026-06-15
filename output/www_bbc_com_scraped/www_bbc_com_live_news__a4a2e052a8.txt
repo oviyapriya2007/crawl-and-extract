@@ -1,0 +1,31 @@
+URL        : https://www.bbc.com/live/news
+TITLE      : BBC Live &amp; Breaking World and U.S. News
+SCRAPED    : 2026-06-11T15:28:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (410 words, 1 lines)
+MEDIA      : 13 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Live NowLIVEThree Indian sailors killed by US missile near Oman, as US and Iran exchange strikesThe Indian government confirms that three sailors, missing after the strike on Wednesday, have died.Follow Live nowLIVEWho will manage Ipswich Town after Kieran McKenna resigns?McKenna says he is stepping away from management following the club's promotion to the Premier League.Follow Live nowLIVENorthern Ireland secretary warns of 'sense of fear' among ethnic minorities after second night of riotsTwelve police officers have been injured and a water cannon was deployed during the unrest prompted by a serious knife attack.Follow Live nowRecently LiveWater cannon fired as crowds face off against police near Belfast Police have used water cannons to disperse crowds in Newtownabbey, though other gatherings have taken place peacefully.See how it played outStarmer and Badenoch clash over defence spending at PMQsThe prime minister is taking questions from MPs in the House of Commons.See how it played outFive Henry Nowak protesters jailed over violent disorder in SouthamptonFive men - some who threw chairs, bins and stones - have been jailed for their parts in violent protests over the murder of Henry Nowak.See how it played outWatch Steve Rotheram in BBC Radio Merseyside's Hot SeatThe Liverpool City Region mayor takes questions from presenter Tony Snell and listeners.See how it played outTwo men jailed after being first to be sentenced under new small boat crossings lawIn separate cases, Alnour Mohamed Ali, 26, was sentenced to 27 months in prison and Mohammad Tajik, 32, was jailed for two years.See how it played outUS launches strikes on Iran in response to downing of helicopter, military saysPresident Donald Trump earlier accused Iran of shooting down a US helicopter over the Strait of Hormuz and vowed to respond.See how it played outNasa names Artemis III crew in next step towards Moon landingThe US space agency has announced the four astronauts who will crew the Artemis III mission next year, the next step towards a lunar landing.See how it played outVoting for committee conveners opens, FMQs and ministerial statementJohn Swinney faces questions from backbench MSPs during First Minister's Questions.See how it played outRhun ap Iorwerth takes second first minister's questions in SeneddOpposition politicians grilled Plaid Cymru's leader a month after May's historic Senedd election.See how it played outIsraeli air strikes hit Lebanese city of Tyre after Iranian warning to stop attacksResidents of the city are evacuating and Lebanese media report that at least eight people have been killed by strikes today.See how it played out
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e816/live/4681cb00-632f-11f1-9c51-2750bc009463.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ed25/live/ffd8c730-6572-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8596/live/a84649f0-656f-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae20/live/1c480460-64c6-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7048/live/0c3e3920-631a-11f1-84c6-7f964ce6792b.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/763a/live/38fbceb0-6558-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3436/live/9740a620-650e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9bda/live/25bd68e0-63fa-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9804/live/e3527f20-6428-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/942f/live/274b9800-64c0-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4b70/live/9e30cc10-6452-11f1-b1f5-e5557bd602f0.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/35e1/live/06feda20-64cb-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2602/live/4b04d110-64ae-11f1-b1db-af71d47507d6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

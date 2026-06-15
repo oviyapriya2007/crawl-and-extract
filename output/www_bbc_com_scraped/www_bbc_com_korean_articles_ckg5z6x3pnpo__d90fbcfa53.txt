@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/korean/articles/ckg5z6x3pnpo
+TITLE      : 2026 월드컵: 이 유니폼은 어느 나라? 퀴즈에 도전해 보세요 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (69 words, 9 lines)
+MEDIA      : 14 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+2026 월드컵: 이 유니폼은 어느 나라? 퀴즈에 도전해 보세요
+게재 시간
+읽는 시간: 1 분
+올해 월드컵에서는 눈길을 끄는 유니폼들이 많이 등장했다. 그렇다면 새로운 유니폼들에 대해 얼마나 잘 알고 있을까.
+퀴즈에 도전해 보시고, 월드컵 유니폼에 대한 여러분의 지식을 테스트해보자.
+게재 시간
+읽는 시간: 1 분
+올해 월드컵에서는 눈길을 끄는 유니폼들이 많이 등장했다. 그렇다면 새로운 유니폼들에 대해 얼마나 잘 알고 있을까.
+퀴즈에 도전해 보시고, 월드컵 유니폼에 대한 여러분의 지식을 테스트해보자.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e942/live/7695aa30-5d9b-11f1-b199-9da46582c1b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8a70/live/2403c780-5971-11f1-8898-d9c0304099c7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0193/live/117a7180-5fc1-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.articles.ckg5z6x3pnpo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ackg5z6x3pnpo]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[2026%2520%EC%9B%94%EB%93%9C%EC%BB%B5%3A%2520%EC%9D%B4%2520%EC%9C%A0%EB%8B%88%ED%8F%BC%EC%9D%80%2520%EC%96%B4%EB%8A%90%2520%EB%82%98%EB%9D%BC%3F%2520%ED%80%B4%EC%A6%88%EC%97%90%2520%EB%8F%84%EC%A0%84%ED%95%B4%2520%EB%B3%B4%EC%84%B8%EC%9A%94]&amp;x11=[2026-06-11T08%3A10%3A01.738Z]&amp;x12=[2026-06-11T08%3A10%3A01.738Z]&amp;x13=[Mexico~Sport~Canada~United%2BStates~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[3deb0e53-87ed-4c7d-97c8-d53b5ab50359~4063f80f-cccc-44c8-9449-5ca44e4c8592~4bc7e064-44b5-4f17-870c-8bf927f0c9bd~82857f8e-8134-462a-bb32-b7b14f4eab75~ba6e1118-f874-054e-b159-b797c16e9250~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Mexico~Sport~Canada~United%2BStates~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ff44/live/39552aa0-5383-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2e92/live/027a03d0-5f71-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/86f6/live/201a33b0-58e1-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/11f5/live/7dd81970-573a-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/92d6/live/febff290-6411-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/842b/live/d224de60-5e8c-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d4f9/live/27258ee0-5fdd-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/05af/live/aaabdc10-5678-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/a932/live/582c10f0-5b45-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+
+[IFRAMES]
+  https://www.riddle.com/embed/a/T7gycaF2?lazyImages=false&amp;staticHeight=false

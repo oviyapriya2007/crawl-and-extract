@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/vietnamese/topics/ckdxnx1k7zxt
+TITLE      : Thể thao - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (535 words, 94 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Trang hiện nay,
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Trang hiện nay,
+Thể thao
+Thể thao
+World Cup 2026: những thay đổi về VAR, câu giờ và luật thay người
+28 phút trước
+5:40
+Video,
+Đạt điểm thăng hoa: Khi cầu thủ 'hack' não thành công
+, Thời lượng 5,40
+10 tháng 6 năm 2026
+'World Cup không phải của chúng tôi, mà là của họ': Fan bóng đá bức xúc khi chật vật xin visa Mỹ
+9 tháng 6 năm 2026
+Lịch thi đấu World Cup 2026: cập nhật mới nhất toàn bộ 104 trận
+8 tháng 6 năm 2026
+Ai đang thống trị bảng kỷ lục tại World Cup?
+6 tháng 6 năm 2026
+Hãng đồ thể thao Trung Quốc cạnh tranh trực tiếp với Nike, Adidas
+27 tháng 4 năm 2026
+Mỹ tấn công Iran: World Cup 2026 sẽ ra sao?
+2 tháng 3 năm 2026
+Eileen Gu - nàng 'công chúa tuyết' gây tranh cãi
+21 tháng 2 năm 2026
+Đến Thái Lan xem SEA Games: Gợi ý lịch trình khám phá xứ sở chùa vàng
+6 tháng 12 năm 2025
+Giờ phát bóng cùng Trump – vung gậy và 'chốt deal' trên sân golf 18 lỗ
+27 tháng 7 năm 2025
+Giá giày Nike từ Việt Nam qua Mỹ sẽ tăng?
+6 tháng 4 năm 2025
+Chàng Tây chạy hết chiều dài Việt Nam để làm từ thiện
+7 tháng 1 năm 2025
+Phát hiện chân của một vận động viên leo núi mất tích trên đỉnh Everest sau 100 năm
+12 tháng 10 năm 2024
+3:27
+Video,
+Village Super League: Giải bóng đá cấp cơ sở gây bão tại Trung Quốc
+, Thời lượng 3,27
+14 tháng 9 năm 2024
+Hà Thị Hậu: Cô gái Việt nhỏ nhắn với tham vọng vô địch giải chạy lớn nhất thế giới
+30 tháng 8 năm 2024
+2:00
+Video,
+Tinh thần Olympic: Thổi làn gió mới vào cuộc sống thường ngày của nhà dưỡng lão Paris
+, Thời lượng 2,00
+10 tháng 8 năm 2024
+Người phụ nữ chinh phục Everest nhiều nhất thế giới và trốn thoát bạo hành hôn nhân
+29 tháng 7 năm 2024
+1:25
+Video,
+Lễ khai mạc Olympic thắp sáng Paris theo phong cách độc đáo
+, Thời lượng 1,25
+27 tháng 7 năm 2024
+Nhân mùa Euro 2024: Tại sao bóng đá?
+9 tháng 7 năm 2024
+Người phụ nữ chạy 1.000 cây số trong 12 ngày tại Đông Nam Á
+16 tháng 6 năm 2024
+HLV Kim Sang-sik dẫn dắt đội tuyển Việt Nam: Nhà báo Hàn Quốc đánh giá thế nào?
+29 tháng 4 năm 2024
+Hàng chục VĐV Trung Quốc dương tính chất cấm giành huy chương vàng Olympic
+21 tháng 4 năm 2024
+Tết ở California: văn hóa truyền thống và thể thao
+13 tháng 2 năm 2024
+5:24
+Video,
+Gặp Nguyễn Trần Duy Nhất ở Thái Lan, trải lòng về Muay Thái Việt Nam
+, Thời lượng 5,24
+3 tháng 2 năm 2024
+Page
+1
+của
+13
+1
+2
+3
+4
+5
+6
+7
+13
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f45/live/522b8230-72a8-11ef-b02d-c5f3b724a1ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/536a/live/19c2fe50-0629-11ef-b365-6f5a913deacf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6581/live/56f866a0-2ba6-11ef-90be-b75b34b0bbb2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16e8/live/06015330-64be-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f8a/live/4fa52cb0-56e1-11ef-b2d2-cdb23d5d7c5b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa89/live/4940fec0-62f2-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/147f/live/eb197a70-87c4-11ef-8936-1185f9e7d044.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/465d/live/36494460-644f-11ef-b43e-6916dcba5cbf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0db/live/0fbe0d50-6036-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87f9/live/a40e83b0-12c4-11f0-b234-07dc7691c360.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22ee/live/49767710-d1bd-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/574f/live/46253380-6962-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d408/live/94056a30-64bf-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be15/live/444a94a0-ffa1-11ee-8369-47dc4454b972.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/66aa/live/6075e750-4bdd-11ef-8f0f-0577398c3339.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfcf/live/594315a0-c1c9-11ee-ace0-c35c1b4f6d82.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b7b/live/c6d17db0-0dac-11f1-9fe5-57999fe11004.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/258b/live/1d2ef320-3f91-11f1-803a-036a9bbb46d5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ff6/live/b1ebd620-1586-11f1-85e5-f3dff60d76ee.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c21/live/17190530-ccb4-11ef-87df-d575b9a434a4.jpg.webp
+  ... and 5 more

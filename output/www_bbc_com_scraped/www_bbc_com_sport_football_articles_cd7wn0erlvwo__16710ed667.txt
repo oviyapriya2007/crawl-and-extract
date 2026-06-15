@@ -1,0 +1,61 @@
+URL        : https://www.bbc.com/sport/football/articles/cd7wn0erlvwo
+TITLE      : Ipswich Town: Manager Kieran McKenna resigns after promotion to Premier League - BBC Sport
+SCRAPED    : 2026-06-11T15:14:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (702 words, 26 lines)
+MEDIA      : 36 images
+────────────────────────────────────────────────────────────
+
+Legend of the club - but McKenna leaves promoted Ipswich
+- Published
+Kieran McKenna has resigned as Ipswich Town manager, just weeks after clinching a return to the Premier League.
+The 40-year-old took charge of the Tractor Boys in 2021 and guided them to three promotions in the past four seasons, two of which have taken the club into the top flight.
+They will play among the elite in 2026-27 after finishing runners-up in the Championship in May.
+Former Wolves head coach Gary O'Neil - currently boss of Strasbourg after being appointed in January - is one manager in the frame to replace McKenna.
+The 43-year-old, who spent two years as a player with Ipswich's big rivals Norwich City, has admirers at Portman Road. The club are open-minded about a successor, but O'Neil is a contender.
+McKenna was recently linked with the Fulham job, after Marco Silva's departure, but said his departure from Portman Road is because of his desire to take a break from the game and spend more time with his family.
+"I feel this is the right time for me to step aside," McKenna said.
+"I do so with great pride at the incredible progress we have made and with huge hope and optimism for the future of the club.
+"After giving so much to the role over the previous five seasons, I now look forward to taking a break from management and dedicating some time to my family, who have been with me every step of my career so far."
+McKenna left a first-team coaching position at Manchester United to take over at Ipswich, who were labouring in League One when he was appointed in December 2021.
+He led Ipswich back into the second tier of English football at the end of his first full season in charge.
+He then beat Manchester City's Pep Guardiola and Arsenal's Mikel Arteta to the League Managers Association's manager of the year award in 2024 after back-to-back promotions took the club into the Premier League after a 22-year absence.
+McKenna who was born in London and raised in Northern Ireland, had two years remaining on his contract at Ipswich after signing a four-year deal in 2024.
+He won 105 of his 222 games in charge, and chairman Mark Ashton said he was "gutted" to be losing the highly regarded manager.
+"Achieving three promotions in four seasons, in what is your first role as a manager, is an achievement which means Kieran is now rightly discussed in the same breath as the legends of this club," Ashton said.
+"The mark he, his staff and his players have made on Ipswich Town and its community will live forever. It has captured a generation."
+Analysis: McKenna leaves attractive proposition for successor
+McKenna's time in charge of Ipswich Town has been nothing short of incredible.
+Just four full seasons in charge have brought with them three promotions and a first taste of Premier League football at Portman Road in more than 20 years.
+What's more, the football seen during those first two promotion-winning campaigns was the best at Ipswich Town in a generation, with a group of players who thrived under the manager's lead.
+Relegation from the top flight just over a year ago, coupled with a slow start to Town's most recent campaign in the second tier, meant that McKenna had not been without his critics leading up to the new year.
+However, two morale-boosting wins over runaway Championship leaders Coventry City, and Town's first East Anglian derby victories in more than a decade helped a new-look Ipswich team book their seat at English football's top table once again.
+Town's travelling support have enjoyed some of the most memorable away days and Portman Road has come back to life, but as McKenna alluded to on the final day of the season and in his latest statement, it has come at a cost to him. He is exhausted and he needs a break.
+The Tractor Boys and Girls will wish him well in their tens of thousands. This departure is a sad moment for them, but McKenna leaves their club in a far better place, and he leaves it a very attractive proposition for his successor.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/b8ef/live/1a8a25b0-632f-11f1-b1db-af71d47507d6.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/990/cpsprodpb/9274/live/a5147120-2c79-11ef-90be-b75b34b0bbb2.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/759/cpsprodpb/daa8/live/7d013570-687c-11f0-8dbd-f3d32ebd3327.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  ... and 16 more

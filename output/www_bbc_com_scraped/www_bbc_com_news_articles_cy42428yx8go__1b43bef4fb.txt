@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/news/articles/cy42428yx8go
+TITLE      : From Nescafe to Ted Lasso: Anthony Head's life in pictures
+SCRAPED    : 2026-06-11T15:21:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (60 words, 3 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+From Nescafe to Ted Lasso: Anthony Head's life in pictures
+British actor Anthony Head has died at the age of 72.
+Head first became widely known in the UK featuring in Nescafe adverts in the late 1980s and early 1990s, and went on to play roles in many popular TV shows, including Buffy the Vampire Slayer, Ted Lasso and Merlin.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9e71/live/dae28ec0-60f9-11f1-bb63-4f1168d17ecf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ee63/live/8d70ac40-60fd-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dc68/live/1e8103c0-60fd-11f1-ae0d-afcc10479766.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fef6/live/53834750-6101-11f1-ae0d-afcc10479766.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d9db/live/4c5a44e0-60fe-11f1-ae0d-afcc10479766.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0da5/live/8655edc0-6112-11f1-99e4-a11735b72dcc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d6fd/live/080a2890-60fa-11f1-bb63-4f1168d17ecf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b56a/live/742b1420-610f-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/569b/live/f4237480-60fe-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ff7e/live/30db5e90-6110-11f1-9134-bfd933b9750c.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

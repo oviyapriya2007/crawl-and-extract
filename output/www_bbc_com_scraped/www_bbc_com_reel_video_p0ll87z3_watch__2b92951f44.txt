@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/reel/video/p0ll87z3/watch
+TITLE      : The traditional Turkish pudding with a surprising twist
+SCRAPED    : 2026-06-11T14:51:04
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (53 words, 2 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The traditional Turkish pudding with a surprising twist
+The unique Turkish delicacy, kazandibi, originated in Topkapi Palace in Istanbul where it delighted Ottoman sultans. The traditional treat is a creamy pudding with a caramelised layer, but it has an unexpected ingredient. Chef and author Julie Lin goes to Turkey to try the pudding.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dvbpnr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jfpzp9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0df64mx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dbs19z.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gm0c7h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0f1rrb8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0c7gkwd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0db0h4h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0f0hkc6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cryzjw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,59 @@
+URL        : https://www.bbc.com/somali/articles/c7v9pv1mpllo
+TITLE      : Todobada xanuun ee ugu halista badan dunida - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (852 words, 26 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+Todobada xanuun ee ugu halista badan dunida ee qaarkod Soomaaliya lagu arkay
+In ka badan kun kiis oo cudurka Ebola ah ayaa laga soo sheegay Jamhuuriyadda Dimuqraadiga ah ee Congo (DRC), iyadoo 246 qof la sheegay inay u dhinteen cudurka.
+Bishii la soo dhaafay, Ururka Caafimaadka Adduunka (WHO) ayaa ku dhawaaqay inuu dillaacay Ebola, oo uu sababay Bundibugyo nooc ka mid ah fayraska Ebola, xaalad degdeg ah oo caafimaadka bulshada ah oo walaac caalami ah ku haysa DRC iyo Uganda, laakiin weli ma gaarin heerka masiibo adduunka.
+Laakin waxaa jira cudurro badan oo soo maray dunida welina sii ah khatar, oo ay ku jirto qandhada tiifowga. 7-daan cudur ayaa lagu tiriyaa kuwa ugu halista badan, sababtoo ah waxay sababeen dhimashada ugu badan ee taariikhda cudurrada adduunka, inkastoo qaar kale la bilaabay in la xakameeyo.
+COVID 19
+COVID-19 iyo SARS waa cudurro neef-mareenka ku dhaca oo ay sababaan fayrasyo ka soo jeeda isla qoyska coronaviruses, laakiin faraqa ugu weyn ayaa ku jira awoodda ay u leeyihiin inay faafaan iyo inta ay le'eg tahay saameyntooda caalamiga ah.
+COVID-19 (oo ay sababtay SARS-CoV-2) ayaa loo arkaa mid ka mid ah cudurrada ugu dhimashada badan taariikhda adduunka sababtuna tahay faafitaankiisa degdegga ah iyo saameynta uu ku yeeshay gees kasta oo adduunka ah. Cudurkan ayaa sababay masiibo weyn oo caalami ah, waxaana lagu qiyaasay inay u dhinteen in ka badan 7.1 milyan oo qof oo si rasmi ah loo xaqiijiyey, iyadoo hay'adda caafimaadka adduunka ee WHO ay ku qiyaastay in tirada dhabta ah ee dhimashadu ay gaareyso 15 milyan oo ay ku jiraan dhimasho toos ah iyo mid dadban.
+HIV/AIDS
+HIV/AIDS waxa uu ka mid yahay cudurada ugu halista badan caalamka, waxaana sababa fayraska HIV-ga ee weerara hab-dhiska difaaca ee jirka oo ka dhiga in aanu la dagaalami karin cudurada kale. Tan iyo bilowgii cudurkaan, malaayiin dad ah ayaa saameeyay adduunka oo dhan.
+Waxaa lagu qiyaasaa in in ka badan 44.1 milyan oo qof ay u dhinteen cudurrada la xiriira AIDS-ka tan iyo bilowgii cudurka. Sidoo kale, qiyaasaha qaar ee kiisaska la diiwaan geliyey, qiyaastii 51 boqolkiiba dadka waaweyn iyo 59 boqolkiiba carruurta uu ku dhacay AIDS-ka ayaa dhintay.
+Hargab/Influenza
+Faafida hargabka ee 1918 (sidoo kale loo yaqaan H1N1) waxaa lagu qiyaasaa inay dishay inta u dhaxaysa 50 iyo 100 milyan oo qof adduunka oo dhan. Waxay ahayd mid ka mid ah masiibada ugu dhimashada badan taariikhda aadamaha, oo si xawli ah ugu faafay qaaradaha kala duwan, bulshadana si baaxad leh u saameeyay.
+Pneumonia waxay saamaysaa qiyaastii 10% carruurta iyo 30% dadka waaweyn sannad kasta. Cudurkani wuxuu saameeyaa in ka badan shan milyan oo qof sannadkii wuxuuna sababaa ku dhawaad shan boqol oo kun oo dhimasho ah.
+Daacuun
+Dhimashada Madow waxay ahayd mid ka mid ah cudurrada faafa ee ugu dhimashada badan taariikhda adduunka. Waxay dhacday intii u dhaxaysay 1347 iyo 1351 waxaana ku dhintay dad lagu qiyaasay 75 milyan, inkasta oo qiyaasaha qaar ay tirada ku sheegeen 200 milyan. Sida laga soo xigtay ilo kala duwan, wakhtigaas, dadka adduunka ku nool waxay ahaayeen ilaa 450 milyan, ku dhawaad kala bar dadka reer Yurub ayaa ku baaba'ay.
+Cudurkan ayaa si xawli ah ugu faafay ganacsatada iyo dadka safarka ah ee sii mara dekedaha Sicilian ee u socda Yurub. Waxaa sababay bakteeriya loo yaqaano bubonic plague, waxaana loo bixiyay magaca "Dhimashada Madow" sababtoo ah calaamadaha madow ee ka soo muuqday jirka dhibbanayaasha.
+Furuq
+Furuqa waxa lagu qiyaasaa in uu dilay dad lagu qiyaasay 300 oo milyan oo qof qarnigi 20aad oo keliya, iyo boqolaal milyan oo kale sannadihii ka horeeyay. Cudurka waxaa keena fayraska loo yaqaano variola virus, kaas oo ah mid aad u faafa oo keeni kara dhimasho ilaa 30 boqolkiiba dadka uu ku dhaco.
+Furuqu waxa uu ahaa mid ka mid ah cudurrada dilaaga ah ee soo mara taariikhda bini'aadamka, laakiin warka wanaagsan ayaa ah in si guul leh looga cirib tiray adduunka 1980kii.
+Markii ugu dambeysay ee cudurkaan dilaacay waxaa lagu arkay Soomaaliya sanadkii 1977-kii.
+Qaaxo
+Qaaxadu (TB) waxa lagu qiyaasaa in ay dishay in ka badan 1 bilyan oo qof taariikhda aadamaha. Cudurka waxaa keena bakteeriyada loo yaqaan Mycobacterium tuberculosis, taasoo inta badan weerarta sambabada waxayna ku faaftaa hawada marka qof qufaco, hindhiso ama hadlo.
+Qaaxadu waa cudur qadiimi ah, waxa ay jirtay tobanaan sano, waana sababta dhimashadu u badatay, gaar ahaan wakhtiyadii hore, cadaymo muujinaya xitaa waxa laga helay maydadka dadka ee Masar, ee la ilaalinayay ilaa 2400 oo sano. Taasi waxay ku tusinaysaa in cudurkani uu jiray kumannaan sano, isla markaana uu ku sii siqayay bulshooyin kala duwan oo adduunka ah in kasta oo la soo saaray dawo casri ah.
+Malaariyo
+Duumadu waa cudur muddo qarniyo ah khatar ku ahaa aadanaha. Inkasta oo mararka qaarkood la sheego in ay dishay kala bar dhammaan dadkii ku noolaa dunida, haddana hadalkani wuxuu u muuqdaa mid buunbuunin ah, maadaama ay runtu tahay in dad badan oo badan ay "khatar ku jireen" marka loo eego dhab ahaantii u dhintay cudurka.
+Cudurkan ayaa waxaa sababa dulinnada Plasmodium oo ay gudbiso kaneecada Anopheles, si wanaagsan looma fahmin ilaa 1897-kii markii la ogaaday sababta. Intaa ka hor, duumada ayaa sababaysay dhimasho badan iyadoo aan la fahmin sababta dhabta ah.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/90d1/live/ec7ac740-5f39-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a5cd/live/237b7360-6553-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2c96/live/bd99f610-5ec8-11f1-9a1b-293f5ae3cc4e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d8eb/live/3e972c90-5f16-11f1-b047-217c8e47e828.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6a5e/live/1db18200-651f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.c7v9pv1mpllo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac7v9pv1mpllo]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Todobada%2520xanuun%2520ee%2520ugu%2520halista%2520badan%2520dunida]&amp;x11=[2026-06-03T10%3A51%3A55.021Z]&amp;x12=[2026-06-03T10%3A51%3A55.021Z]&amp;x13=[Health~World%2BHealth%2BOrganization%2B(WHO)]&amp;x14=[c4794229-7f87-43ce-ac0a-6cfcd6d3cef2~e7f068e4-c41a-448c-9efc-769ef0ee1803]&amp;x17=[Health~World%2BHealth%2BOrganization%2B(WHO)]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4b24/live/538e8720-5f2e-11f1-9b94-1bf27e494d9e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/171f/live/72434860-64e0-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c933/live/330e86a0-ecae-11f0-ae8e-9b7561ed1466.jpg.webp

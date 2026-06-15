@@ -1,0 +1,170 @@
+URL        : https://www.bbc.com/sport/northern-ireland
+TITLE      : Northern Ireland Sport - latest NI sports news - BBC Sport
+SCRAPED    : 2026-06-11T15:45:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (543 words, 135 lines)
+MEDIA      : 77 images
+────────────────────────────────────────────────────────────
+
+Northern Ireland Sport
+Canoeing couple chase Olympic dream together
+BBC Sport NI speaks to canoe slalomists Jake and Georgina Cochrane, who are chasing 2028 Olympic qualification after getting married in 2024.
+- Attribution
+- Posted33 minutes ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted1 day ago
+Shorts
+Northern Ireland men's national team
+Northern Ireland men's national team
+Northern Ireland end international window with defeat in France
+Build-up to Northern Ireland's June friendlies with Guinea and France
+- AttributionFootball
+- AttributionIrish Football
+- AttributionFootball
+- AttributionIrish Football
+More top stories
+- Attribution
+- Posted23 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+GAA
+GAA
+Latest All-Ireland Championship news
+The latest GAA news and reaction as the championships get under way
+- AttributionGaelic Games
+- AttributionGaelic Games
+- AttributionGaelic Games
+- AttributionGaelic Games
+- AttributionGaelic Games
+Watch and listen
+Highlights: Switzerland sweep aside Northern Ireland. Video, 00:02:44
+Watch highlights as group winners Switzerland finish their World Cup qualifying campaign with a 2-1 win over Northern Ireland in Lurgan.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted5 days ago
+- AttributionBBC Sounds
+- Available for over a year
+- Attribution
+- Posted3 June
+- AttributionBBC Sounds
+- Available for over a year
+Irish rugby
+Irish rugby
+Leinster book place in URC final against Bulls
+News, views and reaction from the world of Irish rugby
+More top stories
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+Features
+How Taylor finally landed dream Croke Park swansong
+Katie Taylor says "I'm definitely going to have to hold back the tears" when she walks out for her final professional fight at Croke Park in Dublin on 5 September.
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted6 days ago
+More to explore
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+The best of BBC Sport Northern Ireland
+- AttributionBBC Sounds
+- Attribution
+- Posted17 May
+- Attribution
+- Posted9 May
+- Attribution
+- Posted10 April
+North West 200
+North West 200
+Round-up of action from the Isle of Man TT
+Follow the latest news from the North West 200
+Follow the Irish League with BBC Sport NI
+Follow the Irish League with BBC Sport NI
+Latest from the Irish Premiership
+News, views and reaction from the Irish Premiership
+- AttributionIrish Football
+- AttributionIrish Football
+- AttributionIrish Football
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f930/live/569d5470-6044-11f1-89a3-d1f559421220.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/554e/live/24472f70-64b1-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5001/live/551dffd0-6357-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a082/live/83f82bc0-6440-11f1-b2d1-a5b179e0f0d4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/334b/live/cbac4070-605b-11f1-8ab0-f1251918eb6f.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/94c5/live/a3132480-6281-11f1-86be-0da436fa9788.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e713/live/8a4fc290-6381-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/145e/live/8f3ca5b0-644a-11f1-b85d-d958efe4702d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/64c1/live/43833060-6113-11f1-99e4-a11735b72dcc.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e132/live/abf71a70-61e1-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2406/live/9eab42e0-64b8-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2bcf/live/bd6e62f0-611d-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2de2/live/3064b450-6347-11f1-81a3-11c500fa26e7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1599/live/7f2ac740-60f5-11f1-bb63-4f1168d17ecf.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0d10/live/1c0cbb80-6386-11f1-879b-b760f5eafe73.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b43e/live/32ce1ee0-5f44-11f1-ae51-c396b5163a64.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7fbc/live/5a5c3500-64d5-11f1-aa53-952ce05f4e6c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/edd0/live/28bbc5b0-6403-11f1-aa5c-5fd45cb1088c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7ea/live/dc8faed0-63f4-11f1-abe1-f36e5ae3bba8.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9169/live/ac83a920-6017-11f1-8599-9bb939e0da6c.jpg
+  ... and 57 more

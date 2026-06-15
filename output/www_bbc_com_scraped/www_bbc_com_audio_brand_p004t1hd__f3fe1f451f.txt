@@ -1,0 +1,52 @@
+URL        : https://www.bbc.com/audio/brand/p004t1hd
+TITLE      : BBC Audio | Witness History
+SCRAPED    : 2026-06-11T14:59:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (187 words, 23 lines)
+MEDIA      : 12 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Witness History
+History told by the people who were there. For nine minutes every weekday, Witness History takes you back to moments which have shaped our world.
+Episodes (2768 available)
+In 1897, Paul Shishkoff lived next door to the Russian playwright Anton Chekhov.
+11 mins
+In 1937 some of the 20th Century's best known Surrealist artists are on holiday in France
+11 mins
+In 1978, Rostropovich lost Soviet citizenship for “unpatriotic activity”
+11 mins
+In 1964, Nelson Mandela was put in the maximum security prison on Robben Island
+10 mins
+In March 1994, the first Inspector Montalbano mystery, The Shape of Water, was published
+11 mins
+How mass student demonstrations in May 1989 led to bloodshed in Beijing
+9 mins
+In 1963, a giant sculpture of a Scotsman began one of the country's quirkiest phenomena
+11 mins
+In 1996, Ireland launched its first television channel broadcasting exclusively in Irish
+9 mins
+In the 1950s, a journalist recorded hours of interview with the Nazi Adolf Eichmann
+10 mins
+In 1997, Titanic - one of the most successful films in movie history – was made in Mexico
+10 mins
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk54fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkt7t8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl7wr7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kt82cw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njvhd3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlgkf2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm6qr0.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkz1sj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nky37g.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfmk6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nn9m5f.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/travel/tags/photography
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:50:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (243 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Photography4 days agoWhen deep sea creatures rise to the surfaceWhen photographer Jialing Cai plunged into the ocean in the dead of night, she found creatures of the deep had risen up to meet her.4 days ago4 days agoStudent photographer challenges health stereotypesPoppy Bellamy wants her work to challenge the stereotype that "youth equates good health".4 days ago4 days agoElephants came to say 'goodbye' to dying mumAhead of an exhibition, Peter Haygarth shares his story and why you should not delay your dreams.4 days ago4 days agoIn Pictures: Cricketing triumph and bubble carsA selection of photographs from across the West this week.4 days ago4 days agoBig Picture: This week's images from the SouthThe best images sent to us from Berkshire, Dorset, Hampshire, the Isle of Wight and Oxfordshire.4 days ago4 days agoThe Week in Pictures: PeterboroughAn exhibition in yarn has opened and we meet a super-volunteer. We'd love to see your pictures.4 days ago6 days agoHidden wildlife emerges in cyclist photo challengePictures of a parakeet, a mouse, a deer, a pigeon and a fox were selected as the top five entrants.6 days ago6 days agoYour pictures of Scotland: 29 May - 5 JuneA selection of photographs submitted to BBC Scotland News from around the country this week.6 days ago8 days agoWinners: World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.8 days ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8f3a/live/9d4baf30-5e9f-11f1-9c69-5be5e9be5821.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c78/live/4b24b0b0-6554-11f1-b1db-af71d47507d6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ada5/live/b384e5f0-60e3-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nphm98.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq429f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/be69/live/1605c9b0-5e87-11f1-aae6-bbe5eed192d8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6e4b/live/e205a5f0-60c9-11f1-9097-edbd0b377c29.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cc8e/live/62922470-60c3-11f1-ba0c-494087e54831.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b847/live/59d98ac0-5fe3-11f1-a292-23ac7fbac375.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

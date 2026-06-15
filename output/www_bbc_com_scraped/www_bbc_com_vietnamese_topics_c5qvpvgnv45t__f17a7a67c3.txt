@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/vietnamese/topics/c5qvpvgnv45t
+TITLE      : Buôn ma túy - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (528 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Buôn ma túy
+Vụ nổ súng giết người tại TP HCM: Lời khai của nghi phạm hé lộ cuộc chiến băng đảng Úc
+26 tháng 5 năm 2026
+'Họ giết bạn, hoặc bạn tự kết liễu mình': hồi ức về nơi cartel Mexico 'thủ tiêu' nạn nhân
+9 tháng 4 năm 2026
+3:38
+Video,
+Thành phố Mexico biến thành chiến trường vì thanh toán giữa các băng đảng
+, Thời lượng 3,38
+27 tháng 2 năm 2026
+Băng đảng ma túy Mexico trả thù, rủi ro bạo lực leo thang
+26 tháng 2 năm 2026
+Mexico chìm trong 'tro tàn và đổ nát' sau cái chết của ông trùm El Mencho
+24 tháng 2 năm 2026
+'Địa ngục trần gian': Trung tâm giam giữ ông Nicolás Maduro ở New York có gì?
+6 tháng 1 năm 2026
+Nhà Trắng đổi diễn ngôn vụ tấn công tàu 'chở ma túy' ở Caribe ra sao?
+4 tháng 12 năm 2025
+Quân đội Venezuela có thể đáp trả thế nào nếu Mỹ tấn công?
+30 tháng 11 năm 2025
+Trump cảnh báo 'không phận đóng', Venezuela lên án 'lời đe dọa thực dân'
+30 tháng 11 năm 2025
+Tổ chức Cartel de los Soles mà Hoa Kỳ liệt vào danh sách khủng bố là ai?
+25 tháng 11 năm 2025
+Tại sao Thái Lan tăng cường quân đội ở biên giới Thái-Lào?
+7 tháng 5 năm 2025
+Từ sào huyệt băng đảng Mexico đến đường phố Mỹ: BBC theo dấu fentanyl bị ông Trump áp thuế
+15 tháng 3 năm 2025
+Cựu Tổng thống Philippines Duterte bị giam giữ ở Hà Lan sau khi bị ICC bắt giữ
+13 tháng 3 năm 2025
+Vì sao cựu Tổng thống Philippines Duterte bị bắt?
+11 tháng 3 năm 2025
+Donald Trump ‘sẽ áp thuế lên Trung Quốc vào ngày đầu tiên’, điều này có nghĩa như thế nào?
+26 tháng 11 năm 2024
+Con trai El Chapo giúp Mỹ bắt trùm ma túy khét tiếng 'El Mayo' như thế nào?
+28 tháng 7 năm 2024
+Tiệc ma túy ở Đài Loan, 64 người Việt bị bắt
+2 tháng 7 năm 2024
+'Những kẻ trồng cần sa đổ hàng tấn đất trong phòng ngủ của tôi'
+24 tháng 6 năm 2024
+Hàn Quốc bố ráp căn cứ quân sự Mỹ và bắt nghi phạm dính dáng ma túy
+21 tháng 9 năm 2023
+Tàu ngầm buôn lậu cocaine hé lộ cuộc khủng hoảng ma túy ở châu Âu
+22 tháng 4 năm 2023
+New Zealand bắt lô hàng ma túy lớn nhất trên biển
+8 tháng 2 năm 2023
+1:38
+Video,
+Cảnh sát triệt hạ 'siêu băng đảng' ma túy
+, Thời lượng 1,38
+1 tháng 12 năm 2022
+Ấn Độ: Cảnh sát 'đổ lỗi' chuột ăn hết 200kg cần sa bị thu giữ
+24 tháng 11 năm 2022
+Cựu cảnh sát trưởng Thái Lan phạm tội giết người
+8 tháng 6 năm 2022
+Page
+1
+của
+2
+1
+2
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e72/live/6ca99370-0166-11f0-b50e-9d086302645f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3b4/live/76460f20-ead2-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4bf/live/ce567c80-3823-11ef-bbe0-29f79e992ddd.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ad7/live/4db9f480-ffc4-11ef-8c3d-b7dcc7510cb1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e0c1/live/69271a70-8a81-11f0-b4ed-15140726731b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6a6/live/10d1ede0-abad-11ef-bdf5-b7cb2fa86e10.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1bf1/live/7dbbff70-58ba-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea74/live/c22eb450-e0d5-11ed-8df1-d74cbf1089d7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0470/live/32cfb5a0-13ce-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b3c/live/af35f740-3157-11ef-a044-9d4367d5b599.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.c5qvpvgnv45t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac5qvpvgnv45t]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Bu%C3%B4n%2520ma%2520t%C3%BAy]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/925b/live/f9daf000-cd9d-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4094/production/_125323561_58c1ae56-3add-4e40-8c29-a057ea64cec3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a5ad/live/931fd540-11f6-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e27/live/41112860-fe35-11ef-b50e-9d086302645f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e18/live/d9b55a90-2b04-11f0-8f57-b7237f6a66e6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3967/live/0d78ab50-10d0-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b1e4/live/19273ac0-cdc8-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8157/live/bf94f2f0-18d0-11f1-a081-4d348790fac7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/A8F6/production/_131145234_gettyimages-1252628616.jpg.webp
+  ... and 5 more

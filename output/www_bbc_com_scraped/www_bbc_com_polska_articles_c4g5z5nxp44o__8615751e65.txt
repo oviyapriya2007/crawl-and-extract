@@ -1,0 +1,26 @@
+URL        : https://www.bbc.com/polska/articles/c4g5z5nxp44o
+TITLE      : Trump mówi, że Maduro skopiował jego taniec. Czy rzeczywiście? - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (108 words, 6 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+Trump mówi, że Maduro skopiował jego taniec. Czy rzeczywiście?
+Trump mówi, że Maduro skopiował jego taniec. Czy rzeczywiście?
+Data publikacji
+Podczas przemówienia do republikańskich członków Kongresu w Kennedy Center Trump stwierdził, że były prezydent Wenezueli Nicolás Maduro naśladował jego ruchy taneczne.
+Maduro, który został pojmany przez armię USA podczas nalotu na Caracas w nocy 3 stycznia, często pojawiał się publicznie, tańcząc — między innymi do przemówienia własnego autorstwa, zremiksowanego na latynoską muzykę house.
+Trump również lubi tańczyć, często do przeboju Village People YMCA. Jego charakterystyczny ruch taneczny — kołysanie biodrami na boki połączone z naprzemiennymi, stonowanymi uderzeniami zaciśniętymi pięściami — stał się jednym z elementów jego wieców wyborczych.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f065/live/759a0710-ebd7-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.c4g5z5nxp44o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac4g5z5nxp44o]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Trump%2520m%C3%B3wi%2C%2520%C5%BCe%2520Maduro%2520skopiowa%C5%82%2520jego%2520taniec.%2520Czy%2520rzeczywi%C5%9Bcie%3F]&amp;x11=[2026-01-07T14%3A50%3A47.097Z]&amp;x12=[2026-01-07T14%3A50%3A47.097Z]&amp;x13=[Nicol%C3%A1s%2BMaduro~Donald%2BTrump~United%2BStates~Venezuela]&amp;x14=[54f20f8d-90fb-4e4f-906a-fba871200358~78080d81-2849-497e-bc3a-bf364626456b~82857f8e-8134-462a-bb32-b7b14f4eab75~caa1642e-2b53-4005-b590-d109a61f6234]&amp;x17=[Nicol%C3%A1s%2BMaduro~Donald%2BTrump~United%2BStates~Venezuela]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81c6/live/787d83b0-59cf-11f1-94f3-bd26b0dff349.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b785/live/58390b40-034b-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1400/live/0cdc7700-fbb6-11f0-a422-4ba8a094a8fa.jpg.webp

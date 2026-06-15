@@ -1,0 +1,89 @@
+URL        : https://www.bbc.com/weather/2643743
+TITLE      : London - BBC Weather
+SCRAPED    : 2026-06-11T15:04:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (254 words, 51 lines)
+MEDIA      : 43 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Forecast - London
+Day by day forecast
+Environmental Summary
+Sunrise Sunset
+Sunrise04:44Sunset21:17Sunrise Sunset
+Sunrise04:43Sunset21:17Sunrise Sunset
+Sunrise04:43Sunset21:18Sunrise Sunset
+Sunrise04:43Sunset21:19Sunrise Sunset
+Sunrise04:43Sunset21:19Sunrise Sunset
+Sunrise04:43Sunset21:20Sunrise Sunset
+Sunrise04:43Sunset21:20Sunrise Sunset
+Sunrise04:43Sunset21:21Sunrise Sunset
+Sunrise04:43Sunset21:21Sunrise Sunset
+Sunrise04:43Sunset21:21Sunrise Sunset
+Sunrise04:43Sunset21:21Sunrise Sunset
+Sunrise04:43Sunset21:22Sunrise Sunset
+Sunrise04:43Sunset21:22Sunrise Sunset
+Sunrise04:44Sunset21:22Hour by hour forecast
+Environmental Summary
+Sunrise Sunset
+Sunrise04:44Sunset21:17Sunrise Sunset
+Sunrise04:43Sunset21:17Sunrise Sunset
+Sunrise04:43Sunset21:18Sunrise Sunset
+Sunrise04:43Sunset21:19Sunrise Sunset
+Sunrise04:43Sunset21:19Sunrise Sunset
+Sunrise04:43Sunset21:20Sunrise Sunset
+Sunrise04:43Sunset21:20Sunrise Sunset
+Sunrise04:43Sunset21:21Sunrise Sunset
+Sunrise04:43Sunset21:21Sunrise Sunset
+Sunrise04:43Sunset21:21Sunrise Sunset
+Sunrise04:43Sunset21:21Sunrise Sunset
+Sunrise04:43Sunset21:22Sunrise Sunset
+Sunrise04:43Sunset21:22Sunrise Sunset
+Sunrise04:44Sunset21:22Forecast for London
+Latest forecast from BBC London
+- Last updated15 hours ago
+- Updated Monday to Friday only
+Latest forecast for London
+Last updated 5 minutes agoToday
+This afternoon will be cloudy. A band of rain will move in from the west, but this will turn patchier and lighter later in the day. Breezy.
+Tonight
+Tonight will be breezy and largely dry with generally cloudy skies and just the odd clear break.
+Friday
+Tomorrow will have large areas of cloud and just some brief bright intervals at times. Small risk of some drizzle. Turning increasingly dry and sunny through the evening. A warm and breezy day.
+Outlook for Saturday to Monday
+Saturday will be generally dry and breezy with a mixture of variable cloud and sunny spells. Little change on Sunday but turning warmer with easing winds. Monday looks to be a warm day with lengthy sunny spells albeit some patchy cloud is likely to build in through the day.
+- Last updated5 minutes ago
+Observations for London Battersea Heliport
+- Humidity: 83%,
+- Visibility: Very Good,
+- Pressure: 1020 millibars, Rising,
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://weather-tiles-basemap.files.bbci.co.uk/basemap-2018.11.05/uk/9/256/340.jpg
+  https://weather-tiles-basemap.files.bbci.co.uk/basemap-2018.11.05/uk/9/257/340.jpg
+  https://weather-tiles.files.bbci.co.uk/2026-06-11_08:41:10/uk/cloud-prec-fog/2026-06-11-1200/9/126/171.png
+  https://weather-tiles.files.bbci.co.uk/2026-06-11_08:41:10/uk/cloud-prec-fog/2026-06-11-1200/9/128/171.png
+  https://weather-tiles.files.bbci.co.uk/2026-06-11_08:41:10/uk/cloud-prec-fog/2026-06-11-0900/9/127/171.png
+  https://weather-tiles-basemap.files.bbci.co.uk/basemap-2018.11.05/uk/9/255/341.jpg
+  https://weather.files.bbci.co.uk/weather-web-lambda-map-renderer/184/img/key/high-low.jpg
+  https://weather-tiles-basemap.files.bbci.co.uk/basemap-2018.11.05/uk/9/253/341.jpg
+  https://weather-tiles-basemap.files.bbci.co.uk/basemap-2018.11.05/uk/9/257/342.jpg
+  https://weather.files.bbci.co.uk/weather-web-lambda-map-renderer/184/img/pin.png
+  https://weather-tiles.files.bbci.co.uk/2026-06-11_08:41:10/uk/cloud-prec-fog/2026-06-11-0900/9/126/170.png
+  https://weatherwatchers.files.bbci.co.uk/weatherwatchers/static/images/0f640508-cf8d-46ac-8e51-39f72caef251/SMALL.jpg
+  https://weather-tiles.files.bbci.co.uk/2026-06-11_08:41:10/uk/cloud-prec-fog/2026-06-11-0900/9/127/170.png
+  https://weather.files.bbci.co.uk/weather-web-lambda-map-renderer/184/img/key/snow.jpg
+  https://weather-tiles-basemap.files.bbci.co.uk/basemap-2018.11.05/uk/9/253/342.jpg
+  https://weather-tiles-basemap.files.bbci.co.uk/basemap-2018.11.05/uk/9/255/340.jpg
+  https://weather-tiles.files.bbci.co.uk/2026-06-11_08:41:10/uk/cloud-prec-fog/2026-06-11-0900/9/126/171.png
+  https://weather-tiles-basemap.files.bbci.co.uk/basemap-2018.11.05/uk/9/254/340.jpg
+  https://weather-tiles-basemap.files.bbci.co.uk/basemap-2018.11.05/uk/9/256/342.jpg
+  https://weather.files.bbci.co.uk/weather-web-lambda-map-renderer/184/img/key/cloud.jpg
+  ... and 23 more
+
+[IFRAMES]
+  https://cm.g.doubleclick.net/partnerpixels?gdpr=0&amp;gpp=DBABLA~BVQqAAAAAgA.QA&amp;gpp_sid=7&amp;url=https%3A%2F%2Fwww.bbc.com%2Fweather%2F2643743

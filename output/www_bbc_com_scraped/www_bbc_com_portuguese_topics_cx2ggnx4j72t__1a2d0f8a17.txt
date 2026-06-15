@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/portuguese/topics/cx2ggnx4j72t
+TITLE      : BBC Brasil podcasts - BBC News Brasil
+SCRAPED    : 2026-06-11T15:37:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (44 words, 3 lines)
+MEDIA      : 12 images
+────────────────────────────────────────────────────────────
+
+BBC Brasil podcasts
+Conheça os podcasts da BBC News Brasil
+A BBC News Brasil oferece quatro podcasts, que podem ser ouvidos nos principais tocadores – como Spotify, Apple Podcasts, Amazon Music, Deezer e Castbox –, no nosso canal no YouTube e aqui (veja abaixo).
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/240xn/p0k13gnp.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cx2ggnx4j72t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acx2ggnx4j72t]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[BBC%2520Brasil%2520podcasts]
+  https://ichef.bbci.co.uk/images/ic/240xn/p0jsx1gc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0cx5mv5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0npft0y.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0npfl6g.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a54d/live/f814a360-2cde-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0npfqm5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/561c/live/205ad970-2cdf-11f1-a79a-77e93010d956.png.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0npfkn9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/202e/live/36ea56a0-2ceb-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/9135/live/d93eb530-fb47-11ef-896e-d7e7fb1719a4.png.webp

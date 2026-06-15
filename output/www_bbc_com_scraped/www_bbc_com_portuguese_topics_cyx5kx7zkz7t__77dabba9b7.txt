@@ -1,0 +1,124 @@
+URL        : https://www.bbc.com/portuguese/topics/cyx5kx7zkz7t
+TITLE      : Europa - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (482 words, 89 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Europa
+Os megabanquetes 'patrióticos' no centro de disputa entre direita e esquerda na França
+6 junho 2026
+Rússia faz um dos maiores ataques à Ucrânia em meses e deixa rastro de mortes e destruição em várias cidades
+2 junho 2026
+O experimento na Holanda que transformou santuário de animais em campo de extermínio
+1 junho 2026
+Em busca do soldado Tom: a solução do mistério do prisioneiro de guerra soviético da 2ª Guerra Mundial
+23 maio 2026
+2:21
+Vídeo,
+O país que fatura trilhões com petróleo - e tem 98% de energia renovável
+, Duration 2,21
+12 maio 2026
+O paradoxo da Noruega, país que ganha bilhões com aumento do petróleo mas o consome cada vez menos
+1 maio 2026
+A prisão em Dubai do homem que comandava império de drogas na Europa
+1 maio 2026
+De volta ao lápis e papel: por que as escolas da Suécia estão reduzindo o ensino digital
+19 abril 2026
+Europa pode ter combustível de aviação só para as próximas semanas, e companhias começam a cancelar voos
+17 abril 2026
+Alemanha cria mecanismo de busca para saber se ancestrais eram nazistas
+15 abril 2026
+O que a derrota de Viktor Orbán na Hungria significa para Putin, Ucrânia e o resto da Europa
+14 abril 2026
+O cofre nos EUA que guarda toneladas de barras de ouro de vários países – e por que europeus querem tirá-las de lá
+12 abril 2026
+Por que a Alemanha busca trabalhadores imigrantes — e onde está encontrando
+29 março 2026
+Mísseis iranianos podem alcançar capitais europeias como Londres ou Paris?
+24 março 2026
+Como cautela de aliados dos EUA mostra que não há solução rápida para crise com Irã aberta por Trump
+16 março 2026
+As novas (e avançadas) armas que podem determinar o rumo da guerra entre Rússia e Ucrânia, que completa 4 anos
+17 fevereiro 2026
+Pressão de Trump e aumento da militarização provocam divisões na Europa
+17 fevereiro 2026
+O espetacular roubo multimilionário na Alemanha que ninguém notou
+15 fevereiro 2026
+Como os brasileiros podem ser afetados com a eleição de novo presidente de Portugal
+9 fevereiro 2026
+Candidato socialista vence direita radical e é eleito presidente de Portugal
+8 fevereiro 2026
+Nova trincheira na Europa: como partidos tradicionais de Portugal correm para barrar avanço da direita radical na eleição presidencial
+7 fevereiro 2026
+Por que a direita radical da Europa está se afastando de Trump
+4 fevereiro 2026
+A polêmica proposta de reduzir maioridade penal para 13 anos na Suécia
+28 janeiro 2026
+Como crise da Groenlândia faz Europa endurecer sua postura com Trump
+22 janeiro 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a98d/live/230a6320-536d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5234/live/adb6e4b0-0590-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b9e8/live/6a6801a0-0511-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f521/live/30b2ab10-214d-11f1-8771-8f3ba04352de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9684/live/3faa2530-26d9-11f1-97e8-e56f64304680.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cyx5kx7zkz7t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acyx5kx7zkz7t]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Europa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1555/live/457bb460-5e47-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b2c/live/f37f8f20-3848-11f1-acc5-135ce9d317ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/203a/live/052444b0-48a6-11f1-90e6-350a323e11ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9095/live/97688110-fb71-11f0-b7fd-f5e7f9ed0815.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bb0/live/cb5e57a0-fc7b-11f0-b9c1-0d3cbd49d190.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f2b8/live/95806410-36a1-11f1-b2fb-538d90d10f11.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4115/live/74c94e90-374f-11f1-8a34-6b2c37f4bef9.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a306/live/302b23b0-f69c-11f0-a917-d3d793525367.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/165e/live/0f6831b0-b059-11f0-b20a-936c1d71916e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/53d7/live/472f0520-25dd-11f1-965f-2f5aaeeadad7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd4d/live/5618aed0-44df-11f1-9659-db7deca6dd11.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c07/live/ce7d8630-4e02-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4ce/live/85c83cd0-0bd8-11f1-b7e1-afb6d0884c18.jpg.webp
+  ... and 5 more

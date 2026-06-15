@@ -1,0 +1,118 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c2dwqdy81y1t
+TITLE      : Itoophiyaa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (342 words, 83 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Fuula kan ammaa,
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Fuula kan ammaa,
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Haati warraa Artist Haacaaluu Hundeessaa waa'ee badhaasa 'Hachalu Award' baranaa maal jette?
+Sa'aatii 5 dura
+'Duraanis araara labsaan ture, hamman lubbuun jiruttis araarattin amana'- Yaayyaa Bashir
+10 Waxabajjii 2026
+Baajanni manni maree ministeerotaa barana dhiyeesse waa'ee diinagdee Itoophiyaa maal akeeka?
+10 Waxabajjii 2026
+Bajanni mootummaa federaalaa Itoophiyaa bara 2019 birrii tiril. 2.3 akka ta'u dhiyaate
+9 Waxabajjii 2026
+Pireezidantiin Afrikaa Kibbaa tarkaanfii godaantota seeraan alaa irratti fudhatamu himan
+8 Waxabajjii 2026
+Pirezidantiin Ertiraa ji'oota keessatti yeroo lammataaf gara Kaayiroo imale
+8 Waxabajjii 2026
+Dargaggoo damee muuziqaa Itoophiyaatti hedduu hin beekamneen beekamuuf dhama'aa jiru
+7 Waxabajjii 2026
+Haleellaan shororkaa finxaaleyyii keessaa fi alaan Itoophiyaatti yaalame fashalaa'eera- Min. Nagaa
+6 Waxabajjii 2026
+'Bu'aan filannoo diraamaa dursee hojjetamedha yaadi jedhu dhugaarraa kan fagaatedha'
+5 Waxabajjii 2026
+Ajjeefamuun abbaa seeraa 'Sirna Haqaarratti haleellaa jabaa raawwatamedha'
+5 Waxabajjii 2026
+Waancaa Addunyaa 2026 waan beekuu qabdan
+5 Waxabajjii 2026
+'Ajjeechaa Arsiitti tibbana mudateef mootummaafi WBOn quba walitti qaban'
+4 Waxabajjii 2026
+Dhimma filannoorratti atakaaroo keessa kan jirtu Somaaliyaatti, masaraa mootummaa dhiyootti dhukaasni dhaga'ame
+3 Waxabajjii 2026
+Gamtaan Afrikaa fi IGAD waa'ee filannoo Itoophiyaa maal jedhan?
+3 Waxabajjii 2026
+WBO uggura geejjibaa filannoo gufachiisuuf labsuu hime kaase jedhe
+3 Waxabajjii 2026
+Patiriyaarkiin Bataskaana Ortodoksii Itoophiyaa fi WBOn ajjeechaa Arsiirratti yaada kennan
+3 Waxabajjii 2026
+US buufatashee viizaa Afrikaa heddu cufte, kan Finfinnee garuu itti fufa
+2 Waxabajjii 2026
+Filannoo marsaa 7ffaa Itoophiyaa kaleessa gaggeefame akkamiin xumurame?
+2 Waxabajjii 2026
+Kantiibaan Finfinnee ummanni madda aangoosaa kan ta'e sagaleesaa qisaasessuu hin qabu jedhan
+1 Waxabajjii 2026
+Qophiin ummanni keenya sirna ofii ijaarrachuuf qabu adda -MM Abiy
+1 Waxabajjii 2026
+Waancaa Addunyaa 2026: Ramaddii, sagantaa taphaafi qabxii kallattiin
+1 Waxabajjii 2026
+Boordiin Filannoo sagaleen kennuun hamma halkan sa'atii 6tti itti fufa jedhe
+IJOO
+1 Waxabajjii 2026
+Waa'ee Filannoo Biyyaalessaa Itoophiyaa qabxiilee ijoo shan
+1 Waxabajjii 2026
+Page
+1
+Keessaa
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8a4/live/17540200-5d7e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f448/live/e4c93e20-609a-11f1-a625-459074d61b7b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fce2/live/052d2f00-5f47-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f861/live/c20ab5a0-5d73-11f1-860b-7bba4d9031fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b0b/live/73af0a50-60e3-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2dc1/live/85a32200-5d00-11f1-9dbd-c1cee1747804.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e5c/live/88425790-5f69-11f1-94f2-15925644642f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e40/live/dd8b7450-61cd-11f1-8c97-a551be738222.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a1c/live/edc0c970-6497-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ed0/live/7f68ba70-5e5f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a55/live/f82e8600-5e4c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c8e/live/c066a6d0-5f19-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/930f/live/affe8ff0-64b5-11f1-bedc-d9888df33c20.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c2c2/live/bfc38600-5f3a-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/166b/live/194f01e0-6314-11f1-aecd-df176a37a192.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3674/live/81f68240-52cf-11f1-b682-cf91850925ea.jpg.webp
+  ... and 5 more

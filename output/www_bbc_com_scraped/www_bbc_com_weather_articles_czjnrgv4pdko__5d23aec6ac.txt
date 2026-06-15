@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/weather/articles/czjnrgv4pdko
+TITLE      : RSS Feeds from BBC Weather - BBC Weather
+SCRAPED    : 2026-06-11T15:04:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (219 words, 11 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+RSS Feeds from BBC Weather
+- Published
+What are RSS feeds?
+RSS (Really Simple Syndication) is a method of distributing and sharing web content in a standardised, machine-readable format. You can view feeds from various sources in one location as soon as they're published without having to visit the content-publisher's website.
+Which RSS feeds are available from BBC Weather?
+BBC Weather provides RSS feeds for 3-day forecasts as well as observations data for a number of global locations.
+For example, the feeds for Manchester are:
+If you want to find the RSS feed for a particular weather location, simply search for the location on the BBC Weather website and go to the appropriate forecast location page. Then copy and insert the page url's seven-digit number into either RSS example above (replacing the existing example seven-digit number for Manchester).
+Terms of Use
+If you use BBC Weather's RSS feeds on your own website, we require that the proper format and attribution is used wherever BBC Weather content appears. The attribution text should read "BBC Weather" or "bbc.co.uk/weather". You may not use any BBC logo or other BBC trademark.
+We reserve the right to prevent the distribution of BBC Weather content and the BBC does not accept any liability for its feeds. Please see our Terms of Use for full details.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a5a2/live/dbe0e370-4a25-11f1-bfb3-af42b3144659.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cf0d/live/6c618fa0-3da4-11f1-bd52-e755d604ece4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cf96/live/b9dbcd80-6366-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6b09/live/8523f140-63e2-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f61/live/4ed67d70-5da6-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ecc4/live/9713ed90-2da7-11f1-a79a-77e93010d956.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4178/live/1765a3b0-5dca-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ea9f/live/0b0c1e00-58e3-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a036/live/7863cf80-6567-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5ca9/live/08c076b0-60ee-11f1-acd9-7b559af29f5d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e170/live/b13aa840-5b87-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0907/production/_130511320_weatheroverview-devicecluster-june2017.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2568/live/4a93dda0-5d99-11f1-b199-9da46582c1b0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/77c9/live/069c20e0-64f0-11f1-a1ac-711fb29896f6.jpg

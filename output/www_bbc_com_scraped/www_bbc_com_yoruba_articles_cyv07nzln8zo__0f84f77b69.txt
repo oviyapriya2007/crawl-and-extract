@@ -1,0 +1,60 @@
+URL        : https://www.bbc.com/yoruba/articles/cyv07nzln8zo
+TITLE      : Àwọn agbébọn ṣíná ìbọn bolẹ̀ nígboro South Africa, èèyàn méjìlá kú, mẹ́sàn-án farapa - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (513 words, 25 lines)
+MEDIA      : 30 images
+────────────────────────────────────────────────────────────
+
+Àwọn agbébọn ṣíná ìbọn bolẹ̀ nígboro South Africa, èèyàn méjìlá kú, mẹ́sàn-án farapa
+O kere tan, eeyan mejila lo di oloogbe lojiji lọjọ Iṣẹgun, ọjọ kẹsan-an oṣu Kẹfa ọdun 2026 yii, nigba ti iro ibọn bẹrẹ si i dun lakọlakọ nigboro Johannesburg, lorilẹede South Africa.
+Ileeṣẹ ọlọpaa South Africa fidi eyi mulẹ.
+Yatọ si awọn to ku, awọn eeyan mẹsan-an mi-in tun farapa lagbegbe Cleveland to ti waye,ni Johannesburg .
+Ileeṣẹ ọlọpaa kede pe wọn ti n dọdẹ awọn to wa nidii iṣẹlẹ naa.
+Ki lo fa ibọn yinyin nigboro?
+Ninu atẹjade ileeṣẹ ọlọpaa ilẹ South Africa ni wọn ti ṣalaye nipa iṣẹlẹ naa pe:
+"Ṣadeede ni awọn afurasi kan yabo agbegbe naa, wọn si bẹrẹ si i lọ lati ibi kan sibi kan.
+"Awọn afurasi ti iye wọn ju mẹwaa lọ ni a gbọ pe mọto Toyota funfun kan ja kalẹ nitosi ile epo kan ni Cleveland.
+" Bi wọn ṣe n rin kiri adugbo ni wọn n yinbọn si awọn olugbe ibẹ ti wọn ba ti ri nibikibi ti wọn ba ti ri wọn ki wọn too sa lọ pẹlu ọkọ ti wọn gbe wa."
+"Ọkunrin mẹjọ ati obinrin mẹta ni wọn ku lẹsẹkẹsẹ nibi ti wọn ti yinbọn fun wọn, nigba ti ọkunrin kan pada ku sile iwosan ti wọn gbe e lọ latari ọta ibọn to ba a."
+Eyi mu onka awọn to ku naa jẹ mejila gẹgẹ bi akọsilẹ awọn agbofinro.
+Bakan naa ni wọn gbe eeyan mẹsan-an mi-in lọ sile iwosan, lẹyin ti wọn fara kaasa ọta ibọn.
+Lori idi ti awọn to yinbọn ọhun ṣe ya wọlu, awọn ọlọpaa sọ pe awọn ko ti i le sọ idi kan pato to mu wọn pa awọn ẹni ẹlẹni.
+Wọn ni lara iwadii tawọn n ṣe naa niyẹn.
+South Africa jẹ ọkan lara awọ ilu ti ipaniyan ibẹ pọ ju lagbaaye
+Gẹgẹ bi akọsilẹ ṣe fi han, orilẹede South Africa wa lara awọn ilu ti wọn ti n pa eeyan ju lagbaaye.
+O kere tan, eeyan ọgọta (60) ni wọn ni wọn n pa nipa ifọnna-fọnṣu lojiji lojumọ.
+Eyi yatọ gedegbe si pipa awọn ajeji to maa n sabaa ṣẹlẹ lorilẹede naa.
+Ibọn yinyin fawọn eeyan nibi ti wọn ba ti jokoo faaji maa n saba waye lorilẹede naa.
+Iwa jagidigijagan tabi ija ti ẹnikan ba ti ba ẹnikeji rẹ ja tẹlẹ ni akọsilẹ sọ pe o maa n fa a ti wọn fi saba maa n pa ara wọn ju.
+Ni ti ọjọ Iṣẹgun yii, awọn ọlọpaa ibẹ sọ pe nnkan bii aago mẹwaa kọja iṣẹju mẹwaa alẹ ni awọn gbọ nipa ikọlu naa, tawọn si debẹ.
+Lọdun to kọja, eeyan mẹsan-an ni wọn pa ninu ibọn yinyin to waye nile ọti kan ni Johannesburg.
+O to ibọn miliọnu mẹta ti awọn to ni wọn ti gba iwe aṣẹ lati lo wọn ni South Africa, o si fẹrẹ to iye onka ija bayii naa ti ofin ko faaye gba wọn lati lo to wa lọwọ awọn kan.
+Onka yii wa ninu akọsilẹ Gideon Joubert, lati ẹgbẹ awọn to ni ibọn ni South Africa (South African Gunowners' Association).
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/581a/live/03d78150-63ed-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e8de/live/66dae2d0-64c2-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f629/live/98107050-64ad-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  ... and 10 more

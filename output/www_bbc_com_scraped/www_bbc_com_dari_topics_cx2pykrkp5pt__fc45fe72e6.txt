@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/dari/topics/cx2pykrkp5pt
+TITLE      : تغییرات اقلیمی - BBC News دری
+SCRAPED    : 2026-06-11T15:44:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (411 words, 81 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+دری
+مشاهده محتوا
+صفحه اول
+ببینید
+بشنوید
+صفحه ها
+صفحه اول
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+تغییرات اقلیمی
+روز جهانی محیطزیست؛ مردم از روستا مهاجر و شهرها هم هر روز آلودهتر میشوند
+۵ جون ۲۰۲۶
+وقتی زباله به فرش و فرصت شغلی تبدیل میشود
+۵ جون ۲۰۲۶
+افغانستان در تابستان امسال تحت تأثیر پدیده «النینو» قرار خواهد گرفت
+۴ جون ۲۰۲۶
+در دمای ۴۷ درجه «باندا» صبح و شب معنایی ندارد؛ یک روز در گرمترین نقطه هند
+۲ جون ۲۰۲۶
+رونق کولرهای دستساز در قندهار همزمان با افزایش دما
+۳۱ می ۲۰۲۶
+روز جهانی کچالو؛ چه کسی کچالو را به افغانستان آورد؟
+۳۰ می ۲۰۲۶
+سیل و طوفان در افغانستان چندین کشته و خسارات گسترده به جا گذاشته است
+۲۲ می ۲۰۲۶
+نگرانی دهقانان افغان از شیوع ملخ و کفشک؛ وزارت زراعت حکومت طالبان: خسارت جدی نیست
+۱۶ می ۲۰۲۶
+ملل متحد از تشدید بحران آب و دو برابر شدن میزان خشکسالی در افغانستان خبر داد
+۱۵ می ۲۰۲۶
+ریاست محیط زیست بدخشان از کاهش ۵۳ درصدی آهوی رنگ خبر داد
+۱۵ می ۲۰۲۶
+حوادث طبیعی در افغانستان همچنان قربانی میگیرد؛ ۹ نفر در شبانهروز گذشته جان باختند
+۱۱ می ۲۰۲۶
+تجلیل از ۱۰۰ سالگی دیوید اتنبرو؛ ده مستند برتر او که باید دید
+۹ می ۲۰۲۶
+بارندگیهای اخیر، دشتهای ولسوالی شیرینتگاب را پوشیده از شقایق کرد
+۲ می ۲۰۲۶
+آیا تغییرات اقلیمی مانع بلندتر شدن قد انسانها خواهد شد؟
+۳۰ اپریل ۲۰۲۶
+آیا میتوانیم بیابانها را سبز کنیم؟
+۲۲ اپریل ۲۰۲۶
+حکومت طالبان میگوید برنامه احیای جنگلهای کنر و بدخشان به هزینه ده میلیون دالر آغاز شد
+۱۸ اپریل ۲۰۲۶
+2:04
+ویدیو,
+سیلاب در افغانستان جان بیش از ۱۲۰ نفر را گرفت
+, مدت 2,04
+۷ اپریل ۲۰۲۶
+افغانستان درگیر موج جدید بارندگی؛ برف بهاری موجب انسداد راهها و خسارت به کشاورزان شد
+۳ اپریل ۲۰۲۶
+شمار قربانیان سیل افغانستان به ۴۲ نفر افزایش یافت
+۳۱ مارچ ۲۰۲۶
+افغانستان در هشت ماه به ارزش بیشتر از ۶۰۰ هزار دالر ریگ وارد کرده است
+۲۱ فبروری ۲۰۲۶
+آیا آسمان برای همیشه آبی خواهد بود؟
+۱۹ فبروری ۲۰۲۶
+مردم محل در تخار: جنگلها «تاراج شدند»؛ مقام محلی طالبان: کار افراد استفادهجو است
+۵ فبروری ۲۰۲۶
+یک مزرعه آلمانی ۴ میلیون کیلوگرام کچالو را، رایگان به مردم توزیع میکند
+۳۰ جنوری ۲۰۲۶
+«برف بام تان را روی بام ما بینداز!»؛ کارزار ذخیره کردن برف در افغانستان
+۲۹ جنوری ۲۰۲۶
+صفحه
+1
+از
+2
+1
+2
+بعدی
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e91/live/7008acd0-5cec-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f6cb/live/9d9e6940-4618-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d50d/live/72e39930-0c0e-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2568/live/4a93dda0-5d99-11f1-b199-9da46582c1b0.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/73d6/live/8bf25f20-fd30-11f0-890b-55ca0a00c59d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e50/live/d7af1860-5c33-11f1-ac55-b323309b5bd7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f78/live/bd37e6f0-3b3c-11f1-a827-2193bcf4d852.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8999/live/73b5c970-4d4d-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a55/live/a82b3f10-fcfc-11f0-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/60a2/live/7bfa1c10-cadc-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5514/live/5b843540-602a-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30bb/live/7a63d3f0-2ced-11f1-9bc3-5f09adb18cec.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17a9/live/cd7b0c80-0262-11f1-abd9-f7846a604d6d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b6b/live/b365fde0-512d-11f1-a5d4-1388da3b9f7b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bc8/live/e2bb9080-55e9-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3fdf/live/db721360-5078-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec66/live/6b0d2050-60dc-11f1-82ca-1380a42b6773.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=142&amp;p=dari.topics.cx2pykrkp5pt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acx2pykrkp5pt]&amp;x2=[responsive]&amp;x3=[news-dari]&amp;x4=[prs]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA%2520%D8%A7%D9%82%D9%84%DB%8C%D9%85%DB%8C]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f60b/live/eb56d6f0-0e77-11f1-a09a-110aa09e1f53.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a51/live/bee9e720-504d-11f1-a712-bdb9a88fa140.jpg.webp
+  ... and 5 more

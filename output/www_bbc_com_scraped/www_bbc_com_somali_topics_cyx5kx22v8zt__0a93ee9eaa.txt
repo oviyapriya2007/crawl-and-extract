@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/cyx5kx22v8zt
+TITLE      : Ruushka - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (411 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Ruushka
+Saaxiibtinnimo mise kasbasho: Maxaa ku kallifay Xi Jinping inuu booqdo Kuuriyada Waqooyi?
+8 Juunyo 2026
+Baaxadda saameynta duqeynta Ruushka ka geystay magaalooyinka Ukraine.
+3 Juunyo 2026
+Gantaal cabsi badan abuurey oo Ruushku u isticmaalay Ukraine sadex mar kaliya
+25 Maajo 2026
+Dagaalka Ukraine ayaa igu qasbay inaan u weecdo hooyonimada kireysan si aan lacag u helo, balse sharci cusub ayaa joojin kara qorsheyaashaas
+15 Maajo 2026
+Madaxweynaha Ruushka Vladimir Putin oo war ka soo saaray colaada kala dhaxaysa Ukriane
+10 Maajo 2026
+Drones-ka Ukraine ee gaaraya 2,000 oo kilomitir oo xanuun ku noqday Putin
+3 Maajo 2026
+Ruushku ma doonayaa inuu dhamaado dagaalka Bariga Dhexe?
+1 Maajo 2026
+Hoggaamiye hadiyad ahaan loo siiyay qori iyo hadallo loo raaciyay
+27 Maarso 2026
+Denmark oo qorsheysay inay qarxiso dhabbaha diyaaradaha Greenland haddii uu Mareykanku qabsado
+20 Maarso 2026
+Dagaalka Iiraan ma ka dhigayaa Kim Jong Un inuu u cabsado mustaqbalka Kuuriyada Waqooyi?
+19 Maarso 2026
+Isbeddel: Adduunkii ma wuxuu u xuubsiibtay xaalad aan la isu tudhayn?
+18 Maarso 2026
+Saaxiibbada Maraykanka oo welwelsan: "Trump ma hayo xal degdeg ah ama fudud oo ku saabsan colaada Iiraan''
+18 Maarso 2026
+Sagaalka waddan ee ugu awoodda badan dhinaca milatariga Adduunka
+13 Maarso 2026
+Ruushka oo dhaqaale iyo xiriir dublamaasi ka faa'iidaya dagaalka Iran
+11 Maarso 2026
+Wax uu Putin samayn jiray marka la beegsado hugaamiye ay saaxiib yihiin oo uu haatan ka gaabsaday
+10 Maarso 2026
+Maxay Ukraine ku diiddan tahay in ay drones-ka difaaca ka iibiso dalalka Khaliijka?
+9 Maarso 2026
+Muxuu Ruushku uga aamusay ciddii dishay Ayatollah Cali Khamenei?
+7 Maarso 2026
+Sida kaydka hubka ee sii yaraanaya uu u saameyn karo dagaalka Iiraan
+6 Maarso 2026
+Maraykanka oo markii ugu horreysay u adeegsaday Iran diyaarad aan duuliye lahayn oo u ek "Shahed"
+4 Maarso 2026
+Waa kuwee dalalka taageerada u muujiyay Iiraan?
+4 Maarso 2026
+Dagaalka bariga dhexe: Aaway saaxiibadii Iiraan ee Shiinaha iyo Ruushka?
+3 Maarso 2026
+Side ayey halis u tahay sunta raha ee la sheegay in loo adeegsaday dilka Navalny?
+15 Febraayo 2026
+Maxey labada quwadood ee dunida ugu weyn ku heshiiyeen?
+6 Febraayo 2026
+Maxaan ka naqaan daroonka casriga ah ee Ruushka ee ay Itoobiya dhowaan soo bandhigtay?
+31 Jannaayo 2026
+Bog
+1
+of
+27
+1
+2
+3
+4
+5
+6
+7
+27
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa09/live/8bbf5870-4c25-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57fa/live/b39ac720-02d9-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c4d/live/aa4c93f0-16d0-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d1e/live/0695e9e0-1bb3-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/473d/live/9c96efd0-15fe-11f1-8d89-3b524a78180e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e1f/live/0b90f0e0-fc8a-11f0-be91-9d19f55ba3e3.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cabf/live/4de76040-2152-11f1-934f-036468834728.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e2c/live/c40ef200-1e65-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c4f/live/61842ba0-29b4-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/271c/live/43846b70-5efb-11f1-b50e-2be73f478f04.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b27/live/3029a970-46f3-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/92de/live/3a22bcf0-2335-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3146/live/722b1ae0-1cb2-11f1-9ab1-b9f56adefedf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f66b/live/f60ffbe0-17b8-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a1ca/live/cc884c20-1c4d-11f1-9b83-7bcc78904bcb.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cyx5kx22v8zt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acyx5kx22v8zt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ruushka]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f86/live/5e9800f0-457b-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9bd4/live/ce7b2b90-23d9-11f1-92f6-6d3dbba93239.jpg.webp
+  ... and 5 more

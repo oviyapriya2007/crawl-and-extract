@@ -1,0 +1,68 @@
+URL        : https://www.bbc.com/sport/cycling
+TITLE      : Cycling News, Results &amp; Updates - BBC Sport
+SCRAPED    : 2026-06-11T15:45:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (124 words, 33 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+Cycling
+Mum's lesson fuelling Rowe desire to make most of Games chance
+Scotland's Elliot Rowe says the abrupt way his mum's career on two wheels ended has taught him to "make the most of it" every time he gets on his bike.
+- Posted1 day ago
+- Attribution
+- Posted3 days ago
+- Posted2 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted2 June
+- Attribution
+- Posted31 May
+- Attribution
+- Posted31 May
+- Attribution
+- Posted30 May
+- Attribution
+- Posted30 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted27 May
+- Attribution
+- Posted28 May
+- Attribution
+- Posted26 May
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/df5a/live/3089ac90-5c64-11f1-aeb2-75cc9209ef5d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cc83/live/0a21efa0-6037-11f1-9521-0b7b6d0105f3.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/28f0/live/560b7060-61d3-11f1-afd7-51f766d91768.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6197/live/43f0d760-60f4-11f1-a1a9-f9b22d7f0b50.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/59ec/live/7203dfd0-59e7-11f1-b956-f5c74e0d8137.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6d09/live/ee9f7b40-5c34-11f1-ac55-b323309b5bd7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ba18/live/6ac936c0-5b7c-11f1-bcbb-431c39a62187.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/76d5/live/c9110540-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8084/live/750b9c20-5f7a-11f1-b00b-7df84d56ef76.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8ca3/live/fd5b7430-5cf8-11f1-b214-e766cd2606c4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/973a/live/c8dfb190-628d-11f1-88d1-efdbd2057b53.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6802/live/24d25830-591b-11f1-96dc-73641c5ce48f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ebf6/live/504f64f0-6350-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8b18/live/8d0f8880-5ab2-11f1-9e71-27c8c1b4ed56.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ebe2/live/3fd4dc20-5ea7-11f1-9c69-5be5e9be5821.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2cdf/live/56af8b60-634e-11f1-9ef5-8df0f6c3ec20.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/678a/live/d13c3cd0-e13b-11ee-8bf3-195418ba9285.png
+  ... and 2 more

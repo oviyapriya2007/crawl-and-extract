@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/innovation/science
+TITLE      : BBC Innovation | Science
+SCRAPED    : 2026-06-11T15:26:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (48 words, 4 lines)
+MEDIA      : 23 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+watch
+A volunteer diver has described shaking as he filmed his encounter with an endangered Great White shark between Tunisia and Sicily.
+3 days agoA volunteer diver has described shaking as he filmed his encounter with an endangered Great White shark between Tunisia and Sicily.
+3 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mv6clj.jpg.webp
+  https://ichef.bbc.co.uk/images/ic/raw/p0nljdg4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mqcqty.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nly7ch.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mwjv39.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/087a/live/e4aee680-1bc9-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0mscv3r.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2e80/live/6e235920-5aca-11f1-824c-2d27d300392d.png.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nn0ywz.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0ae2/live/2f00db60-326f-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b721/live/63993a20-502e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ck00fw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mt5dzf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a099/live/f5f41ba0-5944-11f1-af8d-3f91c4027c92.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/81f3/live/063be730-4ef1-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a3e7/live/559dbf90-64f6-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/908f/live/0f83b2e0-5924-11f1-8da3-3d26e0ea35c3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0mtkqp0.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6cd0/live/e73aafd0-55c4-11f1-99e4-4d92e48ba181.jpg.webp
+  ... and 3 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

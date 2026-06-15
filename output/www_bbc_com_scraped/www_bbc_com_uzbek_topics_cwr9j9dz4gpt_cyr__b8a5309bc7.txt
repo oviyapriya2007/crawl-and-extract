@@ -1,0 +1,142 @@
+URL        : https://www.bbc.com/uzbek/topics/cwr9j9dz4gpt/cyr
+TITLE      : Марказий Осиё - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:48:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (337 words, 107 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Жорий саҳифа,
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Жорий саҳифа,
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Марказий Осиё
+Марказий Осиё дайжести: "террорчилик фитнаси", ҳарбий ислоҳотлар ва Ўзбекистон футболчилари қандай кутиб олинди?
+2 дақиқалар аввал
+1:54
+Видео,
+Rossiyada yangi qoidalar
+, Давомийлиги 1,54
+9 июн 2026
+Путиннинг Қозоғистонга сўнгги сафари нималарни кўрсатади ва нималарни яширади?
+8 июн 2026
+0:59
+Видео,
+Nega Qirg‘iziston suv uchun tovon puli so‘ramoqda?
+, Давомийлиги 0,59
+5 июн 2026
+1:54
+Видео,
+Rossiyada migrantlar uchun yangi qoidalar
+, Давомийлиги 1,54
+4 июн 2026
+"Буларнинг қонунлари тугамади". Россияда қоидалар яна қаттиқлашди
+3 июн 2026
+1:04
+Видео,
+Tolibon g‘oyalari O‘zbekistonga xavfmi?
+, Давомийлиги 1,04
+2 июн 2026
+Ўзбекистонда нечта лочин қолди?
+1 июн 2026
+1:33
+Видео,
+Tarixni kim yozadi?
+, Давомийлиги 1,33
+1 июн 2026
+Рус тарихчилари қирғиз дарсликларидаги "колониализм" атамасига эътироз билдирди
+27 май 2026
+Россия: Путин МДҲ чегаралари хавфсизлигидан хавотирда – нима гап?
+26 май 2026
+'Манқурт шаҳар'. Нега Бишкекда тарихий бинолар ва меъморий ёдгорликлар бузилмоқда?
+26 май 2026
+1:22
+Видео,
+Расул Кушербаев нега Қозоғистон чегарачиларидан норози?
+, Давомийлиги 1,22
+25 май 2026
+Россияпарастлар Ўзбек, Қозоқ ва Қирғиз арбобларидан хафами?
+25 май 2026
+3:53
+Видео,
+Rossiya O‘zbekiston, Qozog‘iston va Qirg‘iziston qayg‘usidami?
+, Давомийлиги 3,53
+21 май 2026
+Бишкекда Қамчибек Ташиевнинг суди бошланди. Жараён ёпиқ ўтяпти (Видео)
+20 май 2026
+0:44
+Видео,
+Rossiya ogohlantirdi - O‘zbekiston, mintaqaga tahdid kuchaydimi?
+, Давомийлиги 0,44
+20 май 2026
+Ўзбекистон ва минтақа: Кремл босими кучайдими ёки Россия таъсири кучсизланди?.. Видео
+19 май 2026
+Марказий Осиё ва сиёсат: Human Rights Watch собиқ ходими Қирғизистонга кира олмади
+19 май 2026
+"Марказий Осиёда рақамли қатағон кенгаймоқда"
+18 май 2026
+Қозоғистон: Тоқаев конституцияни нега ўзгартирди? - (Видео)
+13 май 2026
+"Байрам эмас, сиёсий акция". Марказий Осиёда 9 май баҳслари
+12 май 2026
+Россия: Путин кимни ўзига кўпроқ яқин олди - Ўзбекистон ёки Қозоғистонни?
+11 май 2026
+Дайжест: Ўзбекистонда демографик пасайиш тенденцияси, ҳарбий рейтингда Ўзбекистон Қозоғистонни ортда қолдирди
+10 май 2026
+саҳифа
+1
+...нинг
+27
+1
+2
+3
+4
+5
+6
+7
+27
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/785b/live/b4384d30-582c-11f1-8df1-478734c7d1a9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/059d/live/768e89d0-64e4-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9edd/live/0bfd7ad0-503b-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56a0/live/0434d680-5b7c-11f1-bcbb-431c39a62187.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e421/live/b35cd6b0-58ef-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eadb/live/6415f7c0-5e72-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/950f/live/803c0400-4408-11f1-8519-dfa571f73b2d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33bf/live/7ab65f10-5521-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0786/live/35583e90-6028-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/25e3/live/125b0250-4c8d-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec83/live/d8b1f120-43c3-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb90/live/8c039010-4d67-11f1-940e-cbf9737b8b8f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/51c6/live/19475f00-5da9-11f1-baa9-1f66f2ed2a5f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1e8/live/07585870-543b-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d8f/live/2bbdcaa0-4dd4-11f1-a658-030f2fea6249.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/37f2/live/c2aabd40-534e-11f1-a3a3-4f3d94e2e5c7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b94/live/62b4de80-52a8-11f1-9ab8-af14435162fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de17/live/dffe4da0-584c-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc4c/live/65ab4d00-55db-11f1-bb1a-df2243910f20.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8917/live/77f554b0-5db0-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 5 more

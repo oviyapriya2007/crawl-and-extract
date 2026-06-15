@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/news/wales/wales_politics
+TITLE      : Wales Politics | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:28:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (316 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NewsWalesWales PoliticsPlaid Cymru promise more details on childcare as it survives Senedd vote with Tory helpPlaid says it will start spelling out how it will bring in its flagship childcare policy before July.15 hrs agoWalesOptions for third Menai crossing to be considered, says minister Deputy transport minister tells Senedd "detailed options" for third crossing to be looked at.2 days agoWalesWelsh NHS not 'fundamentally broken', says health ministerThe Welsh NHS will live within its means despite budget pressure, the health minister says.4 days agoWalesTata Steel says new £1.25bn furnace may be delayed due to electrical issuePlans for £1.25bn steel-making furnace may be delayed by electrical connectivity problem, Tata says.4 days agoWalesRhun ap Iorwerth takes second first minister's questions in SeneddOpposition politicians grilled Plaid Cymru's leader a month after May's historic Senedd election.Overcrowded Welsh prisons putting safety at risk, say MPsThe challenges in Welsh prisons are undermining the safety of staff and prisoners, MPs warn.2 days agoWalesNew changes likely again to GCSEs after burnout concernsThe exams watchdog said it supported the decision to address concerns raised by teachers.3 days agoWalesWelsh Labour to set timetable for new leader after election lossThe party's executive committee will also discuss a remit for a review of its Senedd election defeat.Ministers considering whether to go ahead with council tax changesIt is unclear if the Plaid Cymru Welsh government will proceed with planned council tax revaluation.Reform special adviser's social media featured dozens of racist and anti-Muslim postsDerek Roberts, who had planned to stand for the Senedd until he quit, now works for Member of the Senedd Gaz Thomas.Councillor told to rearrange cancer appointment to attend a budget meeting quits LabourSue Riley says after a year "of trying to get it addressed I have decided enough is enough".Paralympic champion backs plans to fine airlines which fail disabled travellersThe Paralympic champion said an airline staff member once asked her if she had "ever tried to walk".
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e816/live/4681cb00-632f-11f1-9c51-2750bc009463.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9c06/live/6c31f7a0-60e4-11f1-82ca-1380a42b6773.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dab2/live/172ed6c0-6421-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/623d/live/ef3cc290-609b-11f1-a625-459074d61b7b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3045/live/cf6002e0-5f59-11f1-8dad-8347ac6f73d8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b206/live/c15e4ea0-5f58-11f1-8dad-8347ac6f73d8.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cb5f/live/55ff1fc0-6351-11f1-9ab1-e7b37d275c11.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6336/live/df742080-622f-11f0-b903-f515e3045d80.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/149c/live/4226e100-640e-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eeee/live/56a2fcb0-6358-11f1-b1db-af71d47507d6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

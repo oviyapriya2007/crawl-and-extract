@@ -1,0 +1,46 @@
+URL        : https://www.bbc.com/yoruba/articles/c8d8zgd70qgo
+TITLE      : Àwọn wo ló fẹ́ wú ère ẹlẹ́sẹ̀ ayò, Lionel Messi, àti pé kí ló fàá? - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (288 words, 11 lines)
+MEDIA      : 30 images
+────────────────────────────────────────────────────────────
+
+Àwọn wo ló fẹ́ wú ère ẹlẹ́sẹ̀ ayò, Lionel Messi, àti pé kí ló fàá?
+Ijọba orilẹede India ti kede pe oun yoo gbe ere Lionel Messi to ga ni iwọn aadọrin bata kuro nibi to wa lẹyin to bẹrẹ si n mi logbo-logbo lẹyin iji kan.
+Ere giga naa to wa ni Kolkata, ni West Bengal ni wọn gbe kalẹ ninu oṣu Kẹwaa ti Messi rinrinajo 'GOAT' lọ sorilẹede ọhun.
+Awọn ileeṣẹ iroyin abelẹ jabọ pe awọn oṣiṣẹ ajọ Public Works Department (PWD) ti lọ ṣayẹwo ere ọhun lẹyin ti awọn araalu fi ọrọ naa to wọn leti.
+Wọn ni ijọba paṣẹ ki wọn gbe ere naa ti wọn ṣakiyesi pe ipinlẹ rẹ ti n yẹ.
+Aṣofin to n ṣoju iwọ oorun Bengal, Sharadwat Mukherjee sọ fun awọn akọroyin pe "Ere agbabọọlu Argentina naa lewu nibi to wa.
+"A ṣakiyesi pe ere ọhun n mi lasiko ti atẹgun ba n fẹ."
+Mukherjee fi kun pe yoo rọrun lati wu ere naa kuro nibi to wa latari pe o sunmọ oju ọna ti ọpọ ọkọ n gba kọja ati oju ọna reluwee abẹ ilẹ, ati pe asiko ti anfani ba ti yọ lawọn gbe ere naa kuro.
+Ileeṣẹ iroyin abẹle kan sọ pe gbogbo ohun to yẹ lawọn ti ṣe lati daabo awọn eeyan to wa nitosi lasiko ti wọn ba n gbe ere naa kuro nibi to wa lọwọ yii ki awọn eeyan ayika ma baa farapa.
+Awọn alaṣẹ ti n ronu nipa agbegbe mii ti wọn le gbe ere naa lọ si bayii.
+Messi jẹ ọkan lara awọn agbabọọlu to ta lẹnu julọ kaakiri agbaye lẹyin to ti ṣe ọpọ aṣeyọri lasiko to n gba bọọlu fun Argentina ati oniruru ẹgbẹ agbabọọlu mii to ṣiṣẹ fun.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/616e/live/a30b2f10-5dbc-11f1-8b6d-5b89cbb85786.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7bd2/live/8aebcba0-5dc7-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.c8d8zgd70qgo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac8d8zgd70qgo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%C3%80w%E1%BB%8Dn%2520wo%2520l%C3%B3%2520f%E1%BA%B9%CC%81%2520w%C3%BA%2520%C3%A8re%2520%E1%BA%B9l%E1%BA%B9%CC%81s%E1%BA%B9%CC%80%2520ay%C3%B2%2C%2520Lionel%2520Messi%2C%2520%C3%A0ti%2520p%C3%A9%2520k%C3%AD%2520l%C3%B3%2520f%C3%A0%C3%A1%3F]&amp;x11=[2026-06-02T07%3A11%3A43.546Z]&amp;x12=[2026-06-02T07%3A11%3A43.546Z]&amp;x13=[Sport~India~Football]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~5a08f030-710f-4168-acee-67294a90fc75~ba6e1118-f874-054e-b159-b797c16e9250]&amp;x17=[Sport~India~Football]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  ... and 10 more

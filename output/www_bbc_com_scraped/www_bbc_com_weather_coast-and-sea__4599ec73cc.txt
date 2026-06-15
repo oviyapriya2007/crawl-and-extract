@@ -1,0 +1,36 @@
+URL        : https://www.bbc.com/weather/coast-and-sea
+TITLE      : Coast and Sea - BBC Weather
+SCRAPED    : 2026-06-11T15:04:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (290 words, 20 lines)
+MEDIA      : 2 images
+────────────────────────────────────────────────────────────
+
+Coast and Sea
+Tide Tables
+Predicted times and heights for more than 500 locations around the UK.
+Tidal information supplied by the UK Hydrographic Office.
+Inshore Waters
+Specialist forecasts for coastal waters, up to 12 nautical miles offshore, around the United Kingdom, Channel Islands and Isle of Man.
+Summary
+The United Kingdom lies in a cool westerly airflow with showers at first in the north. Winds will back southerly for a time on Thursday as rain sweeps eastwards with strong winds. Friday remains showery in the north, but elsewhere it will become brighter away from the south coast, where fog patches and low cloud will linger.
+Shipping Forecast
+The world’s longest running continuous weather forecast, the Shipping Forecast offers specialist forecasts for 31 sea areas covering the waters around the British Isles.
+The general synopsis at midnight
+New high expected Biscay 1030 by midnight tonight
+Extended Outlook
+Longer-term forecasts, covering three days beyond the 24-hour Shipping Forecast, for three broad sea areas around the British Isles.
+High Seas
+Specialist forecasts including wind, sea state and visibility for 13 sea areas within the North Atlantic region known as METAREA I.
+The general synopsis at 08:00 UTC on 11th Jun
+At 110000UTC, low 57 north 34 west 990 expected 62 north 27 west 995 by 120000UTC. Low 66 north 00 east 995 expected 65 north 05 west 998 by same time. High 40 north 26 west 1029 dissipating by that time. New high expected 45 north 04 west 1029 by 120000UTC
+Coast & Sea information supplied by the Met Office on behalf of the Maritime and Coastguard Agency (MCA).
+Time displayed in UTC (GMT). When the UK is observing British Summer Time (BST), add an hour. For more information, please see FAQs.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cs_ucfr=0&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=unknown&x2=[responsive]&x3=[bbc_website]&x4=[en]&x8=[reverb-3.12.0-nojs]&x11=[weather_gnl]&x12=[weather]

@@ -1,0 +1,101 @@
+URL        : https://www.bbc.com/aboutthebbc
+TITLE      : Learn more about what we do
+SCRAPED    : 2026-06-11T15:35:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (655 words, 66 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+Learn more about what we do
+Everything you need to know about the workings of the BBC
+The BBC is the world’s leading public service broadcaster
+We’re impartial and independent, and every day we create distinctive, world-class programmes and content which inform, educate and entertain millions of people in the UK and around the world.
+We do this across:
+- A portfolio of television services, including the UK’s most-watched channel BBC One and our multi award-winning channels for children, as well as national and regional television programmes and services across England, Northern Ireland, Scotland and Wales
+- Ten UK-wide radio networks, providing the best live music broadcasting in the UK, as well as speech radio which informs, educates and entertains. We also have two national radio services each in Scotland, Wales and Northern Ireland and local radio stations across England and the Channel Islands, providing an invaluable and unique service to listeners across the UK
+- Our digital services including BBC News, Sport, Weather CBBC and CBeebies, iPlayer and BBC Sounds, BBC Red Button and our vast archive
+- BBC World Service television, radio and online on more than 40 languages
+Established by a Royal Charter, the BBC is principally funded through the licence fee paid by UK households. Our role is to fulfil our mission and promote our Public Purposes.
+Our commercial operations including BBC Studios, the BBC’s award-winning production company and world-class distributor, provide additional revenue for investment in new programming and services for UK audiences.
+The BBC’s Board ensures that we deliver our mission and public purposes which are set out in the Charter. The Executive Committee is responsible for day-to-day management. We are regulated by Ofcom.
+What we do
+-
+UK public services
+We provide a wide range of programmes, content and services on television, radio and online for audiences across the UK -
+Global news services
+BBC World Service television, radio and online is available in more than 40 languages -
+Commercial services
+Our commercial operations generate income to invest in new programmes and content
+Who we are
+-
+BBC Board
+The Board ensures that the BBC delivers its mission and public purposes -
+Commercial Board
+The BBC Commercial Board oversees the delivery of the Corporation’s commercial ambitions -
+Executive Committee
+The Executive Committee is responsible for the day-to-day management of the BBC -
+Senior staff
+Find out more about the BBC’s senior leaders including their roles and pay
+Governance and regulation
+-
+Charter and Agreement
+The Royal Charter is the constitutional basis for the BBC -
+Mission, values and public purposes
+Our mission and public purposes are the foundation for everything that we do -
+Licence fee and funding
+Find out how we are funded - and how that money is spent -
+Regulation
+We are regulated by Ofcom. It issues an operational framework and sets a licence which contains the regulatory conditions we are required to meet. -
+Audit arrangements
+The Comptroller and Auditor General, supported by the National Audit Office, is our external auditor -
+BBC/S4C strategic agreement
+How we will work with S4C to deliver services for the benefit of Welsh-speaking audiences -
+Complaints
+How to complain to the BBC and how we handle complaints
+Reports and policies
+-
+Annual report and accounts
+Our assessment of the BBC’s performance over the last 12 months -
+Annual plan
+Our strategic plans for the year ahead -
+Policies and guidelines
+Our policies and guidelines are important in ensuring we deliver our mission and public purposes -
+Reports
+Our most recent publications -
+External events register
+The BBC publishes a summary of the external events register for on-air staff in journalism and senior leaders, as part of the BBC’s renewed commitment to impartiality
+Across the UK
+-
+BBC Cymru Wales
+For TV, radio and digital audiences across Wales and the UK -
+BBC Scotland
+Making programmes for Scotland and the UK -
+BBC Northern Ireland
+About BBC Northern Ireland
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/400x225/p072k92r.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p074k864.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0bqd310.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0jd0ydy.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0c7v0yr.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p020f4q8.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p01j355y.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0lp619r.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0bqczh4.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p074k6hs.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0c37gx5.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p074k5sv.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0185lx7.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0n8mhcr.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0b8msdm.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0jd0z2v.jpg
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=.aboutthebbc..static.aboutthebbc..&x2=[responsive]&x3=[bbc_website]&x4=[en]&x7=[article]&x8=[reverb-3.11.0-nojs]&x11=[BBC_CORPORATE_PS]&x12=[]
+  https://ichef.bbci.co.uk/images/ic/400x225/p074k6xj.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0mjvq5n.jpg
+  https://ichef.bbci.co.uk/images/ic/400x225/p0bqj47f.jpg
+  ... and 4 more

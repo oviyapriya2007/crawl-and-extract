@@ -1,0 +1,25 @@
+URL        : https://www.bbc.com/audio/play/p0nr6t8v
+TITLE      : BBC Audio | The Documentary Podcast | Introducing: What in the World
+SCRAPED    : 2026-06-11T15:27:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (198 words, 7 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The Documentary Podcast
+Introducing: What in the World
+11 June 2026
+22 minutes
+Available for over a year
+First, work feels more uncertain than it has in years. Layoffs, AI disruption, hiring freezes and a tough job market are leaving many people out of work or stuck. So instead of hopping jobs for better pay or new opportunities, more people are doing the opposite. They are staying put, even if they are unhappy. It is called “job hugging”. But is it a smart move in an unstable world, or could it hold you back in the long run? The BBC’s business reporter Emer Moreau takes us through the trend. Then later, we hear about Hannah's experience with rejection therapy - where you deliberately put yourself in situations where you might get rejected, to see if it can help with social anxiety. From asking strangers for favours to dancing on trains, people are documenting their experiences online. Supporters say it helps people build resilience, reduce anxiety and stop taking rejection personally. Claudia Hammond, a psychologist and BBC presenter, helps us unpack if it actually works.
+To hear more, search What in the World wherever you get your BBC podcasts.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g0gjs2.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

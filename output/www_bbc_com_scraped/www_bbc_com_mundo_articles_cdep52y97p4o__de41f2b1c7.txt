@@ -1,0 +1,58 @@
+URL        : https://www.bbc.com/mundo/articles/cdep52y97p4o
+TITLE      : Las imágenes del ejercicio militar de EE.UU. en Caracas autorizado por el gobierno de Venezuela - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (519 words, 23 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+Las imágenes del ejercicio militar de EE.UU. en Caracas autorizado por el gobierno de Venezuela
+- Autor, Redacción
+- Título del autor, BBC News Mundo
+- Fecha de publicación
+- Tiempo de lectura: 4 min
+En una escena que describe las nuevas relaciones entre los gobiernos de Venezuela y Estados Unidos, el ejército estadounidense realizó este sábado un simulacro militar que incluyó el despliegue de aeronaves en Caracas y buques en las costas del país sudamericano.
+El ejercicio -que estuvo supervisado por el jefe del Comando Sur de EE.UU., el general Francis L. Donovan- es el primero de su tipo que autoriza el actual gobierno venezolano de la presidenta interina Delcy Rodríguez.
+Se produce a más de cuatro meses de que las fuerzas estadounidenses irrumpieron el 3 de enero en Caracas para capturar al presidente Nicolás Maduro y su esposa, Cilia Flores, para llevarlos ante un tribunal de EE.UU. por acusaciones de tráfico de drogas y armas.
+El ejercicio de este sábado tenía como objetivo simular una evacuación de la embajada estadounidense.
+Contó con dos aeronaves MV-22B Osprey y embarcaciones que ingresaron a aguas venezolanas en el mar Caribe.
+El estruendo de las aeronaves estadounidenses causó curiosidad en la capital venezolana.
+"Garantizar la capacidad de respuesta rápida del ejército es un componente clave de la preparación de la misión, tanto aquí en Venezuela como en todo el mundo. Seguimos avanzando en el plan de tres fases de @POTUS [presidente de EE.UU.] para Venezuela", dijo la embajada de Estados Unidos en Caracas en su cuenta de X.
+El gobierno venezolano no emitió alguna declaración.
+La Embajada estadounidense dijo que Donovan estuvo en Caracas en su segunda visita oficial, donde además de observar el ejercicio militar, participó en conversaciones bilaterales con altos representantes del gobierno interino de Rodríguez, además de sostener reuniones en la embajada.
+Previamente, el gobierno de Rodríguez había informado que autorizó, a solicitud de Washington, un simulacro de evacuación "ante eventuales situaciones médicas o contingencias catastróficas".
+Durante años, Maduro y su predecesor, Hugo Chávez, sostuvieron un discurso antiestadounidense, pero Rodríguez ha reestablecido las relaciones con Washington desde que fue designada presidenta interina.
+Algunos chavistas se manifestaron en contra de las maniobras militares de EE.UU. en Caracas.
+"Un país extranjero que esté sobrevolando lo que es la ciudad como tal, esto es nuevo para nosotros y más de Estados Unidos y en la situación actual que hay muchos movimientos con el país, pues nos mantiene como en una incertidumbre (...), todo esto nos mantiene en alerta", dijo Evelyn Rebolledo, una residente de la capital venezolana de 57 años.
+El ejercicio también se produce en medio de las crecientes tensiones de EE.UU. y Cuba, un país con el que los gobiernos venezolanos de Chávez y Maduro tuvieron estrechas relaciones.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+También puedes seguirnos en YouTube, Instagram, TikTok, X, Facebook y en nuestro nuevo canal de WhatsApp.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/290b/live/d0add7e0-554e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9c3d/live/dc634240-553b-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b8ff/live/9c451110-56fe-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0c2a/live/836b1130-56fe-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.cdep52y97p4o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acdep52y97p4o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Las%2520im%C3%A1genes%2520del%2520ejercicio%2520militar%2520de%2520EE.UU.%2520en%2520Caracas%2520autorizado%2520por%2520el%2520gobierno%2520de%2520Venezuela]&amp;x11=[2026-05-23T23%3A45%3A34.645Z]&amp;x12=[2026-05-23T23%3A45%3A34.645Z]&amp;x13=[Nicol%C3%A1s%2BMaduro~Donald%2BTrump~United%2BStates~Venezuela~Military~Latin%2BAmerica]&amp;x14=[54f20f8d-90fb-4e4f-906a-fba871200358~78080d81-2849-497e-bc3a-bf364626456b~82857f8e-8134-462a-bb32-b7b14f4eab75~caa1642e-2b53-4005-b590-d109a61f6234~ce5c43ee-8982-4f88-9472-9aa79aeb09cc~e0d04166-b92f-468e-9e68-d5f9330e6ae7]&amp;x17=[Nicol%C3%A1s%2BMaduro~Donald%2BTrump~United%2BStates~Venezuela~Military~Latin%2BAmerica]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/138d/live/70eae440-56fe-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/397a/live/87659760-56fe-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f692/live/8b130f00-56fe-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f2e5/live/bdcb8670-56fe-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ce6c/live/3ffea150-56fe-11f1-b354-598dee438f41.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/84b1/live/c0b734b0-56fe-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1f7d/live/7395e000-56fe-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  ... and 5 more

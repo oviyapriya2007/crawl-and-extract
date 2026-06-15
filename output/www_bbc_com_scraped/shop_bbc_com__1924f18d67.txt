@@ -1,0 +1,59 @@
+URL        : https://shop.bbc.com/
+TITLE      : BBC Shop | Official BBC &amp; Doctor Who Merch, Collectibles and More!
+SCRAPED    : 2026-06-11T15:26:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (158 words, 18 lines)
+MEDIA      : 38 images, 4 iframes
+────────────────────────────────────────────────────────────
+
+Best Sellers
+-
+Bluey Mug Doing Great
+Regular price Rs. 1,549.78 INRRegular priceUnit price / perSale price Rs. 1,549.78 INR -
+Bluey Adults T-Shirt Husband Material
+Regular price Rs. 2,715.75 INRRegular priceUnit price / perSale price Rs. 2,715.75 INR -
+Bluey Adults Crewneck Sweatshirt Doing Great
+Regular price Rs. 3,590.24 INRRegular priceUnit price / perSale price Rs. 3,590.24 INR -
+Bluey Mug Husband Material
+Regular price From Rs. 1,549.78 INRRegular priceUnit price / perSale price From Rs. 1,549.78 INR -
+Doctor Who Weeping Angels Adults T-Shirt
+Regular price Rs. 2,618.59 INRRegular priceUnit price / perSale price Rs. 2,618.59 INR -
+Doctor Who Daleks Adults T-Shirt
+Regular price Rs. 2,618.59 INRRegular priceUnit price / perSale price Rs. 2,618.59 INR -
+Bluey Adults Graphic T-Shirt Doing Great
+Regular price Rs. 2,715.75 INRRegular priceUnit price / perSale price Rs. 2,715.75 INR -
+Doctor Who VHS Collection Tote Bag
+Regular price Rs. 3,201.58 INRRegular priceUnit price / perSale price Rs. 3,201.58 INR
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://shop.bbc.com/cdn/shop/files/Background_Crop.png?v=1748978915&amp;width=412
+  https://shop.bbc.com/cdn/shop/files/Accessories.png?v=1758104575&amp;width=1500
+  https://shop.bbc.com/cdn/shop/files/Apparel.png?v=1761221369&amp;width=1500
+  https://shop.bbc.com/cdn/shop/files/unisex-basic-softstyle-t-shirt-light-blue-front-68ffb21275d17.jpg?v=1761587777&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/BBC_Doctor_Who_Logo.png?v=1752088166&amp;width=768
+  https://shop.bbc.com/cdn/shop/files/white-glossy-mug-white-11-oz-handle-on-right-68f7cb6719ea2.jpg?v=1761070111&amp;width=533
+  https://snowdam.s3.us-east-2.amazonaws.com/swatch/broken-image.jpg
+  https://shop.bbc.com/cdn/shop/files/unisex-basic-softstyle-t-shirt-dark-heather-front-68faea4781763.jpg?v=1761274640&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/unisex-staple-t-shirt-black-back-68483acd9305f.jpg?v=1750791012&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/BBCS_TopGear_Hero_Logo_Mono_RGB_WHT.png?v=1761235069&amp;width=768
+  https://shop.bbc.com/cdn/shop/files/Group_8_2.png?v=1765197229&amp;width=768
+  https://shop.bbc.com/cdn/shop/files/all-over-print-tote-bag-red-15x15-front-68484136acedf.jpg?v=1750790915&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/white-glossy-mug-white-11-oz-handle-on-left-68f7cb671a0df.jpg?v=1761070111&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/white-ceramic-mug-with-color-inside-pink-11-oz-right-68ffa44e16168.jpg?v=1761586597&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/unisex-crew-neck-sweatshirt-ash-front-68ff9bca5920e.jpg?v=1761583901&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/unisex-basic-softstyle-t-shirt-light-blue-front-6967bfbdcd441.jpg?v=1768406990&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/unisex-basic-softstyle-t-shirt-navy-front-68faeabd8e0fa.jpg?v=1761274640&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/Bluey_Browny_Bear-80s_-_Mobile.png?v=1780673449&amp;width=768
+  https://shop.bbc.com/cdn/shop/files/unisex-staple-t-shirt-vintage-white-front-68483c08b8602.jpg?v=1750791030&amp;width=533
+  https://shop.bbc.com/cdn/shop/files/16_9_Picture-2.jpg?v=1752160304&amp;width=1500
+  ... and 18 more
+
+[IFRAMES]
+  https://shop.bbc.com/web-pixels@b0f5da9cw88b94666p78c84aa4m7db6ca8b/custom/web-pixel-shopify-custom-pixel@0460/sandbox/modern/
+  https://shop.bbc.com/web-pixels@b0f5da9cw88b94666p78c84aa4m7db6ca8b/custom/web-pixel-112689378@6/sandbox/modern/
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html
+  https://shop.bbc.com/web-pixels@b0f5da9cw88b94666p78c84aa4m7db6ca8b/custom/web-pixel-100204770@7/sandbox/modern/

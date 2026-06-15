@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0npznv1/watch
+TITLE      : Americans are turning against AI. That may not slow it down.
+SCRAPED    : 2026-06-11T15:32:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (111 words, 3 lines)
+MEDIA      : 39 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Americans are turning against AI. That may not slow it down.
+Even as more and more people use AI tools in their everyday lives, national opinion polls in the United States show that AI has become incredibly unpopular. But despite the growing disapproval around the technology, AI continues to spread throughout our workplaces and our lives, and much of the stock market is relying on these AI companies to succeed.
+In this episode, Katty Kay talks with Nilay Patel, editor of The Verge and host of the podcast Decoder, about whether this public distrust in AI will actually slow its progress, or if that train has essentially already left the station.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ncf2m1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n4mktf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mzbr08.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n1vzy4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ng00t1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mwl55n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n8ww2b.jpg.webp
+  ... and 19 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

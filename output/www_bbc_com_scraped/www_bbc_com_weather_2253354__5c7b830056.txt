@@ -1,0 +1,232 @@
+URL        : https://www.bbc.com/weather/2253354
+TITLE      : Dakar - BBC Weather
+SCRAPED    : 2026-06-11T15:04:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1000 words, 216 lines)
+MEDIA      : 2 images
+────────────────────────────────────────────────────────────
+
+Dakar - Weather warnings issued
+Forecast - Dakar
+Day by day forecast
+Sunny intervals and a gentle breezeSunny intervals and a gentle breezeSunny and a moderate breezeSunny intervals and a gentle breezeSunny and a gentle breezeSunny intervals and a gentle breezeSunny intervals and a moderate breezeSunny and a gentle breezeSunny and a gentle breezeSunny and a gentle breezeSunny and a moderate breezeSunny intervals and a gentle breezeSunny intervals and a gentle breezeSunny and a gentle breeze
+Environmental Summary
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Hour by hour forecast
+- 1000Sunny Intervals
+Sunny Intervals 26° 79°8%6 mph10 km/h 6 10Sunny intervals and light winds- Humidity
+- 74%
+- Pressure
+- 1015 mb
+- Visibility
+- Good
+Temperature feels like 34°94°Low chance of precipitationLight winds from the west-north-west - 1100Sunny Intervals
+Sunny Intervals 27° 80°7%6 mph10 km/h 6 10Sunny intervals and light winds- Humidity
+- 72%
+- Pressure
+- 1015 mb
+- Visibility
+- Good
+Temperature feels like 35°95°Low chance of precipitationLight winds from the west - 1200Light Rain Showers
+Light Rain Showers 27° 81°31%7 mph12 km/h 7 12Light rain showers and light winds- Humidity
+- 70%
+- Pressure
+- 1015 mb
+- Visibility
+- Good
+Temperature feels like 36°96°Chance of precipitationLight winds from the west - 1300Sunny
+Sunny 27° 81°4%8 mph12 km/h 8 12Sunny and a gentle breeze- Humidity
+- 70%
+- Pressure
+- 1014 mb
+- Visibility
+- Good
+Temperature feels like 36°96°Low chance of precipitationA gentle breeze from the west - 1400Sunny
+Sunny 27° 81°14%9 mph14 km/h 9 14Sunny and a gentle breeze- Humidity
+- 70%
+- Pressure
+- 1014 mb
+- Visibility
+- Good
+Temperature feels like 36°96°Low chance of precipitationA gentle breeze from the west - 1500Sunny
+Sunny 28° 82°11%9 mph14 km/h 9 14Sunny and a gentle breeze- Humidity
+- 69%
+- Pressure
+- 1013 mb
+- Visibility
+- Good
+Temperature feels like 36°96°Low chance of precipitationA gentle breeze from the west - 1600Sunny
+Sunny 27° 81°0%9 mph14 km/h 9 14Sunny and a gentle breeze- Humidity
+- 70%
+- Pressure
+- 1013 mb
+- Visibility
+- Good
+Temperature feels like 36°96°Precipitation is not expectedA gentle breeze from the west - 1700Sunny
+Sunny 27° 81°0%9 mph14 km/h 9 14Sunny and a gentle breeze- Humidity
+- 71%
+- Pressure
+- 1013 mb
+- Visibility
+- Good
+Temperature feels like 35°95°Precipitation is not expectedA gentle breeze from the west-north-west - 1800Sunny
+Sunny 27° 80°0%8 mph12 km/h 8 12Sunny and a gentle breeze- Humidity
+- 75%
+- Pressure
+- 1013 mb
+- Visibility
+- Good
+Temperature feels like 35°94°Precipitation is not expectedA gentle breeze from the west-north-west - 1900Sunny
+Sunny 26° 79°9%7 mph12 km/h 7 12Sunny and light winds- Humidity
+- 78%
+- Pressure
+- 1013 mb
+- Visibility
+- Good
+Temperature feels like 34°93°Low chance of precipitationLight winds from the west-north-west - 2000Clear Sky
+Clear Sky 25° 77°7%7 mph11 km/h 7 11A clear sky and light winds- Humidity
+- 82%
+- Pressure
+- 1014 mb
+- Visibility
+- Good
+Temperature feels like 33°91°Low chance of precipitationLight winds from the west-north-west - 2100Clear Sky
+Clear Sky 25° 77°8%8 mph13 km/h 8 13A clear sky and a gentle breeze- Humidity
+- 83%
+- Pressure
+- 1014 mb
+- Visibility
+- Good
+Temperature feels like 33°91°Low chance of precipitationA gentle breeze from the west-north-west - 2200Clear Sky
+Clear Sky 25° 77°3%7 mph11 km/h 7 11A clear sky and light winds- Humidity
+- 84%
+- Pressure
+- 1015 mb
+- Visibility
+- Good
+Temperature feels like 33°92°Low chance of precipitationLight winds from the west-north-west - 2300Clear Sky
+Clear Sky 25° 77°3%7 mph11 km/h 7 11A clear sky and light winds- Humidity
+- 84%
+- Pressure
+- 1016 mb
+- Visibility
+- Good
+Temperature feels like 33°91°Low chance of precipitationLight winds from the west-north-west - 0000FriPartly Cloudy
+Partly Cloudy 25° 77°4%6 mph10 km/h 6 10Partly cloudy and light winds- Humidity
+- 85%
+- Pressure
+- 1016 mb
+- Visibility
+- Good
+Temperature feels like 33°91°Low chance of precipitationLight winds from the west-north-west - 0100Partly Cloudy
+Partly Cloudy 25° 77°6%7 mph11 km/h 7 11Partly cloudy and light winds- Humidity
+- 86%
+- Pressure
+- 1016 mb
+- Visibility
+- Good
+Temperature feels like 33°91°Low chance of precipitationLight winds from the west-north-west - 0200Clear Sky
+Clear Sky 25° 76°5%6 mph10 km/h 6 10A clear sky and light winds- Humidity
+- 85%
+- Pressure
+- 1015 mb
+- Visibility
+- Good
+Temperature feels like 32°90°Low chance of precipitationLight winds from the west-north-west - 0300Clear Sky
+Clear Sky 25° 76°9%6 mph10 km/h 6 10A clear sky and light winds- Humidity
+- 86%
+- Pressure
+- 1015 mb
+- Visibility
+- Good
+Temperature feels like 32°90°Low chance of precipitationLight winds from the west-north-west - 0400Partly Cloudy
+Partly Cloudy 25° 76°12%6 mph10 km/h 6 10Partly cloudy and light winds- Humidity
+- 86%
+- Pressure
+- 1015 mb
+- Visibility
+- Good
+Temperature feels like 32°90°Low chance of precipitationLight winds from the west-north-west - 0500Partly Cloudy
+Partly Cloudy 25° 76°13%6 mph9 km/h 6 9Partly cloudy and light winds- Humidity
+- 86%
+- Pressure
+- 1015 mb
+- Visibility
+- Good
+Temperature feels like 32°90°Low chance of precipitationLight winds from the west-north-west
+Environmental Summary
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Sunrise Sunset
+UV
+Forecast for the Middle East and Africa
+Latest forecast for the Middle East and Africa
+To play this video you need to enable JavaScript in your browser.
+This video can not be played
+- Last updated16 hours ago
+Observations for Dakar/Yoff
+Observed at, 09:00 BST Thursday 11 June
+weather type not available
+- Humidity: 89%,
+- Visibility, not available,
+- Pressure: 1014 millibars, Rising,
+Observation station: Dakar/Yoff (14.733° North, 17.483° West)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=unknown&x2=[responsive]&x3=[bbc_website]&x4=[en]&x8=[reverb-3.12.0-nojs]&x11=[weather_gnl]&x12=[weather]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cs_ucfr=0&cv=2.0&cj=1

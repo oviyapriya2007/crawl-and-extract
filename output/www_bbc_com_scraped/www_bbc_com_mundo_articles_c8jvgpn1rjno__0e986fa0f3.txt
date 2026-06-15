@@ -1,0 +1,52 @@
+URL        : https://www.bbc.com/mundo/articles/c8jvgpn1rjno
+TITLE      : En imágenes: la evacuación del MV Hondius del crucero afectado por el hantavirus en España - BBC News Mundo
+SCRAPED    : 2026-06-11T14:56:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (295 words, 17 lines)
+MEDIA      : 26 images
+────────────────────────────────────────────────────────────
+
+En imágenes: la evacuación de los pasajeros del crucero afectado por el hantavirus en España
+- Autor, Redacción*
+- Título del autor, BBC News Mundo
+- Fecha de publicación
+- Tiempo de lectura: 4 min
+Las primeras imágenes de la evacuación del MV Hondius, el crucero afectado por un brote de hantavirus, ya han dado la vuelta al mundo.
+A un mes de que uno de sus pasajeros muriera a causa de la rara cepa andina, la embarcación fondeó aguas españolas la madrugada de este domingo.
+La nave se encuentra anclada cerca del puerto de Granadilla, en Tenerife.
+La operación para evacuar a los más de 100 pasajeros que aún permanecían en la nave ha sido calificada por las autoridades como "sin precedentes".
+España y la Organización Mundial de la Salud han extremado las medidas de seguridad y sanitarias y han transmitido tranquilidad a la población local.
+La ministra de Sanidad, Mónica García, afirmó que la operación "se desarrollaba con normalidad" y que todos los pasajeros a bordo del MS Hondius seguían asintomáticos.
+A primera hora de la mañana, con un teleobjetivo, se podía ver a los pasajeros deambulando por la cubierta del barco o junto a las ventanas, todos con mascarillas médicas blancas, mientras se llevaba a cabo la primera evacuación.
+Varios pasajeros permanecieron sentados, manteniendo la distancia social, en el primer barco de evacuación, filmando y tomando fotos mientras se acercaban a tierra, donde fueron recibidos por funcionarios con trajes protectores blancos.
+*Con información adicional de Sarah Rainsford.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/53b3/live/2d47f6f0-4c7d-11f1-8898-83029ebf7f92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f65e/live/9c581530-4c7c-11f1-8898-83029ebf7f92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8a41/live/900b15d0-4c7b-11f1-8898-83029ebf7f92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/96b0/live/a2b654f0-4c7c-11f1-8898-83029ebf7f92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6251/live/4600da40-4c7d-11f1-8898-83029ebf7f92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7a74/live/111de2b0-4c72-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3de1/live/58e0b360-4c7d-11f1-8898-83029ebf7f92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/81c9/live/a8da98f0-4c7c-11f1-8898-83029ebf7f92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/da4f/live/28d9a370-4ad4-11f1-941e-d3689d7c57f6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.c8jvgpn1rjno.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac8jvgpn1rjno]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[En%2520im%C3%A1genes%3A%2520la%2520evacuaci%C3%B3n%2520del%2520MV%2520Hondius%2520del%2520crucero%2520afectado%2520por%2520el%2520hantavirus%2520en%2520Espa%C3%B1a]&amp;x11=[2026-05-10T14%3A37%3A24.472Z]&amp;x12=[2026-05-10T14%3A37%3A24.472Z]&amp;x13=[Hantavirus~Spain~Health~Argentina]&amp;x14=[4356d903-0aaa-4bd1-97ae-482345a1dd4c~c0adb26a-0bdb-4f42-8c12-7d41b56986de~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2~f0e68d01-22ae-42a7-9e05-d299a29d4ce5]&amp;x17=[Hantavirus~Spain~Health~Argentina]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c8aa/live/805e9890-4c4a-11f1-a41c-91073f0dac7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6ced/live/9515de10-4c7c-11f1-8898-83029ebf7f92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  ... and 6 more

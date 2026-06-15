@@ -1,0 +1,32 @@
+URL        : https://www.bbc.com/technology/artificial-intelligence
+TITLE      : BBC Technology | Artificial Intelligence
+SCRAPED    : 2026-06-11T15:26:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (343 words, 1 lines)
+MEDIA      : 14 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Artificial IntelligencePolice face cuts after mayor blocks AI tech dealScotland Yard had been in talks about using Palantir's AI tech to speed up criminal investigations.See moreLatest headlinesIT firm Kainos to create almost 350 jobsThe new roles cover a range of areas from software engineering to consulting, to AI and data science.University to launch defence technology coursesBournemouth University receives £2.8m from the Ministry of Defence to fund the courses.World's largest chipmaker does not rule out price rises as costs increaseIn a rare interview, a senior executive at TSMC discusses the AI boom, the geopolitics of chips and what it means for the price of electronics.Version of AI tool 'too powerful for public' released to publicClaude Fable 5 is a version of Anthropic's Claude Mythos, an AI program which caused a stir among technology, finance, and government leaders.AI v the MindMachine yearning: The one-sided truth of AI 'romance'AI can write you love poems and some people even have romantic feelings towards it. But can a machine ever love you back?What AI can teach us about listening betterAI chatbots don't interrupt and aren't judgemental – so what can they teach us about deep listening?WatchMeet the world's first artist robotWe find out how AI blurs the line between creation and automation, raising questions about the essence of art.InnovationIs this how AI might eliminate humanity?A research paper predicts AI autonomy by 2027 could lead to human extinction within a decade.Tech NowThe best-case scenario for AI in schoolsAmid fears about the use of AI in classrooms, American educator and founder of Khan Academy Sal Khan lays out an optimistic future.Artificial IntelligenceWhat it takes to write like Agatha ChristieWe explore how technology is reviving the renowned fiction writer's legacy.Tech NowMeet the world's first recipient of an AI-powered bionic armSarah De Lagarde lost an arm and a leg after being hit by two trains in London. Now, she has an AI-powered arm.AI v the Mind'A tech firm stole our voices - then cloned and sold them'Two voice-over artists were listening to a podcast when they heard their own stolen AI-generated voices.Innovation
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/57409e20-64ca-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f96a/live/727c08b0-643d-11f1-a936-d75187a800c2.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ljv14t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lk7x35.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jpr3nf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n05hvg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0mvww5l.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6c5a/live/f1b853b0-64ea-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0073/live/e8e49210-6424-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jyp6kp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwdzm8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3a65/live/82edf440-642b-11f1-a08b-a904eba6340c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kk9yff.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cm65z72z074t
+TITLE      : Peter Kyle - BBC News
+SCRAPED    : 2026-06-11T15:16:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (263 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Peter Kyle11 hrs agoI'd have vetoed foreign sale of UK tech giant, says Business SecretaryPeter Kyle's comments come as the government sets out how it would back British technology companies.11 hrs ago16 Dec 2025Employment Rights Bill clears last parliamentary hurdleSir Keir Starmer said the development marked a "major victory for working people in every part of the country".16 Dec 202520 Sep 2025Minister rejects Trump's call for military to tackle illegal migrationUS President Donald Trump suggested the military could help tackle illegal migration to the UK. 20 Sep 20254 Sep 2025Head of UK's Turing AI Institute resigns after funding threatDr Jean Innes is stepping down after the government told the charity to focus on defence research.4 Sep 202515 Aug 2025UK's Turing AI Institute responds to staff anger about defence focusWhistleblowers say the charity is at risk of collapse because it has been told by the government to focus on defence.15 Aug 202512 Aug 2025Staff fear UK's Turing AI Institute at risk of collapseA complaint raises concerns about the funding risks and a "toxic" culture at the Alan Turing Institute.12 Aug 202529 Jul 2025Minister must apologise over Savile claim, says FarageMinister Peter Kyle claims that by opposing online safety laws the Reform UK leader is siding with sex offenders.29 Jul 202522 Jul 2025OpenAI and UK sign deal to use AI in public servicesThe US tech firm behind ChatGPT say it will work with the UK government to 'deliver prosperity for all'.22 Jul 202517 Jul 2025UK's most powerful supercomputer comes onlineThe Isambard-AI supercomputer is made fully operational as the government unveils fresh AI plans.17 Jul 2025123
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0392/live/e22cf300-9534-11f0-ad73-8b4a30771edb.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8351/live/77446c20-64bf-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1161/live/f9c9e9e0-da9f-11f0-b825-331725716d67.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/196d/live/261c25f0-76c1-11f0-8a14-9d11d87490b5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a2a1/live/69d08420-6682-11f0-b9ba-4319ccde8daa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8ea/live/fb2be270-79c9-11f0-8827-ede848a7813c.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/816b/live/a6804940-6c64-11f0-8bcf-7bba5a381a84.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cd0c/live/82036320-89a3-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/adef/live/07bc41c0-6335-11f0-89ea-4d6f9851f623.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,25 @@
+URL        : https://www.bbc.com/arabic/articles/cg5pgv5n9yeo
+TITLE      : لُعب "ليغو" تتحدى البيت الأبيض - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (72 words, 5 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+لُعب "ليغو" تتحدى البيت الأبيض
+لُعب "ليغو" تتحدى البيت الأبيض
+Published
+في ذروة الحرب في إيران فاجأتنا آلة الدعاية الموالية لطهران بمحتوى غير مسبوق لاقى رواجا هائلا في الولايات المتحدة يتمثل في فيديوهات تُصوّر شخصيات "ليغو" للأطفال المعروفة تم تصميمها عن طريق الذكاء الاصطناعي.
+تعتمد هذه الفيديوهات على مرجعيات بصرية ولغوية أمريكية خالصة، لكنها تقدّم في المقابل سردية مناهضة للولايات المتحدة وإسرائيل. "فن للحياة" قدم قراءة نقدية لهذا النوع الخاص من الدعاية.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e46/live/a60b2aa0-64f9-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/193b/live/49288570-64fa-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f125/live/9a779030-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.articles.cg5pgv5n9yeo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acg5pgv5n9yeo]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%84%D9%8F%D8%B9%D8%A8%2520%22%D9%84%D9%8A%D8%BA%D9%88%22%2520%D8%AA%D8%AA%D8%AD%D8%AF%D9%89%2520%D8%A7%D9%84%D8%A8%D9%8A%D8%AA%2520%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6]&amp;x11=[2026-05-20T16%3A35%3A17.885Z]&amp;x12=[2026-05-20T16%3A35%3A17.885Z]&amp;x13=[Art~Iran~United%2BStates]&amp;x14=[37dcc888-51a7-4470-82d8-8ef2b811d482~511accd7-6ee6-4dfb-8e2b-b236be8cb14c~82857f8e-8134-462a-bb32-b7b14f4eab75]&amp;x17=[Art~Iran~United%2BStates]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f96/live/2fe897d0-64fa-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

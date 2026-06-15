@@ -1,0 +1,521 @@
+URL        : https://www.bbc.com/sport/football/world-cup/schedule
+TITLE      : FIFA World Cup 2026 - Groups &amp; Schedule
+SCRAPED    : 2026-06-11T15:46:07
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (2304 words, 486 lines)
+MEDIA      : 49 images
+────────────────────────────────────────────────────────────
+
+FIFA World Cup Schedule
+Group A
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group B
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group C
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group D
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group E
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group F
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group G
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+3Iran | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group H
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group I
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+3Iraq | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group J
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group K
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Group L
+| Team | Played | Won | Drawn | Lost | Goals For | Goals Against | Goal Difference | Points | Form, Last 6 games, Oldest first |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+| |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - No Result
+- No Result
+- No Result
+- No Result
+- No Result
+- No Result
+|
+See scores & fixtures
+Last 32
+Scheduled
+E1
+ABCDF3
+Scheduled
+I1
+CDFGH3
+Scheduled
+A2
+B2
+Scheduled
+F1
+C2
+Scheduled
+K2
+L2
+Scheduled
+H1
+J2
+Scheduled
+D1
+BEFIJ3
+Scheduled
+G1
+AEHIJ3
+Scheduled
+C1
+F2
+Scheduled
+E2
+I2
+Scheduled
+A1
+CEFHI3
+Scheduled
+L1
+EHIJK3
+Scheduled
+J1
+H2
+Scheduled
+D2
+G2
+Scheduled
+B1
+EFGIJ3
+Scheduled
+K1
+DEIJL3
+Last 16
+Scheduled
+W-32-2
+W-32-5
+Scheduled
+W-32-1
+W-32-3
+Scheduled
+W-32-11
+W-32-12
+Scheduled
+W-32-9
+W-32-10
+Scheduled
+W-32-4
+W-32-6
+Scheduled
+W-32-7
+W-32-8
+Scheduled
+W-32-14
+W-32-16
+Scheduled
+W-32-13
+W-32-15
+Quarter-finals
+Scheduled
+W-16-1
+W-16-2
+Scheduled
+W-16-5
+W-16-6
+Scheduled
+W-16-3
+W-16-4
+Scheduled
+W-16-7
+W-16-8
+Semi-finals
+Scheduled
+W-QF1
+W-QF2
+Scheduled
+W-QF3
+W-QF4
+Final
+Final
+W-SF1
+W-SF2
+Third Place
+L-SF1
+L-SF2
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/austria.519e6df0a7.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/haiti.cfab5f0d0e.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/egypt.b340879b40.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/england.59b13579db.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/argentina.d52dfe08e8.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/ivory-coast.7a7ded5fc5.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/netherlands.b0e7f91903.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/ghana.04e9ecf65f.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/switzerland.d98f44614a.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/spain.0d18be31be.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/new-zealand.9ff2bda34d.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/scotland.a5032c0ad0.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/senegal.17182a07cb.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/portugal.fe97143f6c.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/norway.71ff981dcf.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/croatia.3bea7ae714.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/mexico.06d335220e.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/morocco.eaddf531b0.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/algeria.12153f7150.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/dr-congo.7a50e3605b.svg
+  ... and 29 more

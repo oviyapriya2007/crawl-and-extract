@@ -1,0 +1,71 @@
+URL        : https://www.bbc.com/mundo/articles/czx2k5d56x6o
+TITLE      : Met Gala 2026: así desfilaron las celebridades en la extravagante cita de la moda en Nueva York - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (734 words, 36 lines)
+MEDIA      : 42 images
+────────────────────────────────────────────────────────────
+
+Met Gala 2026: así desfilaron las celebridades en la extravagante cita de la moda en Nueva York
+- Autor, Redacción
+- Título del autor, BBC News Mundo
+- Fecha de publicación
+- Tiempo de lectura: 7 min
+Nueva York recibió este lunes a las celebridades en su tradicional Met Gala, un evento de la moda que este año se llevaba a cabo bajo la consigna "Arte de vestuario".
+Había más de 300 personas invitadas, incluidos muchos de los nombres más importantes del mundo del espectáculo, que se pasearon frente a las cámaras en la escalinata del Museo Metropolitano de la Gran Manzana.
+Una de los famosas más esperadas era la cantante Beyoncé, quien figuraba como una de las copresidentas del evento tras una década de ausencia en las Met Galas.
+Nicole Kidman y Venus Williams también copresidían la velada junto a la exeditora de Vogue Anna Wintour.
+Meryl Streep fue una ausencia notable. La actriz se encuentra promocionando "El diablo se viste a la moda 2", película en la que interpreta una versión ficticia de Anna Wintour.
+En cambio su coprotagonista en el filme, Anne Hathaway, acudió con un vestido en blanco y negro, con una mano extendida y una paloma entre sus diseños.
+Sabrina Carpenter, una de las estrellas del momento, dijo haberse inspirado en la película que lleva su nombre de pila.
+"Sabrina", el clásico de 1954 con Audrey Hepburn y Humphrey Bogart, más tarde tuvo una nueva versión con Harrison Ford y Julia Ormond.
+El atuendo fue obra de Jonathan Anderson para Dior, quien también diseñó sus vestuarios para Coachella.
+Otros grandes nombres en la lista de invitados incluían a Bad Bunny, Kim Kardashian, A$AP Rocky, la diseñadora de moda Donatella Versace, y Jennie y Lisa, de la banda de K-pop Blackpink.
+Bad Bunny se envejeció con una peluca blanca, un bastón y un impresionante maquillaje facial.
+"Este día de la Met Gala es el día perfecto para explorar y ser creativo", le dijo a Vogue, y añadió que su atuendo tardó "53 años" en armarse.
+La más famosa de las Kardashian, Kim, apareció en la noche de este lunes en escena con una armadura corporal de bronce esculpido.
+Como copresidentes honorarios, Jeff Bezos y Lauren Sánchez Bezos también asistieron al evento.
+Otras celebridades destacadas que se han saltado el evento de esta noche son Zendaya y su prometido, Tom Holland. La actriz es conocida por lucir looks icónicos, pero esta noche su estilista, Law Roach, asistió en solitario.
+Timothée Chalamet tampoco figuraba en la lista de asistentes. ¿Acaso el actor se ha saltado la Met Gala para asistir al partido de los New York Knicks de esta noche? Quizás lo veamos allí. Su novia, la magnate de la belleza Kylie Jenner, sí acudió.
+Jenner, la integrante más joven de la familia Kardashian, ha convertido su cuerpo en una obra de arte; por ello, resulta de lo más apropiado que haga referencia a ello a través de una de sus firmas favoritas: Schiaparelli.
+Su vestido —que da la impresión de estar desnudándose por sí solo— centra la atención en sus senos, los mismos que acapararon titulares el año pasado cuando reveló los detalles de su aumento de busto en TikTok.
+Dos de las estrellas del pop favoritas, Rihanna y Katy Perry, tampoco estaban en la lista.
+Sin embargo, Katy Perry hizo una aparición inesperada.
+Atuendos inusuales que aportan el drama
+La cantante y actriz Janelle Monáe hizo su entrada a la Met Gala cubierta de fragmentos de tecnología.
+Su cuello estaba compuesto por cables, y había placas de circuito y piezas de computadora entretejidas en su blusa.
+El productor teatral Jordan Roth, en tanto, llamó la atención de Hugh Jackman y Sutton Foster, quienes al ver su atuendo exclamaron: "¡Eso es increíble!".
+Roth comentó que se inspiró en su pintura favorita del Met, "Pigmalión y Galatea".
+Ha sido uno de los looks más singulares de la noche, con una interpretación lúdica de la temática.
+El diseñador británico Robert Wun fue el encargado de crear el vestido de maniquí de Roth.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+También puedes seguirnos en YouTube, Instagram, TikTok, X, Facebook y en nuestro nuevo canal de WhatsApp.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/587a/live/d67c6c60-4809-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/717b/live/9106b370-4813-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d98c/live/b861fb00-4818-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a8af/live/afbcb6a0-4806-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/931f/live/1a88e9a0-4806-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ced4/live/b8fe7f90-480c-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/55ef/live/57a5d810-480c-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d597/live/0a377700-481b-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/779b/live/eead83e0-2a29-11f0-b26b-ab62c890638b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ec42/live/31a82b10-480f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1e2e/live/005a2b00-480d-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/95d5/live/f4254120-4803-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7864/live/9dac3b70-4806-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e404/live/c50cdb30-4800-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a7a5/live/cb04c5c0-4805-11f1-8aec-57f09b92baa2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  ... and 22 more

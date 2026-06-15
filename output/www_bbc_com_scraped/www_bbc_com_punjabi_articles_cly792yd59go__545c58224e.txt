@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/punjabi/articles/cly792yd59go
+TITLE      : ਪੰਜਾਬ ਦੀ ਮਹਿਕਪ੍ਰੀਤ ਕੌਰ ਜਿਸ ਨੇ ਭਾਰਤੀ ਹਵਾਈ ਫੌਜ ਦੇ ਟੈਸਟ ਵਿੱਚ ਟਾਪ ਕੀਤਾ - BBC News ਪੰਜਾਬੀ
+SCRAPED    : 2026-06-11T15:18:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (108 words, 8 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+ਪੰਜਾਬ ਦੀ ਮਹਿਕਪ੍ਰੀਤ ਕੌਰ ਜਿਸ ਨੇ ਭਾਰਤੀ ਹਵਾਈ ਫੌਜ ਦੇ ਟੈਸਟ ਵਿੱਚ ਟਾਪ ਕੀਤਾ
+ਪੰਜਾਬ ਦੀ ਮਹਿਕਪ੍ਰੀਤ ਕੌਰ ਜਿਸ ਨੇ ਭਾਰਤੀ ਹਵਾਈ ਫੌਜ ਦੇ ਟੈਸਟ ਵਿੱਚ ਟਾਪ ਕੀਤਾ
+ਪ੍ਰਕਾਸ਼ਿਤ
+ਮਹਿਕਪ੍ਰੀਤ ਕੌਰ ਨੇ ਭਾਰਤੀ ਹਵਾਈ ਫੌਜ ਵੱਲੋਂ ਕਮਿਸ਼ਨਡ ਅਫਸਰ ਬਣਨ ਲਈ ਕਰਵਾਏ ਜਾਂਦੇ ਏਅਰ ਫੋਰਸ ਕਾਮਨ ਐਡਮਿਸ਼ਨ ਟੈਸਟ ਵਿੱਚ ਪੂਰੇ ਦੇਸ਼ ਵਿੱਚੋਂ ਪਹਿਲਾਂ ਰੈਂਕ ਹਾਸਲ ਕੀਤਾ ਹੈ।
+ਇਸ ਦੇ ਨਾਲ ਮਹਿਕ ਨੇ ਭਾਰਤੀ ਹਵਾਈ ਫੌਜ ਵਿੱਚ ਫਲਾਇੰਗ ਅਫਸਰ ਵਜੋਂ ਸ਼ਾਮਲ ਹੋਣ ਦੇ ਸੁਪਨੇ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵੱਲ ਵੱਡਾ ਕਦਮ ਪੁੱਟਿਆ ਹੈ।
+ਮਹਿਕਪ੍ਰੀਤ ਰੋਪੜ ਜ਼ਿਲ੍ਹੇ ਦੇ ਪਿੰਡ ਪੱਪਰਾਲੀ ਦੇ ਰਹਿਣ ਵਾਲੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪਿਤਾ ਇੱਕ ਸਾਧਾਰਨ ਕਿਸਾਨ ਹਨ।
+ਰਿਪੋਰਟ - ਨਵਜੋਤ ਕੌਰ
+ਬੀਬੀਸੀ ਲਈ ਕਲੈਕਟਿਵ ਨਿਊਜ਼ਰੂਮ ਵੱਲੋਂ ਪ੍ਰਕਾਸ਼ਿਤ
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e930/live/b217cd10-61c2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a6d/live/1f287210-575f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=73&amp;p=punjabi.articles.cly792yd59go.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acly792yd59go]&amp;x2=[responsive]&amp;x3=[news-punjabi]&amp;x4=[pa]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A8%AA%E0%A9%B0%E0%A8%9C%E0%A8%BE%E0%A8%AC%2520%E0%A8%A6%E0%A9%80%2520%E0%A8%AE%E0%A8%B9%E0%A8%BF%E0%A8%95%E0%A8%AA%E0%A9%8D%E0%A8%B0%E0%A9%80%E0%A8%A4%2520%E0%A8%95%E0%A9%8C%E0%A8%B0%2520%E0%A8%9C%E0%A8%BF%E0%A8%B8%2520%E0%A8%A8%E0%A9%87%2520%E0%A8%AD%E0%A8%BE%E0%A8%B0%E0%A8%A4%E0%A9%80%2520%E0%A8%B9%E0%A8%B5%E0%A8%BE%E0%A8%88%2520%E0%A8%AB%E0%A9%8C%E0%A8%9C%2520%E0%A8%A6%E0%A9%87%2520%E0%A8%9F%E0%A9%88%E0%A8%B8%E0%A8%9F%2520%E0%A8%B5%E0%A8%BF%E0%A9%B1%E0%A8%9A%2520%E0%A8%9F%E0%A8%BE%E0%A8%AA%2520%E0%A8%95%E0%A9%80%E0%A8%A4%E0%A8%BE]&amp;x11=[2026-06-06T16%3A38%3A38.100Z]&amp;x12=[2026-06-06T16%3A38%3A38.100Z]&amp;x13=[Punjab~Education~Military~Woman]&amp;x14=[23b55a8e-f58c-404a-92ba-426dc5d00fee~6942cb29-9d3f-4c9c-9806-0a0578c286d6~ce5c43ee-8982-4f88-9472-9aa79aeb09cc~e45cb5f8-3c87-4ebd-ac1c-058e9be22862]&amp;x17=[Punjab~Education~Military~Woman]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3777/live/ca546550-5b3c-11f1-b682-cf91850925ea.png.webp

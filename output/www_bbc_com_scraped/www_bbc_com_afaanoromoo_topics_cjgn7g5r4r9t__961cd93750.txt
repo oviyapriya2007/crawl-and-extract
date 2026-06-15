@@ -1,0 +1,113 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cjgn7g5r4r9t
+TITLE      : Ugaandaa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (337 words, 78 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Ugaandaa
+Dhibeewwan hundarra balaafamoo 7 addunyaa teenyarratti mul'atan
+7 Waxabajjii 2026
+Waa'ee vaayirasii balaafamaa Iboolaa wantoota ijoo beekuu qabnu
+22 Caamsaa 2026
+Girmaa Waaqee gorsaafi hoji-gaggeessa Daandii Qilleensaa Yugaandaa ta'uun muudaman
+17 Guraandhala 2026
+Obbo Girmaa Waaqee Daandii Qilleensaa Yugaandaatti muudaman oduu jedhu waajirri Pirezidant Museeveenii haale
+5 Guraandhala 2026
+Qondaalli waraanaa mormitoota 'sangoomsuuf' dhaadatuufi sanyii Yasuus ofiin jedhu USn walitti bu'e
+31 Amajjii 2026
+Yunivarsitiin Itoophiyaa sadarkaa akka addunyaatti bahe keessa eessa jira?
+18 Amajjii 2026
+Al-Sisiin xalayaa Tiraamp erganiif jajan, simatanis
+Namni hoggantootni Afrikaa aangoorra hin ka'an jedhanii qeeqaa turan akkamiin ofiif angorratti hafan?
+17 Amajjii 2026
+Doorsisa Tiraamp booda Awuroppaan loltoota Giriinlaanditti bobbaaste
+Yugaandaan kana booda baqattoota Itoophiyaafi Ertiraa hin fudhu jette, sababni maali?
+27 Sadaasa 2025
+'Ulaa galaanaa yoo argachuu baanne waraanni jira' jechuu pirezidantii Yugaandaafi yaaddoo Keeniyaa
+15 Sadaasa 2025
+Waraana addaa Pirezidant Museveenii jalatti barcuma tiksu
+16 Onkololeessa 2025
+Namni Dubaayitti dubartoota daldala saalqunnamtii 'qaanessaaf' mijeessu erga BBC'n saaxilee booda to'atame
+27 Fuulbaana 2025
+Dorgommii Atileetota Itoophiyaaf Keeniyaa Shaampiyoonaa Addunyaa irratti eegamu
+13 Fuulbaana 2025
+Barataan Pirezidantii Yugaandaa qeequun viidiyoo TikTokii hojjete attam ta'e?
+6 Hagayya 2025
+Musliimni jalqabaa kantiibaa Niiw Yoork ta'e, Zoohraan Maamdaanii, eenyuu?
+9 Adooleessa 2025
+Yugaandaan dhimmi siviilootaas mana murtii waraanaa irratti akka ilaalamuuf seera raggaasiifte
+17 Waxabajjii 2025
+Yugaandaatti Arsenaal deeggaruun bashannanarra darbee jireenya guyyuu maaliif ta'e?
+13 Ebla 2025
+'Haati manaakoo saalqunnamtii sodaatti, ani du'a sodaadha'
+15 Guraandhala 2025
+Ilmi pirezidaantii Yugaandaa "addunyaa raasuun barbaada" jechuun miidiyaa hawaasaa fayyadamuutti deebi'e
+17 Amajjii 2025
+Tapha Arsenaal fi Yunaayitid booda deeggaraan gammachuusaa ibsate rasaasaan ajjeefame
+6 Muddee 2024
+Keeniyaa fi Yugaandaan waldhibdee Itoophiyaa fi Somaaliyaa gidduu jiruu jaarsummaan furra jedhan
+1 Muddee 2024
+Namichi fayyisaadha ofiin jedhu buqqee mataa namaa 24 waliin qabame
+29 Hagayya 2024
+Kutaa Magaalaa Yugaandaa baqattoonni Itoophiyaa fi Ertiraa addatti 'dhuunfatan' kana beektuu?
+5 Ebla 2024
+Page
+1
+Keessaa
+6
+1
+2
+3
+4
+5
+6
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17a6/live/1670ed50-f2c6-11ee-bf15-c7f04e38a603.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6ce/live/891ebe90-1827-11f0-a455-cf1d5f751d2f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b61f/live/e669b970-f296-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6312/live/426a97a0-5271-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71d7/live/f0e32e50-c1e4-11f0-8669-5560f5c90fbe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0bae/live/96e29260-027b-11f1-853d-351197b9900b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4b1/live/432b5370-907d-11f0-93f2-63830406810a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb85/live/be9171b0-5e55-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce73/live/f690d510-cadf-11f0-995e-fb191683181c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c4e/live/f1846250-f463-11f0-a564-e72c6f28daff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd36/live/1114c130-4b38-11f0-a466-d54f65b60deb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc4e/live/43ce42f0-eb65-11ef-a819-277e390a7a08.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8020/live/3f606660-d44c-11ef-9648-d100815d1dd7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0e7/live/2405f0a0-afc2-11ef-a73c-635e1970168c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a55/live/392c9830-f445-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c7fa/live/64b54c30-542d-11f0-9b41-95612fdbd2fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4921/live/bc9fed60-71f1-11f0-a178-03cc5fabe4bc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc1c/live/3b728910-b38c-11ef-a0f2-fd81ae5962f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c16/live/c327cfd0-919b-11f0-b391-6936825093bd.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cjgn7g5r4r9t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acjgn7g5r4r9t]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ugaandaa]
+  ... and 5 more

@@ -1,0 +1,67 @@
+URL        : https://www.bbc.com/vietnamese/articles/cvgzj1jvr7po
+TITLE      : VinFast chuyển nợ 7 tỷ USD: lo ngại về tính minh bạch và quản trị doanh nghiệp - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1101 words, 32 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+VinFast chuyển nợ 7 tỷ USD: lo ngại tính minh bạch và quản trị doanh nghiệp
+Kế hoạch bán hai nhà máy chủ lực và chuyển khoảng 7 tỷ USD nợ ra khỏi sổ sách kế toán đang làm dấy lên lo ngại về quản trị doanh nghiệp tại tập đoàn Vingroup của tỷ phú Phạm Nhật Vượng, theo Reuters.
+Hãng tin này đánh giá ông Vượng là người nổi tiếng với các giao dịch nội bộ phức tạp.
+Từ trước tới nay, Reuters đã nhiều lần phản ánh việc VinFast phụ thuộc nhiều vào các công ty liên quan đến Vingroup trong hoạt động bán hàng và tài chính.
+Theo thoả thuận được công bố vào ngày 13/5, VinFast sẽ bán mảng sản xuất tại Việt Nam với giá 13.300 tỷ đồng cho một nhóm nhà đầu tư, đồng thời nhóm này sẽ tiếp nhận khoản nợ khoảng 182.000 tỷ đồng.
+Nhóm này do Công ty CP Đầu tư nghiên cứu và Phát triển Tương lai dẫn đầu, trong đó nhà sáng lập VinFast Phạm Nhật Vượng cũng là một nhà đầu tư.
+Theo lãnh đạo VinFast, mô hình mới giúp doanh nghiệp giảm đáng kể áp lực về chi phí tài chính và khấu hao - hai khoản được nêu là đã gây ảnh hưởng lớn tới kết quả kinh doanh nhiều năm qua.
+Sau tái cấu trúc, VinFast Việt Nam sẽ không còn dư nợ đáng kể trên bảng cân đối kế toán. Doanh nghiệp này hiện đặt mục tiêu có lãi từ năm 2027.
+Theo thỏa thuận, các chủ sở hữu mới có thể sử dụng các nhà máy của VinFast để sản xuất ô tô và pin cho bên thứ ba.
+VinFast vẫn sẽ giữ lại các nhà máy lắp ráp ở Indonesia và Ấn Độ, cùng các bằng sáng chế cho thế hệ xe điện mới nhất.
+Việc tái cấu trúc diễn ra trong bối cảnh VinFast đang đối mặt với áp lực tài chính lớn khi ghi nhận mức lỗ lũy kế ngày càng lớn tính đến cuối năm 2025, dù doanh thu và thị phần tại Việt Nam tăng trưởng vượt bậc, chiếm đến 36% thị phần ô tô nội địa.
+Tính đến hết năm 2025, hãng xe này lỗ lũy kế gần 171.600 tỷ đồng, vốn chủ sở hữu âm hơn 90.000 tỷ đồng.
+Một mặt, các cổ phiếu họ Vin đang tăng phi mã ở thị trường chứng khoán trong nước trong năm vừa qua, giúp ông Phạm Nhật Vượng liên tục được nâng hạng trên bảng xếp hạng tỷ phú thế giới.
+Một mặt khác, cổ phiếu VinFast trên sàn Nasdaq ở Mỹ dù tăng ấn tượng trong năm nhưng vẫn chưa trở lại đỉnh hồi tháng 9/2023.
+Chi phí sản xuất là nguyên nhân chính dẫn tới khoản lỗ 3,9 tỷ USD của hãng xe điện này trong năm ngoái và VinFast vẫn chưa từng có lãi kể từ khi thành lập năm 2017, vẫn theo hãng tin Reuters.
+Cổ phiếu VinFast đã giảm khoảng 12% kể từ khi thương vụ được công bố ngày 12/5.
+Nghi vấn
+Theo Reuters, thương vụ này đã làm dấy lên nghi vấn từ một số nhà phân tích và cổ đông cá nhân, cả vì cấu trúc phức tạp lẫn sự tham gia của các nhà đầu tư có liên hệ với Vingroup và ông Vượng.
+"Từ góc độ chiến lược và tài chính, động thái này hợp lý và tạo nền tảng vững chắc cho VinFast phát triển," ông Mehdi Jaouadi, chuyên gia phân tích ngành ô tô và đối tác tại hãng tư vấn YCP có trụ sở ở Singapore, nhận định.
+"Tuy nhiên, về mặt quản trị doanh nghiệp, quyết định chiến lược này có một số dấu hiệu đáng lo ngại và đặt ra nhiều câu hỏi."
+Một trong các vấn đề là sự tham gia của doanh nhân bất động sản Nguyễn Hoài Nam, người mới trong tháng này đã giành quyền kiểm soát công ty sẽ mua hơn 95% mảng sản xuất của VinFast.
+Ông Nam hiện là thành viên hội đồng quản trị của Vincom Retail, trước đây là mảng trung tâm thương mại của Vingroup.
+Chỉ vài ngày trước khi thương vụ nhà máy được công bố, ông Nam đã mua quyền kiểm soát Công ty Cổ phần Nghiên cứu và Phát triển Đầu tư Tương lai (FIRD) – doanh nghiệp được tách ra từ VinFast và cho đến tháng Một vẫn thuộc sở hữu của Vingroup và ông Vượng.
+FIRD hiện nắm giữ bằng sáng chế cho thế hệ xe điện đầu tiên của VinFast và có vốn điều lệ 4,6 tỷ USD, trong đó gần 92% do ông Nam góp.
+Ông Jaouadi đặt vấn đề về việc không rõ vì sao FIRD "lại trở thành bên mua chính nhanh như vậy sau các thay đổi về sở hữu."
+VinFast không trả lời yêu cầu bình luận BBC News Tiếng Việt gửi vào ngày 22/5.
+Một mối lo ngại khác là cấu trúc giao dịch. Mảng sản xuất trước tiên sẽ được ông Vượng mua, FIRD và một công ty khác là Công ty TNHH Đầu tư và Phát triển Thương mại Ngọc Quý, trước khi quyền sở hữu tiếp tục được tái cơ cấu.
+Sau khi thương vụ hoàn tất vào tháng Chín tới, chỉ còn lại hai bên sở hữu: FIRD nắm 95,5% và ông Vượng giữ dưới 5%, theo hồ sơ công bố.
+Ông Jaouadi cho rằng quy trình này "đặt ra câu hỏi về vai trò và mức độ tham gia" của công ty Ngọc Quý, khi mà cuối cùng công ty này sẽ không nắm cổ phần nào.
+Theo một hồ sơ công bố, một số cổ đông của công ty từng là đối tác kinh doanh với ông Vượng. Do đó, ông Vượng sẽ tham gia giao dịch nhà máy với vai trò vừa là bên bán, vừa là bên mua.
+Trong khi đó, theo ông Felipe Munoz, một chuyên gia kỳ cựu trong ngành ô tô, việc thuê ngoài sản xuất có thể giúp một hãng xe điện quy mô nhỏ như VinFast tập trung nguồn lực quý giá vào các lĩnh vực quan trọng hơn, chẳng hạn phát triển phần mềm tốt hơn.
+Tương tự, Dragon Capital, quỹ đầu tư nước ngoài tập trung vào Việt Nam có trụ sở tại TP HCM và là một trong các nhà đầu tư vào Vingroup, nhận định giao dịch này là "một bước phát triển cấu trúc tích cực" vì sẽ giúp giảm nợ và chi phí.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7ea/live/5a9a0a20-421f-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f31d/live/403b1fd0-5466-11f1-90bc-1d92dab59cbe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7eea/live/c5071280-4455-11f1-bd52-e755d604ece4.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.articles.cvgzj1jvr7po.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acvgzj1jvr7po]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[VinFast%2520chuy%E1%BB%83n%2520n%E1%BB%A3%25207%2520t%E1%BB%B7%2520USD%3A%2520lo%2520ng%E1%BA%A1i%2520v%E1%BB%81%2520t%C3%ADnh%2520minh%2520b%E1%BA%A1ch%2520v%C3%A0%2520qu%E1%BA%A3n%2520tr%E1%BB%8B%2520doanh%2520nghi%E1%BB%87p]&amp;x11=[2026-05-27T10%3A14%3A36.800Z]&amp;x12=[2026-05-27T10%3A14%3A36.800Z]&amp;x13=[Business~Car%2Bindustry~Vietnam~Vietnam%2Beconomy~Economics]&amp;x14=[2f2db234-3c2d-40a4-b4ac-eea661faadd0~65ba56b4-3f50-4217-ab8e-b3c1fe890364~91836fb1-7094-472d-b0c1-066a9a03fb6c~946a7fe8-f135-46df-a58d-37469b0b280b~ca170ae3-99c1-48db-9b67-2866f85e7342]&amp;x17=[Business~Car%2Bindustry~Vietnam~Vietnam%2Beconomy~Economics]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/80dc/live/f924dfb0-49ce-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1b12/live/7e23d310-5406-11f1-89a3-d1f559421220.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/76e2/live/d082b8f0-52cc-11f1-b4b8-8bc40cabb834.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f29/live/375c6e30-4f6d-11f1-b797-599076ff87aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fc7e/live/07d89260-55a3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3ccd/live/9b58c0b0-64b1-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/29c7/live/e0ed31c0-6492-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1abb/live/814606f0-5e54-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/88da/live/fbe36820-59a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5186/live/39d50240-55a2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c3c0/live/5420af90-49e6-11f1-9921-0be54b6c608a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fcd2/live/254b5f90-64de-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/496a/live/45b37f60-64ac-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3f35/live/cc2ec030-54d1-11f1-b682-cf91850925ea.png.webp
+  ... and 2 more

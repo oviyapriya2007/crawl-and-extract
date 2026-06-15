@@ -1,0 +1,91 @@
+URL        : https://www.bbc.com/weather/611717
+TITLE      : Tbilisi - BBC Weather
+SCRAPED    : 2026-06-11T15:04:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (220 words, 74 lines)
+MEDIA      : 3 images
+────────────────────────────────────────────────────────────
+
+Forecast - Tbilisi
+Day by day forecast
+Thundery showers and a gentle breezeLight rain showers and a moderate breezeSunny and a moderate breezeThundery showers and a gentle breezeDrizzle and a moderate breezeLight rain showers and a moderate breezeSunny intervals and a gentle breezeSunny intervals and a moderate breezeLight rain and a moderate breezeLight rain showers and a moderate breezeLight rain showers and a moderate breezeLight rain and a moderate breezeSunny and a moderate breezeLight cloud and a moderate breeze
+Environmental Summary
+Sunrise Sunset
+Sunrise05:26Sunset20:35UV
+Sunrise Sunset
+Sunrise05:26Sunset20:35UV
+Sunrise Sunset
+Sunrise05:26Sunset20:36UV
+Sunrise Sunset
+Sunrise05:26Sunset20:36UV
+Sunrise Sunset
+Sunrise05:26Sunset20:37UV
+Sunrise Sunset
+Sunrise05:26Sunset20:37UV
+Sunrise Sunset
+Sunrise05:26Sunset20:37UV
+Sunrise Sunset
+Sunrise05:26Sunset20:38UV
+Sunrise Sunset
+Sunrise05:26Sunset20:38UV
+Sunrise Sunset
+Sunrise05:26Sunset20:38UV
+Sunrise Sunset
+Sunrise05:26Sunset20:39UV
+Sunrise Sunset
+Sunrise05:26Sunset20:39UV
+Sunrise Sunset
+Sunrise05:27Sunset20:39UV
+Sunrise Sunset
+Sunrise05:27Sunset20:39UV
+Hour by hour forecast
+Last updated
+Last updated
+Environmental Summary
+Sunrise Sunset
+Sunrise05:26Sunset20:35UV
+Sunrise Sunset
+Sunrise05:26Sunset20:35UV
+Sunrise Sunset
+Sunrise05:26Sunset20:36UV
+Sunrise Sunset
+Sunrise05:26Sunset20:36UV
+Sunrise Sunset
+Sunrise05:26Sunset20:37UV
+Sunrise Sunset
+Sunrise05:26Sunset20:37UV
+Sunrise Sunset
+Sunrise05:26Sunset20:37UV
+Sunrise Sunset
+Sunrise05:26Sunset20:38UV
+Sunrise Sunset
+Sunrise05:26Sunset20:38UV
+Sunrise Sunset
+Sunrise05:26Sunset20:38UV
+Sunrise Sunset
+Sunrise05:26Sunset20:39UV
+Sunrise Sunset
+Sunrise05:26Sunset20:39UV
+Sunrise Sunset
+Sunrise05:27Sunset20:39UV
+Sunrise Sunset
+Sunrise05:27Sunset20:39UV
+Forecast for Europe
+Latest forecast for Europe
+- Last updated16 hours ago
+Observations for Tbilisi
+Observed at, 10:00 BST Thursday 11 June
+weather type not available
+- Humidity: 61%,
+- Visibility, not available,
+- Pressure: 1017 millibars, Steady,
+Observation station: Tbilisi (41.683° North, 44.950° East)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://weather.files.bbci.co.uk/weather-web-lambda-map-renderer/184/img/pin.png
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cs_ucfr=0&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=unknown&x2=[responsive]&x3=[bbc_website]&x4=[en]&x8=[reverb-3.12.0-nojs]&x11=[weather_gnl]&x12=[weather]

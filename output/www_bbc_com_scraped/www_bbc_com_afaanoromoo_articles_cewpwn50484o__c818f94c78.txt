@@ -1,0 +1,57 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/cewpwn50484o
+TITLE      : Haati warraa duraanii obboleessa bulchaa Dubaayi hidhamte jirti-Abukaatoo - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (365 words, 23 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+Haati warraa duraanii obboleessa bulchaa Dubaayi hidhamte jirti-Abukaatoo
+Haati warraa duraanii obboleessa bulchaa Dubaayi to'annoo seeraa jala akka jirtu himame.
+Sababni ammoo ijoollee ishee dubaraa sadii ilaalchisee abbaa warraa ishee duraanii waliin wal dhabdeen isaanii waan hammaateefi.
+Abukaatoon Uummataa Dubaayi BBCti akka himetti, abbaa ijoollee ishee sadanii himate jennaan Zeenab Javadilii hidhamte.
+Abbaan warraa ishee duraanii Sheek Saayiid bin Maaktuum bin Rashiid Al Maktuum jedhama.
+Erga Kibxataa maatii ishee fi hiriyyoonni ishee eessa akka jirtu dhabanii barbaadaa turan.
+Guyyoota lamaan darbaniif Javadilii fi ijoolleen ishee essa akka jiran ilaalchisee odeeffannoo homaa hin arganne.
+Haati warraa obboleessa bulchaa Dubaay kun ji'ootaa lamaaf manaa bahaa hin turre.
+Sodaan ishee ammoo humni nageenyaa yoo na argatan ijoollee koo narraa fudhachuun anammoo to'annoo jala oolchu jette.
+Akka Abukaatoo Uummataa Dubaayitti, abbaan warraa ishee duraanii yeroo akka daawwatuuf manni murtii eeyyameefiitti ijoollee dhoksitee fudhattee deemteetti.
+Waggaa darbe ijoolleekoo na jalaa buttee badde jechuun poolisiitti himateera.
+Kun kan tahe erga ijoolleen yeroo adda addaatti takka haadha bira takka abbaa biratti fudhatamaa turaniiti. Lameen isaanii ijoolleekoo na jalaa buttee jechuun wal himataa turan.
+Kana dura Ispoortii jimaanstikiin sadarkaa idil-addunyaatti kan beekamtu Javaadiliin yakka oonlaayiniin himatamuu dandeessi. Kunis bara darbe waa'ee wlaitti bu'insichaa kallattiin waan dabarsiteefi.
+Oduufi xiinxala kallattiin bilbila keessan irratti argachuuf ammuma
+Asiin seenaa
+End of podcast promotion
+Yeroo falmaa mirga namoomaa Biriitenii fi ogeessa seeraa isheef falmaa ture Deevid Haay jedhmutti dubbatte akkas jette:
+Carraa isa dhumaa ijoollkoo wlaiin jiraachuu qabau ishee kana qofa akka taate nan beeka ture. Akka deebi'ee isaan hin argine akka na godhan nan beeka. Carraa dhumaa akka tahe waanan beekuuf tamsaasa kallattii baneen gargaarsaaf iyyadhe'' jette.
+Abukaatoon abbaa warraa ishee duraanii ammoo mana murtiitti ijoollee ishee ilaalchisee barsiisuuyyuu hin dandeessu, hoteela keessa waan jiraattuuf bakka isaaniif mijataa hin taane keessa jiraachaa jiru, kanaaf fayyaa isaanii balaarra buusa jedhan.
+Kamisa Abukaatoon Uummataa Dubaay dhimmi kun ammayyuu qoratamaa jiraachuu fi adeemsa seeraa irra jiraachuu hime.
+''Akka adeemsa seeraa fi fayyaa ijoollee eeguu danda'uun tarkaanfii seeraa madaalu fudhanna.''
+Abukaatoon ishee ammoo UAEti bilbiluun Javadiliin akka abukaatoo ishee argitu eeyyamamuufii akka qabu gaafate.
+In response, Haigh called on the UAE to immediately grant Javadli access to her Maatii ishee akka argitu fi gadhiifamtee mana ishee Dubaayitti akka deebitu gaafate.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/10EDC/production/_117004396_1920x1080-top-image-ee.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/125B8/production/_119529157_57926499.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1483/production/_107715250_mediaitem107715249.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.cewpwn50484o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acewpwn50484o]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Haati%2520warraa%2520duraanii%2520obboleessa%2520bulchaa%2520Dubaayi%2520hidhamte%2520jirti-Abukaatoo]&amp;x11=[2026-06-05T09%3A25%3A46.977Z]&amp;x12=[2026-06-05T09%3A25%3A46.977Z]&amp;x13=[United%2BArab%2BEmirates~Dubai~Child%2Bcustody~Woman]&amp;x14=[11a75753-69d5-4c83-a585-9904467e5c91~b5ab967e-1cf6-4602-8161-aef89a8dd379~e3d3074f-6f19-434d-a027-6ba0756c6a65~e45cb5f8-3c87-4ebd-ac1c-058e9be22862]&amp;x17=[United%2BArab%2BEmirates~Dubai~Child%2Bcustody~Woman]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6d3c/live/7d067ac0-60c0-11f1-8eb8-b52d96f4bfea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2b1e/live/ed3ac590-602e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp

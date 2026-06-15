@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/zhongwen/topics/c8m3qnp9m9yt/simp
+TITLE      : 足球 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (93 words, 85 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+足球
+美加墨世界杯规模空前，却因政治因素而代价高昂
+3 小时前
+5:38
+视频,
+球员大脑揭秘：“心流状态”现代足球的致胜关键？
+, 节目全长 5,38
+4 小时前
+国足无缘世界杯，裁判马宁成为中国球迷追捧对象
+2026年6月10日
+2026足球世界杯赛程海报 点击这里免费下载
+2026年6月9日
+小红书转播足球世界杯了，播球和看球的女性还会被视为“花瓶”吗？
+2026年6月9日
+FIFA世界杯2026：赛程、分组、开赛时间与场馆一览
+2026年6月5日
+世界杯攻略：48队赛制、分组与夺冠热门一次掌握
+2026年6月5日
+足球世界杯2026：伊朗足协主席称球队基地已由美国改至墨西哥
+2026年5月25日
+足球世界杯2026：这些难得一见的参赛国家，你认识吗？
+2026年5月24日
+“我爱世界杯，但价格实在太离谱”：门票价暴涨五倍，球迷什么反应？
+2026年5月22日
+足球世界杯2026：美国大量酒店房间仍空置，盛事经济可能泡汤？
+2026年5月21日
+科学家警告：世界杯酷热天气或危及球员，大多球场或现危险级别的高温
+2026年5月20日
+FIFA世界杯2026：美加墨赛场的草地，是科学家数十年的心血
+2026年5月19日
+足球世界杯：央视转播权为何难以敲定？中国人还会熬夜看球吗？
+2026年5月8日
+街头服饰与露脐上衣如何让世界杯时尚推向新高度
+2026年4月5日
+伊朗官媒：女足队长撤回澳大利亚庇护申请
+2026年3月16日
+亚洲杯上拒唱国歌后，五名伊朗女足球员获澳大利亚人道签证
+2026年3月10日
+墨西哥贩毒集团骚乱会不会影响今夏世界杯？
+2026年2月24日
+涉伪造文件归化外籍球员，马来西亚足协官员集体辞职
+2026年1月29日
+球王梅西印度见面会引发混乱，愤怒球迷向球场投掷椅子和瓶子
+2025年12月14日
+BBC调查：庞大的英超球票黑市是如何运作的
+2025年9月21日
+6:28
+视频,
+英超、意甲球队访港：亚洲球迷对欧洲球队的热情从何而来？
+, 节目全长 6,28
+2025年7月26日
+遥距狂热：为何亚洲球迷对欧洲球队如此痴迷？
+2025年7月25日
+台湾师大女足“抽血换学分”案，揭开“体育生制度”权力失衡的冰山一角
+2025年7月25日
+Page
+1
+的
+5
+1
+2
+3
+4
+5
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/acc1/live/1f6dde60-fc2c-11f0-9554-45dc30088314.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aedc/live/10364c00-691c-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a3ee/live/2e0ee630-574e-11f1-b268-5d2e1e4da2c8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87eb/live/752fb980-1c1c-11f1-a39b-e900fed13cf7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e60/live/2d8f5a40-5830-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c4ff/live/58971fe0-4a0f-11f1-a5ee-8d3af4522d8c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0c8/live/56467c10-c94d-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/842b/live/d224de60-5e8c-11f1-89a3-d1f559421220.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.c8m3qnp9m9yt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac8m3qnp9m9yt]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E8%B6%B3%E7%90%83]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bb6/live/caa88930-10d4-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7bad/live/7ed71440-5297-11f1-8c0e-c17580b720ed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c3f/live/26f76c30-6a07-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e6c/live/8300ca40-2c57-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff79/live/3a826050-60c6-11f1-80e9-dd3de3da8ef3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f015/live/d2e52270-2c4a-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d833/live/17a247f0-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/216e/live/a7d4b2a0-6867-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cca/live/87ff21d0-d816-11f0-a8dc-93c15fe68710.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20fb/live/3abb52a0-4f57-11f1-8477-5bdfd2412ea9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/43d6/live/436e6ea0-94a9-11f0-b391-6936825093bd.jpg.webp
+  ... and 5 more

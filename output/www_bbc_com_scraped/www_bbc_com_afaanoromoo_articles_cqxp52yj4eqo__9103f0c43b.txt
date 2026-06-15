@@ -1,0 +1,61 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/cqxp52yj4eqo
+TITLE      : Gamtaan Afrikaa fi IGAD waa'ee filannoo Itoophiyaa maal jedhan? - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (428 words, 26 lines)
+MEDIA      : 21 images
+────────────────────────────────────────────────────────────
+
+Gamtaan Afrikaa fi IGAD waa'ee filannoo Itoophiyaa maal jedhan?
+Dursitoonni garee tajjabdoota IGAD fi Gamtaa Afrikaa (AU) adeemsa filannoo waliigalaa 7ffaa Itoophiyaa ilaalchisee gabaasa tajjabbii isaanii kan marsaa duraa ibsaniiru.
+Tajjabdoonni kunneen filannoo kana irratti qajeeltoowwan filannoo idil-addunyaa fi teeknoolooojiiwwan haaraan hojiirra ooluu hubanneerra jedhan.
+Hirmaannaa uummanni filannicha irratti taasises dinqisiifataniiru.
+Dursituun garee taajjabdootaa IGAD Dr. Ispeesuuweesaa Waandaraa Kaazuubeen, biyyoota adda addaa keessatti filannoowwan hedduu taajjabuu eeranii, garuu cichoomina ummanni Itoophiyaa taasise adda ta'uu ibsan.
+"Biyyoota hedduu keessatti filannoo hordofneerra. Garuu buufataalee filannoo hedduu keessatti namoonni sa'aatii ganamaa irraa eegalee hanga halkan walakaatti dhaabbatanii bakka bu'oota isaanii filachuun obsaa fi naamuusa dinqisiisaa ta'e agarsiisan jedhan.
+"Filannoon kun uummanni adeemsa dimokraasii irratti dammaqinaan hirmaachuu agarsiiseeras," jechuun himan.
+Dubartoonni qaama miidhamtoonnii fi maanguddoota dabalatee hawaasni hedduun filannicha irratti hirmaachuu taajjabuus himan.
+Kana malees, hojii Boordiin Filannoo Biyyoolessaa Itoophiyaa gama hubannoo kennuu fi filannicha milkeessuuf taasises jajan.
+Dhaabbileen hawaasa siiviilii 169 filannoo ilaalchisee hojii hubannoo uumurratti bobba'uun hojjetaa turuu himan.
+Abbaa Taayitaa Miidiyaalee Itoophiyaas yeroo wal falmii dhaabbilee siyaasaaaf kennuun filannoo kana irratti iftoominni guddaan akka uumamu taasisan jedhan.
+Haata'uu malee, hirmaannaan dubartootaa fooyya'iinsa agarsiisus, lakkoofsi kaadhimamtoota filannoo fi hoggansaa keessatti ammallee gadi aanaa ta'uu himan.
+Kanaaf, sirna dubartootaa fi dargaggootaa jajjabeessu akka diriirsan mootummaa fi paartilee siyaasaaf waamicha taasisan.
+Guyyaa filannoo, naannolee Oromiyaa, Amaaraa, Sidaamaa, Somaalee, Kibba Itoophiyaa fi bulchiinsa magaalotaa Finfinnee fi Dirree Dawaa keessa naanna'uun buufataalee filannoo 208 daawwachuu kaasanii filannichi karaa sirri ta'een gaggeefamuu dubbatan.
+Haata'u malee, rakkooleen nageenyaa naanno Tigraay keessatti fi naannoo Amaaraa bakka muraasa keessatti filannoon akka hin gaggeeffamne taasisuu isaaniis hubachuu eeraniru.
+Gamtaan Afrikaa hoo maal taajjabe?
+Oduufi xiinxala kallattiin bilbila keessan irratti argachuuf ammuma
+Asiin seenaa
+End of podcast promotion
+Dursaan garee Taajjabdoota Filannoo Gamtaa Afrikaa fi Pireezidantiin duraanii Keeniyaa Uhuuruu Keeniyaataa, hojii mootummaan Itoophiyaa dimokraasii cimsuuf hojjete nan dinqisidha jedha.
+Adeemsi filannoo waliigalaa Itoophiyaa adeemsa seeraa Itoophiyaa fi sadarkaa idil-addunyaa kan hordofe ta'uu isaa tajjabbi isaaniin mirkaneessuu gabaasa taajjabbii marsaa duraa isaanii kanaan eeraniiru.
+Adeemsi filannoo kun qophii isaarra kaasee milkaa'aa ta'uu isaa kan ibsan Uhuuruu Keeniyaataa, Gamtaan Afrikaa jala bultii filannootii kaasee qaamota dhimmi ilaallatu waliin mari'achaa turuu himaniiru.
+Kenniinsa barnoota filattootaa ilaalchisee, uummanni akkaataa sagalee itti kennu irratti hubannoo sirrii akka argatu kan taasifame ta'uu fi qindoominni guyyaa filannoo ture filattootaaf haala mijeessuusaa taajjabneerra jedhu.
+Tekinoolojiin adeemsa filannoo keessatti hojiirra oole keessumaa dargaggootaaf carraa guddaa uumus eeran.
+Sa'aatiin sagalee kenninsaa dheerachuun filattootaaf carraa dabalataa akka uumee fi adeemsa sagalee kenniinsaatti qaama miidhamtootaa fi maanguddootaaf dursa kennuun hirmaannaa lammiilee haala guddaan akka dabalu taasisuullee dubbatan
+Akkasumas, hirmaannaan uummanni Itoophiyaa filannicharratti argisiisee fi itti gaafatamummaa guddaa ba'uu isaa Uhuruu Keeniyaataan jajaniiru.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.cqxp52yj4eqo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acqxp52yj4eqo]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Gamtaan%2520Afrikaa%2520fi%2520IGAD%2520waa&#x27;ee%2520filannoo%2520Itoophiyaa%2520maal%2520jedhan%3F]&amp;x11=[2026-06-03T11%3A04%3A29.323Z]&amp;x12=[2026-06-03T11%3A04%3A29.323Z]&amp;x13=[Ethiopian%2Bgeneral%2Belection%2B2026~Ethiopia]&amp;x14=[8bc9bc42-a98a-4d4b-8c13-988bf462f8ae~e986aff5-6b26-4638-b468-371d1d9617b4]&amp;x17=[Ethiopian%2Bgeneral%2Belection%2B2026~Ethiopia]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c2c2/live/bfc38600-5f3a-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8d3e/live/695ccca0-5f39-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e8a4/live/17540200-5d7e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2a55/live/f82e8600-5e4c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4e86/live/7f465590-5cc3-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4cec/live/de11a930-5f39-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  ... and 1 more

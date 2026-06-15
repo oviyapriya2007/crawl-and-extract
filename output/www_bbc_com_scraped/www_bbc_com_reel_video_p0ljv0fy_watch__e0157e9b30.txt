@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0ljv0fy/watch
+TITLE      : The best-case scenario for AI in schools
+SCRAPED    : 2026-06-11T15:48:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (61 words, 3 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The best-case scenario for AI in schools
+BBC Special Correspondent Katty Kay and Khan Academy founder and author Sal Khan discuss his optimistic case for how increased use of artificial intelligence could benefit students.
+BBC Special Correspondent Katty Kay and Khan Academy founder and author Sal Khan discuss his optimistic case for how increased use of artificial intelligence could benefit students.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0f7nqp3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p079xfxc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06r449r.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hv961m.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hkg4km.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09z7zzv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p078j70f.jpg.webp
+  ... and 15 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

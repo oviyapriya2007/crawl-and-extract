@@ -1,0 +1,104 @@
+URL        : https://www.bbc.com/sport/mixed-martial-arts
+TITLE      : MMA News - UFC, PFL, Fight Results &amp; Schedule - BBC Sport
+SCRAPED    : 2026-06-11T15:45:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (278 words, 69 lines)
+MEDIA      : 56 images
+────────────────────────────────────────────────────────────
+
+Mixed Martial Arts
+White House prepares for UFC Freedom 250 - in pictures
+Preparations for the UFC Freedom 250 event at the White House are well under way and already providing some striking images.
+- Attribution
+- Posted2 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted27 May
+- Attribution
+- Posted27 May
+MMA Shorts
+More MMA news
+- Attribution
+- Posted23 May
+- Attribution
+- Posted20 May
+- Attribution
+- Posted21 May
+- Attribution
+- Posted17 May
+Born to Brawl
+Paddy Pimblett and Tom Aspinall feature
+Watch and listen
+- Attribution
+- Posted17 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted15 May
+- Attribution
+- Posted20 March
+Features and analysis
+How tragedy & 'a scary 5ft Asian' mum shaped rising UFC star Kavanagh
+Following Lone'er Kavanagh's breakout UFC win, the Briton talks to BBC Sport about losing his father as a youngster and the influential role his mother has played during his career.
+- Attribution
+- Posted1 May
+- Attribution
+- Posted11 April
+- Attribution
+- Posted26 March
+- Attribution
+- Posted20 March
+- Attribution
+- Posted12 March
+- Posted20 February
+- Attribution
+- Posted23 January
+More to explore
+How MMA fighters reacted to UFC's White House plans. Video, 00:01:59
+BBC Sport speaks to UFC fighters for their take on UFC White House.
+- Attribution
+- Posted28 February
+- Attribution
+- Posted26 December 2025
+- Attribution
+- Posted23 October 2025
+- AttributionBBC World Service
+- Available for over a year
+- AttributionCBBC
+- Available for over a year
+- Attribution
+- Posted10 September 2025
+- Attribution
+- Posted2 November 2024
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nlj5h6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1725/live/eadce3c0-64e1-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b98e/live/53ad5340-631f-11f1-bb1c-fb31ab5e71d7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/49df/live/d7e939d0-f7db-11f0-b5f7-49f0357294ff.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nlq3dr.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nlk7tp.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/901b/live/dd87ff10-245a-11f1-b297-95b0a0a8331e.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nlqnzz.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nlpjpx.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0n84kks.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9922/live/9e5135b0-5064-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0mbsmvg.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/83ba/live/3c356f10-6359-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/320xn/p0n3sr77.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8ed9/live/69640100-5232-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f84e/live/01aace30-5021-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/76d5/live/c9110540-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nldtgm.jpg
+  ... and 36 more

@@ -1,0 +1,123 @@
+URL        : https://www.bbc.com/zhongwen/topics/cme70g682dmt/simp
+TITLE      : 健康卫生 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (96 words, 88 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+健康卫生
+传说中的“亚洲蹲”，竟对我们的健康至关重要？
+2026年6月10日
+诱骗自己吃得更健康的七大方法
+2026年6月10日
+“突袭式离婚”如何揭示现代爱情
+2026年6月9日
+“全球首创”由人工智慧设计的疫苗是怎样诞生的？
+2026年6月5日
+你是不是常常漫无目的地刷手机？其实你并不孤单
+2026年6月4日
+两岸跨境器官买卖链：台湾医生首遭废照，涉非法仲介病人赴中国换肝换肾
+2026年6月3日
+沉迷白日梦的人 生活在两个平行世界里
+2026年6月3日
+美国佛罗里达州起诉OpenAI，指控其容许ChatGPT协助和教唆大规模枪击案
+2026年6月2日
+女性比男性长寿不限于人类 科学家将研究延伸到其他物种
+2026年5月27日
+6:32
+视频,
+伊波拉、新冠至汉他病毒：为何动物传染人类引发越来越多疫情？
+, 节目全长 6,32
+2026年5月22日
+日本由来已久的花粉过敏，源头竟是1950年代的一项政策？
+2026年5月21日
+民主刚果再爆发伊波拉疫情，WHO列国际公共卫生紧急事件
+2026年5月17日
+轻松减慢大脑老化并预防阿兹海默症的三种方法
+2026年5月15日
+各国如何应对汉他病毒？
+2026年5月12日
+你的心率没有你想的那麽平稳，而它揭示了什么健康状况？
+2026年5月12日
+染疫邮轮部分乘客已返回各国，我们应该担心感染汉他病毒吗?
+2026年5月11日
+汉他病毒：特内里费的医护人员正准备迎接受病毒影响的邮轮抵达
+2026年5月10日
+老鼠、选票与科学：拆解台北“安鼠之乱”背后的治理危机
+2026年5月8日
+14:44
+视频,
+“AI妄想”：为何他们深信自己“被追杀”甚至袭击枕边人？
+, 节目全长 14,44
+2026年5月6日
+邮轮乘客讲述汉他病毒爆发后的被困经历
+2026年5月6日
+汉他病毒：大西洋邮轮疑爆疫情，三人死亡
+2026年5月4日
+“迷幻蘑菇”可能有助戒烟？
+2026年5月4日
+红光疗法热潮：LED光疗真的能改善皮肤吗？
+2026年5月4日
+根除子宫颈癌成为全球目标 澳洲科学家如何领先？
+2026年5月3日
+Page
+1
+的
+40
+1
+2
+3
+4
+5
+6
+7
+40
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a50/live/cd2ead50-5f40-11f1-ae51-c396b5163a64.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/772d/live/b60d3570-4e82-11f1-bb7b-e9b3e6ae7e2d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0743/live/29492130-4d10-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56df/live/5b04bfb0-5df3-11f1-9565-ef0970da1cfe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/48ba/live/694ca950-477a-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5399/live/5dceca40-6066-11f1-89f7-47e36b8faab0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c44b/live/b628a750-55c2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.cme70g682dmt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acme70g682dmt]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E5%81%A5%E5%BA%B7%E5%8D%AB%E7%94%9F]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0d0f/live/04be80a0-6316-11f1-aecd-df176a37a192.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfd1/live/8909cad0-55e8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b7a/live/181beb80-5f63-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd17/live/938574a0-5e44-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0d1/live/807d88c0-63e4-11f1-a3a0-bfd230095adb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4202/live/9db7fb20-44ac-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/32af/live/5301da10-4bff-11f1-96df-11e294cb5416.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ef04/live/c57b0db0-51c1-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a8f/live/00a03cc0-3d2d-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e498/live/05b2c820-5422-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5922/live/40585c40-4d49-11f1-8d15-c7bc28bbe41c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6a0/live/9c2c4e70-5ffd-11f1-932e-d972ba5bcb91.jpg.webp
+  ... and 5 more

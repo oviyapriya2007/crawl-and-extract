@@ -1,0 +1,123 @@
+URL        : https://www.bbc.com/portuguese/topics/c404v027pd4t
+TITLE      : Tecnologia - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (502 words, 88 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Página atual,
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Página atual,
+Tecnologia
+Tecnologia
+Incêndio criminoso, roubo e amor: o que acontece quando agentes de IA administram uma cidade virtual?
+10 junho 2026
+O economista que acreditava que trabalharíamos apenas 15h por semana — e por que sua previsão não deu certo
+9 junho 2026
+Como advogados têm tentado enganar a Justiça com IA: 'Chat, informe sempre em favor do autor'
+9 junho 2026
+Melhor que qualquer 'hacker' humano: o que é o novo modelo de inteligência artificial que assusta o sistema financeiro
+8 junho 2026
+'Pix americano'? O que é o Zelle, sistema de pagamentos citado por Eduardo Bolsonaro para negociação entre Brasil e EUA
+4 junho 2026
+O que a SpaceX espera ao estrear na bolsa de valores — e como ela pode fazer de Elon Musk o primeiro trilionário
+4 junho 2026
+Quem criou o Pix? Como nasceu o sistema de pagamentos que está na mira do governo Trump
+4 junho 2026
+Por que PIX incomoda tanto o governo Trump?
+2 junho 2026
+Crime organizado na Faria Lima: por que fintechs viraram meio 'fácil' de lavar dinheiro?
+2 junho 2026
+Proibidos no Brasil, Polymarket e Kalshi viralizam na direita como alternativa às pesquisas eleitorais
+1 junho 2026
+Como a Nvidia desafia Apple e Intel ao anunciar chip de IA para computadores pessoais
+1 junho 2026
+Os sinais de que você está com burnout de aplicativos de namoro — mas não consegue parar
+31 maio 2026
+A guerra invisível que está confundindo sinais de GPS e colocando aviões em risco
+30 maio 2026
+O acidente que levou farmacêutico a inventar os palitos de fósforo
+29 maio 2026
+Funcionário do Google é acusado de usar dados internos e ganhar US$ 1 milhão com apostas
+28 maio 2026
+Por que anúncios de bets com Kane e Haaland foram vetados do Instagram: 'Irresponsáveis'
+27 maio 2026
+Redes sociais são tão prejudiciais a jovens quanto o cigarro, alertam médicos
+26 maio 2026
+Ferrari apresenta seu 1º carro elétrico: as reações após montadora italiana voltar atrás em seus planos
+26 maio 2026
+O mercado clandestino de 'fãs de candidatos' fabricados com IA e robôs de WhatsApp por trás da eleição deste ano
+25 maio 2026
+O recado do papa Leão 14 sobre a inteligência artificial em seu primeiro 'cartão de visitas' ao completar um ano de pontificado
+25 maio 2026
+Óculos inteligentes são invasão de privacidade?
+23 maio 2026
+Como Elon Musk pode ficar trilionário com oferta de ações da SpaceX na bolsa
+21 maio 2026
+Perguntamos às IAs em quem votar — veja o que elas responderam, mesmo proibidas de se posicionar
+21 maio 2026
+Carros inteligentes: como você pode estar sendo espionado sem saber (e o que fazer para evitar)
+18 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a257/live/e755c9b0-5497-11f1-b691-3398bf815b45.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c404v027pd4t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404v027pd4t]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Tecnologia]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c1d2/live/52785130-4e90-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd19/live/7becaec0-5d7d-11f1-9ce5-234247f246fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b85c/live/96205400-5813-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/408a/live/d5b6c190-5ac4-11f1-9795-7731afabd29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d99/live/303f3030-58ad-11f1-9cb9-b10f27a755d1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da08/live/feafea10-5c1b-11f1-92d1-ab2daf594570.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e5a/live/2dc52020-5b79-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b874/live/0b7dddf0-5385-11f1-b17f-2b9f9e9ed95d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56be/live/ae738000-63ed-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c42/live/ad6ddc90-5a39-11f1-b445-b9f1ca9c9352.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8975/live/0dc74ec0-3436-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12e9/live/38d4cce0-6001-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12d7/live/c842a850-55d6-11f1-bb1a-df2243910f20.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d2b/live/f92b9010-5add-11f1-8375-d38a9f47ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb2a/live/84ae5370-3a5e-11f1-bab3-e3881342f552.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b019/live/70078760-6039-11f1-9ce7-1953d6a1a733.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1306/live/50f00c30-4f90-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  ... and 5 more

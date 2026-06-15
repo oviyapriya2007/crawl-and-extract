@@ -1,0 +1,46 @@
+URL        : https://www.bbc.com/arabic/access-to-news
+TITLE      : كيف تتصفح الأخبار في حال حظر بي بي سي ؟ - BBC News عربي
+SCRAPED    : 2026-06-11T15:33:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (282 words, 11 lines)
+MEDIA      : 35 images
+────────────────────────────────────────────────────────────
+
+كيف تتصفح الأخبار في حال حظر بي بي سي ؟
+توفر هذه الصفحة معلومات عن التطبيقات المتوفرة والممكن اللجوء إليها في حال وجدت صعوبة في تصفح مواقع بي بي سي الإخبارية
+احذر من تعريض نفسك أو تعريض الآخرين للخطر أو القيام بمخاطرة أو مخالفة أي قوانين محلية أثناء استخدامك لهذه الأدوات. الرجاء التيقن من اطلاعك على شروط الخدمة الخاصة بـ بي بي سي
+Psiphon
+سايفون هو تطبيق لأجهزة ويندوز وأندرويد وآيفون ويمكن الحصول عليه من Google Play Store أو Apple App Store أو من موقع التطبيق نفسه. في حال تعذر ذلك، يمكنك إرسال رسالة الكترونية فارغة لـ download@psiphon3.com يتم بعدها إرسال رابط مباشر لك لتنزيل التطبيق.
+Tor Browser متصفح تور
+متصفح تور هو حزمة تشمل متصفحا مشابها لـ Firefox ويمكن الحصول عليه واستخدامه مباشرة بدون أي تثبيت. يتوفر متصفح تور لأجهزة ويندوز وهواتف أندرويد وآيفون النقالة. كما يمكنك الحصول على التطبيق عبر إرسال رسالة إلكترونية فارغة الى العنوان الآتي: gettor@torproject.org. يعمل متصفح تور من خلال ربط جهازك بشبكة تور عن طريق نقاط اتصال علنية تدعى "relay". قد يتم أحيانا حظر نقاط الاتصال هذه. وفي هذه الحالة، تجرى عملية الاتصال من خلال نقاط مخفية تسمى "bridges". بإمكانك اختيار أيا من هاتين الطريقتين بعد تشغيلك متصفح تور. بعد تنزيلك متصفح تور يمكنك زيارة موقع بي بي سي عربي عبر الرابط الآتي: https://www.bbcnewsd73hkzno2ini43t4gblxvycyac5aw4gnv7t2rccijh7745uqd.onion/arabic من المستحسن إضافة رابط موقع بي بي سي أعلاه إلى قائمة المواقع المفضلة لديك، ليصبح بمتناول اليد بعد ذلك.
+FreeBrowser متصفح فري براوزر
+يجعل متصفح فري براوزر جهازك قادراً على الوصول لمواقع البي بي سي الإخبارية في الدول التي تحظر ذلك. التطبيق متوفر لأجهزة ويندوز وأندرويد حاليا.
+Lantern لانترن
+تطبيق لانترن هو أحد التطبيقات التي تمكنك من تصفح مواقع بي بي سي الإخبارية بدون أي عوائق التطبيق متوفر لأجهزة ويندوز وأندرويد وآيفون.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/63c8/live/fe017800-5f44-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/63b6/live/9566ab50-5f42-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/b1a0/live/6f027680-495b-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c2e5/live/d9f27950-f713-11ee-8369-47dc4454b972.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/cfbb/live/ed8c5730-48a4-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ce52/live/3482cf50-64cc-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/1b2d/live/7fbb5860-60fe-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/c65d/live/b93cc4b0-4c78-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8ef0/live/5ef79750-616d-11f1-97ad-3183a30aa1ee.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/776c/live/323b30d0-4ef5-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7a8d/live/0c678bb0-631d-11f1-84c6-7f964ce6792b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0418/live/db3464a0-f712-11ee-a9f7-4d961743aa47.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.articles.cedx8081q9no.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acedx8081q9no]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%83%D9%8A%D9%81%2520%D8%AA%D8%AA%D8%B5%D9%81%D8%AD%2520%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%2520%D9%81%D9%8A%2520%D8%AD%D8%A7%D9%84%2520%D8%AD%D8%B8%D8%B1%2520%D8%A8%D9%8A%2520%D8%A8%D9%8A%2520%D8%B3%D9%8A%2520%D8%9F]&amp;x11=[2024-04-10T11%3A45%3A25.205Z]&amp;x12=[2024-04-10T11%3A45%3A25.205Z]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3fdd/live/1225f1e0-f713-11ee-8369-47dc4454b972.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/5bfb/live/7842bf40-5e9e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/7e25/live/177164e0-5445-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7b0d/live/97293c60-f715-11ee-97f7-e98b193ef1b8.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/eadb/live/736286f0-6262-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c59e/live/ad2f6650-f716-11ee-8369-47dc4454b972.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/4201/live/eaf51ad0-616c-11f1-97ad-3183a30aa1ee.jpg.webp
+  ... and 15 more

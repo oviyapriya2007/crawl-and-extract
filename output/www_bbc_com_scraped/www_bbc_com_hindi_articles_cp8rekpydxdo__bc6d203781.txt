@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/hindi/articles/cp8rekpydxdo
+TITLE      : फिलीपींस में 7.8 तीव्रता का भूकंप, ऐसा दिखा मंज़र - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:04:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (117 words, 8 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+फिलीपींस में 7.8 तीव्रता का भूकंप, ऐसा दिखा मंज़र
+फिलीपींस में 7.8 तीव्रता का भूकंप, ऐसा दिखा मंज़र
+प्रकाशित
+आठ जून को दक्षिणी फिलीपींस में ज़ोरदार भूकंप से कई लोगों के मारे जाने की आशंका है.
+एक पुलिस अधिकारी ने न्यूज़ एजेंसी एएफ़पी को बताया कि भूकंप से कम से कम एक मौत हुई है और चार लोग घायल हुए हैं.
+भूकंप से फिलीपींस की कई इमारतों को नुक़सान पहुंचने की भी ख़बर है. लोगों से अपील की गई है कि वे घरों के अंदर जाने से बचें.
+यूएस जियोलॉजिकल सर्वे के मुताबिक, भूकंप की तीव्रता 7.8 थी और भूकंप का केंद्र धरती से 35 किलीमीटर नीचे था.
+बीबीसी के लिए कलेक्टिव न्यूज़रूम की ओर से प्रकाशित.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9864/live/654cc220-6559-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35c6/live/0745cad0-64a2-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f7d7/live/23529ea0-64a3-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b02e/live/daa2a270-64d1-11f1-b7c0-7f8add30666b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=hindi.articles.cp8rekpydxdo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acp8rekpydxdo]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%AB%E0%A4%BF%E0%A4%B2%E0%A5%80%E0%A4%AA%E0%A5%80%E0%A4%82%E0%A4%B8%2520%E0%A4%AE%E0%A5%87%E0%A4%82%25207.8%2520%E0%A4%A4%E0%A5%80%E0%A4%B5%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BE%2520%E0%A4%95%E0%A4%BE%2520%E0%A4%AD%E0%A5%82%E0%A4%95%E0%A4%82%E0%A4%AA%2C%2520%E0%A4%90%E0%A4%B8%E0%A4%BE%2520%E0%A4%A6%E0%A4%BF%E0%A4%96%E0%A4%BE%2520%E0%A4%AE%E0%A4%82%E0%A4%9C%E0%A4%BC%E0%A4%B0]&amp;x11=[2026-06-08T08%3A12%3A31.608Z]&amp;x12=[2026-06-08T08%3A12%3A31.608Z]&amp;x13=[Earthquakes]&amp;x14=[8a4af51f-02ed-4473-a7cd-4fabfb8c5ad8]&amp;x17=[Earthquakes]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

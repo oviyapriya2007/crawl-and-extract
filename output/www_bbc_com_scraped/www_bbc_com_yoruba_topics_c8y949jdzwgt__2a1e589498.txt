@@ -1,0 +1,114 @@
+URL        : https://www.bbc.com/yoruba/topics/c8y949jdzwgt
+TITLE      : INEC - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:51:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (504 words, 79 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ìròyìn
+Wò
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+INEC
+Àwọn ẹgbẹ́ òṣèlú jànkàn tó lè má kópa nínú ètò ìdìbò ọdún 2027
+6 Òkùdu 2026
+INEC àti DSS bẹ̀rẹ̀ ìwádìí lẹ́yìn tí àlàyé nípa olùdìbò lu síta lórí ayélujára
+4 Òkùdu 2026
+Kí ló mú Davido ṣẹ́wélé orin kíkọ fún oṣù méjì báyìí? Àlàyé rèé
+8 Èbibi 2026
+Kíni ìdájọ́ ilé ẹjọ́ tó ga jùlọ túmọ̀ sí fún ADC? Àlàyé rèé
+2 Èbibi 2026
+Ipa wo ni àìsí aṣojú INEC níbi ìpàdé àpérò ADC yóò ní lórí ẹgbẹ́ òṣèlú náà?
+16 Ìgbé 2026
+Kí ni alága àjọ INEC ṣe tí MURIC ṣe yarí pé lílọ ni yóò lọ àmọ́ táwọn ọ̀dọ́ ìlú rẹ̀ ṣèwọ́de àtìlẹ́yìn fún un?
+15 Ìgbé 2026
+1:06
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,06
+10 Òkùdu 2026
+INEC ṣe àyípadà orúkọ ìgbìmọ̀ aláṣẹ PDP sí ti igun Wike dìbò yàn lópin ọ̀sẹ̀
+30 Ẹrẹ̀nà 2026
+APC borí ìbò ìjọba ìbílẹ̀ 5 nínú 6 tó wáyé ni Abuja, wọn tún borí ni Rivers àti Kano
+23 Èrèlè 2026
+Wọ́n ti ń ka ìbò alága àti kánsẹ́lọ̀ tó wáyé l'Abuja
+21 Èrèlè 2026
+Wo àwọn ohun tuntun tó wà nínú òfin ètò ìdìbò tí Ààrẹ buwọ́lù
+19 Èrèlè 2026
+Atiku, Bashir Ahmad korò ojú sí oṣù Kejì ọdún 2027 tí INEC kéde fún ìbò ààrẹ torí Ramadan, INEC ṣàlàyé ìdí abájọ
+14 Èrèlè 2026
+INEC kéde ọjọ́ ìbò ààrẹ 2027 àtàwọn mí-ín
+13 Èrèlè 2026
+Atiku, Bode George, ẹgbẹ oṣelu PDP, LP atawọn mii koro oju sawọn sẹnẹtọ lori atunṣe ofin idibo
+6 Èrèlè 2026
+Ìdí rèé tí a kò fi ní tẹ́wọ́ gba èsì ìdìbò tí INEC bá kéde - SCSN
+31 Sẹ́rẹ́ 2026
+Ta a ni ojúlówó olùdíje sípò Gómìnà fẹ́gbẹ́ Accord ní ìpínlẹ̀ Osun? INEC sàlàyé
+16 Ọ̀pẹ̀̀ 2025
+"A kò le ṣe káre sí Amupitan lórí ìbò Anambra, ìbò gómìnà ní Osun àti Ekiti ló máa sọ bó ṣe dáńtọ́ sí"
+10 Bélú 2025
+Joash Amupitan, alága tuntun fájọ INEC búra láti ṣètò ìdìbò níbi tí ẹni tó fìdí rẹmi yóò ti kí ẹni tó yege ìbò kú oríire
+17 Ọ̀wàrà 2025
+Àlàyé rèé lórí iṣẹ́ tó wà níwájú alága INEC tuntun, Ọ̀jọ̀gbọ́n Joash Amupitan
+10 Ọ̀wàrà 2025
+Tinubu yan Ọ̀jọ̀gbọ́n Amupitan gẹ́gẹ́ bíi alága INEC tuntun, ìgbìmọ̀ aláṣẹ orílẹ́èdè Naijiria buwọ́lù ú
+9 Ọ̀wàrà 2025
+May Agbamuche-Mbu di adelé alága INEC, wo àwọn nǹkan tó yẹ kóo mọ̀ nípa rẹ̀
+8 Ọ̀wàrà 2025
+PDP kéde pé gúúsù Naijiria ni àwọn yóò ti yan olùdíje sípò ààrẹ lọdún 2027
+26 Ògún 2025
+Ohun tó yẹ kí o mọ̀ nípa ètò ìdìbò ìjọba ìbílẹ̀ ìpínlẹ̀ Eko àti ìdí tó fi ṣe pàtàkì
+12 Agẹmo 2025
+Ọmọ dàpọ̀ ní wọ́ọ̀dù! INEC kède ìgbésẹ̀ lórí ẹgbẹ́ òṣèlú méjì tí àdàpè wọn ń jẹ́ 'ADA'?
+26 Òkùdu 2025
+Page
+1
+nínú
+15
+1
+2
+3
+4
+5
+6
+7
+15
+Tókàn
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd66/live/a29c8ab0-a520-11f0-adbe-83a1eb509ffb.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.topics.c8y949jdzwgt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac8y949jdzwgt]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[INEC]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/348a/live/ae34e530-5f06-11f0-960d-e9f1088a89fe.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca9a/live/5f7f3a40-aac8-11f0-b2a1-6f537f66f9aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5a0d/live/0ac2fd40-08e5-11f1-b046-7389c3987914.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5047/live/ce34d7b0-527b-11f0-bb9b-3383fbaec535.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1778/live/9592be00-0274-11f1-8cb0-d70684951333.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7e70/live/02a11e00-09b5-11f1-a182-c5eae99e5477.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ecc2/live/fc3b2e90-fdaa-11f0-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe27/live/3a19cb70-6e0b-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/77ba/live/93682050-d9b8-11f0-b051-c9966e31459d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f923/live/97aaef60-38c9-11f1-897a-bdd15f22bdb0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0c1/live/fa4c4b00-4ac6-11f1-9a78-91accbab2de0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87cb/live/5d8a5160-a420-11f0-ba96-81d873a15aec.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/659d/live/12a8f1c0-be23-11f0-aabd-95e33ad08070.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/546e/live/8cfdb160-2c53-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b217/live/936ea7b0-a5bd-11f0-8214-e76af21f6238.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d0c/live/35249d90-5f3a-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/37a1/live/8df95d20-4586-11f1-9499-d7200b8ccbcf.jpg.webp
+  ... and 5 more

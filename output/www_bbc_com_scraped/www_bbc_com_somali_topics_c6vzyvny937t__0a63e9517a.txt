@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/c6vzyvny937t
+TITLE      : Mareykanka - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:07
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (447 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Mareykanka
+Halkee ciidamada Mareykanka kaga sugan yihiin bariga dhexe, sababtu se maxay tahay?
+3 Saacadood ka hor
+FIFA oo ka hadshay diidmada uu Mareykanka u diiday Cumar Cartan inuu galo dalkooda
+8 Saacadood ka hor
+Cumar Cartan oo baaqa u diray dhalinyarada Soomaaliyeed iyo waxa xiga ee u qorsheysan
+10 Juunyo 2026
+Maxaan ka ognahay diyaaradda helikobtar ee Mareykanka looga soo riday Marinka Hormuz?
+10 Juunyo 2026
+Trump oo lagu oriyay kadib markii uu booqday goob ciyaar lagu qabanayay
+9 Juunyo 2026
+Warbaahinta Israa'iil oo Trump ku dhaleeceeyay baaqiisii ku saabsanaa is-xakamaynta iyo ka fogaanshaha jawaab-celin degdeg ah
+9 Juunyo 2026
+Mareykanka oo ka hadlay sababta Cumar Cartan loogu diiday inuu galo dalkaas
+9 Juunyo 2026
+Garsooraha Soomaaliyeed Cumar Cartan oo loo diiday in galo dalka Maraykanka
+8 Juunyo 2026
+Trump oo si lama filaan ah u joojiyay wareysiga NBC ka dib markii ay isugu dhaceen sheegashada 'doorashada la musuqmaasuqay'
+8 Juunyo 2026
+Gabar yar oo qayb ka ahayd tijaabo sir ah oo CIA-du ku kontorooleyso maskaxda qofka
+7 Juunyo 2026
+Xiddigaha caanka ah ee Afrika ee ciyaari doona Koobka Adduunka 2026
+6 Juunyo 2026
+Ayaan Xirsi Cali: Sheekada haweenay 'muran badan' ka taagan yahay oo Soomaaliya ka carartay, kadibna Yurub ilaa Maraykanka
+5 Juunyo 2026
+Waa maxay 'Heshiiska Abraham' ee uu Trump rabo in waddamada Carabta ay la saxiixdaan Israa'iil?
+5 Juunyo 2026
+Maxa kala qabsaday Trump iyo Netanyahu mar ay khadka taleefoonka ku wada hadleen?
+4 Juunyo 2026
+'Rabshaduhu waa kuwo aan laga fiirsan': Sida dunidu uga falcelisay dagaalka Muqdisho
+4 Juunyo 2026
+Muxuu Israa'iil uga dhigan yahay heshiis dhex-mara Iiraan iyo Maraykanka ?
+4 Juunyo 2026
+Maxaan ka ognahay weerarrada cusub ee ay isku qaadeen Mareykanka iyo Iiraan?
+3 Juunyo 2026
+Sidee Tehran iyo Netanyahu u hor istaageen hamiga Trump?
+2 Juunyo 2026
+Koobka Adduunka 2026: Wax walba oo aad dooneyso inaad ka ogaato
+2 Juunyo 2026
+Weerarrada Iran oo waxyeello gaarsiiyay 20 xarumood oo milatari oo Maraykanku leeyahay tan iyo billowgii dagaalka
+1 Juunyo 2026
+Warbaahinta Mareykanka: Trump oo doonaya in wax ka-beddelka lagu sameeyo heshiiska Iiraan iyo Maraykanka
+1 Juunyo 2026
+Tiknoolajiyadda cusub ee ay isla samaynayaan Ingiriiska, Maraykanka iyo Australia si loo ilaaliyo xarkaha internetka ee badda hoos mara
+30 Maajo 2026
+Jeebka maku qaadan lahayd lacag uu ku sawiran yahay wajiga Trump?
+29 Maajo 2026
+Maraykanka iyo Iran ma waxay ku dhow yihiin heshiis nabadeed mise waxay dib u bilaabayaan dagaal?
+28 Maajo 2026
+Bog
+1
+of
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d7d/live/817f6d40-6053-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2371/live/e3eebd60-5ebd-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c96/live/bd99f610-5ec8-11f1-9a1b-293f5ae3cc4e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f42/live/2930b6e0-5aa8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97ed/live/f6126600-5ad9-11f1-8db2-c1599f6fe43e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2168/live/857012d0-5f6b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0891/live/b13d4110-5c1b-11f1-92d1-ab2daf594570.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e83f/live/9cb0d640-5aa3-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1fa6/live/05d14bc0-63bc-11f1-9549-836c3124798a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76e5/live/1a301e00-635f-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/215d/live/4f900840-5ffd-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d487/live/024e7340-5d3d-11f1-8906-91bbcad8293d.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c6vzyvny937t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac6vzyvny937t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Mareykanka]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c3c/live/7f657ff0-635e-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c5d/live/f08b8d20-6000-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e48/live/30209de0-5e4e-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e94/live/06511320-6248-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/84c6/live/b3a428b0-644f-11f1-82fd-03c8c628732b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  ... and 5 more

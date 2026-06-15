@@ -1,0 +1,82 @@
+URL        : https://www.bbc.com/sport/articles/cl5q9dk9jl3o
+TITLE      : Notifications, social media and more with BBC Sport - BBC Sport
+SCRAPED    : 2026-06-11T15:14:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (979 words, 47 lines)
+MEDIA      : 32 images
+────────────────────────────────────────────────────────────
+
+Notifications, social media and more with BBC Sport
+- Published
+Want all the biggest sports news, analysis and scores sent direct to your phone or tablet? Then download the BBC Sport app.
+The app also comes with all our website content along with a radio player, Chromecast integration, a widget and personalised menu options. It's free and easy to download - simply head to the relevant link below:
+Download the BBC Sport app: Apple, external - Android, external - Amazon, external
+Sign up for notifications
+The BBC Sport app offers two types of notification.
+With news notifications you can have the biggest sport stories and the best content right at your fingertips. Stay in the know by picking from our offering of top sport headlines, football news - including the biggest updates, features and analysis on your Premier League, Championship and Scottish Premiership club - and news from nine other major sports, as well as the best from each nation of the United Kingdom. You can also sign up to get alerts to our latest Insight in-depth features.
+You can also follow your team from wherever you are with our massive range of event notifications. We offer notifications across five sports - football, cricket, Formula 1, rugby union and rugby league - covering every major moment. Line-ups, kick-offs, and half-time scores, goals, wickets, tries and conversions, results and times on the wave of the chequered flag. We serve more than 400 teams, with more to come.
+Sign up for Live Activities and Live Updates
+Follow the biggest moments from matches and events in real time, straight from your lock screen - without needing to open the BBC Sport app.
+When you follow a team in the app, Live Activities and Live Updates can keep you up to date as the action happens, including goals, key moments and major match developments.
+Live Activities are available on iOS 16 and above.
+Live Updates are available on Android 16 QPR2 and above.
+To receive them, you'll need to have Live Activities enabled on iOS, or Live Updates and notifications enabled on Android.
+Everything you need to know about your football team - in one place
+The BBC Sport app's coverage of each Premier League, Championship and Scottish Premiership club is bigger and better than ever before. You can now:
+Follow an improved club page with all the best content from around the BBC, including insight and analysis from journalists and pundits;
+Get the latest news from your favourite team sent direct to your device.
+Simply choose from the list below then, if you are using the BBC Sport app, Follow to add them to MySport and select the bell icon to sign up for that club's notifications.
+Premier League:
+Arsenal | Aston Villa | Brentford | Brighton & Hove Albion | Bournemouth | Chelsea | Coventry City | Crystal Palace | Everton | Fulham | Hull City | Ipswich Town | Leeds United | Liverpool | Manchester City | Manchester United | Newcastle United | Nottingham Forest | Sunderland | Tottenham Hotspur
+Got a question about your Premier League club? Get in touch here.
+Scottish Premiership:
+Aberdeen | Celtic | Dundee | Dundee United | Falkirk | Heart of Midlothian | Hibernian | Kilmarnock | Motherwell | Rangers | St Johnstone | St Mirren
+Championship:
+Birmingham City | Blackburn Rovers | Bristol City | Burnley | Charlton Athletic | Derby County | Middlesbrough | Millwall | Norwich City | Portsmouth | Preston North End | Queens Park Rangers | Sheffield United | Southampton | Stoke City | Swansea City | Watford | West Bromwich Albion | West Ham United | Wolverhampton Wanderers | Wrexham
+Go video first with BBC Shorts
+Watch shortform video in vertical format with BBC shorts. The icon can be found on the menu at the bottom of that app, and you can scroll through everything from highlights to analysis and interviews by swiping up and down on your phone.
+You can even make it your default experience. Simply tap the menu button in the top-right corner, select "Other", then open "Settings".
+Prefer Home or My Sport? Nothing changes. They'll remain available, and you can switch your default experience at any time in Settings.
+Personalise with MySport
+When signing into the app, you can create a personalised sport experience.
+You might want to add Commonwealth Games, cricket, tennis, boxing and squash - by doing so your My Sport area will display the latest articles and videos from those topics, and also relevant information such as latest scores and results.
+To set up a BBC account, set up a BBC account - if you've already got one, you're halfway there.
+Find more with improved search
+Search in the BBC Sport app can now return articles as well as topics, helping you find the latest stories, match build-up, reports, reaction and analysis more quickly - as well as help you discover new features you'll love.
+On iOS, tap the search icon, or "Search", depending on your version.
+On Android, tap "All Sport" to open search.
+Social media
+BBC Sport are, of course, on Facebook., external And Twitter., external And Instagram., external And YouTube., external And TikTok., external
+Follow us for behind-the-scenes access and exclusive Q&As with sport stars and BBC presenters. And why not follow our Match of the Day and Test Match Special accounts too?
+Newsletter
+Whatever your sporting interests you'll discover more with BBC updates. We'll tell you about future coverage and returning programmes, and bring you sporting news, views and events from across the BBC. Sign up here.
+So what are you waiting for? Download the BBC Sport app: Apple , external- Android, external - Amazon, external
+Troubleshooting
+If you are using a VPN, this may report your location as outside of the UK, meaning some video content and other content with rights restrictions will not be available.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/753b/live/3b5f3230-64ec-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  ... and 12 more

@@ -1,0 +1,69 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c2dwqdydyzqt
+TITLE      : Kuweet - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (151 words, 44 lines)
+MEDIA      : 11 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Kuweet
+Iraan dhaabbileen waraanaa Ameerikaarra hanga himameen ol miidhaa geessisuu BBCn mirkaneesse
+2 Waxabajjii 2026
+Biyyoota Galoo Galaanaatti wanti miidiyaa hawaasaarratti maxxansitan hidhaa ykn biyyaa ari'amuu akka hordofsiisu beektuu?
+4 Caamsaa 2026
+Itoophiyaan biyyoota kamirraa boba'aa galfatti, hirkattummaa keessaa akkamiin baati?
+9 Ebla 2026
+MM Abiy waa'ee haleellaa Iraan Kuweetiifi Kataaritti raawwate maal jedhan?
+2 Bitooteessa 2026
+Biyyoota 10 gatiin maallaqa isaanii cimaa ta'e
+10 Guraandhala 2026
+Sharafa alaa Itoophiyaan biyya maallaqnishee doolaara dachaa sadiin caalu
+27 Waxabajjii 2024
+Hogganaan Kuweet Imiir Nawaaf al-Ahimad ganna 86tti boqotan
+16 Muddee 2023
+Kuweet dubartii Itoophiyaa dabalatee namoota torba du'aan adabde
+16 Sadaasa 2022
+Dubartiin tokkittiin miseensa paarlaamaa Kuweet teessoo ishee dhabde
+8 Muddee 2020
+4:01
+Viidiyoo,
+Gurgurtaa hojjatoota manaa Kuweet intarneeta gubbaa
+, Turtii 4,01
+5 Sadaasa 2019
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.c2dwqdydyzqt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac2dwqdydyzqt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Kuweet]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14837/production/_109532048_p07t1518.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e041/live/e2453ee0-42ec-11f1-9516-81393c122a1a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81d9/live/93408a80-3460-11ef-bdc5-41d7421c2adf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e83f/live/9cb0d640-5aa3-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0a6/live/42ee0d40-9c09-11ee-bc72-ade90205d34a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b97/live/02c50b60-65b4-11ed-b44b-93c49517f667.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e78/live/8f184730-31e9-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12C4C/production/_115867867_gettyimages-626034498.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c7c/live/a2eb0fd0-00e9-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/410a/live/67eaa080-1723-11f1-9818-d31fae74aa0f.png.webp

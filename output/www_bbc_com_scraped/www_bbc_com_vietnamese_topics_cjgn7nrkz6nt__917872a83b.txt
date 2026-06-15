@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/vietnamese/topics/cjgn7nrkz6nt
+TITLE      : Quan hệ Việt Trung - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:55:56
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : good (583 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Quan hệ Việt Trung
+Ảnh vệ tinh cho thấy 'cấu trúc khả nghi' tại đảo san hô đang tranh chấp ở Biển Đông
+10 tháng 6 năm 2026
+Bồi đắp đảo ở Biển Đông: Nhanh tay khi còn có thể
+8 tháng 6 năm 2026
+Việt Nam tiếp tục mở rộng mạnh mẽ và củng cố hạ tầng các đảo ở Trường Sa
+10 tháng 5 năm 2026
+Mỹ liệt Việt Nam vào danh sách đáng lo ngại hàng đầu về sở hữu trí tuệ
+2 tháng 5 năm 2026
+Đá Hải Sâm: Trung Quốc xây dựng đảo nhân tạo lớn nhất Biển Đông để ngăn cách Việt Nam với Hoàng Sa?
+30 tháng 4 năm 2026
+Từ tàu cao tốc đến tình huynh đệ cộng sản: Bốn điểm nổi bật trong chuyến thăm Trung Quốc của ông Tô Lâm
+18 tháng 4 năm 2026
+Việt Nam phản đối Trung Quốc cải tạo Đá Hải Sâm, Bắc Kinh nói 'không có gì tranh cãi'
+25 tháng 3 năm 2026
+Lãnh đạo Trung Quốc nói 'lạc quan' về Bộ Quy tắc Ứng xử Biển Đông, sự thật thế nào?
+9 tháng 3 năm 2026
+Việt Nam nhắm thỏa thuận 5G mới với Trung Quốc, bất chấp Mỹ cảnh báo
+7 tháng 3 năm 2026
+Biển Đông: Nguy cơ cho Việt Nam khi Trung Quốc tăng cường xây đảo nhân tạo ở Đá Hải Sâm
+30 tháng 1 năm 2026
+Việt Nam sắp vượt Trung Quốc về quy mô bồi đắp đảo ở Trường Sa?
+23 tháng 8 năm 2025
+Kịch bản Việt Nam và Đông Nam Á giải cứu dân sống ở Đài Loan nếu Trung Quốc bao vây
+8 tháng 8 năm 2025
+Di sản Nguyễn Phú Trọng: thăm Nhà Trắng, 'thay đổi vĩnh viễn quỹ đạo quan hệ Việt - Mỹ'
+19 tháng 7 năm 2025
+Vị thế đang lên của BRICS là cơ hội để Việt Nam có một chiến lược kinh tế bứt phá?
+27 tháng 6 năm 2025
+Việt Nam 'xây đường băng dài 3.000 mét ở Trường Sa', gây áp lực lên Bắc Kinh?
+9 tháng 6 năm 2025
+50 năm kết thúc chiến tranh: Nhìn lại những sự kiện trên mặt báo
+2 tháng 6 năm 2025
+Trung Quốc đem oanh tạc cơ tân tiến nhất tới Hoàng Sa
+29 tháng 5 năm 2025
+Việt Nam 'chơi lớn' với Pháp, Thái Lan và ASEAN, giảm phụ thuộc vào Trung Quốc?
+25 tháng 5 năm 2025
+Trung Quốc và Campuchia tập trận lớn chưa từng có, Việt Nam có nên lo?
+16 tháng 5 năm 2025
+Công ty Shein của Trung Quốc thuê nhà kho lớn tại Việt Nam để né thuế Mỹ
+16 tháng 5 năm 2025
+Việt Nam lên tiếng vụ Trung Quốc, Philippines đổ bộ và giăng cờ tại Trường Sa
+3 tháng 5 năm 2025
+Hậu 30/4/1975: Tại sao Việt Nam nhanh chóng lâm vào cuộc chiến với Khmer Đỏ và Trung Quốc?
+2 tháng 5 năm 2025
+Chiến tranh Việt Nam: Trung Quốc đã tham gia như thế nào?
+21 tháng 4 năm 2025
+Trung Quốc tham gia diễu binh kỷ niệm 50 năm thống nhất Việt Nam, thông điệp là gì?
+20 tháng 4 năm 2025
+Page
+1
+của
+17
+1
+2
+3
+4
+5
+6
+7
+17
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c10/live/18307610-7420-11f0-a975-cb151ca452f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3c1/live/90d99f60-4b89-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67e5/live/a65debb0-3ab5-11f0-8519-3b5a01ebe413.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a4f9/live/22cafd30-27f3-11f0-b26b-ab62c890638b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e0a/live/8737ad50-5236-11f0-8485-7bd50fa63665.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a13/live/b3fc5a20-6086-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba85/live/7b1e2200-3220-11f0-8519-3b5a01ebe413.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0c0/live/70b12040-2679-11f0-b26b-ab62c890638b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7eea/live/c5071280-4455-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c4bb/live/383e5630-39d6-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf41/live/2be86ec0-2761-11f1-a79a-77e93010d956.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b335/live/be0e30a0-44d1-11f0-b6e6-4ddb91039da1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9de4/live/1e3faf80-1934-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a434/live/121ca420-1b95-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1056/live/368108f0-625e-11f1-b682-cf91850925ea.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cjgn7nrkz6nt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acjgn7nrkz6nt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Quan%2520h%E1%BB%87%2520Vi%E1%BB%87t%2520Trung]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c8a/live/bbfd4880-1a80-11f0-a455-cf1d5f751d2f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22fa/live/008b18e0-1e9d-11f0-b265-abe347419ae3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd44/live/42e303f0-45e4-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7187/live/f0b3cfb0-3f68-11f0-b6e6-4ddb91039da1.jpg.webp
+  ... and 5 more

@@ -1,0 +1,45 @@
+URL        : https://www.bbc.com/news/articles/cn9p0yjd57wo
+TITLE      : London City Airport faces opposition to larger aircraft plans
+SCRAPED    : 2026-06-11T13:51:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (421 words, 17 lines)
+MEDIA      : 8 images, 1 iframes, 1 pdfs
+────────────────────────────────────────────────────────────
+
+City Airport faces opposition to large jet plans
+Plans to fly larger aircraft from London City Airport are facing opposition from a group of politicians who are concerned about more flights, extra noise and increased emissions.
+The east London airport - which already has permission to increase passenger capacity - wants approval to lower the flight approach path and accommodate planes such as Airbus A320neo.
+Its bosses say bigger planes would mean it could increase passenger numbers with fewer flights than with their current, smaller aircraft. They also say the new planes will be less noisy.
+But the London Assembly's environment committee is calling for any plans to be halted until "independent and real-world assessments" are carried out.
+Despite opposition from local residents, the airport was given government permission in 2024 to increase passenger capacity from 6.5 million to 9 million passengers a year.
+But in order to fly large aircraft such as the A320neo - an updated version of the Airbus A320 - a more shallow flight approach is needed, according to the airport.
+This would mean planes flying over parts of east London 90ft (27m) lower than they currently do, the committee said.
+In a letter to the airport's chief executive Andy Cliffe, the committee said it was "particularly concerned about the potential noise impacts" of the change.
+Signed by the committee's deputy chair Léonie Cooper, the letter said the airport's projected data was "not sufficient to fully understand the noise impact, and the health and quality of life of residents living and working nearby".
+"The committee therefore opposes any changes until robust, independent real-world assessments have been undertaken to understand how these changes could affect local communities in practice," the letter said.
+The cross-party group also expressed concern that the change might be used to open new routes and therefore increase the overall number of flights.
+London City Airport said the proposal would "unlock more destinations and support London's connectivity and economic growth".
+A spokesperson said: "Larger capacity, new‑generation aircraft will mean fewer flights and less noise disturbance for local communities when compared to not making this change over the coming years.
+"Our priority is to grow our airport and continue to maintain a central role in the regeneration of east London."
+The Civil Aviation Authority is due to make a decision on lowering the flight approach into the airport by this autumn.
+Listen to the best of BBC Radio London on Sounds and follow BBC London on Facebook, X and Instagram. Send your story ideas to hello.bbclondon@bbc.co.uk
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c87/live/3b961aa0-6110-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/aef1/live/2e23a220-60cf-11f1-862f-e3bcf1b4e54e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/726d/live/6b123a40-30d5-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af40/live/608cfde0-655e-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5240/live/6b6215f0-610f-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ed7c/live/3e56e6a0-64a5-11f1-b1db-af71d47507d6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html
+
+[PDFS]
+  https://www.london.gov.uk/sites/default/files/2026-05/1859%20-%20Environment%20Committee%20-%20City%20Airport%20consultation%20letter.pdf

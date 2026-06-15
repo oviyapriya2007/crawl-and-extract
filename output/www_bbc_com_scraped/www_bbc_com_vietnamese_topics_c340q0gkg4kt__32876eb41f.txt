@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/vietnamese/topics/c340q0gkg4kt
+TITLE      : Nước Nga - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (520 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Nước Nga
+Ông Zelensky đề xuất đàm phán trực tiếp với ông Putin
+5 tháng 6 năm 2026
+Ông Putin không nhượng bộ, nhưng diễn ngôn ở Nga về chiến tranh đang thay đổi?
+3 tháng 6 năm 2026
+Tổng thống Putin đã trở thành bậc thầy về hình ảnh như thế nào?
+31 tháng 5 năm 2026
+Tình báo Anh: Gần nửa triệu lính Nga chết trong chiến tranh Ukraine
+29 tháng 5 năm 2026
+Dù được tiếp nồng hậu, ông Putin vẫn hụt thỏa thuận về dầu với Trung Quốc
+22 tháng 5 năm 2026
+'Trung Quốc đã bí mật huấn luyện khoảng 200 quân nhân Nga'
+20 tháng 5 năm 2026
+Điều gì thực sự gắn kết Trung Quốc và Nga?
+19 tháng 5 năm 2026
+Sự trỗi dậy của nhóm 'hiệp sĩ đường phố' ở Nga: đeo mặt nạ tấn công phụ nữ
+15 tháng 5 năm 2026
+Cứu hộ Ukraine kéo thi thể khỏi đống đổ nát sau đòn tấn công của Nga
+15 tháng 5 năm 2026
+Sau lệnh ngừng bắn, Nga tái khởi động các cuộc tấn công drone chết người ở Ukraine
+14 tháng 5 năm 2026
+Hàng ngàn người Triều Tiên đã chiến đấu cho Nga, một đài tưởng niệm hé lộ số thương vong
+11 tháng 5 năm 2026
+Ông Putin nói cuộc chiến với Ukraine 'đang tới hồi kết'
+10 tháng 5 năm 2026
+Vì sao Triều Tiên và Nga xây cầu đường bộ đầu tiên nối liền hai nước?
+9 tháng 5 năm 2026
+Lễ duyệt binh Nga không có xe tăng: dấu hiệu cuộc chiến ở Ukraine không theo kế hoạch
+8 tháng 5 năm 2026
+Nga tấn công khiến hơn 20 người thiệt mạng ngay trước lệnh ngừng bắn
+6 tháng 5 năm 2026
+Lực lượng drone Ukraine nhắm tới dầu mỏ, binh lính và tinh thần của Nga
+28 tháng 4 năm 2026
+Điện Kremlin gia tăng hạn chế internet khiến người Nga càng thêm bất mãn
+24 tháng 4 năm 2026
+Đám cưới cuối cùng ở Chernobyl: kết hôn ngay khi thảm họa hạt nhân diễn ra
+19 tháng 4 năm 2026
+Tàu chở dầu Nga cập bến Cuba khi căng thẳng với Mỹ leo thang
+30 tháng 3 năm 2026
+Nga bị cáo buộc kích động biểu tình chống chính phủ tại Angola như thế nào?
+24 tháng 3 năm 2026
+Ông Phạm Minh Chính thăm Nga: LNG, hạt nhân, dầu, và gì nữa?
+24 tháng 3 năm 2026
+Cuộc chiến tại Iran có khiến ông Kim Jong-un lo sợ cho tương lai của Triều Tiên?
+19 tháng 3 năm 2026
+Khi 'Gã Vô danh' khiến thế giới phải lắng nghe
+18 tháng 3 năm 2026
+Thấy gì việc VTV cắt sóng Oscar đột ngột khi tới phim về Tổng thống Putin?
+17 tháng 3 năm 2026
+Page
+1
+của
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1746/live/533699f0-4220-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8cc7/live/e25b3560-4e04-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f31d/live/403b1fd0-5466-11f1-90bc-1d92dab59cbe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ecc/live/304aa9b0-4bfb-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb50/live/9e90b3d0-4eb0-11f1-a4e8-2309d38aa073.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f9e/live/3997c490-5b68-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a337/live/08099510-59e3-11f1-ad45-03463f64a221.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ced4/live/2a71a5b0-273f-11f1-9af6-5dbbd29883a0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b12/live/7e23d310-5406-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e43/live/529dbe90-4871-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a79/live/ddbe4530-5e8d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8527/live/79a5e0d0-21d9-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/75b9/live/cad42540-4978-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89cd/live/3a8eb9c0-21b7-11f1-be41-af0a235fe6eb.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b95/live/ee25fd80-52c8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aec8/live/383069d0-49f8-11f1-bd52-e755d604ece4.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.c340q0gkg4kt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340q0gkg4kt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[N%C6%B0%E1%BB%9Bc%2520Nga]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d41b/live/7ad75e60-4fac-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/abcc/live/8dc39600-4a3a-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52f3/live/f9e190b0-2c19-11f1-b297-95b0a0a8331e.jpg.webp
+  ... and 5 more

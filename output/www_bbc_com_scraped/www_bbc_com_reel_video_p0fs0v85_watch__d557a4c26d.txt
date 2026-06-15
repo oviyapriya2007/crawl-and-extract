@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/reel/video/p0fs0v85/watch
+TITLE      : A 2,200-year-old mystery hidden in a pie
+SCRAPED    : 2026-06-11T15:22:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (92 words, 4 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+A 2,200-year-old mystery hidden in a pie
+In Rome, even something as proverbially simple as a "piece of cake" – or pie – has hidden layers of history, resilience and even mischief tucked away between the crust and the cream. The iconic Crostata di ricotta e visciole (ricotta and sour cherry tart) is the perfect example: with a creamy layer of sweet whey cheese, generous coating of jam and thick shortcrust covering up concealing a secret.
+Read the full story on BBC Travel.
+Video by Anna Bressanin, Matteo Vieille and Elisabetta Abrami
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gzhsdf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jsfx3l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n63mzn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n4dx0v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jmn58d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hcdr30.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  ... and 15 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

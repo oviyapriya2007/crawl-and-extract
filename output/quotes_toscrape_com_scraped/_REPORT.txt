@@ -1,0 +1,10 @@
+Pages scraped : 52
+Failed        : 0
+Total time    : 86.0s (1.4 min)
+
+Text quality breakdown:
+  good    : 4
+  medium  : 19
+  low     : 28
+  minimal : 1
+  empty   : 0

@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/video/discover-the-world
+TITLE      : BBC Video | Discover the World
+SCRAPED    : 2026-06-11T15:29:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (70 words, 5 lines)
+MEDIA      : 42 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The BBC, in association with Turkish Airlines, celebrates the beauty and diversity of our planet. We travel across the globe to showcase breathtaking landscapes, rich cultural traditions and unique historical locations, uncovering stories that highlight the joy and wonder of life around the world.
+25 videos
+Inside one of the world's most remote restaurants
+'Off-Map Destination' winner Wolfgat offers a menu made from hyper-local and foraged ingredients.
+3 June 2026
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hhnc0t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1920x1080/p0hhnc0t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1920x1080/p0mm898m.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09gxwfq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1920x1080/p0gj9qkv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hb4551.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n0d4h5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1920x1080/p0hckz34.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mg6h0b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p095qdp9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jd20ty.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n47jrs.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mhf55k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fscfyn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0j316gb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ck00fw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw3t73.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/1920x1080/p0mhf55k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dh66wq.jpg.webp
+  ... and 22 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

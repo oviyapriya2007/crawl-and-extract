@@ -1,0 +1,37 @@
+URL        : https://www.bbc.com/live/sport
+TITLE      : BBC Live &amp; Breaking World and U.S. Sport News
+SCRAPED    : 2026-06-11T15:27:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (46 words, 3 lines)
+MEDIA      : 17 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+England bound for World Cup play-offs despite win against Ukraine
+England beat Ukraine 3-0 with goals from Jess Carter, Georgia Stanway and Beth Mead, but drop into play-offs for Women's World Cup qualification. Spain top group with 6-1 win over Iceland.
+See how it played out
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ea60/live/c5c3a030-641c-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c541/live/f7952c70-6500-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3db0/live/2000aec0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0656/live/c7642010-6438-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5ab2/live/bcf07bc0-640f-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2de4/live/8f9a6dd0-63e1-11f1-a3a0-bfd230095adb.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/19fe/live/70e1b340-6435-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5d00/live/dde73b50-656f-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0ac5/live/1e21bf80-649c-11f1-8ace-096e974f6466.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9ef7/live/059ed200-6428-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/296a/live/b7a60d50-635c-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f561/live/6d00afe0-6432-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b131/live/52b487a0-635c-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/226a/live/a2b72430-6526-11f1-80d0-f76c750f1dfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/544c/live/b1cb7210-6444-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/064c/live/9b775ee0-64f6-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/23cd/live/e122eec0-6445-11f1-b2d1-a5b179e0f0d4.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

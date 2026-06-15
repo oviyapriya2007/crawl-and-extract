@@ -1,0 +1,56 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/cpwp4vgxkpqo
+TITLE      : Dhimma filannoorratti atakaaroo keessa kan jirtu Somaaliyaatti, masaraa mootummaa dhiyootti dhukaasni dhaga'ame - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:19:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (395 words, 26 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+Dhimma filannoorratti atakaaroo keessa kan jirtu Somaaliyaatti, masaraa mootummaa dhiyootti dhukaasni dhaga'ame
+Magaalaa guddoo Somaaliyaa Moqaadishoo keessatti masaraa mootummaatti dhiyootti sagaleen dhukaasaa guddaan dhaga'amuun gabaafame.
+Teessoo pirezidantii Somaaliyaa 'Viillaa Somaaliyaa' dhiyoofi magaalattii bakka tokko tokkotti dhukaasni kan jalqabame wayita biyyattiin adeemsa filannoon walqabateen muddama siyaasaa keessa jirtuttidha.
+Barri aangoosaa kan xumurame Pirezidantiin Somaaliyaa Hasan Sheek Mohaammd aangoosaa dheereffachuuf yaaliin taasisan hordofee mormiin cimaan isa mudateera.
+Akka bu'uura heera mootummaa biyyattiitti barri aangoo pirezidantichaa kan xumurame A L I Caamsaa 7, 2018 ture.
+Magaalaa guddoo Somaaliyaa naannoo addabaabaayii Daabikaa fi Saayidikaa jedhaman gidduutti sagaleen dhukaasaa dhaga'amuun ibsameera.
+Naannawaan kun bakka masaraa mootummaatti dhiyoo kan ta'eefi tarsiimawaa ta'edha.
+Addabaabaayiin Saayidikaa daandiiwwan gurguddoo gara Viillaa Somaaliyaa geessan keessaa tokkodha.
+Gabaasni dhukaasni dhaga'amuu kun erga baheen booda hojjetoonni nageenyaa deebii kennuun isaanii ibsameera.
+Oduufi xiinxala kallattiin bilbila keessan irratti argachuuf ammuma
+Asiin seenaa
+End of podcast promotion
+Nama siyaasaa mormituu kan ta'e ministirri muummee duraanii Hasan Alii Kaahir fi pirezidantiin duraanii Shariif Sheek Ahimad, akkasumas pirezidant Hasan Sheek Mahaammud dabalatee kanneen biroos dhimma filannoo ilaallatuun jaarsummaan yaalii taasisaa jiru.
+Haata'u malee, mariiwwan taasifamaa jiran hiriira nagaa mormitoonni gochuuf turan hambisuu akka hin dandeenye ibsameera.
+Walitti bu'iinsi akka hin uumamne gochuun waliigalteerra gahuudhaaf carraaqqiin taasifame bu'a qabeessa akka hin taane eerameera.
+Ministirri muummee duraanii Somaaliyaa Hasan Alii Kaahir fuula Facebook isaarratti baaseen akka ibsetti, qaamolee nageenyaa pirezidaantichi ajaja kennaniifiin haleellaan irra gaheera.
+"Ajaja pirezidantii barri aangoo isaa dhume kenneen haleellaan nurratti raawwatameera. Namoota lubbuun isaanii darbe Waaqayyo akka itti araaramu, akkasumas warri miidhaman dafanii akka dandamatan ni kadhannaaf," jedheera.
+"Du'aa fi mancaatii taatee kanaan wal qabatee uumameef itti gaafatama kan fudhatu mormii karaa nagaa taasifna yeroo jennutti haleellaa kan nurratti bane pirezidaantichadha," jechuun himateera.
+Mormitoonni Jimaata dhufu hiriira nagaa akka bahan beeksisaniiru.
+Bulchiinsi Naannoo Banaadir hiriirri mormii akka gaggeeffamuuf haayameera. Nageenyaaf jecha mormiin kun bakka ramadameef qofatti daangeffamuun akka gaggeeffamu bulchiinsa naannichaatiin ibsameera.
+Yeroo hiriira kanaas meeshaa hidhachuun dhorkameera.
+Suuraawwan Roobii ganama miidiyaa hawaasaa irratti gadhiifaman akka agarsiisanitti taanaan, namoonni warra mormitootaa waliin walitti dhufeenya qaban uffata danbii loltuu uffachuun konkolaataawwan waraanaa gurguddootiin Moqaadishoo keessa yeroo socho'an mul'atraniiru.
+Muddamni tibbana ka'e kun adeemsa filannoo Somaaliyaa waliin wal qabata.
+Barri aangoo pirezidaantichaa xumuramuu hordofee marii mootummaa fi mormitoonni taasisan hanga ammaatti akka waliigalteerra gahan isaan hin taasifne.
+Hiriirawwan karoorfaman karaa nagaatiin akka xumuraman ifa miti.
+Sababa dhukaasa masaraa mootummaatti dhiyootti mudateen duuti ykn miidhaan qaqqabuu ammatti aanga'ootarraa odeeffannoon kenname hin jiru.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.cpwp4vgxkpqo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acpwp4vgxkpqo]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Dhimma%2520filannoorratti%2520atakaaroo%2520keessa%2520kan%2520jirtu%2520Somaaliyaatti%2C%2520masaraa%2520mootummaa%2520dhiyootti%2520dhukaasni%2520dhaga&#x27;ame]&amp;x11=[2026-06-03T17%3A51%3A05.702Z]&amp;x12=[2026-06-03T17%3A51%3A05.702Z]&amp;x13=[al-Shabab~Politics~Somalia~Ethiopia]&amp;x14=[28268a44-d798-4505-a7e8-3f427c001d9f~75612fa6-147c-4a43-97fa-fcf70d9cced3~c4baf2ae-4576-40ad-a041-be4498e4c6fa~e986aff5-6b26-4638-b468-371d1d9617b4]&amp;x17=[al-Shabab~Politics~Somalia~Ethiopia]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2e5c/live/88425790-5f69-11f1-94f2-15925644642f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp

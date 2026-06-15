@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/future/tags/archaeology
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:17:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (243 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Archaeology3 days agoPupils amazed by Tudor tunnels under their schoolNew Hall School is built on the grounds of one of King Henry VIII's palaces.3 days ago4 days agoDevon gardens wanted to 'uncover local history'Teignbridge Archaeological Society is appealing for local volunteers and gardens in the area.4 days ago6 days agoRoman 'miniature masterpiece' to be displayed for first timeThe brooch - unearthed by a metal detectorist in Midlothian in 2022 - is to go on show in Edinburgh.6 days ago7 days agoStonehenge mystery may be explained by forgotten landResearchers made the findings with geological analysis and computer modelling.7 days ago7 days ago'Spectacular' Bronze Age arm rings foundCampaigners say the finds should mean the end to plans for a National Grid substation at the site.7 days ago3 Jun 2026£700k grant to fund urgent work at Bronze Age siteA report reveals concerns about "catastrophic loss" of evidence at the 3,500-year-old Flag Fen site.3 Jun 20262 Jun 2026'Rare' ring sheds light on how Romans navigated unrestThe Roman gold ring and extensive hoard dates back to 297 AD and was discovered in Somerset.2 Jun 202631 May 2026The real story of the Amazon's 'lost city'This sprawling ancient metropolis in the jungle of Ecuador has revealed a unique form of urbanism. The BBC visits the site for the story of this mysterious civilisation.31 May 202630 May 2026Second oven found at Anglo-Saxon site digArchaeologists say a second oven has been unearthed, suggesting it was a busy hub producing cloth.30 May 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1119/live/5e349d70-5ea4-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/20aa/live/9acca440-60f6-11f1-bb63-4f1168d17ecf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f224/live/ae814450-5b29-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np07gg.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5f74/live/bd29bdf0-5f5e-11f1-8dad-8347ac6f73d8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5027/live/098fb2a0-5ff3-11f1-9e8e-893122412ba5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/109f/live/aa5e0270-5ff5-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0039/live/bec127f0-5dcb-11f1-8f26-6789fbd8337d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e2b2/live/f3d63aa0-5f58-11f1-8dad-8347ac6f73d8.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

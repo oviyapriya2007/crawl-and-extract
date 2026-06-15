@@ -1,0 +1,67 @@
+URL        : https://www.bbc.com/vietnamese/topics/c7zp5p9qvdwt
+TITLE      : Ung thư - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:56:17
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : medium (239 words, 42 lines)
+MEDIA      : 11 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Ung thư
+Đột phá về điều trị rụng tóc và ý nghĩa đối với những phụ nữ như tôi
+7 tháng 6 năm 2026
+Đột phá trong điều trị ung thư: Thuốc miễn dịch giúp tăng gấp đôi thời gian sống sót
+1 tháng 6 năm 2025
+Việt Nam sản xuất vắc xin ngừa ung thư bằng công nghệ Nga, thực hư thế nào?
+15 tháng 5 năm 2025
+Vua Charles III mắc ung thư
+6 tháng 2 năm 2024
+Tiến bộ lớn nhất trong điều trị ung thư cổ tử cung trong 20 năm qua
+24 tháng 10 năm 2023
+1:45
+Video,
+'Đứa con mà tôi bị sảy đã cứu mạng tôi'
+, Thời lượng 1,45
+15 tháng 12 năm 2022
+Hàng ngàn tình nguyện viên chụp ảnh nude tập thể trên bãi biển Bondi
+26 tháng 11 năm 2022
+Thư Sài Gòn: Nỗi đau hành xác của trẻ em bị ung thư ở Việt Nam
+3 tháng 8 năm 2022
+Thư Sài Gòn: Nỗi khổ không kể xiết của bệnh nhân ung thư Việt Nam
+29 tháng 7 năm 2022
+2:36
+Video,
+Đám cưới trong bệnh viện của cô gái sắp qua đời vì ung thư
+, Thời lượng 2,36
+20 tháng 7 năm 2020
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed01/live/2c3845a0-446f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c701/live/d8648540-719b-11ee-b315-7d1db3f558c6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.c7zp5p9qvdwt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac7zp5p9qvdwt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ung%2520th%C6%B0]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b24e/live/633e07e0-c4ad-11ee-8685-316409d66f25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b98/live/fb9f9bc0-309f-11f0-8519-3b5a01ebe413.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/138E5/production/_128010108_p0dp8lrx.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3d0d/live/49fd49a0-0f2b-11ed-96fd-5d2bb73e0d54.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cdde/live/fdfe37b0-3d41-11f0-8214-2f45dd20e205.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/157C3/production/_113530088_p08lc67z.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69d9/live/bb9c3f10-6d6f-11ed-94b2-efbc7109d3dd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/294a/live/5d2a0c20-130e-11ed-91a3-09ffbc7c4db6.jpg.webp

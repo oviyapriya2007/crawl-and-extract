@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/cqywjyk780rt
+TITLE      : Iran - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (450 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Iran
+Halkee ciidamada Mareykanka kaga sugan yihiin bariga dhexe, sababtu se maxay tahay?
+3 Saacadood ka hor
+Maxaan ka ognahay diyaaradda helikobtar ee Mareykanka looga soo riday Marinka Hormuz?
+10 Juunyo 2026
+Warbaahinta Israa'iil oo Trump ku dhaleeceeyay baaqiisii ku saabsanaa is-xakamaynta iyo ka fogaanshaha jawaab-celin degdeg ah
+9 Juunyo 2026
+Weerarradii u dambeeyay ee Iiraan ku qaadday Israa'iil waxay muujinayaan dareenka awoodda sii kordhaysa ee Tehran
+9 Juunyo 2026
+Wasiirka arimaha gudaha Pakistan: 'Warqad qaas ah' ayaa la iigu dhiibay Mojtaba Khamenei
+7 Juunyo 2026
+Boqolkiiba intee uga dhiman Iran inay sameysato Bam Niyukleer ah?
+5 Juunyo 2026
+Waa maxay 'Heshiiska Abraham' ee uu Trump rabo in waddamada Carabta ay la saxiixdaan Israa'iil?
+5 Juunyo 2026
+Maxa kala qabsaday Trump iyo Netanyahu mar ay khadka taleefoonka ku wada hadleen?
+4 Juunyo 2026
+Muxuu Israa'iil uga dhigan yahay heshiis dhex-mara Iiraan iyo Maraykanka ?
+4 Juunyo 2026
+Maxaan ka ognahay weerarrada cusub ee ay isku qaadeen Mareykanka iyo Iiraan?
+3 Juunyo 2026
+Sidee Tehran iyo Netanyahu u hor istaageen hamiga Trump?
+2 Juunyo 2026
+The Telegraph: Guul darrada Trump ee dagaalka Bariga dhexe waa guusha Erdogan
+2 Juunyo 2026
+Weerarrada Iran oo waxyeello gaarsiiyay 20 xarumood oo milatari oo Maraykanku leeyahay tan iyo billowgii dagaalka
+1 Juunyo 2026
+Warbaahinta Mareykanka: Trump oo doonaya in wax ka-beddelka lagu sameeyo heshiiska Iiraan iyo Maraykanka
+1 Juunyo 2026
+Nin Giriigga u dhashayay oo basaasayay suxufi Irani ah oo xabsiga la dhigay iyo arrimo xasaasi ah oo lagu eedeeyay
+30 Maajo 2026
+Xisbulaah oo qorshe cusub oo la yaableh kusoo kordhisay dagaalka ay kula jirto Israel
+29 Maajo 2026
+Maraykanka iyo Iran ma waxay ku dhow yihiin heshiis nabadeed mise waxay dib u bilaabayaan dagaal?
+28 Maajo 2026
+Madaxweyne Trump oo ku hanjabay inuu dib u bilaabi doono duqeymo ballaaran haddii Iraan aysan aqbalin shuruudihiisa
+28 Maajo 2026
+Iran: 'Maraykanka heshiis kama soo naasa-cadda'
+25 Maajo 2026
+Nin ka badbaaday gantaallada Iiran oo BBC-da la hadlay balse wali la la'ayahay saaxiibkiis
+24 Maajo 2026
+Trump oo sheegay in heshiis lala gaarayo Iiran ' si ballaaran looga wadahadlay' ayna ku jirto furista marinka Hormuz
+24 Maajo 2026
+Warrarkii ugu dembeeyey ee Bariga Dhexe, welwel dagaal, diblomaasiyad iyo baaqyo la dirayo
+23 Maajo 2026
+Is-af-garanwaaga u dhaxeeya Maraykanka iyo Iiraan oo weli sii socda iyo arrimaha ay isku mari la' yihiin
+22 Maajo 2026
+Iiraan oo sheegtay in ay ballaarineyso aagga ay maamusho ee marin biyoodka Hormuz
+22 Maajo 2026
+Bog
+1
+of
+33
+1
+2
+3
+4
+5
+6
+7
+33
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3a6/live/dfec7100-5c36-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2371/live/e3eebd60-5ebd-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c96/live/bd99f610-5ec8-11f1-9a1b-293f5ae3cc4e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f42/live/2930b6e0-5aa8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d05/live/16dba5c0-550f-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c436/live/4b632970-6258-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ccf/live/387d3130-56a4-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/502f/live/fc913e10-6395-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e83f/live/9cb0d640-5aa3-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cqywjyk780rt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acqywjyk780rt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Iran]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76e5/live/1a301e00-635f-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0c1/live/741c5a20-5827-11f1-8df1-478734c7d1a9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5af8/live/a97c1030-5e2f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d487/live/024e7340-5d3d-11f1-8906-91bbcad8293d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69d3/live/4b715100-5725-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6692/live/13526580-5760-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c5d/live/f08b8d20-6000-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/00fc/live/2f7c31c0-55a1-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/03f4/live/72aa90a0-60f9-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/84c6/live/b3a428b0-644f-11f1-82fd-03c8c628732b.jpg.webp
+  ... and 5 more

@@ -1,0 +1,84 @@
+URL        : https://www.bbc.com/travel/article/20260409-six-of-the-worlds-most-extraordinary-places-to-dive
+TITLE      : Six of the world's most extraordinary places to dive
+SCRAPED    : 2026-06-11T15:51:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1722 words, 43 lines)
+MEDIA      : 33 images, 1 iframes, 1 pdfs
+────────────────────────────────────────────────────────────
+
+Six of the world's most extraordinary places to dive
+From Fiji's kaleidoscopic reefs to shark-packed passes in French Polynesia, these six destinations offer some of the world's most exhilarating underwater experiences.
+Years ago, I impulsively signed up for scuba diving as a university elective. I was heading on a round-the-world trip and thought it might be useful. I never imagined it would shape the way I travel for decades to come.
+Who picked the list?
+Florida-based travel writer Terry Ward has logged more than 500 dives over the past three decades of travels that have taken her to every continent except Antarctica. She has her PADI Advanced Open Water Diver and Dry Suit Diver certifications and writes a monthly column called Roaming Diver for Scuba Diving Magazine.
+I'm hardly alone. For a growing number of travellers, diving is not just an activity to add to the itinerary, but the reason for the trip itself. "Scuba diving fundamentally shifts how people travel and experience a destination," says Kristin Valette Wirth, chief brand and membership officer for PADI Worldwide, which issues more than one million certifications each year. Since travel resumed post-pandemic, she says, PADI has seen a 50% increase in divers earning their Advanced Open Water Certification.
+In the years since my first plunge, I've logged more than 500 dives around the world, in locations ranging from the Arctic waters around Svalbard to Indonesia's Spice Islands and Palau's isolated marine lakes. Perhaps more profoundly, however, the sport has connected me with the locals who love these places and are doing their very best to protect them for future generations of divers and snorkellers.
+From Fiji's soft-coral gardens to shark-filled passes in French Polynesia, these are six of the world's most exhilarating places to dive – and the new experiences making them worth planning a trip around this year.
+Best for diving with colourful corals: Fiji
+I first understood why Fiji is called the soft coral capital of the world while snorkelling the Great Astrolabe Reef decades ago. Even from the shallows, the colours were astonishing, with oranges, purples, pinks and greens flashing from sponges, sea fans, crinoids and whips. According to the World Wildlife Fund, Fiji's waters contain more than three-quarters of the world's hard and soft coral species.
+I've returned many times since, most recently to Rainbow Reef in the Somosomo Strait between the islands of Taveuni and Vanua Levu, where fuchsia- and tangerine-hued soft corals blanket the reef. Migrating humpbacks also pass through the channel from July to October. At Great White Wall, the area's most famous dive site, operators time descents for slack tide, when luminous white soft corals are in full bloom about 65ft (19.8m) down.
+Make it happen: Sau Bay Resort & Spa, PADI's first Eco Center in Fiji, offers dive experiences in Rainbow Reef and recently launched a blackwater dive that takes place after dark in the Somosomo Strait. Divers descend on a lit down-line that attracts glowing planktonic life and aquatic invertebrates from the coral-covered depths.
+Best for underwater migrations: Baja California Sur, Mexico
+Surrounded on nearly all sides by the Sea of Cortez and Pacific Ocean, Mexico's Baja Peninsula is a marine migration corridor and its southernmost reaches offer some of the best diving in the country.
+In a single day here, I've had my fins nipped by cheeky sea lions, scuba dived shipwrecks and snorkelled with juvenile whale sharks.
+Photographer Jay Clue describes Baja's waters as a "bustling superhighway for migratory marine species, offering an incredible show that shifts with each season", from the world's largest aggregations of rays to powerful top predators and massive schools of fish.
+The seasonal line up is extraordinary. From mid-Dec to April, humpback whales migrate along the peninsula and it's common to see them spouting close to shore and hear their singing on dives. Free divers and snorkellers can mingle among mobula rays when they move through the Sea of Cortez in large schools between May and July. And from mid-October to December, striped marlin put on an underwater show for divers while hunting migrating sardines and mackerel in Magdalena Bay.
+Make it happen: Dive Ninjas runs five- and seven-day mobula ray migration expeditions from mid-April to the end of June, with opportunities to take part in research and surveying activities alongside guides.
+Best for diving with sharks: French Polynesia
+French Polynesia is one of the world's greatest shark destinations, from the black tip reef sharks that dazzle honeymooners in the lagoons of Bora Bora and Moorea to dense aggregations of grey reef sharks at advanced dive sites in the Tuamotu Archipelago atolls. Some of the most thrilling dives of my life have been in the southern passage of Fakarava Atoll, where it's common to see a "wall" of hundreds of grey reef sharks soaring on current updrafts through the waters of a Unesco Biosphere Reserve. On one lucky occasion, my dive buddies and I were treated to the sight of a great hammerhead shark slicing through the scene.
+"As a shark sanctuary, French Polynesia has some of the highest shark densities on the planet," says Yannis Papastamatiou, associate professor at Florida International University, who studies the physiological and behavioural ecology of marine predators. "The islands and atolls are uniquely different and offer opportunities to see large numbers of sharks, without the need for bait." He notes that species including tiger, great hammerhead, blacktip reef, grey reef, silvertip and lemon sharks can all be found here, depending on location.
+The destination is also expanding the protection of its waters. After the 2025 creation of a vast marine protected area (MPA) across nearly five million square kilometres of French Polynesia waters, President Moetai Brotherson committed to adding another 500,000 sq km by World Oceans Day in June 2026. That's good news for sharks – and the divers who want to see them in thriving ecosystems.
+Make it happen: EYOS Expeditions runs trips to the shark walls of the Tuamotu Archipelago onboard the seven-stateroom expedition yacht, Hanse Explorer.
+Best for liveaboard diving: Raja Ampat, Indonesia
+For divers looking to maximise water time, few things beat the "eat, sleep, dive, repeat" mantra of liveaboard diving where your days revolve entirely around the sea. Built to accommodate divers on multi-day trips, these specialised ships have accessories like air compressors and tenders onboard and range from simple bunk-berth boats to luxury yachts with onboard spas.
+Raja Ampat is one of the best places on Earth to do it. Set at the heart of the Coral Triangle, this remote West Papuan archipelago is renowned for its marine biodiversity, with more than 600 species of hard coral and 1,700 species of reef fish, according to Oceanic Society. It's commonplace to see such bucket list creatures as whale sharks, mantas, dolphins, sea turtles and wobbegong sharks during a week-long cruise.
+While modern liveaboards operate in Raja Ampat, it feels especially magical aboard a traditional wooden phinisi, gliding between karst islands and dive sites in a place recognised as both a Unesco Global Geopark and a Biosphere Reserve.
+Make it happen: Liveaboard season in Raja Ampat runs from October to April. Consider luxury vessels Lamima or Celestia for private charters, or Arenui or Dive Damai for group dive trips.
+Best for artificial reefs and wrecks: Florida, US
+The Sunshine state is best known for the Florida Reef Tract, the largest coral barrier reef in the continental US (and part of the third largest barrier reef system in the world), but the state is also one of the nation's strongest destinations for artificial reefs and wreck diving. From the Keys to the Panhandle, divers can explore shipwrecks and other purpose-sunk wonders, including Miami's new Reefline, an underwater art installation at snorkelling depths that debuted off South Beach in late 2025.
+More like this:
+• What it's like to scuba dive in the South Pacific's most inexplicable feeding frenzy
+• The hidden wonders of Mexico's sacred underwater world
+• The world's best 'hidden' dive spots
+There are nine major wrecks to dive along the Florida Keys Wreck Trek from Key Largo to Key West, and more within eyeshot of downtown Miami's skyscrapers, including the MV Princess Britney (a former drug-running ship purposely sunk as an artificial reef) and Belcher Barge. Up in the Panhandle, the USS Oriskany off Pensacola is the world's largest artificial reef at 911ft (277m) long. Soon, though, it will be overshadowed by the SS United States, which is due to be sunk off the coast of Destin-Fort Walton in 2026 to take the crown as the world's largest artificial reef at 990ft (301m). The retired ocean liner's upper decks, suspended in 50 to 60ft (15 to 18m) of water, will be within reach of recreational divers, while its deeper sections will suit more advanced divers.
+Make it happen: For urban Florida diving, it's hard to beat the artificial reefs and wrecks within a 20-minute boat ride of Miami. Diver's Paradise runs regular trips throughout the year out of a marina on Key Biscayne.
+Best for diving with manta rays: Okinawa Prefecture, Japan
+The Maldives might get the headlines, but Okinawa has deep manta-ray credentials of its own. According to Rika Ozaki, project leader at the Japan Manta Project, the first photo-identification database for manta rays was created here in the 1970s. Reefs rising like underwater mountains on the north-west side of Ishigaki Island are among the best places to encounter the marine animals.
+"During spring, courtship trains can be seen in [Ishigaki] where males chase after a female in hopes of proving their suitability to her as a mate," Ozaki says. "This looks like an underwater dance that is magical to witness." In the winter months, she adds, divers may also see surface-feeding behaviours in the water around Miyako and Ishigaki. Advanced divers hoping to encounter oceanic manta rays should look to Shimozone, accessed via Aka Island or Naha.
+Make it happen: Euro-Divers Club Med Kabira in Ishigaki offers the new PADI Shark + Ray Conservation Course, which equips divers to contribute critical data to the PADI Global Shark and Ray Census.
+--
+If you liked this story, sign up for The Essential List newsletter – a handpicked selection of features, videos and can't-miss news, delivered to your inbox twice a week.
+For more Travel stories from the BBC, follow us on Facebook and Instagram.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0ncd8mz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g6vz3m.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr67j6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fw7wdz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0ncd88p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0ncd89x.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0ncd997.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvr4k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0ncd870.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr1b2d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g6v9c0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gdfnwj.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g6v8z0.jpg.webp
+  ... and 13 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html
+
+[PDFS]
+  https://visitfloridakeys.com/sites/default/files/2025-10/Wreck-Trek-Dive-Log.pdf

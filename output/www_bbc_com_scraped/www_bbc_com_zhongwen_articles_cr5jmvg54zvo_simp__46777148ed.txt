@@ -1,0 +1,66 @@
+URL        : https://www.bbc.com/zhongwen/articles/cr5jmvg54zvo/simp
+TITLE      : 法德战斗机计划告吹，盟友在防务前景上出现分歧 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (50 words, 35 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+法德战斗机计划告吹，盟友在防务前景上出现分歧
+- Author, 洁西卡・帕克（Jessica Parker）
+- Role, 驻柏林特派记者
+- Published
+- 阅读时间: 2 分钟
+德国已终止与法国共同开发战斗机的计划，这对欧洲防务合作造成打击。
+这一旗舰项目原本被视为一项具有雄心且前所未有的军事合作，但最终却成为两国分歧的明显例证。
+这一决定削弱了外界对欧洲能够在战略上采取一致行动的信心。
+同时，此举发生在欧洲与美国关系出现裂痕、以及俄罗斯持续对乌克兰发动进攻的背景之下。
+那么，事情是如何走到这一步？又为什么这么重要？
+英国皇家联合军事研究所（RUSI）的空军力量分析师克里斯多夫・伯格斯（Christoph Bergs）表示，这个项目“是在一个不同的世界中构思出来的”。
+这款战斗机是更广泛的“未来空战系统”（FCAS）计划中的核心部分。该计划由时任德国总理安格拉・默克尔（Angela Merkel）与当时刚当选的法国总统马克龙（Emmanuel Macron）于2017年提出。
+伯格斯解释，当时这是一种“重启”法德关系的方式，同时也是在国防开支资源相对“有限”的情况下进行整合的手段。
+马克龙当时宣称：“这是一场革命，但我们并不害怕革命，只要它是和平的、经深思熟虑且能持久。”
+他长期主张，欧洲必须在防务等领域团结起来，以减少对可能不可靠盟友的依赖。
+FCAS计划包含多个支柱，如引擎、感测器，以及被称为“战斗云”的数位情报网络。
+然而，这款战斗机始终是整个计划的核心焦点。
+德国官员表示，该项目中除战斗机以外的“核心”部分，将继续推进，但具体含义仍不清楚。
+可以确定的是，随着时间推移，主要产业参与者之间出现了分歧，包括法国的达索航空（Dassault Aviation）与代表德国及后来加入计划的西班牙的欧洲航太公司空中巴士（Airbus）。
+双方在项目控制权及工作分配上产生争议。
+在法国方面，达索被视为主要承包商，但德国知名国防分析师尼科・兰格（Nico Lange）认为，问题最终出在法国企业本身，因为德媒报导指出其希望主导整个计划。
+兰格在社交平台X上表示：“与其他法国企业的合作一切顺利，FCAS并不等同于‘欧洲防务’……还会有许多其他优秀的项目。”
+达索方面目前尚未对此置评。
+然而，另一个明显的问题是，德国与法国的需求并不一致。
+RUSI的伯格斯指出，法国希望打造一款“小型、轻量的战斗机”，可以从其戴高乐号航空母舰起飞；而德国则希望拥有一款更大型、能提供“空中优势”的战机。
+同时，随着国内国防支出大幅增加，德国的产业界变得更加“强势”，因此不太愿意在自身认为不可行的条件上让步。
+自2022年俄罗斯全面入侵乌克兰，以及美国总统特朗普要求欧洲承担更多自身安全责任以来，德国一向节俭的国防政策已经出现重大转变。
+到了今年2月，德国总理梅尔茨（Friedrich Merz）已公开质疑该计划。
+他在播客节目《Machtwechsel》中表示：“20年后我们还需要有人驾驶的战斗机吗？在需要巨大投入的情况下，我们真的还需要它吗？”
+上周举行的一场峰会中，梅尔茨与马克龙之间的讨论似乎成为终止该战机计划的关键时刻。
+随后，德国于周一率先宣布该消息，并表示梅尔茨曾向马克龙“建议”放弃该战斗机项目。
+柏林方面称，两位领导人已一致认为，相关企业“无法达成协议”。
+法国爱丽舍宫随后发表的声明，语气则较为惋惜，表示两国领导人对相关产业未能成功合作“深感遗憾”。
+“法国仍坚信，法德在国防与安全领域的合作对两国乃至整个欧洲伙伴都至关重要，”声明说。
+RUSI的伯格斯指出，尽管这一时机“并不理想”，但相关国家如今有机会在近年技术发展的背景下，重新评估自身需求。
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/00a2/live/5d0c58f0-0c85-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bc9c/live/ef188f80-640e-11f1-b639-cdbeabf73caa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5d78/live/f2f74de0-5387-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0e60/live/2d8f5a40-5830-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/42c6/live/d52e63b0-6404-11f1-aa5c-5fd45cb1088c.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.cr5jmvg54zvo.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acr5jmvg54zvo]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%E6%B3%95%E5%BE%B7%E6%88%98%E6%96%97%E6%9C%BA%E8%AE%A1%E5%88%92%E5%91%8A%E5%90%B9%EF%BC%8C%E7%9B%9F%E5%8F%8B%E5%9C%A8%E9%98%B2%E5%8A%A1%E5%89%8D%E6%99%AF%E4%B8%8A%E5%87%BA%E7%8E%B0%E5%88%86%E6%AD%A7]&amp;x11=[2026-06-10T08%3A27%3A41.972Z]&amp;x12=[2026-06-10T08%3A27%3A41.972Z]&amp;x13=[Europe~Germany~France~Airbus%2BGroup]&amp;x14=[0b0bfd5a-81b8-43fa-91fc-57f1fcd24487~2e3befc0-e70a-41c7-b6cb-2f8f0d69a7db~61ef4416-de68-49ff-9c97-e0779dafd9d2~6719e889-460e-4f8f-b760-4cbe3d0b5890]&amp;x17=[Europe~Germany~France~Airbus%2BGroup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5115/live/db707b90-6496-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5db9/live/8f499a10-63b2-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee27/live/699f8ef0-60ce-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ecf6/live/32bc89e0-64ae-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c6a0/live/9c2c4e70-5ffd-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c6a0/live/53b8e7f0-640f-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3a80/live/357b5b10-5e74-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ebd1/live/183b2a00-3efb-11f1-95e9-c9f2031e3375.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

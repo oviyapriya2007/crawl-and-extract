@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/vietnamese/topics/ckdxnx163j7t
+TITLE      : Trung Đông - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:56:30
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : good (542 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Trung Đông
+Ông Trump và Netanyahu 'muốn định hình lại Trung Đông nhưng giờ đang mất kiểm soát'
+một giờ trước
+Tấn công Israel: Dấu hiệu Iran đang phục hồi mạnh hơn
+9 tháng 6 năm 2026
+Mỹ và Iran tiếp tục không kích nhau tại vùng Vịnh, thử thách lệnh ngừng bắn
+6 tháng 6 năm 2026
+Các thủy thủ căng thẳng và kiệt sức sau nhiều tháng bị mắc kẹt do lệnh phong tỏa Eo biển Hormuz
+5 tháng 6 năm 2026
+Mỹ và Iran phát động đợt tấn công mới khi đàm phán bế tắc
+3 tháng 6 năm 2026
+Iran tấn công và làm hư hại 20 cơ sở quân sự Mỹ, theo ảnh vệ tinh
+3 tháng 6 năm 2026
+Mỹ và Iran đang tiến gần đến hoà bình hay trượt dần về chiến tranh?
+29 tháng 5 năm 2026
+Ông Trump nói đoàn đàm phán Mỹ 'đừng vội' với Iran
+25 tháng 5 năm 2026
+Các nhà hoạt động trong đoàn của Bảo Ngọc Ashley tới Gaza quỳ gối, bị trói tay khi quốc ca Israel vang lên
+21 tháng 5 năm 2026
+Tàu chở dầu từ Iraq hướng đến Việt Nam qua được Eo biển Hormuz bằng cách nào?
+21 tháng 5 năm 2026
+Tàu chở dầu Iraq tiếp tục hướng đến Việt Nam sau khi bị Hải quân Mỹ giữ lại 5 ngày
+19 tháng 5 năm 2026
+Ông Trump cảnh báo 'thời gian đang cạn dần' với Iran
+18 tháng 5 năm 2026
+'Hạm đội muỗi' của Iran đang thách thức Hải quân Mỹ tại Eo biển Hormuz
+15 tháng 5 năm 2026
+Ông Trump bác bỏ phản hồi 'hoàn toàn không thể chấp nhận' của Iran
+11 tháng 5 năm 2026
+Những công ty nào đang kiếm hàng tỷ USD từ chiến tranh ở Iran?
+10 tháng 5 năm 2026
+Iran đang xem xét đề xuất của Mỹ về chấm dứt chiến tranh
+7 tháng 5 năm 2026
+Một số người Iran lo sợ chế độ đã mạnh hơn và sẵn sàng báo thù
+4 tháng 5 năm 2026
+Mạng lưới ngầm đưa thiết bị Starlink vào Iran để lách việc cắt mạng
+3 tháng 5 năm 2026
+Các bài đăng trên mạng xã hội có thể khiến bạn bị bỏ tù hoặc trục xuất như thế nào?
+30 tháng 4 năm 2026
+Tổng thống Iran chúc mừng ông Tô Lâm, muốn quan hệ 'sâu sắc và mở rộng hơn nữa'
+27 tháng 4 năm 2026
+Iran khẳng định với BBC rằng không bao giờ từ bỏ eo biển Hormuz
+20 tháng 4 năm 2026
+Giới quyền lực ở nhiều nước nghĩ gì về tác động của cuộc chiến Iran?
+19 tháng 4 năm 2026
+Thỏa thuận ngừng bắn của ông Trump tại Lebanon khiến Israel bất ngờ
+17 tháng 4 năm 2026
+Eo biển Hormuz: Tàu bị tên lửa bắn, người chết khi đang ngủ, kẻ lênh đênh trên biển
+15 tháng 4 năm 2026
+Page
+1
+của
+11
+1
+2
+3
+4
+5
+6
+7
+11
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0507/live/f73012d0-41f2-11f1-bd52-e755d604ece4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.ckdxnx163j7t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ackdxnx163j7t]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Trung%2520%C4%90%C3%B4ng]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9681/live/af6faa00-5278-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7832/live/e02b90e0-4e14-11f1-bd2e-5b25b00aa23c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7d2/live/460834f0-5e9f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4914/live/9ba8d540-5215-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f35/live/cc2ec030-54d1-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4805/live/10c5a3c0-4ab5-11f1-aa18-a5969e596c8c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d10c/live/6800e1d0-6339-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bf3/live/b707c190-3c38-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b568/live/479e7760-498d-11f1-9cba-7526402c46eb.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/11c2/live/fb702770-4569-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a16c/live/d497f740-57a7-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/465b/live/05491580-6136-11f1-b267-65e8cc383daf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c3ee/live/74d107a0-5457-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/74b3/live/65049b80-2db4-11f1-927b-f98ec5617a78.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/709e/live/fce039c0-431a-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c14/live/20b8b580-44c8-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a58f/live/adaa6c70-39e4-11f1-9143-e9a58ec7f0cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/72ec/live/53582c00-4cf2-11f1-ac78-2112837ce2aa.png.webp
+  ... and 5 more

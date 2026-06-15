@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c23p6mx67v8t
+TITLE      : Frasers Group - BBC News
+SCRAPED    : 2026-06-11T15:17:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (246 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Frasers Group11 hrs agoMike Ashley's Frasers offers £1.73bn to buy all of Hugo BossThe retail group already owns just over a quarter of the German fashion brand but wants to buy the rest of it.11 hrs ago1 day agoMajor shopping centre put up for saleMike Ashley's Frasers Group has not commented on rumours it wants to buy Gateshead's Metrocentre.1 day ago23 May 2026The Leeds designer outlet that's 15 miles from LeedsA rebrand of the junction 32 retail park off the M62 has gone down poorly with some locals in Castleford.23 May 202614 May 2026The Leeds designer outlet - that's 15 miles from LeedsOutlet village has become a symbol of Castleford - yet is now named after Leeds, 15 miles away.14 May 202613 Dec 2025Hopes that new department shop will boost footfallFrasers opens a shop in the Queensgate centre, in a unit once occupied by John Lewis.13 Dec 202513 Dec 2025Shopping centre's name could be changed once againFrasers Group, which owns Luton Point, says the change would be "a naming update only".13 Dec 20259 Dec 2025Mike Ashley's Frasers group buys shopping centreThe shopping centre in the old GWR railway works attracts more than three million visitors a year.9 Dec 202521 Nov 2025Braehead Shopping Centre sold in possible £220m dealThe shopping complex has been sold to the owners of Sports Direct and Frasers department stores.21 Nov 202519 Dec 2024Plans for new Frasers Group HQ approvedOpponents complain the site would do 'immeasurable harm' to Warwickshire green belt.19 Dec 2024123456
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/568f/live/5b4d5c10-568d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4de3/live/f869f320-4ebb-11f1-ab8c-f3e46050b8be.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62e1/live/77b44730-640a-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a3d/live/8e087880-6568-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1af9/live/7699a500-c641-11f0-9865-6d1a49d3261c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9f0d/live/f388baf0-d821-11f0-85c8-7dec2082b50b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/078c/live/054966f0-4907-11ef-8b75-d7877c28e64f.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/821a/live/82a62ec0-bd7f-11ef-a0f2-fd81ae5962f4.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9db7/live/a4b3fce0-d4df-11f0-9fb5-5f3a3703a365.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

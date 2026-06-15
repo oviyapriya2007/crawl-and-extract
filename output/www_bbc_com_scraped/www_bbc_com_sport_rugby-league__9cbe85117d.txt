@@ -1,0 +1,124 @@
+URL        : https://www.bbc.com/sport/rugby-league
+TITLE      : Rugby League Scores, Fixtures &amp; News - BBC Sport
+SCRAPED    : 2026-06-11T15:45:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (439 words, 89 lines)
+MEDIA      : 42 images
+────────────────────────────────────────────────────────────
+
+Rugby League
+Championship clubs agree to stricter salary cap
+Rugby league's Championship clubs agree to implement a stricter salary cap for the competition from next season onwards.
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+Rugby league video
+Lino earns Wakefield late win over Hull KR. Video, 00:04:59
+Watch highlights as Mason Lino's late converted try gives Wakefield a dramatic 26-24 win over Super League champions Hull KR.
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+More top stories
+Rugby league's record loss but Crusaders win survival
+North Wales Crusaders lost 134-0 at home to London Broncos - but heavy defeats have been the least of the club's problems during recent months.
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+Elsewhere on the BBC
+Add to your watchlist on iPlayer and subscribe on Sounds
+Commentator Ian Dennis shares what tournament life is really like
+Rick Edwards and comedian Lloyd Griffith get ready for six weeks in the US together
+Never miss a moment
+Viewing this on mobile? Get the BBC Sport app to receive notifications and follow your team with My Sport
+More rugby league video
+Wigan win 22nd Challenge Cup title after beating Hull KR. Video, 00:08:12
+Bevan French scores on his return from a hamstring injury as Wigan Warriors earn their 22nd Challenge Cup title by thrashing Hull KR at a sweltering Wembley Stadium.
+- Attribution
+- Posted30 May
+- Attribution
+- Posted30 May
+- Attribution
+- Posted30 May
+- Attribution
+- Posted30 May
+- Attribution
+- Posted30 May
+- Attribution
+- Posted30 May
+Rugby League Top 10 podcasts
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+Rugby league across the BBC
+- Attribution
+- Posted1 June
+- AttributionBBC Radio 5 Live
+- Attribution
+- Posted21 May 2019
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1c22/live/ae97b570-631f-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b39d/live/97c0e340-6198-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3ec2/live/2ea75c60-63d5-11f1-a6a8-4b59cc8cbf54.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ef44/live/de834c60-61ce-11f1-8042-15bbeeca625e.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/75f5/live/517b2ad0-633c-11f1-81a3-11c500fa26e7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a00f/live/e1cff370-61db-11f1-a211-b739dafd566d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fb4/live/7b27c970-6412-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/feb6/live/bb43b510-626d-11f1-b682-cf91850925ea.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6213/live/00fe30f0-5c4a-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ccaf/live/bb1ce460-6337-11f1-8268-5574e824c854.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6b79/live/244f8880-626f-11f1-89a3-d1f559421220.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/39cb/live/5932c4f0-5c29-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d0b7/live/17c24380-61b8-11f1-bd2b-bf85d34aede9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/dd47/live/ca32a930-61a2-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f17b/live/be3c7340-5c39-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9225/live/0e29fe60-632c-11f1-a3f6-0f405eeda939.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2451/live/45eae920-5c53-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  ... and 22 more

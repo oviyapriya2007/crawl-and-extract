@@ -1,0 +1,46 @@
+URL        : https://www.bbc.com/news/articles/cwyel0kv0zyo
+TITLE      : David Maraga: Kenya's ex-chief justice arrested at protest against building on national park
+SCRAPED    : 2026-06-11T15:51:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (520 words, 21 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Kenya's ex-chief justice arrested at protest against building on national park
+Kenya's former Chief Justice David Maraga has been arrested while protesting against, among other things, what activists are alleging is a plan to build a car park on protected land belonging to a wildlife sanctuary in the capital, Nairobi.
+He was among a group of demonstrators who were marching along a road running close to the Nairobi National Park.
+The 117-sq-km (45-sq-mile) site is a popular conservation area and tourist spot within Nairobi.
+The Kenya Wildlife Service (KWS), which runs the park, is accused of giving a portion of the land to a neighbouring convention centre as well as planning to build a large new animal orphanage within the site. The KWS has vigorously defended its plans.
+It says the relocated and expanded orphanage will improve animal welfare and veterinary training, as well as allow for a better visitor experience.
+It will occupy an 89-acre site within the park - 0.31% of its total area, according to a KWS official quoted by the Star newspaper.
+Social media videos show police breaking up Monday's protest and detaining a group of demonstrators who were filmed sitting in the middle of a two-lane highway.
+Maraga, dressed in the colours of his United Green Movement party, can be seen being helped into the back of a lorry as people around him shout: "Long live the park."
+The former chief justice and well-known environmental campaigner, who hopes to run for president in the 2027 election, was arrested along with nine others. He has since been released but is refusing to leave the police station until the other activists have been freed.
+The police have not issued an official statement about the arrests.
+Posting on X about the protest and his detention Maraga said he was held with "fellow patriotic Kenyans" who wanted to present a petition to KWS against the construction of a car park for 1,300 vehicles.
+"Our national heritage and environment must be safeguarded from greed and unnecessary destruction without public participation," he added.
+The campaigners argue that the development project could threaten protected park land and set a precedent for further changes within it.
+Nairobi National Park lies just 10km (six miles) from the city centre and is home to animals such as lions, buffalos, giraffes, leopards and cheetahs. It is the only safari park within a capital city anywhere in the world.
+The KWS has not commented on the allegation about the development of a car park but said that the public had been consulted about the plan to construct a new orphanage.
+Human rights group Amnesty International has "strongly" condemned the arrests of "peaceful protesters" following what it called a "violent dispersal".
+"The use of force against citizens exercising their constitutional rights to peaceful assembly, expression, and public participation is unacceptable," it said in a joint statement with environmental groups.
+Signatories included Greenpeace Africa, Friends of Nairobi National Park and The Green Belt Movement.
+Go to BBCAfrica.com for more news from the African continent.
+Follow us on Twitter @BBCAfrica, on Facebook at BBC Africa or on Instagram at bbcafrica
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a19/live/7c722dc0-089d-11ef-b9d8-4f52aebe147d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d49f/live/4d102e40-64aa-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f48d/live/11b64750-657a-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4780/live/7e53fff0-640e-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b1ca/live/c564de30-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8cdf/live/6d7c0070-632c-11f1-a3f6-0f405eeda939.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2390/live/7cb1e7d0-6502-11f1-96e1-83394d865b23.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

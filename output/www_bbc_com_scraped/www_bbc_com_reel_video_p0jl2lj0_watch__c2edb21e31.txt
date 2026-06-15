@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/reel/video/p0jl2lj0/watch
+TITLE      : Would you eat a meal dreamed up by a computer?
+SCRAPED    : 2026-06-11T14:51:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (81 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Would you eat a meal dreamed up by a computer?
+We delve into the realm of fusion food with a twist: one contestant is a cutting-edge artificial intelligence tool while the other is acclaimed chef Ixta Belfrage. Will the AI deliver unexpected flavour combinations? Or will the human chef's culinary expertise shine through? We put this to the test by asking those who dared to taste a meal dreamed up by both contestants.
+Video by Enclave Films
+Executive Producer: Camelia Sadeghzadeh
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jyd4ps.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k24g4k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k619mg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k4gg21.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kgk0qv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l5271w.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0knzbjw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k7qy05.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jyp6kp.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/polska/articles/ce82e738g0do
+TITLE      : Polityka prywatności - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (502 words, 19 lines)
+MEDIA      : 7 images
+────────────────────────────────────────────────────────────
+
+Polityka prywatności
+Wprowadzenie i postanowienia ogólne
+BBC dokłada wszelkich starań, aby chronić dane osobowe użytkowników i ich rodzin podczas korzystania z usług oferowanych przez BBC. W celu dostarczenia pełnego zakresu usług, często musimy prosić użytkowników o przekazanie określonych danych osobowych.
+Za każdym razem, gdy użytkownik przekazuje nam takie dane, jesteśmy prawnie zobowiązani do ich wykorzystywania zgodnie z przepisami dotyczącymi ochrony danych osobowych obowiązującymi w Wielkiej Brytanii, w tym z ustawą o ochronie danych osobowych (Data Protection Act 1998).
+Strony internetowe BBC zawierają odnośniki do witryn należących do osób trzecich i przez nie zarządzanych. BBC nie ponosi odpowiedzialności za treści publikowane na stronach zewnętrznych, a korzystanie z nich odbywa się na własne ryzyko użytkownika.
+Jakie dane zbiera BBC?
+Podczas rejestracji w celu uczestnictwa lub korzystania z usług dostępnych na stronach internetowych BBC, takich jak newslettery, konkursy, czaty na żywo lub fora dyskusyjne, możemy poprosić użytkowników o podanie danych osobowych, takich jak imię i nazwisko, adres e-mail, adres pocztowy, numer telefonu lub telefonu komórkowego albo data urodzenia.
+Wprowadzając swoje dane w przeznaczonych do tego polach, użytkownik wyraża zgodę na realizację zamówionych usług przez BBC oraz współpracujących dostawców usług.
+BBC używa również plików cookies. Cookie jest niewielkim plikiem danych, który rejestruje informacje dotyczące preferencji internetowych użytkownika i pozwala dostosować zawartość stron do jego zainteresowań. Użytkownik może skonfigurować swoją przeglądarkę internetową tak, aby akceptowała wszystkie pliki cookie, powiadamiała o ich przesyłaniu lub blokowała wszystkie pliki cookie.
+BBC zbiera także adresy IP (adres protokołu internetowego – unikalny identyfikator każdego komputera lub urządzenia podłączonego do sieci). Korzystamy z oprogramowania analitycznego, które analizuje adresy IP oraz pliki cookie w celu usprawnienia działania naszych stron oraz podniesienia jakości usług. Zebrane informacje nigdy nie są wykorzystywane do tworzenia indywidualnych profili użytkowników, a dane z plików dziennika są regularnie usuwane.
+Adres IP służy nam również do określenia, czy użytkownik uzyskuje dostęp do naszych usług z terytorium Wielkiej Brytanii czy spoza niej.
+Osoby poniżej 16. roku życia powinny upewnić się, że posiadają zgodę rodzica lub opiekuna prawnego przed przesłaniem danych osobowych na stronę internetową BBC. Użytkownicy, którzy nie uzyskają takiej zgody, nie będą mogli przesyłać nam swoich danych osobowych.
+W jaki sposób BBC wykorzystuje zgromadzone dane?
+BBC wykorzystuje dane osobowe wyłącznie w określonych celach, między innymi w celach administracyjnych związanych ze świadczeniem usług. Oznacza to, że BBC może kontaktować się z użytkownikiem w sprawach dotyczących zamówionych usług.
+Dane osobowe użytkowników traktujemy jako poufne, chyba że ich ujawnienie jest wymagane lub dopuszczalne przez prawo.
+W przypadku zamieszczenia lub publikowania przez użytkownika treści obraźliwych, nieodpowiednich lub niewłaściwych na stronie bbc.co.uk lub na innych stronach, bądź też podejmowania niedopuszczalnych działań na stronie bbc.co.uk, BBC może wykorzystać posiadane dane użytkownika w celu zapobieżenia takim zachowaniom w przyszłości.
+Jak długo BBC przechowuje dane osobowe?
+BBC przechowuje dane osobowe w swoich systemach przez okres niezbędny do świadczenia zamówionej usługi. Jeśli użytkownik przesyła treści na stronę BBC, treści te są przechowywane wyłącznie przez czas niezbędny do realizacji celu, w jakim zostały przesłane.
+Aby uzyskać pełną i aktualną wersję Polityki prywatności BBC, prosimy odwiedzić stronę główną w języku angielskim, klikając: https://www.bbc.co.uk/privacy.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.ce82e738g0do.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ace82e738g0do]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Polityka%2520prywatno%C5%9Bci]&amp;x11=[2025-04-22T14%3A44%3A12.011Z]&amp;x12=[2025-04-22T14%3A44%3A12.011Z]

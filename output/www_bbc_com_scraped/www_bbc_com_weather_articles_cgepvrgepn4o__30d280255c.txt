@@ -1,0 +1,80 @@
+URL        : https://www.bbc.com/weather/articles/cgepvrgepn4o
+TITLE      : Six night sky events to put in your diary this summer - BBC Weather
+SCRAPED    : 2026-06-11T15:04:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (923 words, 45 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+Six spectacular night sky events to put in your diary this summer
+- Published
+Summer brings the perfect opportunity to get outside and gaze up at the night sky.
+Not only is it the best time to see the Milky Way, which appears as a band of light stretching across the starscape, but there's also a meteor shower and solar eclipse to look forward to.
+As we approach the summer solstice on 21 June in the northern hemisphere, the Sun will be at its highest in the sky.
+This will allow for spectacular views of the International Space Station as well as some of the natural phenomena we're treated to seeing through summer.
+Summer Triangle
+For centuries, we have looked up at the night sky in awe and wonder, but if you are new to stargazing, the Summer Triangle is a good place to start.
+It is an asterism (or recognisable group) made up of three bright stars forming a giant triangle. It is easy to spot and visible for most of the summer.
+Its corners are marked by Vega in the constellation of Lyra, the Harp, Altair in Aquila, the Eagle and Deneb in Cygnus, the Swan.
+Look toward the eastern horizon in early summer, or straight up if it is late summer. Vega is usually the first bright star you will spot at dusk.
+Total solar eclipse
+Total solar eclipses occur somewhere on Earth roughly every 18 months, but witnessing one from the same location is much rarer. On average, a total solar eclipse is visible from any given spot on Earth only once every 400 years.
+The next total solar eclipse visible from the UK is not due until 2090. Before then, however, skywatchers can enjoy a spectacular partial solar eclipse on 12 August 2026, when the Moon will cover around 90% of the Sun at its peak.
+The exact timing and extent of the eclipse will vary across the country. In London, the event is expected to begin at around 18:17 BST, with maximum coverage occurring at approximately 19:13 BST. In Edinburgh it starts at 18:14 BST, peaking at 19:05 BST.
+While the UK will only see a partial eclipse, observers in Greenland, Iceland, northern Spain and parts of the Arctic Ocean will experience totality. The eclipse will also be visible, at least in part, across much of Europe, northern North America and north-west Africa.
+If you plan to watch the eclipse, remember never to look directly at the Sun. Instead, use certified eclipse glasses or a simple pinhole projector to view the event safely.
+How to watch a solar eclipse safely
+- Published19 March 2015
+Partial lunar eclipse
+Solar and lunar eclipses often occur close to each other because the Moon's orbit around Earth is tilted by about five degrees.
+When the Sun, Earth and Moon align near one of the points where their orbital paths intersect, eclipse seasons occur, producing both solar and lunar eclipses within a matter of weeks.
+The next partial lunar eclipse visible from the UK will take place on 28 August. In London, the eclipse will begin at 03:33 BST and deepen until maximum eclipse at 05:12 BST, when around 90% of the Moon will be immersed in Earth's umbra, the darkest part of its shadow.
+As the eclipse progresses, the Moon will sink lower towards the horizon, so a location with an unobstructed view to the south-west will offer the best chance of seeing the event.
+The International Space Station
+Summer is the best time to see the International Space Station (ISS).
+The ISS orbits Earth about 15.5 to 16 times per day. In mid-summer, nights are shorter and the Sun stays closer to the horizon, allowing the ISS to remain illuminated by the Sun for longer.
+This means you can sometimes catch several flyovers in just one evening.
+Thanks to its large solar panels, the ISS often appears as the brightest and fastest-moving object in the night sky, shining as a steady white light .
+Perseid meteor shower
+The Perseid meteor shower is one of the later celestial events of the summer, but it is regarded as one of the best displays of the year.
+Occurring when Earth passes through the debris of Comet 109P/Swift-Tuttle, it is one of the brightest and fastest meteor showers.
+It is known for producing vibrant 'fireball' meteors and in high numbers too. Skygazers in perfect dark sky conditions may be able to see 60 to 100 meteors per hour.
+This year, the shower will be active between 17 July and 24 August, with the peak occurring on 13 August.
+Summer full Moons
+During the summer season we will see three full Moons.
+The first is the Strawberry full Moon on 30 June, rising at 12:57 BST.
+As with the other full Moons across the year, it gets its name from events happening in nature around the same time.
+This month's full Moon represents the harvesting of strawberries at this time of year.
+In July, skygazers can feast their eyes on the Buck Moon. Rising at 15:36 BST on 29 July, it is named after the time of year when male deer begin to grow their new antlers.
+For many it marked the start of the game hunting season.
+The last of the summer's full Moons, the Sturgeon Moon, rising on 28 August at 05:18 BST.
+Be sure to make the most of your sky watching time by checking the weather first on the BBC Weather app or online.
+- Published13 February 2025
+- Published1 June
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ea9f/live/0b0c1e00-58e3-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e170/live/b13aa840-5b87-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cf0d/live/6c618fa0-3da4-11f1-bd52-e755d604ece4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6b09/live/8523f140-63e2-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f61/live/4ed67d70-5da6-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ea5e/live/f0912d50-5f4e-11f1-ae51-c396b5163a64.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4178/live/1765a3b0-5dca-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/ddfd/live/2a846c60-5f50-11f1-ae51-c396b5163a64.jpg
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4178/live/1765a3b0-5dca-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5ca9/live/08c076b0-60ee-11f1-acd9-7b559af29f5d.jpg
+  https://ichef.bbci.co.uk/ace/standard/246/cpsprodpb/1a5a/live/055d98d0-e945-11ef-bd1b-d536627785f2.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2568/live/4a93dda0-5d99-11f1-b199-9da46582c1b0.png
+  https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/6612/live/64d710e0-5f4e-11f1-ae51-c396b5163a64.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/77c9/live/069c20e0-64f0-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a5a2/live/dbe0e370-4a25-11f1-bfb3-af42b3144659.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cf96/live/b9dbcd80-6366-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/1b6f/live/d9ae37f0-5f4d-11f1-ae51-c396b5163a64.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/c78b/live/7432d6e0-5f4f-11f1-ae51-c396b5163a64.jpg
+  https://ichef.bbci.co.uk/ace/standard/809/cpsprodpb/5ca9/live/08c076b0-60ee-11f1-acd9-7b559af29f5d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ecc4/live/9713ed90-2da7-11f1-a79a-77e93010d956.jpg
+  ... and 2 more

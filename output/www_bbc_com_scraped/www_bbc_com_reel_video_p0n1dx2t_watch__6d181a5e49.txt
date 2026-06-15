@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0n1dx2t/watch
+TITLE      : The tactile tech giving deaf runners a fair start
+SCRAPED    : 2026-06-11T14:54:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (82 words, 3 lines)
+MEDIA      : 34 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The tactile tech giving deaf runners a fair start
+At the Tokyo Deaflympics, gold-medalist sprinter Akihisa Shitara is rethinking how races begin for deaf athletes, developing a tactile starting block that vibrates under their hands instead of relying on lights or a starting gun.
+He says visual cues split concentration and slow reactions, while touch allows deaf runners to focus purely on their form. Grounded in universal design, the technology promotes conversations around inclusivity and the future of fair starts in sport.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ky4vs4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jjd5ks.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n0lpv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jbv15z.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n024sq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jbtx45.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jj1w6n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jjntzt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  ... and 14 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/polska/articles/c707yrk2pd7o
+TITLE      : BBC News Polska odsłania nową platformę społecznościową - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (156 words, 7 lines)
+MEDIA      : 7 images
+────────────────────────────────────────────────────────────
+
+BBC News Polska odsłania nową platformę społecznościową
+BBC News Polska jest już dostępne na YouTube — oferując wysokiej jakości rzetelne dziennikarstwo, któremu możesz zaufać. Subskrybuj już teraz!
+Prezentujemy śledztwa dziennikarskie, poruszające historie osobiste z całego świata oraz starannie opracowane materiały dotyczące zdrowia, nauki, a także wydarzeń geopolitycznych i gospodarczych, które kształtują nasz świat.
+Publikujemy nowe materiały dwa razy w tygodniu, stawiając na starannie wyselekcjonowane treści zamiast przytłaczającego natłoku publikacji. Dzięki kanałowi YouTube BBC News Polska pozostaniesz na bieżąco i zyskasz dostęp do rzetelnych reportaży oraz pogłębionych analiz niedostępnych w innych źródłach.
+Oprócz dłuższych materiałów oferujemy także krótkie filmy w formacie YouTube Shorts, skupiając się na najważniejszych faktach, najnowszych wydarzeniach oraz kluczowym kontekście — w szybkim i przystępnym formacie. Te materiały publikujemy codziennie.
+Niezależnie od tego, czy masz dziewięćdziesiąt sekund, dziesięć minut czy pół godziny, z pewnością znajdziesz coś dla siebie.
+Zasubskrybuj kanał BBC News Polska na YouTube i włącz powiadomienia, aby nie przegapić żadnego nowego filmu!
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b785/live/58390b40-034b-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f065/live/759a0710-ebd7-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.c707yrk2pd7o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac707yrk2pd7o]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[BBC%2520News%2520Polska%2520ods%C5%82ania%2520now%C4%85%2520platform%C4%99%2520spo%C5%82eczno%C5%9Bciow%C4%85]&amp;x11=[2026-05-29T06%3A01%3A13.589Z]&amp;x12=[2026-05-29T06%3A01%3A13.589Z]&amp;x13=[Media~BBC~YouTube~Social%2Bmedia]&amp;x14=[10164f51-11a5-42a0-8946-ffbead9a5413~25844b6e-80b0-4de9-8ea0-7a35e7d4086f~73a0d212-bc75-4d40-b930-6ef52e95b61e~ea2c5d34-4279-4e06-b69a-e699321d7f9f]&amp;x17=[Media~BBC~YouTube~Social%2Bmedia]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1400/live/0cdc7700-fbb6-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81c6/live/787d83b0-59cf-11f1-94f3-bd26b0dff349.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/81c6/live/787d83b0-59cf-11f1-94f3-bd26b0dff349.jpg.webp

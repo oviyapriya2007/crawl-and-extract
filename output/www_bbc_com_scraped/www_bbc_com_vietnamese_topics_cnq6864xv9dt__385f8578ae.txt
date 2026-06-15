@@ -1,0 +1,115 @@
+URL        : https://www.bbc.com/vietnamese/topics/cnq6864xv9dt
+TITLE      : Tội phạm mạng - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (552 words, 80 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Tội phạm mạng
+13:02
+Video,
+Dark web: Thâm nhập những góc khuất nhất của internet để cứu trẻ em bị xâm hại
+, Thời lượng 13,02
+18 tháng 5 năm 2026
+Indonesia bắt 125 người Việt Nam trong đợt truy quét lừa đảo trực tuyến
+9 tháng 5 năm 2026
+Giả danh công an Việt Nam, dựng ngân hàng giả: BBC thâm nhập ổ lừa đảo ở Campuchia
+13 tháng 4 năm 2026
+3:46
+Video,
+Hình ảnh công an, ngân hàng Việt Nam bên trong khu lừa đảo ở Campuchia
+, Thời lượng 3,46
+8 tháng 4 năm 2026
+Thái Lan bắt 94 người Việt Nam trong đường dây đánh bạc xuyên quốc gia
+5 tháng 3 năm 2026
+Cẩm nang lừa tình: kịch bản tội phạm dẫn dụ nạn nhân trong một tuần
+2 tháng 1 năm 2026
+Trốn từ Trung Quốc sang Anh: Nữ hoàng tiền mã hóa bị kết án tù vì 6,5 tỷ USD Bitcoin
+12 tháng 11 năm 2025
+Công ước Hà Nội: Quốc tế phê phán, lo ngại
+22 tháng 10 năm 2025
+Thấy gì qua việc Bộ Công an yêu cầu chặn Telegram tại Việt Nam?
+24 tháng 5 năm 2025
+Mạng lưới Trung Quốc dụ dỗ nhân viên chính phủ Mỹ bị sa thải
+26 tháng 3 năm 2025
+6:00
+Video,
+Triều Tiên thực hiện vụ trộm lớn nhất từ trước đến nay như thế nào?
+, Thời lượng 6,00
+12 tháng 3 năm 2025
+Các trung tâm lừa đảo Đông Nam Á là gì? Hoạt động ra sao?
+5 tháng 3 năm 2025
+Hàng trăm người Việt trong nhóm nạn nhân được giải cứu khỏi ổ lừa đảo ở Myanmar
+27 tháng 2 năm 2025
+Đăng bài mạng xã hội phải xác thực số điện thoại: không gian biểu đạt bị bóp nghẹt?
+25 tháng 12 năm 2024
+Lừa đảo mạo danh cảnh sát Trung Quốc: Thiên la địa võng đón lõng nạn nhân
+6 tháng 7 năm 2024
+‘Khiêu dâm trẻ em từ Việt Nam tràn qua Campuchia’
+28 tháng 6 năm 2024
+Tin tặc từ Việt Nam tấn công các quốc gia châu Á, an ninh mạng tiếp tục báo động
+5 tháng 4 năm 2024
+VnDirect bị tấn công: doanh nghiệp Việt Nam chưa sẵn sàng cho rủi ro an ninh mạng
+29 tháng 3 năm 2024
+TikTok có thực sự nguy hiểm với phương Tây?
+20 tháng 3 năm 2024
+'Chính quyền tại Trung Quốc chi tiền để đột nhập website CSGT Việt Nam'
+23 tháng 2 năm 2024
+FBI cáo buộc hacker do Trung Quốc tài trợ tấn công hạ tầng kỹ thuật Mỹ
+1 tháng 2 năm 2024
+Giới hoạt động Việt Nam bị mã độc gián điệp nghi liên kết với chính phủ tấn công
+12 tháng 10 năm 2023
+Amnesty nói VN 'tìm cách cài phần mềm gián điệp vào điện thoại quan chức Mỹ và LHQ’
+10 tháng 10 năm 2023
+FBI phát lệnh truy nã một công dân VN - TS 'Minh Quốc Nguyễn' - vì rửa tiền
+17 tháng 3 năm 2023
+Page
+1
+của
+2
+1
+2
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f3f/live/17b801d0-e6cb-11f0-aae2-2191c0e48a3b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a94/live/57f96820-6733-11ee-a0c8-ab8a89e71afa.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cnq6864xv9dt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acnq6864xv9dt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[T%E1%BB%99i%2520ph%E1%BA%A1m%2520m%E1%BA%A1ng]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2716/live/d1aea0c0-e5e8-11ee-860f-4b0b053e4cd0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3280/live/87ddd350-09f3-11f0-94d4-6f954f5dcfa3.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/53e7/live/a608d970-3bb2-11ef-bdc5-41d7421c2adf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b35/live/c23b0040-d24f-11ee-8f28-259790e80bba.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f30/live/b7393af0-4b64-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e12b/live/03720d80-f355-11ee-8369-47dc4454b972.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81fa/live/d36cbe30-ba29-11f0-aa13-0b0479f6f42a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6592/live/b69c9120-ff2d-11ef-a8b1-950887ddc6e5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7037/live/414786e0-1846-11f1-b4ea-b9456413378c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8232/production/_129003333_336309318_161107063463171_3960761066090434092_n.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb66/live/82fbfd70-52a5-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8d4/live/93dfa220-edbe-11ee-aab6-07d53e686b13.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae75/live/c1573460-3192-11f1-8b1f-d33b6f9e6bd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71b6/live/f9da4450-aeff-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af73/live/06b6b660-681a-11ee-86f3-b9aecba1653d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0bc/live/11549ea0-c2a7-11ef-a0f2-fd81ae5962f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b61/live/c1d1bf90-f8e6-11ef-896e-d7e7fb1719a4.jpg.webp
+  ... and 5 more

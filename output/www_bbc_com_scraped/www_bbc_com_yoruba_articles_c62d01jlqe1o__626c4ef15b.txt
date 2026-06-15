@@ -1,0 +1,49 @@
+URL        : https://www.bbc.com/yoruba/articles/c62d01jlqe1o
+TITLE      : Kí ni ká ti pe èyí? Àṣòfin tẹ́lẹ̀, 'Radical' fi èpè bọnu níwájú ààfin Olubadan lẹ́yín tó pàdánù tíkẹ́ẹ̀tì - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (399 words, 14 lines)
+MEDIA      : 30 images
+────────────────────────────────────────────────────────────
+
+Kí ni ká ti pe èyí? Àṣòfin tẹ́lẹ̀, 'Radical' fi èpè bọnu níwájú ààfin Olubadan lẹ́yín tó pàdánù tíkẹ́ẹ̀tì
+Niṣe ni awọn eeyan n sọ pe ere ni awada ni, to si dabi ẹni pe awọn eeyan ba n wo ere agbelewo ni igboro ilu Ibadan, olu ilu ipinlẹ Oyo.
+Eyi waye bi oludije si ile igbimọ aṣofin to fẹ ṣoju Ibadan North Constituency II, Olusegun Olaleye, ti ọpọ mọ si Radical Brother ṣe fidi rẹmi nibi eto idibo abẹnu ẹgbẹ oṣelu All Progressives Congress, APC.
+Lẹyin to fidi rẹmi naa lo gbe agogo, to si bẹrẹ si ni pariwo kaakiri gbogbo ilu Ibadan.
+Ninu fidio to gba ori ayelujara ṣafihan bi Olusegun Olaleye ṣe gbe agogo sọwọ, to si yọri sita ninu ọkọ to n gbe kiri.
+Fidio naa, pẹlu ọrọ ti Olusegun n sọ fi han iwaju aafin Olubadan ilẹ Ibadan lo wa to si n sọ awọn alufanṣa si ẹgbẹ oṣelu APC ati oludije sipo gomina, Sharafadeen Alli.
+Iroyin ni olu ile ẹgbẹ APC ni Olusegun Olaleye ti kọkọ bẹrẹ awọn ọrọ alufanṣa rẹ ko to di pe o lọ si iwaju aafin Olubadan.
+"Mo fi aṣẹ ọrun sọrọ, gẹgẹ bi ẹri ninu eto idibo yii, opin de si Sharafa, ninu irinajo gomina rẹ, opin de, Tunde Alabi, opin de si gbogbo yin.
+"Ninu irinajo eto idibo yii, Sharafa, o o tun moke, to ba mu irọ lo mu, aṣẹ gun un nitori o fẹ yan ọmọ alaini jẹ.
+"Idibo emi Olusegun Olaleye, o fẹ yan mi jẹ, o yan ọpọlọpọ eeyan jẹ. Niwaju aafin ni mo ti kede rẹ bayii, Kabiyesi, wọn fẹ yan emi ọmọ yin jẹ, mo wa pa a laṣẹ, Sharafa Alli, opin de."
+Eyi ni awọn ọrọ alufanṣa ti Olaleye bo ṣe n lu agogo kaakiri ilu Ibadan, to si ni oun fẹ wo ọna to maa gbegba to maa fi jawe olubori nibi eto idibo.
+Ibeere to gbẹnu ọpọ eeyan bayii ni pe ki ohun to waye laaarin Olaleye ati Sharafadeen Alli to fi n sọ gbogbo awọn ọrọ to n sọ yii.
+Olusegun Olaleye, lo ti fi igba kan ri jẹ aṣofin ile igbimọ ipinlẹ Oyo fun ọdun mejọ labẹ iṣejọba gomina Abiola Ajimobi.
+O tun fẹ dije lọ sile aṣofin nibi eto idibo ọdun 2027 to n bọ lọna labẹ ẹgbẹ oṣelu APC amọ to fi fidi rẹmi nibi eto idibo abẹnu ẹgbẹ naa to waye lọjọ ru.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3f66/live/eface7b0-60d6-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/83a1/live/291ec260-544e-11f1-bc99-1d37de959855.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6169/live/a6127f30-655d-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.c62d01jlqe1o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac62d01jlqe1o]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[K%C3%AD%2520ni%2520k%C3%A1%2520ti%2520pe%2520%C3%A8y%C3%AD%3F%2520%C3%80%E1%B9%A3%C3%B2fin%2520t%E1%BA%B9%CC%81l%E1%BA%B9%CC%80%2C%2520&#x27;Radical&#x27;%2520fi%2520%C3%A8p%C3%A8%2520b%E1%BB%8Dnu%2520n%C3%ADw%C3%A1j%C3%BA%2520%C3%A0%C3%A0fin%2520Olubadan%2520l%E1%BA%B9%CC%81y%C3%ADn%2520t%C3%B3%2520p%C3%A0d%C3%A1n%C3%B9%2520t%C3%ADk%E1%BA%B9%CC%81%E1%BA%B9%CC%80t%C3%AC]&amp;x11=[2026-05-21T10%3A06%3A15.538Z]&amp;x12=[2026-05-21T10%3A06%3A15.538Z]&amp;x13=[Politics~Nigerian%2Belections%2B2023~Oyo%2Bstate]&amp;x14=[75612fa6-147c-4a43-97fa-fcf70d9cced3~ad97dddb-ea75-4493-a4ed-95ad1477049f~b71ec207-cc54-422c-87d3-9820ff7bb3a0]&amp;x17=[Politics~Nigerian%2Belections%2B2023~Oyo%2Bstate]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/38eb/live/217669b0-543e-11f1-be9a-315565996c62.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8914/live/68a63d40-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/452e/live/f2d0bd60-5427-11f1-9a06-e9b999966857.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  ... and 10 more

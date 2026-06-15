@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/news/articles/cj3g146xg0mo
+TITLE      : Devon cannot risk 'falling behind' in AI revolution
+SCRAPED    : 2026-06-11T14:54:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (396 words, 17 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Devon must not 'fall behind' in AI revolution
+Businesses in Devon need to act now to avoid falling behind in the artificial intelligence revolution, according to business leaders.
+The boss of Devon Chamber of Commerce said less than 20% of businesses in Devon were actively using AI and that figure needed to increase.
+The chamber's CEO, Helen Wylde-Archibald, said areas such as manufacturing and tourism that were prevalent in the South West were typically much slower to adapt to new technology.
+She was speaking at the Digital Devon event organised by the chamber and held at the Riviera International Centre in Torquay which attracted hundreds of business people keen to learn more about the challenges and the benefits of using AI.
+Wylde-Archibald told people attending the conference it was "not too late" but "starting on that journey this year is really important".
+She said it was important to remember AI was "just a tool" that could vastly improve productivity.
+Wylde-Archibald also wants to see a pledge from businesses in Devon to ensure AI is used ethically and "putting people first".
+She acknowledged concerns about potential job losses but said the AI revolution would lead to changes in the jobs market with new jobs also being created.
+The chamber has launched a guide for businesses to take them through the various steps towards using AI including issues like connectivity, training and cyber security.
+Gemma Boss is a director of Exeter-based Chalk and Ward marketing company, which is already using AI to increase productivity and deliver a better service.
+She said: "The massive thing about it is that efficiency - so we're creating bespoke AI solutions which will hopefully help free up at least 20% of our time.
+"That will then give us back that ability to focus on our own business and create that added value for our clients."
+Legal firms are one of the professions wrestling with how to use AI and what the consequences will be.
+Mick Savage, chief operating officer at CWC Solicitors - which has offices across Devon, said: "Internally we're using AI to improve processes, simplify the landscape and improve the client experience."
+He said his firm was using AI to carry out simple tasks or administrative tasks which allowed staff "to spend more time dealing with clients".
+Follow BBC Devon on X, Facebook and Instagram. Send your story ideas to spotlight@bbc.co.uk.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/06cd/live/abc56740-63fe-11f1-aa5c-5fd45cb1088c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6c5a/live/f1b853b0-64ea-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/57409e20-64ca-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/03b6/live/a20e3880-63fe-11f1-aa5c-5fd45cb1088c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f96a/live/727c08b0-643d-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0073/live/e8e49210-6424-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3a65/live/82edf440-642b-11f1-a08b-a904eba6340c.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0g38shl/watch
+TITLE      : The French peasant dish gone Michelin star
+SCRAPED    : 2026-06-11T14:50:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (117 words, 3 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The French peasant dish gone Michelin star
+Stuffed courgette flowers, one of the Mediterranean’s oldest and humblest dishes, are now served at Michelin-star restaurants on the most dazzling terraces of France's Cote d'Azur. At Restaurant Alain Llorca, this signature delicacy highlights other flavours from the South of France: the singular, creamy ewe's milk cheese aged for months before being blended with locally grown aubergine, basil and olives – all with the sole purpose of exciting and enchanting diners. No one knows for sure when or how locals started eating courgette flowers, but their simple philosophy endures: when life gives you courgettes, make courgette blossoms.
+Video produced by Anna Bressanin, Anne Banas, Anna Muckerman; editing by Dahlia Fischbein
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fd0f66.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gzhsdf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gs9x3v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jmn58d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hgf174.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gq8354.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hs82g1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  ... and 15 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

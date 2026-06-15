@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/arabic/topics/crgyknwdlwnt
+TITLE      : برامجنا - BBC News عربي
+SCRAPED    : 2026-06-11T15:33:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (152 words, 10 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+هذا الأسبوع في برامجنا
+هذا الأسبوع في برامجنا
+هل يُعرقل التصعيد الإسرائيلي في لبنان جهود التوصل إلى اتفاق بين واشنطن وطهران؟
+قَصَفَ الجيش الإسرائيلي، الثلاثاء 9 يونيو/حزيران، مناطق في مدينة صور جنوبي لبنان، بعد إصداره تحذيرات بإخلاء عدد من الأحياء. وبرر الجيش الإسرائيلي أوامر الإخلاء بأن "عناصر من حزب الله" تعمل في المناطق التي طالب بإخلائها. وجاء القصف الإسرائيلي بعد يوم واحد من تهديد إيران بـ "رد قاس" إذا استمر الاستهداف الإسرائيلي لجنوب لبنان.
+فيديو, ماذا تعني الحرب لجيلٍ عاشها وآخر اختبرها عن بُعد؟, المدة 0,50
+من غزة إلى السودان واليمن ولبنان... شباب من منطقة الشرق الأوسط وشمال أفريقيا يروون كيف غيّرت الحرب حياتهم، بين النزوح والفنّ والأمل والسعي إلى السلام.
+فيديو, حلول روبوتية تؤدي مهام متعددة في عالم الضيافة وصيانة السيارات, المدة 4,42
+حلول روبوتية تؤدي مهام متعددة في عالم الضيافة وصيانة السيارات
+شاهد البث المباشر
+شاهدوا البث المباشر لتلفزيون بي بي سي نيوز عربي، لنوافيكم بآخر الأخبار والتطورات حول العالم.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/84e1/live/492f8c80-226c-11ef-baa7-25d483663b8e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/370d/live/80ebee40-6421-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2382/live/7f333750-226c-11ef-80aa-699d54c46324.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bb8/live/cc478c30-23f7-11ef-a13a-0b8c563da930.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10f3/live/5e5c5410-085b-11ef-82e8-cd354766a224.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3401/live/da7747c0-21a7-11ef-80aa-699d54c46324.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.crgyknwdlwnt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acrgyknwdlwnt]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%87%D8%B0%D8%A7%2520%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%2520%D9%81%D9%8A%2520%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%D9%86%D8%A7]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff67/live/e616be50-23f3-11ef-80aa-699d54c46324.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd23/live/474480c0-4f91-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd22/live/c30afae0-385f-11ef-bbe0-29f79e992ddd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c6c/live/f9b5d890-486f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9728/live/1d60e360-ff20-11ef-b50e-9d086302645f.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f095/live/ed667e50-4fb8-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f1e9/live/909ea210-2710-11ef-baa7-25d483663b8e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7577/live/ca5f5530-0861-11ef-bee9-6125e244a4cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/596e/live/0d41ec80-547f-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/85be/live/c9fe8140-2591-11ef-a13a-0b8c563da930.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/7e10/live/e4c33eb0-ff1d-11ef-a8b1-950887ddc6e5.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4dfd/live/3565a6d0-4894-11f1-bd52-e755d604ece4.png.webp

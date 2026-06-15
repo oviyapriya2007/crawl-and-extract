@@ -1,0 +1,52 @@
+URL        : https://www.bbc.com/yoruba/popular/read
+TITLE      : Ìròyìn tí àwọn ènìyàn fẹ́ràn jùlọ - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (243 words, 37 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ojú ewé to wà yìí,
+Ìròyìn
+Wò
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Idibo Naijiria 2027
+Eré ìdárayá
+Ojú ewé to wà yìí,
+Èyí to gbajúmọ̀ jù
+Ìròyìn tí àwọn ènìyàn fẹ́ràn jùlọ
+1
+DSS lọgun pé àgbébọn fẹ́ kọlu iléẹ̀kọ́ l‘Edo, ìjọba ti iléẹ̀kọ́ mẹ́ta pa
+2
+Janmole sọ fún mi kó tó kú nípa ohun tó fẹ́ ṣe pẹ̀lú àbíkẹ́hìn rẹ̀ láìmọ̀ pé ikú ti súnmọ́ - Alfa
+3
+Ẹgbẹ́ City Boys tó ń ṣàtìlẹyìn fún Tinubu l‘Oyo ṣàbẹ̀wó sí Esinele, gbé ohun èlò ìwòsàn kalẹ̀, àmọ́ ẹbí Tíṣà tí agbébọn pa kọ àpò ìrẹsì àti owó Ìyálọ́jà, tíí ṣe ọmọ ààrẹ
+4
+Amẹ́ríkà àti Iran ń da àdó olóró bo ara wọn léraléra fún ọjọ́ méjì
+5
+Ìdàrúdàpọ̀ gba ọ̀pọ̀ ìlú ní Osun, èèyàn kan ku, ọ̀pọ̀ farapa bí APC àti Accord ṣe gbéná wojú ara wọn
+6
+Kí ni òfin sọ nípa wíwo ilé táwọn ajínigbé bá fi ṣe ibùgbé?
+7
+Àwọn agbébọn ṣíná ìbọn bolẹ̀ nígboro South Africa, èèyàn méjìlá kú, mẹ́sàn-án farapa
+8
+Agbébọn pa èèyàn mẹ́ta nílé ẹ̀kọ́, ọlọ́pàá, ológun, fijilanté dènà ìjínigbé, pa agbébọn kan
+9
+Èèyàn mẹ́rin míràn ni ajínigbé tún pa ní Mowe, kì í ṣe ṣọ́jà nìkan - Iléeṣẹ́ ológun
+10
+Ẹ̀sùn jìbìtì N69m mí-ìn tún wọlé tọ Blessing CEO, yàtọ̀ sí ti 36m tí wọ́n kọ́kọ́ torí rẹ̀ fi pamọ́ sí àhámọ́
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.popular.read.page&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[list-datadriven]&amp;x8=[simorgh-nojs]&amp;x9=[%C3%8Cr%C3%B2y%C3%ACn%2520t%C3%AD%2520%C3%A0w%E1%BB%8Dn%2520%C3%A8n%C3%ACy%C3%A0n%2520f%E1%BA%B9%CC%81r%C3%A0n%2520j%C3%B9l%E1%BB%8D]&amp;x11=[2026-06-11T08%3A12%3A00Z]&amp;x12=[2026-06-11T10%3A12%3A00Z]

@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/arabic/topics/c06gq8kgjrkt
+TITLE      : تلوث المحيطات - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (406 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+عربي
+إذهب الى المحتوى
+رئيسية
+شاهد
+استمع
+أقسام
+رئيسية
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+تلوث المحيطات
+قرش شبح وإسفنجة مفترسة... اكتشاف أكثر من ألف كائن بحري جديد خلال عام
+20 مايو/ أيار 2026
+زيارة المعالم الطبيعية المهددة بالاختفاء بسبب تغير المناخ، قد تكون سبباً في تأخر الضرر، كيف ذلك؟
+15 أغسطس/ آب 2025
+1:06
+فيديو,
+شباب ينقذون البيئة البحرية على طريقتهم
+, المدة 1,06
+7 أغسطس/ آب 2025
+تحقيق لبي بي سي: وثائق مسرّبة تكشف تلوثاً بيئياً "خطيراً" تسببت فيه شركة نفط عملاقة في كولومبيا
+20 مارس/ آذار 2025
+8:33
+فيديو,
+أسماك الخليج العربي: مفتاح لفهم التغييرات المناخية
+, المدة 8,33
+15 نوفمبر/ تشرين الثاني 2024
+ما لا تقتله الصواريخ فوراً، قد تقتله ولو بعد حين
+14 نوفمبر/ تشرين الثاني 2024
+كيف خلق حطام تيتانيك بيئة جديدة لم يعرفها البشر من قبل تحت الماء؟
+9 سبتمبر/ أيلول 2024
+هل يختفي حطام تيتانيك خلال سنوات بسبب الصدأ والتحلل في قاع المحيط؟
+5 سبتمبر/ أيلول 2024
+شاهد الصور المذهلة التي فازت بالجائزة الدولية لليوم العالمي للمحيطات
+7 يونيو/ حزيران 2024
+ملياردير أمريكي يخطط للقيام برحلة غوص لتفقد حطام تيتانيك
+29 مايو/ أيار 2024
+هل يسهم عدم "التبول" في نهر السين في تحقيق مزايا اقتصادية للفرنسيين؟
+26 مايو/ أيار 2024
+أعاصير، واختناقات بحرية، وارتفاعات في منسوب المياه - كيف يهدد احترار المحيطات استقرار الكوكب؟
+10 مايو/ أيار 2024
+لماذا تشهد الأرض زيادة مستمرة في درجات الحرارة؟
+30 مارس/ آذار 2024
+الهند تتسابق تحت سطح البحر لاستخراج معادن البطاريات
+21 مارس/ آذار 2024
+الخيال العلمي صار واقعاً: الروبوتات تقود سفناً عن بعد
+7 مارس/ آذار 2024
+مفاجأة في مياه المملكة المتحدة إثر اكتشاف مخلوق بحري غامض بالصدفة
+2 مارس/ آذار 2024
+ما سرُّ استمرار العلماء بالعثور على عنصر الزئبق السام في سمك التونة؟
+29 فبراير/ شباط 2024
+كيف تشدو الحيتان العملاقة بأغنياتها المخيفة؟
+22 فبراير/ شباط 2024
+كيف يجب أن يستجيب تخطيط المدن للتغير المناخي؟
+4 يناير/ كانون الثاني 2024
+لماذا يشعر بعض العلماء بالقلق من تأثير المياه الملوثة بالاشعاعات على المحيط؟
+27 أغسطس/ آب 2023
+تصريف مياه فوكوشيما: هل تهدّد اليابان المحيط الهادئ والجوار؟
+22 أغسطس/ آب 2023
+نزْع فتيل قنبلة الناقلة "صافر" قبالة سواحل اليمن
+12 أغسطس/ آب 2023
+حرارة المحيطات تحطم الرقم القياسي وتداعيات قاتمة على كوكب الأرض
+4 أغسطس/ آب 2023
+سحب سفينة شحن السيارات المحترقة "فريمانتل هايواي" إلى ميناء هولندي دون حدوث كارثة
+3 أغسطس/ آب 2023
+صفحة
+1
+من
+6
+1
+2
+3
+4
+5
+6
+التالي
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c2c1/live/642843f0-d68c-11ee-8f28-259790e80bba.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd73/live/58b503e0-6c56-11ef-b43e-6916dcba5cbf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/965c/live/c0edc920-a1bb-11ef-aad8-6500ca1603a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/476c/live/28d4f880-6ba0-11ef-b43e-6916dcba5cbf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/25d7/live/2be245e0-e785-11ee-8ee7-fdaae1788bce.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf01/live/31732d90-38fc-11ee-bde6-7ffba94c56ae.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e84d/live/c2acb5c0-7918-11f0-a975-cb151ca452f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c81/live/f48c31d0-43ee-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d933/live/df8b5310-40f1-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1750/live/541cb5d0-d813-11ee-8f28-259790e80bba.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33c7/live/cba8b080-a361-11ef-a4fe-a3e9a6c5d640.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/181d/live/cdd8fa40-3247-11ee-9edf-f5e2f1f9bf2a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b6a/live/3c329e30-2354-11ef-baa7-25d483663b8e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb9b/live/69a39ec0-053d-11f0-88b7-5556e7b55c5e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5403/live/b17f2870-52cd-11f1-b4b8-8bc40cabb834.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.c06gq8kgjrkt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac06gq8kgjrkt]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%AA%D9%84%D9%88%D8%AB%2520%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7%D8%A7%D8%AA]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af67/live/9a748b20-d197-11ee-9514-39a90d3e7c2e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7259/live/538550f0-7371-11f0-a20f-3b86f375586a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f965/live/75ebe0a0-e9b1-11ee-860f-4b0b053e4cd0.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29c2/live/f43255f0-ab10-11ee-8f07-bbfdfa890097.jpg.webp
+  ... and 5 more

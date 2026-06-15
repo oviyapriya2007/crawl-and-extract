@@ -1,0 +1,26 @@
+URL        : https://www.bbc.com/audio/play/p0nh9bv0
+TITLE      : BBC Audio | The Wayne Rooney Show | EXCLUSIVE: Why Wayne Rooney Thinks Scotland Can Make History
+SCRAPED    : 2026-06-11T15:31:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (132 words, 8 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The Wayne Rooney Show
+The Wayne Rooney Show
+EXCLUSIVE: Why Wayne Rooney Thinks Scotland Can Make History
+44 minutes
+Available for over a year
+Can Scotland finally make World Cup history? Ryan Christie joins Wayne to reveal why this squad believes it can achieve something no Scotland team ever has.
+Wayne explains why he’s backing Steve Clarke’s side to surprise people, opens up on Scott McTominay’s remarkable rise and questions whether Manchester United made a huge mistake by letting him leave. Could McTominay be the player who makes the difference?
+Plus, Christie reveals what makes this Scotland dressing room so special, the dream of facing Brazil on football’s biggest stage and why belief inside the camp has never been higher. Can Scotland finally get out of their group and prove everyone wrong?
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lxths6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

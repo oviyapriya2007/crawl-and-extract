@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/articles/cly045j79w4o
+TITLE      : Amazon opens Northampton site and shares plans for Kettering
+SCRAPED    : 2026-06-11T14:54:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (370 words, 17 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Amazon opens site and shares plans for a second
+Amazon has announced the official opening of its new fulfilment centre in Northampton alongside plans to launch a second hub less than 20 miles (32km) away.
+The online retailer said the £1bn investment would create 4,000 jobs between the Northampton site, known as STN6, and the one planned for Kettering.
+According to Amazon, the Kettering campus will open in the autumn.
+"We are super excited as a team to launch STN6 in Northampton... a lot of efforts have been put in," said senior operations manager Adriana Genes.
+The Northampton site, an Amazon Robotics Sortable (ARS) fulfilment centre, can store tens of millions of products and has been fitted with a range of new technology - some of which has not been used in the UK before.
+Area manager Wiktor Sierko said: "The site is the size of 26 football pitches across four floors and all the floors are robotic.
+"There's around 1,600 robots across the floors and around 75,000 ports where we're going to be picking orders for the customers."
+Customer deliveries have been under way over the last few days at the £500m site, near junction 15 of the M1, with the company saying 2,000 jobs will eventually be created here.
+In March, 500 staff from Amazon's first UK base in Ridgmont, near Brogborough, Bedfordshire, were told they could transfer from the now closed Marston Gate site to Northampton.
+According to Amazon, its forthcoming £500m Kettering site will be the UK's largest cross-dock facility - a logistics hub where goods from suppliers are delivered before quickly being sent out again to carriers or customers.
+It will also employ about 2,000 permanent workers, who are already being recruited, as well as "hundreds of seasonal roles", Amazon says.
+The 900,000 sq ft (83,610 sqm) facility will handle about 20 million items a week.
+Bosses have said they are invested £40bn into the UK between 2025-27.
+This has included a newly opened fulfilment centre in Hull and a £107m distribution centre in Peterborough, due to open this autumn and create 1,400 jobs.
+Do you have a story suggestion for Northamptonshire? Contact us below.
+Follow Northamptonshire news on BBC Sounds, Facebook, Instagram and X.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3d9f/live/e0326750-6410-11f1-9216-c3eba4acaf31.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/506f/live/1d372a80-6472-11f1-a7ee-45f1eea2366f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a3d/live/8e087880-6568-11f1-b1db-af71d47507d6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5a3f/live/c9fae240-6411-11f1-9216-c3eba4acaf31.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fbdf/live/c08bac40-6401-11f1-aa5c-5fd45cb1088c.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62e1/live/77b44730-640a-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/da43/live/32545b10-6362-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e526/live/ad3873a0-64cc-11f1-b6a3-ad1d6981e942.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

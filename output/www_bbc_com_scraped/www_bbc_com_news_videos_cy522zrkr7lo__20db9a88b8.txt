@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/cy522zrkr7lo
+TITLE      : Paris 'punishingly hot' as western Europe hit by heatwave
+SCRAPED    : 2026-06-11T15:48:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (116 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Paris 'punishingly hot' as Western Europe hit by heatwave
+The BBC's Paris correspondent Hugh Schofield described people scurrying for shade "as if it was the middle of August" in the French capital, with temperatures reaching 34C (93.2F) on Tuesday.
+This comes as France's national weather service said a "heat dome" settling over Western Europe was producing temperatures 10 to 15 degrees Celsius above the average for May.
+A tourist told the BBC he chose May to visit Paris in order to avoid the summer months.
+'We know it can be really bad in June, July, August, and I'd thought that if we came up in May, it'd be a bit easier', said Brent visiting from Australia.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3989/live/32eaf550-5536-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/340e/live/97db3510-4a0a-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5274/live/4172d710-132c-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/baae/live/0fc2d980-0216-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d0b/live/c9366980-4b96-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f65/live/e04aa9a0-5aa1-11f1-9626-f75d5d5577d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f0c/live/6c3abf20-521b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5c41/live/e8d390d0-2457-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/64f7/live/165dbbc0-3619-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8b78/live/608361d0-02c2-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6130/live/3c877910-188e-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a6b/live/4d2b8430-0841-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/800e/live/a5f44ed0-5193-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3673/live/82a77060-2eac-11f1-b61b-b75b7cb9c2c8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

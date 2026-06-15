@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/news/videos/ce9p1kyedy7o
+TITLE      : Friendship or geopolitics? BBC breaks down the Xi-Putin relationship
+SCRAPED    : 2026-06-11T13:50:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (57 words, 2 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Are Putin and Xi best friends? BBC breaks down their relationship
+Chinese leader Xi Jinping and Russian president Vladimir Putin are meeting in Beijing for bilateral talks. The BBC's China correspondent Laura Bicker, and Russia editor Steve Rosenberg, break down their relationship and answer this key question - are they best friends, or is it just geopolitics?
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/77b2/live/14f6e760-5758-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a9a3/live/5c6bebe0-5613-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7b0b/live/34541340-584c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/aff3/live/50893990-5a50-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d13d/live/6c13d1a0-5449-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/954a/live/3f94a910-64ed-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d2f/live/4ccefc90-58e3-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c7a1/live/7103b4e0-635e-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4ffc/live/fbeb6b20-60b6-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c2c9/live/a07f2ca0-4ecc-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d42/live/ec739c90-6371-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd07/live/be063e00-5618-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f691/live/8f6a74c0-5dad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5038/live/01c9b0c0-59f9-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e3ba/live/745e6710-5ec8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0316/live/758830c0-634c-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9730/live/9a9a8c00-4d53-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2674/live/6f6fa4b0-4e94-11f1-bd52-e755d604ece4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

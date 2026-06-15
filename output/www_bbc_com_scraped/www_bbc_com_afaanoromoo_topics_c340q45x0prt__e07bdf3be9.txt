@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c340q45x0prt
+TITLE      : Uummata Oromoo - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:19:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (368 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Uummata Oromoo
+Haati warraa Artist Haacaaluu Hundeessaa waa'ee badhaasa 'Hachalu Award' baranaa maal jette?
+Sa'aatii 5 dura
+Haleellaan shororkaa finxaaleyyii keessaa fi alaan Itoophiyaatti yaalame fashalaa'eera- Min. Nagaa
+6 Waxabajjii 2026
+WBO uggura geejjibaa filannoo gufachiisuuf labsuu hime kaase jedhe
+3 Waxabajjii 2026
+Gooroosoolee Sad. 2ffaa: M/B Injinar Taakkalaa Uumaa seenaasaa jijjiiran
+29 Caamsaa 2026
+Dhimma Finfinnee fi Oromiyaa ilaallatu irratti kantiibaan Finfinnee Aadde Adaanech maal jedhan?
+28 Caamsaa 2026
+Namichi sobaan 'dabballee ABO Shaneeti' jedhee hiriyaasaa hiisise hidhaa cimaan adabame
+15 Caamsaa 2026
+Ob. Zagayyee Asfaaw: Hayyuu Qonnaan bulaa ciisanyummaa baasee abbaa lafaa taasise
+13 Caamsaa 2026
+Dirribee Gadaa: Diddaa barattoota Garba Gurraachaa, hidhaa Maa'ikalaawii hanga Ameerikaa
+8 Caamsaa 2026
+Birriin dogongoraan herreega baankii nama biraa irratti galchitan siniif deebi'amoo hin deebiyu?
+30 Ebla 2026
+Qabiyyeewwan animeeshinii ijoolleef Afaan Oromootiin qophaa'an afaaniifi guddina ummatichaa kan gitanii?
+28 Ebla 2026
+Mana muuziqaafi abbaa mana muuziqaa Finfinneetti walfaana du'anii dagataman
+21 Ebla 2026
+"Nareebanii dhiiga funyaaniifi afaaniin nabaasanii, viidiyoo nawaraaban" - jiraataa Amboo
+18 Ebla 2026
+Paartileen dubartoota 20% hin qabne akka beekamtii hin arganne kan goote Biyyaa Ashabbir eenyu?
+17 Ebla 2026
+'Irbuun Shinnigaa' maali? Qabsoo Oromoo keessatti bakka akkamii qaba?
+15 Ebla 2026
+Maanguddoon Roobeetti 'booksiifi dhiitichoo' daboo irraa hafan amma maalirra jiru?
+14 Ebla 2026
+Labsiin 'ijoo dubbii ta'e' paarlamaaan ragga'eefi naannoo Oromiyaa ilaallatu maal of keessaa qaba?
+4 Ebla 2026
+Obbo Shimallis Marroo waliin mari'achuuf qophiidha jedhan, WBO'n maal jedha?
+3 Ebla 2026
+ABO'n waggoota 30 oliin booda filannootti deebi'uun siyaasa biyyattiif maal akeeka?
+31 Bitooteessa 2026
+KFOn waa'ee filannoo Itoophiyaa maaliif callise?
+27 Bitooteessa 2026
+Falmattuu Sabaa: Qabsooftuu jabduu achi buuteenshee dhabamee maatiin balbala eegaa hafan
+27 Bitooteessa 2026
+Liinaa Wayyuu: Barattuu qaxalee badhaasawwan sadi injifattee carraa hojiis argatte
+20 Bitooteessa 2026
+Dubartiin daa'immanshee lakkuu laga Waabeetti gatuun reeffisaanii akka hin argamne goote adabamate
+17 Bitooteessa 2026
+Manni Murtii Arsii Lixaa himatamaa haadhasaa 'haala suukkanneessaan ajjeese' irratti murtee laate
+10 Bitooteessa 2026
+'Ani akka gargaartuutti, abbaan warraakoo akka shofeeraatti waliin daldallee sooromne'
+8 Bitooteessa 2026
+Page
+1
+Keessaa
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a8dc/live/fd561ad0-29a4-11f1-b40f-3776659ce827.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0c3/live/38126190-37d0-11f1-af91-3517da4ddb55.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/367d/live/e2fd4f20-43fb-11f1-a314-cde9f81d6d3e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb5e/live/4dec4380-2f4e-11f1-b471-73a11a0c1806.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a6fc/live/14aaa7a0-5a83-11f1-b721-e3714617440a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ed0/live/109747a0-29c2-11f1-952c-77491ff53aff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ddda/live/6c554f30-df07-11ef-bd1b-d536627785f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/986b/live/19d1d450-4e09-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dec4/live/1a215e30-3b21-11f1-bdd4-fdf1a2a9ebde.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.c340q45x0prt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340q45x0prt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Uummata%2520Oromoo]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9af/live/f4858570-38a0-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c8e/live/c066a6d0-5f19-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d04/live/5073d220-2fe5-11f1-854d-b38d56aa8b90.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/927d/live/30e22730-2c1c-11f1-a165-7f32552c9375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fa92/live/716a5830-216e-11f1-acd4-19401d702267.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba53/live/540e10c0-5ae3-11f1-8bce-1981d071d18d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a67a/live/46ecab20-4a5f-11f1-a4c0-1961880a461f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0fc/live/3b3a5bf0-238c-11f1-9336-9f1d049f3214.jpg.webp
+  ... and 5 more

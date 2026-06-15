@@ -1,0 +1,63 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/c362yjkzzdeo
+TITLE      : Siyaasa: Filannoo biyyaalessaa Itoophiyaarraa maal haa eegnu? - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (437 words, 33 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+Filannoo biyyaalessaa Itoophiyaarraa maal haa eegnu?
+Filannoon Biyyaalessaa Itoophiyaa marsaa 7ffaa guyyoota muraasa booda adeemsifama.
+Paartileen siyaasaa filannoo kanarratti hirmaatanii turan yeroon duula itti gaggeessan xumuramuutti jiru.
+Ministirri Muummee Abiy Ahimad lammiileen sagalee kennuuf galmaa'an guyyaa filannoo bahanii akka sagalee kennan gaafataniiru.
+Faallaan, filannoo kanarratti hirmaannaa ho'aa kan taasisaa hin jirre Kongirasiin Federaalawaa Oromoo filannoon kuni ''tapha'' jedha.
+Addi Bilisummaa Oromoo immoo paartilee filannoo kanarratti hirmaannaa 'ho'aa' jedhamu taasisaa jiran keessaati.
+Akka Boordiin Filannoo Biyyaalessaa beeksisetti, lammiileen miliyoona 50 ol ta'an filachuuf galmaa'aniiru.
+Paartileen kurnaan lakkaa'amanis ni dorgomu. Paartileen siyaasaa rakkoo nageenyaa, fi dirreen siyaasaa dhiphachuullee komataa turaniiru.
+Bulchiinsi Ministira Muummee Abiy Ahimad garuu filannoo yeroo kamuu caalaa wayyoo qabu jedhe akka gaggeessu dubbataa ture.
+Qondaalli ABO Obbo Lammii Beenyaa dhaabi ABO naannolee Itoophiyaa garagaraa keessa akka dorgomu BBC'tti himaniiru.
+''Sagalee argachuu mootummaa gad dhaabuu qofa osoo hin taane sagaleen ummata Oromoo kutaalee [Oromoo] biyya keessa jiran hundumtuu sagalee akka argatan'' akka qabsaa'an himan.
+Mootummaan Itoophiyaa yeroo ammaa aangoorra jiru mormii ummataa keessumaa dargaggootaan aangootti dhufe.
+Dhaabi ABO dargaggootaaf maal dalaguu yaade?
+Oduufi xiinxala kallattiin bilbila keessan irratti argachuuf ammuma
+Asiin seenaa
+End of podcast promotion
+''Dargaggeessi biyya kanaa mootummaa hin qabu'' jedha Lammiin, rakkoo hojii dhabdummaafi kaan dargaggeessi Itoophiyaa qaba jedha eeruun.
+''Hiyyummaa saalfachiisaa keessa jira. Kana qofa osoo hin taane hiyyummaan kunimmoo baay'ee hamlee isaa cabse mul'ata isaa dukkaneessee qe'ee keessa deebi'ee baay'ee jooraa jira,'' jedha.
+Sababa kanaaf dargaggeessa dinagdeen utubuu qofa osoo hin taane ''yaaddoo hawaasummaa waliigalaa'' keessaa akka bahuf akka dhaabni isaanii dalagu himu.
+Yeroo dheeraaf dhaabni Kongirasii Federaalawaa Oromoo siyaasa Itoophiyaa keessa dammaqinaan hirmaachaa ture.
+Filannoo marsaa jahaffaa irratti ABO fi KFO'n ''dhiibamne'' jechuun filannoorraa hafanii turan.
+Filannoo marsaa torbaffaan KFO'n ''akka hin haqamneef'' hirmaataa akka jiru kana dura BBC'tti himeera.
+Dura taa'aan dhaabichaa Pirof. Mararaa Guddinaa filannoon kuni ''tapha'' jedhu.
+''Ofis sobnee, saba keenyas sobnee ...nagaafi tasgabbii filannaa hin finnetti sirna dimookiraasii, hin finnetti,'' hirmaachuun hiika hin qabu jedhu.
+''Achi keessa gallee tiyaatirii yoo hojjechuu ta'e malee eenyun sobna? Of sobnamoo saba keenya sobna?'' jechuun dubbatu.
+Dhaabni Kongirasii Federaalawaa Oromoo kaadhimamtoota jaha filannoo kanaaf dhiheessuufi kana dura ''gara kumaa'' akka dhiheessan dubbatu.
+''Afur magaalaa Finfinneeti, tokko Dirree Dhawaadha, tokko magaalaa Harar. Oromiyaa keessa hin jirru,'' jedhu.
+Filannoon ''tapha'' isa jedhan yoo ibsan ''mootummaanis beeka, mormituunis beeka'' jedhu.
+Ministirri Muummee Abiy Ahimad garuu yaada biraa qabu.
+Erga baga Ayyaana Arafaaf geessan jedhanii dhaaman keessatti waa'ee filannoo ergaa dhaamaniiru.
+''Hirmaannaa ummataa malee dimookiraasiin hin milkaa'u, filannoo malees hirmaannaan ummataa guutuu hin ta'u'' jechuun lammiileen bahanii akka filatan waamicha taasisan.
+Filannoon baranaa sirni ijaarsa biyyaa kan bu'uura itti godhatudhas jedhaniiru.
+Filannoo Marsaa jahaffaa adeemsifame paartiin Ministirri Muummee Abiy Ahimad hundeessan, Badhaadhinni, mo'atuun ni yaadatama.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.c362yjkzzdeo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac362yjkzzdeo]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Siyaasa%3A%2520Filannoo%2520biyyaalessaa%2520Itoophiyaarraa%2520maal%2520haa%2520eegnu%3F]&amp;x11=[2026-05-27T17%3A37%3A25.369Z]&amp;x12=[2026-05-27T17%3A37%3A25.369Z]&amp;x13=[Ethiopian%2Bgeneral%2Belection%2B2026~Oromia%2BRegion~Ethiopia~Abiy%2BAhmed]&amp;x14=[8bc9bc42-a98a-4d4b-8c13-988bf462f8ae~a403c55c-ad56-47b6-8adb-b38a77dc1963~e986aff5-6b26-4638-b468-371d1d9617b4~ede45f61-42d0-402c-95fe-d0acfef3e654]&amp;x17=[Ethiopian%2Bgeneral%2Belection%2B2026~Oromia%2BRegion~Ethiopia~Abiy%2BAhmed]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp

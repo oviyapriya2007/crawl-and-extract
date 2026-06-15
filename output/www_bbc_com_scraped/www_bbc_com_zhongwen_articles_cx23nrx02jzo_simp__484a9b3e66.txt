@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/zhongwen/articles/cx23nrx02jzo/simp
+TITLE      : 球员大脑揭秘：“心流状态”现代足球的致胜关键？ - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : minimal (9 words)
+MEDIA      : 12 images
+────────────────────────────────────────────────────────────
+
+# 球员大脑揭秘：“心流状态”现代足球的致胜关键？
+
+**球员大脑揭秘：“心流状态”现代足球的致胜关键？**
+
+Published
+
+四年一度的全球足球盛事又来了，各国顶级球星在美加墨赛场上竞逐世界杯。足球在球员脚边电光火石来回的瞬间，你有想过他们的大脑怎么运作吗？
+
+在现代足球运动中，胜负差距愈来愈窄，顶尖球队正转向神经科学寻求赢球之道。BBC带你揭开足球员的大脑秘密，以及球圈的最新技术。
+
+Published
+
+四年一度的全球足球盛事又来了，各国顶级球星在美加墨赛场上竞逐世界杯。足球在球员脚边电光火石来回的瞬间，你有想过他们的大脑怎么运作吗？
+
+在现代足球运动中，胜负差距愈来愈窄，顶尖球队正转向神经科学寻求赢球之道。BBC带你揭开足球员的大脑秘密，以及球圈的最新技术。
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/CEA6/production/_133620925_p0k06wc1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d833/live/17a247f0-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9644/live/2ae90fa0-6016-11f1-8599-9bb939e0da6c.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.cx23nrx02jzo.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acx23nrx02jzo]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E7%90%83%E5%91%98%E5%A4%A7%E8%84%91%E6%8F%AD%E7%A7%98%EF%BC%9A%E2%80%9C%E5%BF%83%E6%B5%81%E7%8A%B6%E6%80%81%E2%80%9D%E7%8E%B0%E4%BB%A3%E8%B6%B3%E7%90%83%E7%9A%84%E8%87%B4%E8%83%9C%E5%85%B3%E9%94%AE%EF%BC%9F]&amp;x11=[2026-06-11T05%3A01%3A10.996Z]&amp;x12=[2026-06-11T05%3A01%3A10.996Z]&amp;x13=[Science~Sport~Football~FIFA%2BWorld%2BCup]&amp;x14=[0f469e6a-d4a6-46f2-b727-2bd039cb6b53~4063f80f-cccc-44c8-9449-5ca44e4c8592~ba6e1118-f874-054e-b159-b797c16e9250~de6a07ff-47ff-4551-9b71-7494a71aceac]&amp;x17=[Science~Sport~Football~FIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7bad/live/7ed71440-5297-11f1-8c0e-c17580b720ed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7653/production/_133619203_p0jztlrd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3879/live/fff73af0-f2cf-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d0c8/live/56467c10-c94d-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/20fb/live/3abb52a0-4f57-11f1-8477-5bdfd2412ea9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/E8DC/production/_133621695_p0k0cwbm.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9CF5/production/_133618104_p0jzl4cm.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

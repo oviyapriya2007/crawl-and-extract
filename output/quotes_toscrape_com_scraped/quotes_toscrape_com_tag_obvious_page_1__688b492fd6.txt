@@ -1,0 +1,32 @@
+URL        : https://quotes.toscrape.com/tag/obvious/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (37 words, 23 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+obvious
+“A day without sunshine is like, you know, night.”
+by
+Steve Martin
+(about)
+Tags:
+humor
+obvious
+simile
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

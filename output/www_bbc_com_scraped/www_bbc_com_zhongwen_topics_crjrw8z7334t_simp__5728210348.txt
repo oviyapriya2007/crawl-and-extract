@@ -1,0 +1,138 @@
+URL        : https://www.bbc.com/zhongwen/topics/crjrw8z7334t/simp
+TITLE      : 政治 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (124 words, 103 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+政治
+中国外交：盘点北京如何分门别类称呼各种邦交国关系
+3 小时前
+《火影忍者》：美国总统特朗普使用动漫角色引发日本舆论反弹
+4 小时前
+5:11
+视频,
+韩国选举“缺票”抗议延烧 票站职员重组事发经过
+, 节目全长 5,11
+2026年6月8日
+习近平抵达平壤 时隔七年中国领导人再度访朝
+2026年6月8日
+中国房地产巨头退潮途中 国资如何对待当年的政府“包税人”
+2026年6月7日
+中国大陆“开户特种兵”涌入香港，资金外流之门为何收窄？
+2026年6月5日
+中国禁止访台新西兰议员入境 我们都知道甚么
+2026年6月5日
+印太新局？日本与菲律宾最新军事经济结盟为何引发中国抗议
+2026年6月5日
+中国“八九”民运37周年：在传承和记忆断层间挣扎的“六四二代”
+2026年6月4日
+4:45
+视频,
+郑丽文展开访美行程：聚焦向美方释疑与2028总统大选布局
+, 节目全长 4,45
+2026年6月3日
+澳门十岁男童致命交通意外，为何引发社会公愤与集体哀悼
+2026年6月1日
+金正恩为何从未谈及其母亲
+2026年6月1日
+郑丽文访美：释疑国民党立场，还是布局2028总统选战？
+2026年5月29日
+印度共产党曾统治数以百万计的民衆，如今发生了什么？
+2026年5月27日
+黎家盈：首位香港太空人被寄望激发民族主义浪潮
+2026年5月25日
+5:59
+视频,
+特朗普称不乐见“台独”，台湾民众怎么看？
+, 节目全长 5,59
+2026年5月21日
+BBC俄罗斯编辑：普京享受了习近平的中式欢迎，却没把输油管合同带回家
+2026年5月21日
+《臺湾漫游录》夺布克文学奖：杨双子笔下的台湾美食与殖民记忆
+2026年5月21日
+3:59:21
+视频,
+直播回放：普京“旋风式”访华会晤习近平
+, 节目全长 3,59,21
+2026年5月20日
+从“定义台独”到“有所收敛”的演说：赖清德如何论述台湾主权？
+2026年5月20日
+1:18
+视频,
+普京結束訪華離開北京
+, 节目全长 1,18
+2026年5月20日
+3:59:21
+视频,
+普京與習近平會談並出席簽約儀式
+, 节目全长 3,59,21
+2026年5月20日
+中俄关系：真正维系两国关系的是什么？
+2026年5月19日
+17:15
+视频,
+普京抵達北京展開訪華行程
+, 节目全长 17,15
+2026年5月19日
+Page
+1
+的
+40
+1
+2
+3
+4
+5
+6
+7
+40
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa1a/live/e71a27a0-60c9-11f1-9097-edbd0b377c29.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/387a/live/95a83400-5d88-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb8d/live/ec220820-5431-11f1-97ae-1b4b9bb4c9eb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce52/live/ea48c460-546a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5020/live/310dfe20-5037-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8a4/live/9e369c20-5472-11f1-97ab-4b256b476233.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d37f/live/b61c7650-5807-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7920/live/32314f50-5b36-11f1-9a6c-c14292377fff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bed8/live/4904d310-5810-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ffe8/live/f72b3560-534c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f31d/live/403b1fd0-5466-11f1-90bc-1d92dab59cbe.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0nmbb03.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0nm6d1v.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/721f/live/9bcb41a0-633d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d9b/live/262a2000-6550-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.crjrw8z7334t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acrjrw8z7334t]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E6%94%BF%E6%B2%BB]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b53e/live/f045b690-54f4-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c256/live/f4f313f0-5813-11f1-b682-cf91850925ea.jpg.webp
+  ... and 5 more

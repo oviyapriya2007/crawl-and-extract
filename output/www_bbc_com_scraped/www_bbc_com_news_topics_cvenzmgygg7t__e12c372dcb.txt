@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cvenzmgygg7t
+TITLE      : Ryanair - BBC News
+SCRAPED    : 2026-06-11T13:51:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (238 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Ryanair44 mins agoRyanair investigated over charging parents to sit with childrenThe UK's competition regulator is investigating the airline over charges it imposes on parents to sit next to their child.44 mins ago26 May 2026Flight diverted over power bank in luggageAn EasyJet flight was diverted to Rome after a power bank was left on charge in a passenger's luggage.26 May 202621 Apr 2026Another flight leaves passengers behind due to border delaysNew European border rules have caused delays at airports across the continent, affecting flights.21 Apr 20269 Apr 2026Drunken plane passenger jailed for 'vile' abuseStephen Blofield, 61, has been sentenced to 10 months in prison. 9 Apr 202625 Mar 2026NI 'still in running' for 600 Ryanair jobsNI is being considered by Ryanair for an engine maintenance facility which could create up to 600 jobs.25 Mar 202620 Mar 2026Ryanair invests £40m in Prestwick airport maintenance expansionThe expansion project will make Prestwick Airport Ryanair's largest European maintenance base.20 Mar 202612 Mar 2026How a lost suitcase led to a two-year £4,500 legal wrangle with RyanairRosie McGrane says her case never arrived when she travelled from Edinburgh to Copenhagen with Ryanair in September 2023.12 Mar 202631 Jan 2026Plan ahead and dress wisely: How to minimise add-on costs when you flyDon't get swept into paying for extras you don't need.31 Jan 202627 Jan 2026Airlines pay out millions after initially rejecting claimsPassengers accuse carriers of "confusing" them into dropping compensation claims for cancelled flights.27 Jan 202612345...17
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/03f0/live/da8ae5c0-327e-11f1-9fac-89e41bab67f2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/103e/live/9a42d790-1d5a-11f1-a1ef-cb226cd714d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2c5/live/1da61170-fd02-11f0-9200-e148478a5756.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4dc4/live/06571000-3ccc-11f1-8076-af27da54a8f3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af40/live/608cfde0-655e-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd60/live/7635b7d0-2851-11f1-937e-1d8f354c3b9a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/161d/live/2c3620e0-58f6-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4083/live/04f41080-2455-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a68/live/a7024670-faee-11f0-adda-0755af0bac4f.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

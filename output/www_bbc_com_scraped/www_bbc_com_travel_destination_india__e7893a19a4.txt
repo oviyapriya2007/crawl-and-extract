@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/travel/destination/india
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:51:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (316 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+India8 days ago10 winning pictures from the World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.8 days ago20 May 2026The end of the passive wellness retreatThe new generation of hotel spas is selling treatments that promise better sleep, lower stress and longer, healthier lives.20 May 20268 May 2026What it's like to ride India's new sleeper trainThe first sleeper in India's semi-high-speed Vande Bharat fleet is drawing crowds, selfies and intense curiosity – but what is it actually like on board?8 May 202616 Feb 2026Why the world fell in love with dolmaThis labour-intensive dish has crossed empires, borders and belief systems, becoming a shared language of generosity around the world.16 Feb 202614 Feb 2026The most anticipated restaurant openings of 2026From flame-seared dishes in Mexico to avant-garde cooking in India, these six new restaurants are worth travelling for this year.14 Feb 202621 Jan 2026Is it time to retire terms like 'Venice of the East'?From "Venice of the East" to "lost civilisations", colonial-era travel metaphors still shape how some see non-Western places. But that language deserves a rethink.21 Jan 20265 Oct 2025100 dishes in 40 days: India's epic wedding feastFor more than 700 years, an extraordinary tradition has been maintained in southern India, where grooms are presented with a parade of freshly prepared dishes by their mother-in-law.5 Oct 20255 Sep 2025Paneer to poutine: Inside the world's local McDonald'sFrom paneer wraps in India to ski-through burgers in Sweden, photojournalist Gary He's new book McAtlas shows that the world's most global chain is also one of the most local.5 Sep 20251 Sep 2025The remote village drawing stargazers from around the worldIn the Moon-like landscape of Hanle, the jet-black skies reveal otherworldly starry skies that lure travellers from far and wide. But can locals preserve the natural darkness?1 Sep 202512345...12
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw68hh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1376xn/p0n1118c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6g0s1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lzs4tr.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njnxkm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m16hdt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm4rbn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n0xf8t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0npyph6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

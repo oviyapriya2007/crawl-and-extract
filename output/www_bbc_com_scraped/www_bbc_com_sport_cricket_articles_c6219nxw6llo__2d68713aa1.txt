@@ -1,0 +1,79 @@
+URL        : https://www.bbc.com/sport/cricket/articles/c6219nxw6llo
+TITLE      : Why England turned to Joe Root to replace Ben Stokes as interim England Test captain - BBC Sport
+SCRAPED    : 2026-06-11T15:45:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1060 words, 41 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'In emergency, break glass' - England seek stability in Root
+- Published
+In emergency, break glass. Get Joe Root.
+How many times have England needed Root to dig them out of a hole? Close your eyes and you can picture it. Two wickets down, next to no runs on the board, Root striding down the steps and stretching at the boundary's edge before sprinting halfway to the crease.
+And now this. An SOS to England's greatest ever batter to clean up the mess made in a London nightclub.
+On the day Harry Brook replaced his fellow Yorkshireman at the top of the Test batting rankings, it is not the vice-captain England have asked to step in as interim captain, but the former skipper.
+The investigation into Ben Stokes' actions in the early hours of Monday morning has left England with a very specific set of circumstances.
+If Stokes was ruled out of the second Test against New Zealand at The Oval next week because of an injury, it seems likely Brook would have been given the job.
+Despite his misdemeanours in the winter, Brook retained the captaincy of the limited-overs team and led them to the semi-finals of the T20 World Cup. He will be England captain next month for the white-ball series against India.
+Yet to have a situation where one captain is out of the team because of an incident in a nightclub, only to be replaced by another captain who eight months ago was punched outside a nightclub in Wellington, would have been absurd.
+Stokes out of England squad, Root named captain
+- Published17 hours ago
+Stokes should not be sacked as captain - Vaughan
+- Published21 hours ago
+What does Root make of it all? It is worth remembering he was largely distanced from the boozing in Noosa, the sole England player to have his family present on the mid-Ashes series holiday.
+Does Root ever look around the dressing room, which he once shared with the likes of Alastair Cook, James Anderson and Stuart Broad, and wonder how he has become the one grown-up left?
+His 13,952 Test runs have not just appeared out of the Yorkshire ether. They are the product of 14 years of dedication, desire and diligence.
+And he has done his time as England captain. Five years and 64 matches – more than any other man to hold the office.
+It is a job that can leave a cricketer feeling twice as old and half as happy, and there was a sense the crown never really sat comfortably on Root's head.
+He bucked a trend when his own batting form improved while the team fell apart around him. Root later explained that being alone at the crease was the only time he felt like he was getting any peace.
+By the end, after one win in 17 matches and a traumatic Covid-affected Ashes tour of Australia, Root was done.
+There would have been absolutely no desire to go through any of it again. Root would have been well within his rights to tell England to jog on when his name arose as a potential solution to this latest crisis.
+But Root is Root. A nicer human being you could not wish to meet. Is this a sense of duty to his team? To his country? His great mate Stokes?
+From meeting as teenagers, Root and Stokes have been together for every significant moment in English cricket in the past decade and more.
+The implosion of a team during the 5-0 Ashes drubbing in 2013-14, and the rebuild to regain the urn in 2015 - the last time England beat Australia.
+The 2019 World Cup and Stokes' Headingley miracle of the same year. Covid and Bazball. Winning as darkness fell in Rawalpindi and losing by one run in Wellington. The Jonny Bairstow stumping and the Heist of Hyderabad. The latest Ashes debacle.
+They have been there for each other, too. Stokes' peak was under Root's captaincy, so too was the Bristol incident that almost cost the all-rounder his career.
+There was an emotional phone call between the two in the summer of 2021, when Stokes took a break from the game. A year later, when Root relinquished the captaincy, Stokes was there with what he called "love, respect and support".
+England have described the arrangement for the second Test as "interim", and its impermanence seems important.
+On Monday, when it first emerged that Stokes and Gus Atkinson were in hot water, there was an immediate feeling it would spell the end of Stokes' captaincy.
+It still may. There is an ongoing investigation. Stokes could decide to walk.
+But, with every passing hour, the temperature is cooling. Stokes could return for the third Test at Trent Bridge or, more likely, the series against Pakistan later in the summer.
+Still, Stokes has given a window into what England's life might be without him. For the first time in his career, Stokes the cricketer is not indispensable. Earlier this week, head coach Brendon McCullum had to defend his batting, and back Stokes to return to form.
+If Brook had been put in charge, England may have seen something they like. Brook and McCullum seemed more aligned during the T20 World Cup than Stokes and McCullum did during the Ashes.
+Brook would have been captaining his peers, whereas Stokes leads a group of younger men, many of whom grew up idolising him. Maybe England would have found a Stokesless formation that makes them stronger: the leg-spin of Rehan Ahmed as the all-rounder, followed by four specialist seamers.
+None of this becomes an issue with Root in charge. He will be all too happy to hand over the reins when the time comes.
+These roles were once reversed. In the Covid summer of 2020, Stokes stepped in for one Test while Root was on paternity leave. Root left a note on Stokes' peg in the dressing room which said: "Do it your way".
+Now, Root will do it his way. Clapping his hands from first slip, long sprints to talk to his bowlers. A smile on his face, maybe a classic Rootian century. Not the puffed-out chest of an alpha like Stokes, just the calm reassurance of English cricket's most dependable presence.
+Once again, it is Joe Root riding to England's rescue.
+Related topics
+- Published3 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/8397/live/21dd5230-64ef-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/815/cpsprodpb/b2c7/live/922d6170-544c-11ef-aebc-6de4d31bf5cd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nrb53k.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 15 more
+
+[IFRAMES]
+  https://flo.uri.sh/visualisation/29326691/embed?auto=1

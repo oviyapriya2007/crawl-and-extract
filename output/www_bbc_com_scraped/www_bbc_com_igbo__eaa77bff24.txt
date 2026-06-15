@@ -1,0 +1,58 @@
+URL        : https://www.bbc.com/igbo
+TITLE      : Ogbako - BBC News Ìgbò
+SCRAPED    : 2026-06-11T15:27:06
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (334 words, 23 lines)
+MEDIA      : 49 images
+────────────────────────────────────────────────────────────
+
+BBC News, Ìgbò - Akụkọ
+Isi akụkọ
+Tebụlụ na-egosi usoro etu a ga-esi gbaa asọmpi Iko Mbaụwa nke afọ 2026
+Nke a bụ tebụlụ na-egosi usoro a ga-eji agba asọmpi Iko Mbaụwa nke afọ 2026.
+Blessing CEO: EFCC akpụpụla nwada a ụlọikpe maka ebubo ọhụrụ dịka e nyechara ya beelu maka nke e jibu ya
+EFCC akpụpụla Blessing Okoro ụlọikpe maka ebubo chadum ego dị nde 69.1dịka e nyechara ya beelu maka nke e jibu ya.
+Ụfọdụ ụmụafọ Naịjirịa maọbụ ndị mgbọrọgwụ ha bụ Naịjirịa ga-eso n'asọmpi Iko Mba Ụwa 2026
+Akụkọ gosiri ụfọdụ ụmụafọ Naịjirịa maọbụ ndị mgbọrọgwụ ha bụ Naịjirịa ga-eso n'asọmpi Iko Mba Ụwa nke 2026 dịka ha ga-agbara mba ọzọ bọọlụ.
+Nnamdi Kanu agbaala gọọmentị akwụkwọ sị ka a kwụọ ya ego iti aka n'obi maka 'njide iwu na-akwadoghị'
+Nnamdi Kanu site n'ọkwaiwu ya gbara akwụkwọ ka a kwụọ ya ego iti aka n'obi maka 'njide megidere iwu'.
+Mene Ogidi: Ndị uweojii anwụchiela mmadụ anọ a na-enyo maka ịgba mgbere egbe
+Ndịuweojii anwụchiela mmadụ anọ a na-enyo maka ịgbambere egbe n'okwu metụtara mgbagbu Mene Ogidi.
+Kọwaara m isi akụkọ
+Vidio, Akụkọ dị mkpa - Juun 10, 2026, Duration 1,06
+Akụkọ ndị kachasị mkpa n'ụwa taa bụ Wenezde 10 Juun, 2026.
+Emmanuel Kanu gbalịrị inye m aka azụ -Ọkaikpe Majie Kuje
+Ọkaikpe ụlọikpe majie Kuje eboola nwanne Nnamdi Kanu ebubo ịgbalị inye ya ngarị.
+Ghana,Gabon na mba ndị ọzọ tinyere aka n'Agha Biafra na Naịjiria na ihe ha mere
+Ghana,Gabon na mba ndị ọzọ tinyere aka n'Agha Biafra na Naịjiria na ihe ha mere.
+Ndị tọọrọ ụmụakwụkwọ sị ka e nye ha ego, ngwagha na ihe ndi ọzọ mana anyị agaghị enye ha- Ụlọomeiwu ỌyỌ steeti
+Cheta na ndị ojiegbe wakporo ụlọakwụkwọ abụọ dị n'obodo Ahoro-Esinle n'ụtụtụ Fraịde 15 Mee 2026, gbuo otu onye nkụzi ma tọrọ ọtụtụ ụmụakwụkwọ.
+BBC News Igbo nọ na WhatsApp gị
+Nweta akụkọ na mgbasaozi niile ndị ọrụ anyị haziri n'Igbo, ma bụrụkwa onye mbụ ga-anụ akụkọ niile dị mkpa na-akpọtụ na Naịjirịa nakwa n'ụwa niile.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7e48/live/1580c150-6410-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3365/live/378ba6e0-6008-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8259/live/b8895cf0-5dc0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2892/live/8d184be0-5eb4-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/005f/live/886e4380-5b8d-11f1-992f-bf39afa11669.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0999/live/9cab8320-43ba-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/984e/live/f20d9b00-5ba7-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/59ea/live/5823ae90-61be-11f1-9127-3f1b1c5e19b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0bb9/live/46abe050-8e5c-11f0-af6b-f75bb410f9ba.png.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/cfca/live/d75c07a0-5be0-11f0-b5c5-012c5796682d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5e1/live/63362790-ec8e-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9859/live/1fedc300-5f64-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/e012/live/9b5fb6d0-64b7-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81b1/live/a6633980-5391-11f1-a6d5-ff84d685a95b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9992/live/08cbc970-c53f-11f0-b288-51552c83ad58.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac5e/live/7bf10c90-6304-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/43f0/live/0ca5a3b0-5c5a-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=53&amp;p=igbo.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acp2dkn6rzj5t]&amp;x2=[responsive]&amp;x3=[news-igbo]&amp;x4=[ig]&amp;x7=[index-home]&amp;x8=[simorgh-nojs]&amp;x9=[BBC%2520News%2520%C3%8Cgb%C3%B2]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ce67/live/548ed800-610e-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bd3/live/4ad827a0-60d0-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 29 more

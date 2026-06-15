@@ -1,0 +1,119 @@
+URL        : https://www.bbc.com/uzbek/topics/c340q0qx6d5t/cyr
+TITLE      : Жамият - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:49:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (304 words, 84 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Жамият
+1:29
+Видео,
+Toshkentda kallar nega uchrashdi?
+, Давомийлиги 1,29
+31 май 2026
+Дайжест: Ўзбекистонда демографик пасайиш тенденцияси, ҳарбий рейтингда Ўзбекистон Қозоғистонни ортда қолдирди
+10 май 2026
+Афғонистон Ўзбеклари дўпписи ижтимоий тармоқларда норозилик тимсолига айланди - Видео
+10 апрел 2026
+Ўзбекистон: Мирзиёев халқ дардига кўпроқ қулоқ тутмоқчи - Видео
+31 март 2026
+Ўзбекистон: Тошкент ҳокимини ўзбошимчаликда айблаяптилар
+26 март 2026
+SOS тугмали аёл: Президент Мирзиёев бола ва аёл қандай муҳофазага олинаётганини айтди
+9 март 2026
+Бойлар келажакда камбағалларга қурт-қумурсқа едирмоқчими ёки бу шунчаки миш-миш?
+22 октябр 2025
+'Секс-камера саноати бизни мактаб ўқувчилигимиздан ёллаган'
+5 август 2025
+Аёл секс пайти нима истайди – бу азалий жумбоқ жавоби топилдими?
+3 июл 2025
+Камтарлик ва давлат хизматчиси бир-бирига ёт тушунчаларми?
+27 июн 2025
+Видео: Чумоли уясидаги ҳодисалар нимаси билан одамлар дунёсини эслатади?
+9 январ 2025
+Ўғил, ўғил, ўғил... Қиз фарзанд керак эмасми?
+11 ноябр 2024
+O'zbekistonda o'n qishloqni boqayotgan va ishli qilgan bozor. Video
+6 сентябр 2024
+Ўзбекистон: Кексалар пенсияга қандай яшашмоқда?
+6 сентябр 2024
+Ўзбекистон: Хитойликлар яшайдиган ўзбек қишлоғида бир кун
+5 сентябр 2024
+Илм-фан: Биз нима учун ўпишамиз ўзи?
+5 сентябр 2024
+O‘zbekiston: Mustaqillik O‘zbeklar uchun nimani anglatadi?
+3 сентябр 2024
+"Келгинди келин ва куёвлар" Ўзбекистонда миллий контент яратмоқдами?
+9 август 2024
+"Эри болта билан уриб ўлдирган" - Ўзбекистонда аёлларни ўлдириш бўйича “ларзага солувчи” рақамлар
+14 июн 2024
+Ўзбекистон яна ёпиқ мамлакатга айланяптими?
+7 июн 2024
+Бугунги Россия Оруэл "1984" ига ўхшайди - Видео
+4 июн 2024
+Ўзбекистон: Бойлар ва қашшоқлар ўртасида жарлик жуда кенгаймоқдами?
+14 май 2024
+Ўзбекистон ва уруш: "Ғалаба ҳақида айтилмаган ҳикоялар" туркумидан
+9 май 2024
+Россия полицияси нега секс базмларга рейд ўтказмоқда?
+30 апрел 2024
+саҳифа
+1
+...нинг
+10
+1
+2
+3
+4
+5
+6
+7
+10
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57fd/live/7ea81cf0-578c-11f0-9074-8989d8c97d87.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b21/live/76d5d350-34d1-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4750/live/d70f6130-1ba1-11f1-9f65-e32170917420.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/B0E3/production/_133038254_gettyimages-157287300.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/936b/live/5a9ce930-ce6b-11ef-94cb-5f844ceb9e30.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.topics.c340q0qx6d5t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340q0qx6d5t]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D0%96%D0%B0%D0%BC%D0%B8%D1%8F%D1%82]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9F5E/production/_133289704_c8b29a40-cf88-4bfa-a0d5-2c384940b04f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14AE7/production/_133511748_kissinggetty.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/CB7F/production/_133559025_9cfe9226-4441-49fb-9aac-8f0b8ec76ccf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17F75/production/_133556189_istiqlolnewcollage.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/362A/production/_133366831_67e5b7cc-1408-4e7e-942d-cdfdda7caa30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d704/live/72b4bf40-aebf-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29C2/production/_133309601_mediaitem133309596.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b41/live/39314940-71c6-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/F533/production/_133517726_3dbcfbc2-7ec4-4870-8564-d332ffc076e8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9145/live/51ebd890-532d-11f0-a2ff-17a82c2e8bc4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1406C/production/_133382028_f65dfad2-a6e4-4936-a389-8fa109e5b4ef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1230A/production/_133560547_07af72f9-bf12-4844-9a53-7537edffcf54.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17b4/live/95092df0-5d11-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17D9F/production/_133359679_42f4a55c-f9ff-4248-942f-49b291236c4c.jpg.webp
+  ... and 5 more

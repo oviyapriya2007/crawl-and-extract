@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/crrp821xng7o
+TITLE      : Community gathers as workers remain missing after chemical blast
+SCRAPED    : 2026-06-11T15:35:04
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (122 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: Community gathers as workers remain missing after chemical blast
+At least one person has been killed and nine others are still missing after a major chemical explosion at a paper mill in Washington, authorities said.
+A further nine people have been injured in the spill, including eight employees and one firefighter, the Longview Fire Department said Tuesday evening, adding that the tank remains unstable.
+The explosion occurred due a "rupture of a tank containing white liquor", the company said in a statement. White liquor is a highly corrosive chemical used in the paper-making process. Later that evening Longview residents came together to remember those killed and injured in the incident, in a vigil organised by the former mayor.
+Read more here.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d50/live/5a8ec2d0-5905-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/19ca/live/84fc7a50-5dc7-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5051/live/40a1f780-5751-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f3d7/live/3e53d550-5960-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7ec0/live/cf80b5f0-651a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af2c/live/09dd2ec0-5bb3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b76c/live/1a4bd440-5957-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e3ba/live/745e6710-5ec8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a12/live/a82caa90-5a02-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/adaa/live/b115f350-5944-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/572e/live/a5b274d0-5a9c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0f35/live/ad152fc0-593d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a414/live/100b3160-592f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ca9/live/89af29a0-642d-11f1-b8f6-610bb0606470.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9256/live/991df9f0-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3776/live/14a6e330-5877-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1a6/live/9f466470-5df4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

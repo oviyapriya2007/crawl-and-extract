@@ -1,0 +1,132 @@
+URL        : https://www.bbc.com/mundo/topics/ckdxnw959n7t
+TITLE      : Ciencia - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (555 words, 97 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Página actual,
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Página actual,
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Ciencia
+"Es un descubrimiento realmente único": el inesperado hallazgo de un cementerio de ballenas de hace 5 millones de años en el Índico
+8 horas
+Muere el doctor australiano que fue pionero en el tratamiento de su propio tumor cerebral
+9 junio 2026
+Decenas de muertos y heridos por un fuerte terremoto de magnitud 7,8 en el sur de Filipinas que obligó a emitir alertas de tsunami
+8 junio 2026
+Lo que un avance contra la caída del cabello puede significar para mujeres como yo
+6 junio 2026
+Astronautas de la EEI se ven obligados a refugiarse en una nave acoplada durante la reparación de una fuga de aire
+5 junio 2026
+Por qué Venezuela llegó a tener uranio altamente enriquecido y cómo fue la reciente operación secreta para entregárselo a EE.UU.
+3 junio 2026
+Qué son las "zonas muertas" que amenazan al mar Báltico
+3 junio 2026
+Molly amazónica, la especie de pez de los ríos de México que ha sobrevivido 100.000 años sin machos
+2 junio 2026
+Cómo estar apenas 20 minutos en contacto con la naturaleza puede mejorar tu salud
+31 mayo 2026
+Un golpe de suerte: cómo un desconocido farmacéutico británico inventó por casualidad los fósforos de madera hace 200 años
+30 mayo 2026
+0:28
+Video,
+En video: el momento en el que explota un cohete de Blue Origin que iba a llevar al espacio satélites de Amazon
+, Duración 0,28
+29 mayo 2026
+El experimento de una reserva holandesa que pasó de ser un santuario de animales a un campo de muerte
+27 mayo 2026
+"Es una locura alucinante": por qué esta semana se están pulverizando los récords de temperatura en Europa occidental
+26 mayo 2026
+Cómo entrenar a tu cerebro para desarrollar habilidades ignoradas que serán esenciales en la era de la IA
+26 mayo 2026
+Por qué las mujeres viven más que los hombres
+26 mayo 2026
+5 técnicas de respiración que pueden reducir el estrés en pocos minutos y mejorar tu salud
+25 mayo 2026
+Qué es la Tarea de selección de Wason, uno de los problemas de lógica más investigados y desconcertantes de la historia
+24 mayo 2026
+Cómo es el Jardín de los Venenos, que alberga más de 100 plantas tóxicas (incluida la más venenosa del mundo)
+23 mayo 2026
+Qué tan preocupante es el brote de ébola que ya causó más de 130 muertes y se está propagando más rápido de lo que se pensaba, según la OMS
+20 mayo 2026
+El tiburón fantasma, la esponja carnívora y otras 1.100 especies marinas descubiertas en solo un año
+20 mayo 2026
+"Cuando dos personas estamos escuchando la misma canción, nuestros corazones y nuestra actividad cerebral se sincronizan"
+20 mayo 2026
+Cómo 5 minutos de ejercicio al día pueden mejorar y alargar nuestras vidas
+19 mayo 2026
+Miles de kilómetros de datos: tu auto te está espiando y esto es solo el principio
+18 mayo 2026
+Por qué se puede decir que las plantas ven
+18 mayo 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/698d/live/4612b3b0-4fe2-11f1-b25f-11d991ea08a3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/abf1/live/2ec70ff0-587d-11f1-bde8-a359f4b76e15.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2010/live/c1f712d0-5ec1-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e535/live/411ae920-60f6-11f1-bb63-4f1168d17ecf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf7f/live/9795a740-48af-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfd1/live/8909cad0-55e8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/873e/live/b6c1fc10-592e-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/165e/live/0f6831b0-b059-11f0-b20a-936c1d71916e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ab42/live/91652c80-545b-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f540/live/a288c270-5847-11f1-9fcc-95002e18ab8a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed01/live/2c3845a0-446f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/753b/live/338f7360-5b70-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8aec/live/f992d870-52fd-11f1-a419-39ffd2a6cbf1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd33/live/ad2863e0-6515-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e285/live/a82bd030-5952-11f1-97b9-c54e8e0c397c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0842/live/229c1ea0-62dc-11f1-b890-9d23b0af7a91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b57/live/04bb58e0-545b-11f1-a996-23a66636b2cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/74f7/live/30eb1410-590f-11f1-8d34-d7341b720fc6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d244/live/5ce6db10-5b5f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c108/live/21da3800-6249-11f1-a7c4-8d00479306ea.jpg.webp
+  ... and 5 more

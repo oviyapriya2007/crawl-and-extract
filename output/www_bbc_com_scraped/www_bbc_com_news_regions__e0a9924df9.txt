@@ -1,0 +1,135 @@
+URL        : https://www.bbc.com/news/regions
+TITLE      : BBC News Regions
+SCRAPED    : 2026-06-11T15:28:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (205 words, 126 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+BBC Homepage
+Skip to content
+Accessibility Help
+Your account
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+More menu
+More menu
+Search BBC
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+Close menu
+BBC News
+Menu
+Home
+Climate
+World
+Asia
+UK
+Business
+Tech
+Science
+Entertainment & Arts
+Health
+More
+In Pictures
+BBC Verify
+Newsbeat
+UK Nations and Regions
+England
+North West England
+Cumbria
+Lancashire
+Liverpool
+Manchester
+North East England
+Tees
+Tyne
+Wear
+Yorkshire & Lincolnshire
+Bradford
+Hull & East Yorkshire
+Lincolnshire
+North Yorkshire
+South Yorkshire
+West Yorkshire
+West Midlands
+Birmingham & Black Country
+Coventry & Warwickshire
+Hereford & Worcester
+Shropshire
+Stoke & Staffordshire
+Wolverhampton
+East Midlands
+Derbyshire
+Leicestershire
+Northamptonshire
+Nottinghamshire
+West & South West
+Bristol
+Cornwall
+Devon
+Gloucestershire
+Somerset
+Wiltshire
+East
+Beds, Herts & Bucks
+Cambridgeshire
+Essex
+Norfolk
+Peterborough
+Suffolk
+South
+Berkshire
+Dorset
+Hampshire & Isle of Wight
+Oxfordshire
+London & South East
+Kent
+London
+Surrey
+Sussex
+Northern Ireland
+Northern Ireland
+Scotland
+Edinburgh, Fife & East
+Glasgow & West
+Highlands & Islands
+NE, Orkney & Shetland
+South
+Tayside & Central
+Wales
+North West
+North East
+Mid
+South West
+South East
+Isle of Man
+Isle of Man/Ellan Vannin
+Channel Islands
+Guernsey
+Jersey

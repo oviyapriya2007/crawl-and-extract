@@ -1,0 +1,145 @@
+URL        : https://www.bbc.com/uzbek/topics/cqm6qnememet/cyr
+TITLE      : Россия-Украина уруши - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:49:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (374 words, 106 lines)
+MEDIA      : 25 images, 2 iframes
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Advertisement
+Россия-Украина уруши
+Путин Украина масаласида ҳамон муросасиз, аммо Россияда уруш борасида жамоатчилик муҳокамалари ўзгараётган бўлиши мумкинми?
+10 июн 2026
+0:51
+Видео,
+Ukraina: bitiruv kunida ota qabri qarshisida
+, Давомийлиги 0,51
+9 июн 2026
+Украина ҳужумлари ортидан Россияда ёқилғи инқирози кучаймоқда
+9 июн 2026
+Украина яна Санкт-Петербуркка ҳужум қилди. Россия: "ҳужумлар мисли кўрилмаган"
+6 июн 2026
+0:56
+Видео,
+Zelenskiy Putinga qanday javob qaytardi?
+, Давомийлиги 0,56
+6 июн 2026
+1:36
+Видео,
+Putin Zelenskiy bilan uchrashadimi?
+, Давомийлиги 1,36
+5 июн 2026
+Зеленский Путинни чарчоқ оқибатидан огоҳлантирди, Мирзиёев Санкт-Петербургдан Ўзбек АЭСи қурилишини бошлади
+5 июн 2026
+Ўзбекистон: 52 миллионлик келажак, адабиёт учун янги давр ва уруш таъсиридаги тақдирлар
+2 июн 2026
+"Оддий сароб". Украинада урушаётган россияликларнинг оилалари сунъий интеллект ёрдамида уларни қандай қаҳрамонлаштириб "тирилтирмоқдалар"?
+1 июн 2026
+Исроил илк бор БМТнинг жинсий зўравонлик бўйича қора рўйхатига киритилди
+30 май 2026
+Руминияга дрон ҳужуми "яна бир чизиқдан ўтиш", Швеция учоқлари Украина урушини ўзгартирадими?
+29 май 2026
+Янги қуроллар урушни ўзгартирган Украина "ўлим ҳудуди" ичида - Видео
+29 май 2026
+Британия разведкаси: Россия Украина урушида қарийб ярим миллион ҳарбийсидан айрилган
+28 май 2026
+1:02
+Видео,
+Rossiya: Putin qo‘rqitib qo‘ymoqchi bo‘ldimi?
+, Давомийлиги 1,02
+25 май 2026
+Ўзбек, Қирғиз, Ҳинд... Россия учун урушаётган чет элликлар аслида ким - қурбонми ё кўнгилли?
+25 май 2026
+0:46
+Видео,
+Ukraina: Rossiya Kiyevga qattiq zarba berdi, Putin aytganini qildimi?
+, Давомийлиги 0,46
+24 май 2026
+Путин Украина талабалар ётоқхонасига зарба берганини айтиб, қасос олишга ваъда берди
+23 май 2026
+Тугамайдиган мотам синдроми ёки нега баъзи одамлар айрилиққа сабр қилолмайди?
+22 май 2026
+3:53
+Видео,
+Rossiya O‘zbekiston, Qozog‘iston va Qirg‘iziston qayg‘usidami?
+, Давомийлиги 3,53
+21 май 2026
+1:30
+Видео,
+Ukraina: “O‘lim zona”sida 225 kun
+, Давомийлиги 1,30
+21 май 2026
+Туркийлар Россия томонга оғадими, Украина нега Марказий Осиёга яқинлашмоқчи, Ўзбек-Қирғиз чегарасида нима гап?
+20 май 2026
+0:53
+Видео,
+Moskvaga yirik zarba - qurbonlar bor
+, Давомийлиги 0,53
+18 май 2026
+АҚШ президентининг Хитойга тарихий ташрифидан нимани кутиш мумкин? - (Видео)
+13 май 2026
+Эрондаги вазият Украинага қўл келдими ва Россия-Украина уруши яқин орада тугайдими?
+13 май 2026
+саҳифа
+1
+...нинг
+34
+1
+2
+3
+4
+5
+6
+7
+34
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/db1a/live/dadb5390-5608-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f65/live/1d675b90-5e7a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99d0/live/bd144c80-52ad-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea11/live/39ab9410-60e1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33bf/live/7ab65f10-5521-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a337/live/08099510-59e3-11f1-ad45-03463f64a221.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c36/live/d5981cb0-60bc-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4feb/live/c9521840-5430-11f1-9ede-6165d54188fd.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c51b/live/43d125b0-63fa-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/587b/live/e2eb3440-5763-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c222/live/b6f3f5d0-3732-11f1-ba17-d34f2bc9d6da.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8938/live/ad56ee10-54e7-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca38/live/6f0f94d0-5b41-11f1-9f9e-2f9c8c5baaa2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d15c/live/a02730a0-635c-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2179/live/011b3c20-61ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.topics.cqm6qnememet.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acqm6qnememet]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0%2520%D1%83%D1%80%D1%83%D1%88%D0%B8]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a79/live/ddbe4530-5e8d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3416/live/ebb6e600-528b-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c91/live/2bc0a5f0-5b6b-11f1-a914-b7de1b16af02.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/459d/live/e7750770-583a-11f1-b682-cf91850925ea.jpg.webp
+  ... and 5 more
+
+[IFRAMES]
+  https://cm.g.doubleclick.net/partnerpixels?gdpr=0&amp;gpp=DBABLA~BVQqAAAAAgA.QA&amp;gpp_sid=7&amp;url=https%3A%2F%2Fwww.bbc.com%2Fuzbek%2Ftopics%2Fcqm6qnememet%2Fcyr
+  https://6f00573c0ebdac4282b9f35886000c5d.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html

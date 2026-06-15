@@ -1,0 +1,115 @@
+URL        : https://www.bbc.com/korean/topics/cg726kv2879t
+TITLE      : 인공지능 (AI) - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (303 words, 80 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+코리아
+내용 보기
+뉴스
+비디오
+라디오
+다운로드
+섹션
+뉴스
+국내
+북한
+세계
+건강·과학
+문화
+국내
+북한
+세계
+건강·과학
+문화
+인공지능 (AI)
+방화, 절도, 그리고 사랑 … AI 에이전트들이 운영하는 가상 도시에선 무슨 일이 벌어지나?
+2026년 6월 10일
+BMW, '휴머노이드 로봇은 자동차 제조 업계의 미래일 것'
+2026년 6월 2일
+뼈를 닮은 내구성 좋은 인공 고관절을 위해 물리학 한계에 도전하는 과학자들
+2026년 5월 24일
+일론 머스크, 오픈AI 포함해 연이어 소송 패배...법적 분쟁 계속할까?
+2026년 5월 19일
+'머스크의 AI는 사람들이 나를 죽이러 온다고 믿게 했습니다'
+2026년 5월 10일
+AI 기업들이 대중의 '두려움'을 이용하는 이유
+2026년 5월 3일
+스포티파이에 'AI 음악 걸러내기' 버튼이 없는 이유는?
+2026년 5월 2일
+상냥한 AI 챗봇은 정확도가 떨어질 수 있다?
+2026년 5월 1일
+AI로 만든 나의 복제본, '디지털 트윈'에게 회사 일을 대신 시킬 수 있을까?
+2026년 4월 18일
+우리는 동물의 말을 이해하게 될 수 있을까?
+2026년 4월 10일
+블랙록 회장, '배럴당 150달러 유가는 글로벌 경기 침체 촉발할 것'
+2026년 3월 25일
+'인간이 만든' 제품인가요? … 전 세계 통용 'AI 미사용' 인증 표식 제작 경쟁
+2026년 3월 17일
+AI에게도 예의 바르게 행동해야 할까?
+2026년 2월 28일
+'챗GPT와 제미나이를 20분 만에 해킹했다', 기자가 직접 해본 AI해킹
+2026년 2월 21일
+할리우드를 뒤흔든 중국의 영상 제작 AI
+2026년 2월 20일
+챗봇과 사랑에 빠질 줄은 몰랐지만 … 결국 작별해야만 했습니다
+2026년 2월 16일
+SNS를 바꿔놓고 있는 'AI 슬롭' … 그리고 커지는 반발
+2026년 2월 4일
+스타벅스, 로봇에 승부수…고객 회복 반전 노린다
+2026년 2월 2일
+중국은 AI 경쟁에서 앞서가고 있을까?
+2026년 1월 25일
+'세계 첫 전면 시행' 인공지능기본법은 무엇이고, 내게 미칠 영향은?
+2026년 1월 22일
+데이터센터, AI 수요에도 점점 작아질까?
+2026년 1월 18일
+'국가대표 AI' 한국형 독자 AI 파운데이션 모델 프로젝트란?
+2026년 1월 16일
+세계 최강 컴퓨터가 있는 비밀 연구소에 들어가 보다
+2026년 1월 10일
+AI 챗봇이 사람들의 '생각하는 능력'을 저해할까?
+2025년 12월 20일
+Page
+1
+/
+7
+1
+2
+3
+4
+5
+6
+7
+다음
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d92d/live/9b592d60-468a-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82c7/live/8a085560-f77d-11f0-b7ec-55c1cb544783.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30fd/live/65c23d50-27ad-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58af/live/c4b17200-143d-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3157/live/e13a1f40-0edd-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0a2/live/c8548bb0-0900-11f1-98bd-4facba86d3ed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3969/live/6edeb5a0-0d75-11f1-b1f2-a50c2c5773ab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec7e/live/a4c8a230-5748-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c17/live/bf42ea30-f2a3-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb52/live/5b0b7900-1ed2-11f1-b8f6-b15aa2adfcf4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5291/live/227907c0-52ed-11f1-b2aa-4dd7163d2cb4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c2f/live/48e23e10-4dd7-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0598/live/28297400-326f-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a036/live/320f3220-ec79-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b571/live/1a53ee20-dab1-11f0-b2d6-8b03c56348b7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7b2/live/346ac070-ec9c-11f0-be98-fd0ce9c3379d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4838/live/ff3bc2e0-fef3-11f0-a606-211806c0f223.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7c6/live/fbd1b350-397f-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.topics.cg726kv2879t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg726kv2879t]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%2520(AI)]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  ... and 5 more

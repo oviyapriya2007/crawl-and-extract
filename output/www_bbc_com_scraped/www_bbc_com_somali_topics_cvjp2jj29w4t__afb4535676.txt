@@ -1,0 +1,98 @@
+URL        : https://www.bbc.com/somali/topics/cvjp2jj29w4t
+TITLE      : Makah - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (336 words, 63 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Makah
+Maxaan ka ognahay wadooyinkii taariikhiga ahaa ee Soomaaliya ka mid ahayd ee loo mari jiray xajka
+24 Maajo 2026
+Sacuudiga oo war kasoo saaray Ciidda Carafo
+18 Maajo 2026
+Sacuudiga oo adeegyo casri ah kusoo kordhiyay Xajka sanadkan
+5 Maajo 2026
+Sacuudiga oo soo saaray shuruuc cusub oo Xajka ah
+2 Maajo 2026
+Sidee dagaalka Iiraan u saameynayaa aadidda Cumrada?
+7 Maarso 2026
+'Kacbada waxaa la moodaa dheeman': Sawir laga qaaday Masjidka Xaramka oo cirka laga sawiray oo lala dhakafaaray!
+8 Disembar 2025
+Qorshaha Xajka ee Sacuudiga: Muxuu yahay Mashruuca lagu balaarinayo masaajidka Xaramka iyo deegaanada ku xeeran?
+18 Oktoobar 2025
+Ma iska soo xaji baa? Maya ee wax ka baro macluumaadkan muhiimka ah ee caafimaadkaaga ku saabsan
+4 Juunyo 2025
+Waa kuma ninka lagu wareejiyay Furaha Kacbada ka dib geeridii Sheikh Saalax Al Shaibi
+26 Juunyo 2024
+Kumuu ahaa ninkii hayay Furaha Kacbada ee uu qoyskiisa ku wareejiyay nebi Muxammad NNKH ee maanta geeriyooday
+22 Juunyo 2024
+“Nolosheedoo dhan waxay keydineysay lacagtii ay Xajka ku aadi lahayd balse dayac ayay ugu dhimatay Maka”
+21 Juunyo 2024
+Tirada dadka Soomaalida ah ee ku dhimatay xajka sanadkaan oo la shaaciyay
+19 Juunyo 2024
+Waa maxay biyaha Samsamka, maxayse muhiim u yihiin?
+13 Juunyo 2024
+Haweeneydii ugu da'da weyneyd ee sanadkan gudaneysa waajibaadka Xajka
+13 Juunyo 2024
+Injineerkii naqshadeeyay Masjidka Xaramka iyo Masjid An-Nabawi ee diiday inuu lacag ka qaato Boqorka Sacuudiga
+12 Juunyo 2024
+Amniga Xajka sanadkan 2022-ka
+7 Luulyo 2022
+Farxad ayay la ilmeeyeen markii dib lo furay Masjidka Xaramka
+18 Oktoobar 2021
+Ma ogtahay in dhismaha xaramka uu yahay kan ugu qaalisan dunida?
+24 Sebtembar 2021
+Laba arrimood oo ku saabsan sida kacbada loo dhaqo
+22 Luulyo 2021
+Maxaad ka ogtahay imaamyada ramadhaanka tukinaya masaajidka Xaramka?
+27 Maarso 2021
+Sucuudiga oo war ka soo saaray tegitaankii xajka ee sannadkan
+22 Juunyo 2020
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/127b/live/fc1f12f0-2fac-11ef-90be-b75b34b0bbb2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/433b/live/fd8cff80-2e67-11ef-b39a-972eac2b2bb0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14a9/live/5c3341e0-1758-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7edf/live/071a4340-3085-11ef-90be-b75b34b0bbb2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb01/live/f9218c10-336a-11ef-90be-b75b34b0bbb2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/11471/production/_111496707_mediaitem111496703.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17ec/live/bb33f500-4093-11f0-bace-e1270fc31f5e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0dff/live/98fd9c20-abf5-11f0-ba75-093eca1ac29b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cvjp2jj29w4t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acvjp2jj29w4t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Makah]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/add3/live/e91bfa00-460d-11f1-bb43-9bd603ff2e0c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2219/live/6e77ab60-d41a-11f0-8c06-f5d460985095.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7A31/production/_121118213_haram3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/F995/production/_114239836_b7d29af5-c1cf-4235-b5e0-75411272f362.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4088/live/db90cfa0-295e-11ef-baa7-25d483663b8e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c2b/live/ea139510-5271-11f1-bf41-2f8d2a686713.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4905/production/_114839681_capture.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e1b/live/e21eba00-29a2-11ef-9749-cd6cde939cc7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d2bf/live/242edbb0-56eb-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/140C1/production/_117731128_ccf05fbb-9c21-4bfe-bd47-7eeda389bb6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9424/live/562186f0-fdf7-11ec-86dc-1116097c76fe.jpg.webp
+  ... and 2 more

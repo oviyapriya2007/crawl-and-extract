@@ -1,0 +1,67 @@
+URL        : https://www.bbc.com/mundo/articles/cly92ky7gn4o
+TITLE      : "Es como un episodio sin gracia de Expedientes Secretos X": la dura crítica de la BBC de "El día de la revelación", la nueva película de Steven Spielberg - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (889 words, 34 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+"Como un episodio sin gracia de Expedientes Secretos X": la dura crítica de la BBC de "El día de la revelación", la nueva película de Steven Spielberg
+- Autor, Nicholas Barber
+- Título del autor, BBC Culture*
+- Fecha de publicación
+- Tiempo de lectura: 5 min
+Disclosure Day ("El día de la revelación") no es la peor película del año, pero bien podría ser la más decepcionante.
+Para empezar, está dirigida por Steven Spielberg, uno de los cineastas estadounidenses vivos más importantes. Además, trata un tema que le ha obsesionado a lo largo de su carrera: la llegada de extraterrestres a la Tierra.
+Abordó el tema por primera vez en Firelight, una película que realizó siendo adolescente en 1964. Retomó la temática en 1977 con su obra definitiva sobre ovnis, "Encuentros cercanos del tercer tipo", y la ha retomado varias veces desde ese momento, como en "E.T., el extraterrestre".
+Cuando se lanzó el escalofriante tráiler de "El día de la revelación" —que incluía el crédito "historia de Steven Spielberg", sugiriendo lo mucho que le importa esta premisa—, muchos esperábamos que el cineasta, a sus 79 años, nos ofreciera una obra maestra que culminara su carrera: su última y profunda reflexión sobre una cuestión que ha ocupado sus pensamientos e investigaciones durante la mayor parte de su vida.
+¿Y qué nos ofreció en su lugar? Un thriller endeble y anticuado, lleno de persecuciones automovilísticas y sin ninguna idea nueva sobre los extraterrestres que no hayamos escuchado ya.
+Josh O'Connor interpreta a Daniel, un experto en ciberseguridad que trabaja para una poderosa organización llamada Wardex.
+Dicha organización se creó para mantener en secreto la información sobre extraterrestres; así que, en cierto modo, "El día de la revelación" es una reedición de Men in Black (Hombres de negro), pero sin las bromas.
+Daniel decide revelar —o más bien divulgar— esta información, pero antes tiene que manejar un tiempo con su novia Jane (Eve Hewson) mientras espera la luz verde de su colega Hugo (Colman Domingo).
+Resulta absurdo que Hugo insista en que Daniel no debe simplemente publicar la información en internet; en su lugar, los vídeos que ha robado deben difundirse a través de... eh... un canal de noticias de televisión local.
+Al parecer, para Spielberg el mundo no ha evolucionado desde el estreno de "E.T., el extraterrestre".
+Varias tramas
+Otra trama de la película presenta a Emily Blunt como Margaret, una meteoróloga vivaz que de repente descubre que puede hablar todos los idiomas de la Tierra, además de uno o dos de otros lugares.
+Blunt está fantástica y las escenas centradas en los incipientes poderes psíquicos de Margaret son tan divertidas que Spielberg probablemente debió haber descartado el resto y haber hecho una película sobre ellos.
+Sin embargo, la mayor parte de "El día de la revelación" se enfoca en Daniel y Jane —personajes que apenas se esbozan— huyendo de los enemigos anónimos de Wardex.
+En esencia, es un episodio sin gracia de "Los expedientes secretos X" o una historia más convencional de "Una batalla tras otra", en la que unas personas que no nos importan son perseguidas por otras personas que tampoco nos importan.
+El villano de la función es Noah, interpretado por Colin Firth; un malvado de manual al que le dieron diálogos también de manual: "La historia no tiene tecla de reinicio", gruñe. "Si haces esto, no hay vuelta atrás".
+La elección de Firth para el papel es un error. Se supone que Wardex es la operación definitiva de encubrimiento del "Estado profundo" estadounidense, por lo que resulta desconcertante tener a un inglés de maneras refinadas al mando.
+Por otra parte, también distrae el hecho de que Wardex se base en el secretismo absoluto y, aun así, cuente con una sede enorme e innumerables empleados. ¿No se le habría escapado el secreto a alguno de ellos ya?
+"Optimismo ingenuo"
+Aun así, ese no es el único problema argumental desconcertante de la película.
+Su mayor misterio no tiene que ver con los extraterrestres, sino con la razón por la que Hugo le dedica tanto tiempo y esfuerzo a construir una maqueta de una casa a tamaño real.
+"El día de la revelación" podría no resultar tan insatisfactoria si uno comparte el optimismo ingenuo que Spielberg le imprime; además, cuenta con secuencias de acción coreografiadas con maestría, aunque a veces recuerden a varias de las aventuras de Indiana Jones.
+Pero la primera frase que pronuncia Firth resulta profética: "Bueno, todo esto es bastante decepcionante".
+Los temas principales —si pueden coexistir los alienígenas y una deidad suprema, y por qué es importante la empatía— se transmiten a través de personajes que pronuncian discursos largos y pulidos al respecto.
+Y su tesis sobre la vida extraterrestre carece tanto de inspiración que uno pensaría que Spielberg le dedicó apenas unos minutos de reflexión, y no varias décadas.
+No voy a revelar el final, pero hay muy poco en "El día de la revelación" que no apareciera ya en el tráiler... y muy poco que no estuviera presente en "Encuentros cercanos del tercer tipo" hace casi 50 años.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/254e/live/6381e030-6106-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f88c/live/2772eef0-64e8-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/aef7/live/7de5e8e0-64df-11f1-8546-8f19e4fe30f4.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.cly92ky7gn4o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acly92ky7gn4o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%22Es%2520como%2520un%2520episodio%2520sin%2520gracia%2520de%2520Expedientes%2520Secretos%2520X%22%3A%2520la%2520dura%2520cr%C3%ADtica%2520de%2520la%2520BBC%2520de%2520%22El%2520d%C3%ADa%2520de%2520la%2520revelaci%C3%B3n%22%2C%2520la%2520nueva%2520pel%C3%ADcula%2520de%2520Steven%2520Spielberg]&amp;x11=[2026-06-10T21%3A54%3A07.758Z]&amp;x12=[2026-06-10T21%3A54%3A07.758Z]&amp;x13=[Film~Culture~Steven%2BSpielberg~Hollywood]&amp;x14=[2611f753-ece7-47ea-9782-f912bc1e4088~6a73afa3-ea6b-45c1-80bb-49060b99f864~ab09d9bd-bfbd-4baf-a1cf-b89d187a8e0a~acd6f250-7e3e-46ce-aea2-f9a70c45534f]&amp;x17=[Film~Culture~Steven%2BSpielberg~Hollywood]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/da0d/live/9794cb50-64e7-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1a39/live/fb8e5d90-6354-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/26bd/live/77d2ae50-64ff-11f1-96e1-83394d865b23.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c0d4/live/5bb08a50-64e9-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp

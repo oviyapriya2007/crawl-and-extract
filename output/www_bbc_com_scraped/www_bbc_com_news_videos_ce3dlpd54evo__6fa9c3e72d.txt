@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/ce3dlpd54evo
+TITLE      : History made as Dame Sarah Mullally becomes Archbishop of Canterbury
+SCRAPED    : 2026-06-11T15:48:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (123 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: History made as Dame Sarah Mullally becomes Archbishop of Canterbury
+The first female Archbishop of Canterbury said her teenage self "could never have imagined the future that lay ahead", during her installation as leader of the Church of England.
+In her first sermon as archbishop, Dame Sarah Mullally said: "As I look back over my life - at the teenage Sarah, who put her faith in God and made a commitment to follow Jesus, I could never have imagined the future that lay ahead, and certainly not the ministry to which I am now called."
+Addressing some 2,000 guests at Canterbury Cathedral, including the Prince and Princess of Wales, she said she prayed for those affected by war in the Middle East.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8031/live/ee3dd8b0-283e-11f1-ac61-c943803d2ed3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/99c8/live/e1dfc310-d5cf-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a6d/live/1087f7e0-a066-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/721c/live/ab60ed50-ed53-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/da40/live/e386d690-db65-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5ceb/live/ae3e85f0-26e7-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3c94/live/0c6bb1f0-f080-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0d0b/live/dbaa9b60-2c37-11f0-8ff1-59f5dcf8e9f5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/aa3e/live/28e77d00-eb17-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b4bd/live/1583f460-2c3a-11f0-8f57-b7237f6a66e6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1df7/live/f51dc190-ac29-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8bc2/live/1bdc1660-9866-11f0-af62-91486a511a31.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/085b/live/d346ed00-1c9d-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/71c9/live/a2f489b0-c625-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1516/live/e96499d0-d511-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c960/live/f1e4b040-f07d-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bfef/live/4a3f0a20-37e1-11f0-8519-3b5a01ebe413.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/161b/live/c37855f0-ed52-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cbd2/live/aa50bb20-0905-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/32fd/live/f30dbf90-1c72-11f1-801d-ed3cff6bf876.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

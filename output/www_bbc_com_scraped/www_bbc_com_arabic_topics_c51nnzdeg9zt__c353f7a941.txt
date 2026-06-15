@@ -1,0 +1,47 @@
+URL        : https://www.bbc.com/arabic/topics/c51nnzdeg9zt
+TITLE      : وثائقيات وتحقيقات بي بي سي - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (215 words, 12 lines)
+MEDIA      : 44 images
+────────────────────────────────────────────────────────────
+
+وثائقيات وتحقيقات بي بي سي
+الخبر الرئيسي
+"القتل مقابل الغذاء": عن إطلاق النار على الشاب عبد الله ونظام المساعدات القاتل في غزة
+حرب غزة: "القتل مقابل الغذاء"، تحقيق صحفي لبي بي سي عن الجوع في غزة، والقتل عند مراكز توزيع المساعدات الغذائية التي تديرها مؤسسة غزة الإنسانية. إنها مادة جديرة بفيلم تليفزيوني مدّته نصف ساعة، أما التناوُل الشامل من جميع الزوايا فيحتاج إلى سلسلة.
+بي بي سي تكشف زعيم شبكة دعارة يستغل أفريقيات جنسياً في أحياء دبي الراقية
+فتيات أوغنديات اعترفن لبي بي سي أنهن يتعرضن لإغراء بالسفر إلى دبي للعمل، لكن يكتشفن لاحقاً تورطهن في شبكة دعارة تقدم الجنس بطرق غريبة، فما القصة؟
+تحقيق لبي بي سي يكشف تورّط منظمة دولية في اختفاء أطفال من سوريا خلال حكم الأسد
+كشف تحقيق لبي بي سي آي أن منظمة "قرى أطفال SOS" الدولية تورطت في احتجاز أطفال معتقلين سياسيين في سوريا، وتغيير هوياتهم وحرمان ذويهم من التواصل معهم خلال حكم الأسد.
+جثة شوهدت في مشرحة سرّية يمكن أن تحل لغز اختفاء موسى الصدر
+دليل دامغ يشير إلى أن الزعيم الشيعي موسى الصدر قتل في ليبيا تكشفه بي بي سي
+كشف هوية محام سعودي عَمِل في سفارة بلاده في واشنطن وارتبط اسمه بانتحار طالبة سعودية عابرة جندرياً
+إيدن نايت كانت تسعى لحياة جديدة في الولايات المتحدة، لكنها أُقنعت بالعودة إلى السعودية وفقًا لرسالتها الأخيرة على منصة إكس.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/118BA/production/_123066817_7424f243-dd1f-41b0-bba2-c96638bee357.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e082/live/be5e3bd0-87c1-11f0-8265-7b50fda2ce04.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9eed/live/9b0cfc00-c9bf-11ee-896d-39d9bd3cadbb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/CA9A/production/_123066815_e0d12f06-73f9-438a-adee-8704e03152b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4a4/live/127459f0-6867-11ef-b970-9f202720b57a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/98cd/live/284396b0-a674-11ef-9594-01270c2bfaac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4046/live/074725a0-56fa-11ee-a938-efbbc9da0451.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13709/production/_122552697_d424908c-ff66-425c-9abe-be7693c131a2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0897/live/7ffb5dd0-99ac-11f0-bdb4-0939010bacd3.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/B36D/production/_127333954_a647b741-b08d-4478-b313-61a0b6c32db9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8A13/production/_111874353_maxresdefault-6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3390/live/c08acf90-e7ee-11ef-a819-277e390a7a08.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/F40B/production/_129257426_5f8b5803-cd53-4428-ac16-253a0fe29633.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1366A/production/_123066497_7fbd9e2c-e541-4888-bf3d-c9b778e84e44.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd9d/live/858e7570-56fb-11ee-83bb-5f9bffc8f569.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c16/live/c327cfd0-919b-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/212e/live/b874b1a0-1cd2-11ef-a13a-0b8c563da930.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6906/live/82ac7330-d9c1-11ef-a37f-eba91255dc3d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/185FD/production/_111873899_maxresdefault.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/166DA/production/_123066819_646cbca1-5566-490b-a750-12258bafc2c6.jpg.webp
+  ... and 24 more

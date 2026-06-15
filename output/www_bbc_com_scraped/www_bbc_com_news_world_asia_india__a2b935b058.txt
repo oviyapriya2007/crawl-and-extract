@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/news/world/asia/india
+TITLE      : India | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:31:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (807 words, 1 lines)
+MEDIA      : 20 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NewsAsiaChinaIndiaThree Indian sailors killed in US strike on oil tankerThe US military had attacked the Palau-flagged tanker on Wednesday after accusing it of not complying with directions.2 hrs agoWorldThe furious dispute over what caused Air India flight 171 to crashThe final conclusions of the investigation have yet to be published, although more could become apparent in the coming days. 11 hrs agoBBC InDepth'Please send help': Crew's distress call after ship hit by US missileThe crew of a sanctioned oil tanker were rescued off Oman after it was struck by a missile fired from a US fighter jet.2 days agoWorld'We don't look at the sky any more': The Air India crash victims who were not on the planeA grandfather, a survivor, a witness: one year after the crash, the people on the ground tell their stories.4 days agoAsiaAir India crash pilot's father vows to defend son's reputationInvestigators are expected to soon release an update on the crash, which killed 260 people last year.21 hrs agoAsiaSciver-Brunt finds form as England overcome IndiaNat Sciver-Brunt spends valuable time in the middle as England beat India in their final warm-up match before the Women's T20 World Cup starts on Friday. 20 hrs agoWomen's CricketHow one of India's most successful female politicians is losing her partyMamata Banerjee's once-dominant Trinamool Congress party is unravelling, weeks after losing power in West Bengal.2 days agoAsiaFeaturesRagas and symphonies: Indian maestro Ilaiyaraaja is still reshaping music 50 years onFifty years after his debut, Ilaiyaraaja remains one of the most celebrated composers in Indian cinema.A sari for Mars: Outfit worn by Indian 'rocket woman' at US museumIsro scientist Nandini Harinath wore the sari on the "single most critical day" of India's Mars mission.Costly fuel pushes more Indians to buy electric cars but challenges remain High fuel prices are strengthening the case for EV adoption in the world's third largest auto market. Now you can hire people to carry your shopping bags in Delhi - will it work?CarryMen employees don't just carry shopping bags - they also push prams and queue up at food counters.'Mornings and nights no longer exist' at 47C: A day in the hottest place in IndiaWhat a day in India's hottest district reveals about life on the frontline of extreme heat.Watch'I could not see him one last time': A family's grief a year after Air India crashThere were 242 people on board the flight on 12 June 2025, and all but one died in the crash.'Blistering heat': Indians warned to stay indoors as temperatures soarThe BBC's Sumedha Pal described how difficult it was to be standing in the streets of Delhi as temperatures rose to 45C .Celebrities and fans pay tributes to Asha BhosleAsha Bhosle died in Mumbai on Sunday after being admitted to the hospital following a heart attack.Video shows moment point-blank gunshot misses Indian politicianSenior Kashmir leader Farooq Abdullah escaped unhurt after the incident and the suspect is in custody.Why India’s AI summit is key to its future in techThe BBC's Arunoday Mukharji explains why India needs to capitalise on the momentum.Latest updates2 hrs agoThree Indian sailors killed in US strike on oil tankerThe US military had attacked the Palau-flagged tanker on Wednesday after accusing it of not complying with directions.2 hrs ago11 hrs agoThe furious dispute over what caused Air India flight 171 to crashThe final conclusions of the investigation have yet to be published, although more could become apparent in the coming days. 11 hrs ago16 hrs agoThree Indian sailors missing after US says it hit tanker in Gulf of OmanIndia's government said 21 crew had been rescued after the hit on the Settebello off the coast of Oman.16 hrs ago21 hrs agoAir India crash pilot's father vows to defend son's reputationInvestigators are expected to soon release an update on the crash, which killed 260 people last year.21 hrs ago2 days ago'Please send help': Crew's distress call after ship hit by US missileThe crew of a sanctioned oil tanker were rescued off Oman after it was struck by a missile fired from a US fighter jet.2 days ago2 days agoHow one of India's most successful female politicians is losing her partyMamata Banerjee's once-dominant Trinamool Congress party is unravelling, weeks after losing power in West Bengal.2 days ago3 days agoIndia complete record Test win over AfghanistanDebutant Manav Suthar takes seven wickets in the match as India thrash Afghanistan by an innings and 300 runs to claim their biggest Test win.3 days ago4 days ago'We don't look at the sky any more': The Air India crash victims who were not on the planeA grandfather, a survivor, a witness: one year after the crash, the people on the ground tell their stories.4 days ago4 days agoRagas and symphonies: Indian maestro Ilaiyaraaja is still reshaping music 50 years onFifty years after his debut, Ilaiyaraaja remains one of the most celebrated composers in Indian cinema.4 days ago12345...12
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/195f/live/f6b31d50-0b0d-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7b0b/live/34541340-584c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d08/live/b05aea40-3722-11f1-b46f-35375c141ae5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1b1f/live/465adfe0-6320-11f1-b31a-bb3d090df46a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/acf2/live/7f405ee0-64d6-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5bcb/live/21ad00f0-5d7c-11f1-9ce5-234247f246fc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5bea/live/da3ed330-64b3-11f1-a758-750f2ac1a6ce.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2568/live/4a93dda0-5d99-11f1-b199-9da46582c1b0.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c5b3/live/cdfa5e50-5fdb-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6090/live/c175e960-63fa-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/07a7/live/aa337750-60b6-11f1-9b5a-5531746793c9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7444/live/f9690110-58d6-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/54c4/live/bec37aa0-655a-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/109f/live/00873700-62ff-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/da97/live/e48db250-5f06-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e689/live/42c6b1f0-1dda-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2544/live/e1b301d0-6329-11f1-b1df-ebbb1d0d8a09.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ed7c/live/3e56e6a0-64a5-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c87/live/ab3d00b0-64eb-11f1-a1ac-711fb29896f6.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

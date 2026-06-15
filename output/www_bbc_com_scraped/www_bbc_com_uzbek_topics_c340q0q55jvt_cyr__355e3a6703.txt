@@ -1,0 +1,140 @@
+URL        : https://www.bbc.com/uzbek/topics/c340q0q55jvt/cyr
+TITLE      : Россия - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:49:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (347 words, 105 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Россия
+Путин Украина масаласида ҳамон муросасиз, аммо Россияда уруш борасида жамоатчилик муҳокамалари ўзгараётган бўлиши мумкинми?
+10 июн 2026
+Президент Мирзиёев сих ҳам, кабобни ҳам куйдирмаяптими?
+9 июн 2026
+0:51
+Видео,
+Ukraina: bitiruv kunida ota qabri qarshisida
+, Давомийлиги 0,51
+9 июн 2026
+Украина ҳужумлари ортидан Россияда ёқилғи инқирози кучаймоқда
+9 июн 2026
+1:54
+Видео,
+Rossiyada yangi qoidalar
+, Давомийлиги 1,54
+9 июн 2026
+Путиннинг Қозоғистонга сўнгги сафари нималарни кўрсатади ва нималарни яширади?
+8 июн 2026
+Украина яна Санкт-Петербуркка ҳужум қилди. Россия: "ҳужумлар мисли кўрилмаган"
+6 июн 2026
+0:56
+Видео,
+Zelenskiy Putinga qanday javob qaytardi?
+, Давомийлиги 0,56
+6 июн 2026
+1:36
+Видео,
+Putin Zelenskiy bilan uchrashadimi?
+, Давомийлиги 1,36
+5 июн 2026
+Зеленский Путинни чарчоқ оқибатидан огоҳлантирди, Мирзиёев Санкт-Петербургдан Ўзбек АЭСи қурилишини бошлади
+5 июн 2026
+1:31
+Видео,
+Armaniston bosim ostida
+, Давомийлиги 1,31
+4 июн 2026
+1:54
+Видео,
+Rossiyada migrantlar uchun yangi qoidalar
+, Давомийлиги 1,54
+4 июн 2026
+Россия – Ўзбекистон: Санкт-Петербург Халқаро Иқтисодий форуми, Ўзбекистондаги АЭС лойиҳаси ва Украина дрон ҳужумлари
+4 июн 2026
+2:02
+Видео,
+O‘zbekistonda AES: Tarixiy qadam yoki tavakkal?
+, Давомийлиги 2,02
+4 июн 2026
+Гуллар ва бақлажонлар тақиқда. Сайловлар арафасида Россиянинг Арманистонга босими
+4 июн 2026
+"Буларнинг қонунлари тугамади". Россияда қоидалар яна қаттиқлашди
+3 июн 2026
+Ўзбекистон: 52 миллионлик келажак, адабиёт учун янги давр ва уруш таъсиридаги тақдирлар
+2 июн 2026
+1:33
+Видео,
+Tarixni kim yozadi?
+, Давомийлиги 1,33
+1 июн 2026
+"Оддий сароб". Украинада урушаётган россияликларнинг оилалари сунъий интеллект ёрдамида уларни қандай қаҳрамонлаштириб "тирилтирмоқдалар"?
+1 июн 2026
+Арманистон Путин босими остида: биз ва Европа Иттифоқи ўртасида танлов қил
+31 май 2026
+Исроил илк бор БМТнинг жинсий зўравонлик бўйича қора рўйхатига киритилди
+30 май 2026
+Руминияга дрон ҳужуми "яна бир чизиқдан ўтиш", Швеция учоқлари Украина урушини ўзгартирадими?
+29 май 2026
+Янги қуроллар урушни ўзгартирган Украина "ўлим ҳудуди" ичида - Видео
+29 май 2026
+Путин Қозоғистонда, ЕОИИ, геосиёсат ва миграция - дайжест
+28 май 2026
+саҳифа
+1
+...нинг
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f65/live/1d675b90-5e7a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56a0/live/0434d680-5b7c-11f1-bcbb-431c39a62187.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea11/live/39ab9410-60e1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81d1/live/bcb7ae10-6015-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad43/live/42d779e0-63ee-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0786/live/35583e90-6028-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36a7/live/81418420-5cd5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c36/live/d5981cb0-60bc-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c51b/live/43d125b0-63fa-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/51c6/live/19475f00-5da9-11f1-baa9-1f66f2ed2a5f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c222/live/b6f3f5d0-3732-11f1-ba17-d34f2bc9d6da.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ab0/live/82bcf870-5eb5-11f1-9877-71c2729415b9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca38/live/6f0f94d0-5b41-11f1-9f9e-2f9c8c5baaa2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d15c/live/a02730a0-635c-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2179/live/011b3c20-61ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.topics.c340q0q55jvt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340q0q55jvt]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a5c/live/d04c7c20-6011-11f1-8252-657841956bfc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a79/live/ddbe4530-5e8d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3416/live/ebb6e600-528b-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0d99/live/f323ecb0-5a99-11f1-b682-cf91850925ea.jpg.webp
+  ... and 5 more

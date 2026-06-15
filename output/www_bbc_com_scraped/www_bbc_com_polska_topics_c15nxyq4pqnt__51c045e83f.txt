@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/polska/topics/c15nxyq4pqnt
+TITLE      : Zdrowie - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (371 words, 81 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona bieżąca,
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Strona bieżąca,
+Zdrowie
+Kultura
+Zdrowie
+Rodzina apeluje o pomoc w znalezieniu polskiego dawcy komórek macierzystych przed kolejną transfuzją
+3 godziny temu
+Czy podnoszenie ciężarów może wydłużyć nam życie?
+10 czerwca 2026
+'Pierwsze na świecie' szczepienie zaprojektowane przez sztuczną inteligencję
+8 czerwca 2026
+Przełom w leczeniu utraty włosów. Co może oznaczać dla kobiet takich jak ja?
+7 czerwca 2026
+Nowe badanie: miliony osób z rakiem piersi mogą uniknąć chemioterapii
+6 czerwca 2026
+Nowa tabletka na raka trzustki może podwoić czas przeżycia pacjentów
+5 czerwca 2026
+Rzeżączka i kiła osiągają rekordowy poziom w Europie
+23 maja 2026
+Czego doulas towarzyszące umieraniu mogą nas nauczyć o śmierci
+16 maja 2026
+Czy matcha jest naprawdę zdrowa? Oto, co mówi nauka
+16 maja 2026
+Nowy doustny lek może pomóc utrzymać wagę po odstawieniu zastrzyków na otyłość
+13 maja 2026
+Jak bardzo powinniśmy się obawiać hantawirusa?
+12 maja 2026
+Argentyńskie miasto 'na końcu świata' zaprzecza, że jest źródłem hantawirusa
+11 maja 2026
+Mniej picia, mniej imprez, mniej seksu. Dlaczego pokolenie Z wybiera kawowe rave'y zamiast alkoholu
+7 maja 2026
+Szef władz Wysp Kanaryjskich sprzeciwia się wpuszczeniu statku wycieczkowego z hantawirusem
+6 maja 2026
+Rzadki przypadek kobiety, która zaszła w ciążę z dwoma mężczyznami jednocześnie
+2 maja 2026
+Chińskie 'więzienia dla otyłych': ważenie dwa razy dziennie, intensywne ćwiczenia i zakaz podjadania
+28 kwietnia 2026
+Dane medyczne 500 000 osób z brytyjskiego programu naukowego wystawione na sprzedaż w Chinach
+25 kwietnia 2026
+Cyfrowy detoks czy regulacja technologii? Prasa dyskutuje, jak walczyć z uzależnieniem od mediów społecznościowych
+23 kwietnia 2026
+Perfumy z końskim moczem: dlaczego internetowe okazje mogą być niebezpieczne
+20 kwietnia 2026
+Jak odbudować swoje życie po małżeństwie z oszustem?
+19 kwietnia 2026
+Czy przez influencerów zdrowotnych czujemy się gorzej?
+16 kwietnia 2026
+'Nasza skóra odpada i nikt nie potrafi nam powiedzieć, dlaczego'
+14 kwietnia 2026
+'Cykada': Jak bardzo niepokojący jest nowy wariant Covid‑19 i czy dzieci są bardziej narażone?
+10 kwietnia 2026
+Śledztwo w sprawie klinik in vitro na północnym Cyprze po tym, jak rodziny otrzymały niewłaściwe nasienie
+7 kwietnia 2026
+Strona
+1
+z
+9
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Następna
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d24d/live/f69c7d70-3f15-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9875/live/09dee1a0-3973-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce39/live/69c45e90-5bf8-11f1-8562-ff394aaf13b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/301a/live/22a44db0-5d86-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a7f/live/ca9a5ee0-4ece-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f281/live/dd2a3110-3e58-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2a4/live/c13a89c0-3726-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b39f/live/692a8340-2a9a-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0a1/live/6c6df4a0-4cab-11f1-9636-e7c2e7de8f87.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ace5/live/d121ae60-3e4f-11f1-bb02-b7764f8dd2b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7617/live/0a92d310-4d21-11f1-894d-1b54d8c2d924.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.c15nxyq4pqnt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac15nxyq4pqnt]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Zdrowie]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4548/live/388b7610-48cf-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4d3f/live/d3d89e40-4956-11f1-91ca-0f2f4e61b132.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b87f/live/33638160-192c-11f0-869a-33b652e8958c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a44/live/aaf5e420-3e60-11f1-8887-e93160959470.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5399/live/5dceca40-6066-11f1-89f7-47e36b8faab0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5066/live/b42183c0-3815-11f1-8c85-0db6dfcd1b6a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/27ff/live/edf82250-4578-11f1-bd52-e755d604ece4.jpg.webp
+  ... and 5 more

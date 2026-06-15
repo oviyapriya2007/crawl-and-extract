@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/videos/clyrvrde160o
+TITLE      : Watch: US-Canada border library gets new Quebec-only entrance
+SCRAPED    : 2026-06-11T15:26:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (145 words, 6 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: Historic US-Canada border library gets new Quebec-only entrance
+The Haskell Free Library and Opera House, a landmark community institution built deliberately across the Canada–US border in 1904 so neighbours could share books and performances, has opened a new Canada-only entrance.
+This comes after the Trump administration limited access for individuals entering from Canada, barring them from using the library's original main entrance, situated in Vermont on the US side of the border.
+For more than a century, visitors from both countries moved freely through the building, crossing the international border marked by a strip of black tape on the floor. But tighter US security rules effectively closed the historic shared entrance to Canadian visitors in October 2025.
+The new entrance, created from a former emergency exit on the Canadian side, was a costly project funded in part through community fundraising.
+Video by Eloise Alanna
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a12/live/a82caa90-5a02-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/aa95/live/e91b0070-5a15-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/129b/live/5fa94d50-5868-11f1-be4e-d7a885f34348.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6cda/live/652459e0-59e5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ca9/live/89af29a0-642d-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7c5a/live/1bc4f3c0-5a28-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/23a5/live/e91a0d90-656f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d50/live/5a8ec2d0-5905-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8bf/live/2d88d5b0-64d5-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/50d6/live/db12fec0-5b81-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9256/live/991df9f0-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f81a/live/16edcba0-635c-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af2c/live/09dd2ec0-5bb3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3776/live/14a6e330-5877-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5051/live/40a1f780-5751-11f1-89a3-d1f559421220.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f3d7/live/3e53d550-5960-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/572e/live/a5b274d0-5a9c-11f1-89a3-d1f559421220.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

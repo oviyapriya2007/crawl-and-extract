@@ -1,0 +1,54 @@
+URL        : https://www.bbc.com/future/article/20260128-how-to-make-google-put-trusted-sources-up-top-when-you-search
+TITLE      : How to make Google put preferred sources up top when you search
+SCRAPED    : 2026-06-11T15:27:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (442 words, 16 lines)
+MEDIA      : 24 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+How to make Google put preferred sources up top when you search
+A new feature lets you choose which publishers – including the BBC – appear at the top of your search results. Here's how to use it.
+Whether seeking the day's headlines or a healthy recipe, turning to Google search inevitably yields almost too much information – and with the recent rollout of AI summaries, trusted sources can sometimes seem lost down the page. With their new Preferred Sources tool, Google has put some control back in users' hands.
+You can now personalise your Google settings to select the BBC and any other publication or news source you'd most want to see when you visit Google websites and apps. These are your Preferred Sources. Find out more, below.
+What is 'Preferred Sources'?
+Preferred Sources are websites you select in your Google settings that Google will prioritise when showing news and content. When you add a site as a Preferred Source, Google is more likely to show you articles, videos and other updates from that site.
+Where will my Preferred Sources appear?
+Preferred Sources may appear in the Google Top Stories results on Google search. The most likely place you'll see your Preferred Sources will be in the "from your sources" section nested within Top Stories results, both in the desktop and mobile versions of Google search.
+What are the benefits of personalising my Preferred Sources?
+When you personalise your Preferred Sources settings, you're making Google work smarter for you. Choosing the BBC as a Preferred Source means that you see news from your trusted source more frequently.
+How do I add the BBC as a Google Preferred Source?
+The fastest way to add the BBC as a Preferred Source is to use this direct link and tick the box next to BBC.com. (If you're not logged in or you don't have a Google account, the link will first ask you to sign in or create an account before bringing you to the selection screen.)
+You can also set your Preferred Sources while searching: After you search for something on Google, you'll see "Top Stories" next to a starred card icon. Click that icon to add BBC.com as a Preferred Source, then reload the search to see new BBC results. This preference will now be applied to all future Google searches.
+--
+For timely, trusted tech news from global correspondents to your inbox, sign up to the Tech Decoded newsletter, while The Essential List delivers a handpicked selection of features and insights twice a week.
+For more science, technology, environment and health stories from the BBC, follow us on Facebook and Instagram.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw1102.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n024sq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lv0kz9.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2btf0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mzhq8v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kyxr78.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0mxndbk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mp4yzm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kk78j9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0mxnd5b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ml1hcn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lgl26v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n0lpv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ksktxt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kx8c6j.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ktkn7b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0mxndjf.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n1fdh7.jpg.webp
+  ... and 4 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

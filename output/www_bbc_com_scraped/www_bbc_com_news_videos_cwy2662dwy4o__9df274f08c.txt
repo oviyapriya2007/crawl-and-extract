@@ -1,0 +1,58 @@
+URL        : https://www.bbc.com/news/videos/cwy2662dwy4o
+TITLE      : 'You're the Obi-Wan for me' - Two Star Wars fans get married
+SCRAPED    : 2026-06-11T15:17:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (296 words, 20 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Salisbury Cathedral has had a new batch of chicks every year since installing a nesting box.
+Family and friends of the boy say they are devastated by the incident.
+The £1m Kusuma Neolithic Hall is recreated using historically authentic methods.
+The temple's priestesses say anyone is welcome to visit the temple.
+The public are reminded not to pour oils, paint, concrete or detergent down the drain.
+Polling stations will open from 07:00 BST until 22:00 for Swindon's biggest-ever local elections.
+Chris Wardell captured the scene after spending time on the riverbank with his family.
+His work has sold for millions of pounds - but he is no closer to finding dozens of missing pieces.
+Gemma and Brett, who moved from Florida to Wiltshire, use social media to share their journey.
+A woman works from a lift for three weeks to fund accessibility repairs for a disabled-led centre.
+Valankie Fernandes from Swindon is a finalist in this year's competition.
+The BBC heads to the Wiltshire attraction for feeding time with the lions.
+The interactive replica of the spacecraft is to be displayed in shopping centres in the future.
+Marie Lennon looks at why Swindon is so important to all the political parties this May.
+The perpetrator was captured on camera illegally dumping waste two miles from a recycling centre.
+Cameras capture the moment the first egg of the year was laid in the nest at the cathedral.
+Foundryman Ron Johnson sounded the shift finish hooter for the final time on 26 March 1986.
+Gareth Wild spent years completing the feat at his local store in Wiltshire.
+Joe McCann confronted Melksham Town Council over the image in an office.
+The Wiltshire man made his final journey in a replica of Del Boy's three-wheeler flanked by Batman and Robin.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/edd4/live/8145be40-d9cd-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8cf5/live/cdecfda0-4e10-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d1ad/live/3a221180-404f-11ef-9e1c-3b4a473456a6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/28de/live/8c98eb60-29fe-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6f9a/live/786c7d10-9d13-11ef-8538-e1655f5a8342.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2df7/live/21f701e0-3fe6-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e8a1/live/d4163500-9149-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3a74/live/d6edf620-3d85-11f1-b36e-e38d844afc06.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af69/live/dcf9c050-42e3-11f0-bace-e1270fc31f5e.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/12df/live/6f84fdf0-5e99-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8b76/live/ec4c6bd0-4962-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/63e6/live/c9f7a900-801e-11ef-ad45-893aa022fcbc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0fa2/live/f680e0a0-4790-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a194/live/9e2afe00-70f9-11ef-b02d-c5f3b724a1ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4ff4/live/452ae6f0-21db-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6c07/live/dc141390-15e6-11f0-a455-cf1d5f751d2f.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a888/live/d2629660-374a-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/951d/live/0b246cb0-4576-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/94d2/live/c4b898b0-34d0-11f1-9d5c-8ba507d7dbde.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c347lq4ey92t
+TITLE      : YouTubers - BBC News
+SCRAPED    : 2026-06-11T15:51:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (285 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+YouTubers20 hrs ago'I met my wife playing Destiny 2'Some of Destiny 2's biggest streamers have reflected on the game as Bungie releases the final content update, with the game now "at the end of the road".20 hrs ago4 days agoThe gamers taking on the industry to stop it switching off gamesStop Killing Games is challenging the idea publishers can shut down a game without making sure it's still playable.4 days ago7 days agoKSI calls Sidemen "friends for life" after quittingYouTuber KSI has admitted some of his former Sidemen members are "angry" and "upset" over his exit, telling them to "be optimistic" about the future.7 days ago8 days agoHow a content creator tried to use a YouTube alibi to get away with murderStephen McCullagh, 36, of Woodland Gardens in Lisburn, will serve at least 31 years in prison for the murder of his pregnant partner Natalie McNally.8 days ago1 Jun 2026What's next for KSI and the Sidemen? YouTuber KSI shocked fans after announcing his departure from the Sidemen over the weekend. 1 Jun 20261 Jun 2026US political commentators denied entry to UK by Home OfficeThe US citizens and left-wing content creators with huge online followings were due to speak at the SXSW London festival and Oxford this week.1 Jun 20261 Jun 2026KSI announces Sidemen departureThe social media star had been part of the content creating group for 13 years.1 Jun 202631 May 2026KSI quits Sidemen collective after 13 yearsThe star, whose real name is Olajide Olatunji, has been part of the YouTube group since 2013.31 May 202629 May 2026Endless creepy yellow corridors, 30bn TikTok views - and now a Hollywood filmYouTuber Kane Parsons' eerie YouTube series has been adapted for a film called Backrooms.29 May 202612345...23
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/514b/live/1dd0c530-60be-11f1-bca0-e975c953fcd1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a54e/live/ce042a60-59dd-11f1-b9b7-274764de012f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c62/live/c3c0cda0-5dc1-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7ac4/live/627ac090-5dbd-11f1-8b6d-5b89cbb85786.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/071c/live/1ca6eb40-5d89-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3410/live/8683bc90-64d8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a340/live/763b3b10-5dd0-11f1-ad28-eda8e494639c.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2e8d/live/d989bdc0-6002-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ef36/live/3c0e6490-5d02-11f1-9dbd-c1cee1747804.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

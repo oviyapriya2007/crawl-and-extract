@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/gujarati/articles/crlwned6gdgo
+TITLE      : ઍર ઇન્ડિયા ક્રૅશનું એક વર્ષ : પીડિત પરિવારો સાથે કરવામાં આવેલા વર્તનથી ચિંતીત પરિજનો - BBC News ગુજરાતી
+SCRAPED    : 2026-06-11T15:50:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (142 words, 9 lines)
+MEDIA      : 7 images
+────────────────────────────────────────────────────────────
+
+ઍર ઇન્ડિયા ક્રૅશનું એક વર્ષ : પીડિત પરિવારો સાથે કરવામાં આવેલા વર્તનથી ચિંતીત પરિજનો
+ઍર ઇન્ડિયા ક્રૅશનું એક વર્ષ : પીડિત પરિવારો સાથે કરવામાં આવેલા વર્તનથી ચિંતીત પરિજનો
+પ્રકાશિત
+12મી જૂન, 2025ના રોજ ઍર ઇન્ડિયાનું વિમાન અમદાવાદથી લંડન જઈ રહ્યું હતું, ત્યારે ઉડાનની ગણતરીની સેકન્ડોમાં ક્રૅશ થઈ ગયું હતું. આ દુર્ઘટનામાં વિમાનમાં સવાર 242 લોકોમાંથી માત્ર એક વ્યક્તિનો બચાવ થયો હતો.
+વિમાન દુર્ઘટનાને કારણે ન કેવળ તેમાં સવાર મુસાફરો, પરંતુ જ્યાં પડ્યું, ત્યાં પણ 19થી વધુ લોકોનાં મૃત્યુ થયાં હતાં. ગણતરીની મિનિટોમાં અનેક જિંદગીઓ હંમેશાં બદલાઈ ગઈ.
+એ સમયે પ્લેનમાં પહેલીવાર મુસાફરી કરનારાં એક હતાં મરિયમ પાડરિયા.
+તેમના પુત્ર અબ્બાસ પાસે મરિયમની આ અંતિમ યાદો છે. તે અને તેમના કાકા હજુ પણ જવાબની રાહ જોઈ રહ્યા છે.
+તેમનું દુ:ખ હજુ પણ એટલું જ તાજુ છે. અને ઍર ઈન્ડિયાએ આપેલી અંતિમ વળતરની ઑફરથી તે વધુ મુશ્કેલ બન્યું છે.
+બીબીસી માટે કલેક્ટિવ ન્યૂઝરૂમનું પ્રકાશન
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5320/live/8fb02980-6572-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1ebb/live/d9fc5d10-64e1-11f1-a1ac-711fb29896f6.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=50&amp;p=gujarati.articles.crlwned6gdgo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acrlwned6gdgo]&amp;x2=[responsive]&amp;x3=[news-gujarati]&amp;x4=[gu]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%AA%8D%E0%AA%B0%2520%E0%AA%87%E0%AA%A8%E0%AB%8D%E0%AA%A1%E0%AA%BF%E0%AA%AF%E0%AA%BE%2520%E0%AA%95%E0%AB%8D%E0%AA%B0%E0%AB%85%E0%AA%B6%E0%AA%A8%E0%AB%81%E0%AA%82%2520%E0%AA%8F%E0%AA%95%2520%E0%AA%B5%E0%AA%B0%E0%AB%8D%E0%AA%B7%2520%3A%2520%E0%AA%AA%E0%AB%80%E0%AA%A1%E0%AA%BF%E0%AA%A4%2520%E0%AA%AA%E0%AA%B0%E0%AA%BF%E0%AA%B5%E0%AA%BE%E0%AA%B0%E0%AB%8B%2520%E0%AA%B8%E0%AA%BE%E0%AA%A5%E0%AB%87%2520%E0%AA%95%E0%AA%B0%E0%AA%B5%E0%AA%BE%E0%AA%AE%E0%AA%BE%E0%AA%82%2520%E0%AA%86%E0%AA%B5%E0%AB%87%E0%AA%B2%E0%AA%BE%2520%E0%AA%B5%E0%AA%B0%E0%AB%8D%E0%AA%A4%E0%AA%A8%E0%AA%A5%E0%AB%80%2520%E0%AA%9A%E0%AA%BF%E0%AA%82%E0%AA%A4%E0%AB%80%E0%AA%A4%2520%E0%AA%AA%E0%AA%B0%E0%AA%BF%E0%AA%9C%E0%AA%A8%E0%AB%8B]&amp;x11=[2026-06-11T05%3A31%3A50.946Z]&amp;x12=[2026-06-11T05%3A31%3A50.946Z]&amp;x13=[Ahmedabad~Gujarat~Air%2BIndia%2BFlight%2B171~Air%2Btravel~Travel~Aviation%2Baccidents%2Band%2Bincidents~Air%2BIndia~Woman]&amp;x14=[0ec08b5d-515d-4c7c-9071-3ec01f30c61b~4317a084-9a75-42ad-bf1c-2f13ed498cc1~7d2341c0-e1ed-4746-abe7-856657eabc61~8ce9d18a-8023-49bb-b29a-263376b81198~9b7fd209-3fb1-4c73-b261-e59a09d2372d~9e01b821-c3d3-45e3-a58b-f509fbe4c8e8~e3cd07f0-92fb-4915-91a4-ceed5cdbd3c1~e45cb5f8-3c87-4ebd-ac1c-058e9be22862]&amp;x17=[Ahmedabad~Gujarat~Air%2BIndia%2BFlight%2B171~Air%2Btravel~Travel~Aviation%2Baccidents%2Band%2Bincidents~Air%2BIndia~Woman]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5227/live/1a31ed00-6573-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c90/live/b5700d60-6573-11f1-8e1d-bbbb1017d210.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9010/live/1c3a3590-6572-11f1-b034-6181319b209d.jpg.webp

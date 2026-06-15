@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/clyrjdm767no
+TITLE      : Isolation or neutrality: The impact of Quebec's secular law
+SCRAPED    : 2026-06-11T15:48:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (139 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Isolation or neutrality: The impact of Quebec's secular law
+As Quebec's secularism law, Bill 21, faces a challenge at the Supreme Court of Canada, some women in Quebec say they’ve paid the highest price. The law bans certain public workers from wearing religious symbols, but includes a “grandfather clause,” meaning people already in their roles can keep their jobs, as long as they don’t change positions.
+For Montreal public pupil support worker Lisa Robicheau, who wears a hijab, that creates uncertainty, she can stay in her current job, but risks losing it if she seeks a promotion or new role. Supporters of the law argue it protects secularism in public life, while critics say it can limit careers and disproportionately affects Muslim women.
+Read more about the fight over Bill 21 here.
+Video by Eloise Alanna and Nadine Yousif
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/70ec/live/27285ae0-3ea8-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b0cf/live/f08a89a0-602a-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a713/live/ba48b6b0-6443-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/df2b/live/49ba0b50-5b1b-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c6b2/live/7d2d6070-e4fd-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1a66/live/3eb56870-3420-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b745/live/115d7890-d796-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fca1/live/caa4d0e0-0087-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1a6/live/9f466470-5df4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0757/live/a3f96710-0782-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8071/live/0b663e00-f22f-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af2c/live/09dd2ec0-5bb3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f31e/live/cc5358f0-3866-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/69ef/live/c758b530-5ee4-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/828e/live/c12a2290-5b63-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/572e/live/a5b274d0-5a9c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9854/live/d4b5f860-d6b7-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d34d/live/0803e4b0-4eeb-11f1-b192-45146f8c16da.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

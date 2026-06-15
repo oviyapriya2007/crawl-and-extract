@@ -1,0 +1,25 @@
+URL        : https://www.bbc.com/portuguese/articles/cgmpg98exzzo
+TITLE      : Como a inteligência artificial inaugura capítulo na história das guerras - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (161 words, 5 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+Como a inteligência artificial inaugura capítulo na história das guerras
+A atual ofensiva dos Estados Unidos contra o Irã atingiu, só no primeiro dia, um total de 1.000 alvos. E todos esses 1.000 pontos foram fornecidos por um sistema de IA, não por analistas militares.
+As forças militares americanas têm como uma de suas principais armas nesta guerra o Maven Smart System, uma plataforma de inteligência artificial que reúne dados colhidos pelos serviços de inteligência e envia sugestões de onde atacar e quais armamentos são os mais adequados para a ação.
+Mas o objetivo é que, em breve, mil alvos sejam atingidos em uma hora e não em um dia. O que acontece quando o ritmo de uma guerra acelera tanto? E quais são as consequências quando não há nenhuma garantia de que as máquinas vão operar sem errar ou... alucinar?
+O repórter da BBC News Brasil Shin Suzuki explica o que está em jogo na era das guerras com IA.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a857/live/ab962cb0-5e26-11f1-8fc0-bf318edac38a.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.articles.cgmpg98exzzo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acgmpg98exzzo]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-br]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Como%2520a%2520intelig%C3%AAncia%2520artificial%2520inaugura%2520cap%C3%ADtulo%2520na%2520hist%C3%B3ria%2520das%2520guerras]&amp;x11=[2026-04-29T18%3A56%3A17.092Z]&amp;x12=[2026-04-29T18%3A56%3A17.092Z]&amp;x13=[Iran~2026%2BIsraeli%E2%80%93United%2BStates%2Bstrikes%2Bon%2BIran~United%2BStates~Israel~Middle%2BEast]&amp;x14=[511accd7-6ee6-4dfb-8e2b-b236be8cb14c~7afcd92f-ed70-4f03-af20-7987298b6f75~82857f8e-8134-462a-bb32-b7b14f4eab75~84b77b58-6acb-4074-8733-c237a0687641~dc27493c-d8e8-4fe2-9fbd-150564b5b959]&amp;x17=[Iran~2026%2BIsraeli%E2%80%93United%2BStates%2Bstrikes%2Bon%2BIran~United%2BStates~Israel~Middle%2BEast]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

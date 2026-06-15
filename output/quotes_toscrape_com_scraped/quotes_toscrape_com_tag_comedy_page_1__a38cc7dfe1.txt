@@ -1,0 +1,32 @@
+URL        : https://quotes.toscrape.com/tag/comedy/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:40:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (47 words, 23 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+comedy
+“Today you are You, that is truer than true. There is no one alive who is Youer than You.”
+by
+Dr. Seuss
+(about)
+Tags:
+comedy
+life
+yourself
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

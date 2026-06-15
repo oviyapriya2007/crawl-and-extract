@@ -1,0 +1,82 @@
+URL        : https://www.bbc.com/sport/cricket/womens
+TITLE      : Women's Cricket - Latest news, updates &amp; results - BBC Sport
+SCRAPED    : 2026-06-11T15:14:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (135 words, 47 lines)
+MEDIA      : 29 images
+────────────────────────────────────────────────────────────
+
+Women's Cricket
+- Attribution
+- Posted59 minutes ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted3 June
+- Attribution
+- Posted3 June
+- Attribution
+- Posted3 June
+- Attribution
+- Posted3 June
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b9af/live/023503f0-6284-11f1-a012-97de4dc8804e.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f067/live/0e016c50-636f-11f1-b400-a9a3aa116c11.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e963/live/fabee780-6102-11f1-9134-bfd933b9750c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c21c/live/07524830-5f63-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/146d/live/2b09e1d0-656b-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c0d8/live/11472690-5f3f-11f1-89a3-d1f559421220.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8ee8/live/fc621970-6271-11f1-803e-eb6c61688af4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/acf2/live/7f405ee0-64d6-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cc92/live/77589da0-59cd-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/images/ic/480xn/p0nr50m9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e734/live/6bc29ec0-59b7-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bad0/live/ffd65d10-5f5a-11f1-8dad-8347ac6f73d8.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/678a/live/d13c3cd0-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/afa2/live/a86f5c80-6350-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3afb/live/3d0115f0-59b5-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/76d5/live/c9110540-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  ... and 9 more

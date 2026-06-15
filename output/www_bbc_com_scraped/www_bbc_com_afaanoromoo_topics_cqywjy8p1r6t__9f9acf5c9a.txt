@@ -1,0 +1,84 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cqywjy8p1r6t
+TITLE      : WaatisAappii - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (218 words, 53 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+WaatisAappii
+BBC Afaan Oromoorraa oduu kallattiin argachuuf miseensa Chaanaalii WhatsApp ta'aa
+6 Muddee 2024
+Ergaa isin interneetiin waliif dabarsitan qaamni sadaffaa arguuf hayyama qabaa laata?
+14 Adooleessa 2023
+WhatsApp'n mootummoonni intarneetii cufanis namoonni ergaa akka waljijjiiran nan dandeessisa jedhe
+6 Amajjii 2023
+Dhaabbileen Wall Street daafaa ergaa hojjattootaan doolaara bil. 1.8 adabaman
+28 Fuulbaana 2022
+WhasApp’n malawwan odeeffannoo dhuunfaa ittiin eegamu haaraa beeksise
+10 Hagayya 2022
+Rakkoon Facebook, Whatsapp fi Instagram mudatee ture maali?
+5 Onkololeessa 2021
+WhatsApp hojimaata suuraafi viidiyoon takkaa ilaalamee akka badu godhu eegaluuf
+9 Hagayya 2021
+WhatsApp namoonni bilbila malee ergaa akka dabarsan dandeessisuuf
+16 Adooleessa 2021
+WhatsApp qajeelfama ergaa gabaabaa ilaalchisee mootummaa Indiyaa himachuuf
+26 Caamsaa 2021
+Itoophiyaatti tajaajilli Facebook adda citee ture deebi'uu Itiyoo Telekoom hime
+17 Caamsaa 2021
+WhatsApp qajeelfama itti fayyadamaa haaraa borirraa eegalee hojiirra oolcha
+14 Caamsaa 2021
+WhatsApp warra qajeelfama hin fudhanne ergaa akka hin fudhanne dhorkuuf
+23 Guraandhala 2021
+'Whatsapp' hojimaata iccitii fayyadamtoota isaa eega jedhe hojiirra oolchuufi
+6 Sadaasa 2020
+Feesbuukiin biyyoonni qabiyyeewwan miidhaa geessisan akka to'atan gaafate
+16 Guraandhala 2020
+WhatsApp dhiisuun nageenya bilbila keessaniif wabiidhaa?
+5 Sadaasa 2019
+Dhaabbati qabeenya Feesbuukii ta'e 'WhatsApp' dhaabbata Israa'el himate
+30 Onkololeessa 2019
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87CB/production/_117136743_gettyimages-1136013824.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/D5F9/production/_118677745_gettyimages-1228309048.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/63c1/live/901bb990-8db0-11ed-888e-5f7a68a59acb.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cqywjy8p1r6t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acqywjy8p1r6t]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[WaatisAappii]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12193/production/_120813147__120823896_cracked.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/C76E/production/_119445015_7f11364c-0169-478d-8941-107687a6b5ed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14C1C/production/_118502058_4452f487-a3b5-441a-b456-124871adf0c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1C86/production/_110920370_hi059966258.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0694/production/_115248610_8a0d63d2-38e2-48c0-8136-6531a8c6fa55.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/131BC/production/_119786287__119781026_whatsapp_vanishing_messages.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/104F/production/_109457140_gettyimages-659049186-3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/FEB4/production/_118540256_facebooklogoonphone-1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d2a/live/19922170-3eea-11ed-9ae9-959994b8a64c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a593/live/45cf4c80-17e0-11ed-894d-e96102bbb308.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/286F/production/_109515301_gettyimages-1160105177.jpg.webp

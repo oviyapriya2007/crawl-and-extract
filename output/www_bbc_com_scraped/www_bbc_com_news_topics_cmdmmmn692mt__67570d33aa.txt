@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cmdmmmn692mt
+TITLE      : Canary Islands - BBC News
+SCRAPED    : 2026-06-11T13:51:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (281 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Canary Islands1 hr agoPope Leo heads to Canary Islands to highlight perilous journeys of migrantsDuring his visit, the Pope will appeal for a humane approach and respectful welcome for migrants seeking a better life. 1 hr ago13 May 2026Man, 20, died in Tenerife balcony fall accidentSwimming instructor Harrison Hanley fell from a balcony while on holiday in Tenerife, an inquest hears.13 May 202612 May 2026No sign of larger hantavirus outbreak, says UN health agency The situation could still change and there might be more confirmed cases, warns the head of the World Health Organization.12 May 202612 May 2026Last passengers leave virus-hit cruise ship as three more test positiveAn American and a French national who have returned home have tested positive for hantavirus.12 May 202612 May 2026What comes next for US and Canada passengers evacuated from hantavirus-hit cruise shipAfter being flown to a medical centre in Nebraska, some Americans will be allowed to "self-isolate" in their home states.12 May 202611 May 2026Why is Arrowe Park being used for hantavirus quarantine?The Merseyside site was last used to isolate those arriving from China at the start of the Covid pandemic.11 May 202611 May 2026French national shows symptoms on return from hantavirus-hit shipFive passengers of the MV Hondius will be quarantined in Paris "until further notice", France's prime minister says.11 May 202611 May 2026Tourist hotspot at 'end of the world' denies causing hantavirus outbreakThe BBC reports from the city of Ushuaia, where experts have been sent to investigate the origins of the outbreak.11 May 202610 May 2026Countries airlift nationals evacuated from virus-hit cruise shipSpanish passengers are the first to leave the MV Hondius, after an outbreak saw three people die and several infected.10 May 202612345...16
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0df7/live/2e648ce0-651b-11f1-b280-8babe0ebcc6b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a28c/live/532e8af0-4ca5-11f1-a52e-37ef6facf99b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7335/live/a35c4290-4d24-11f1-a2b1-9f4096205c97.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/de71/live/72122540-4c81-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62d4/live/48741b80-4dee-11f1-8191-8bac3ae59130.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1688/live/697a7c50-4daa-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1e4f/live/1b222490-4cb5-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/892a/live/44dde010-4ed8-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/34e8/live/fa4bf880-4d19-11f1-bf87-1deb36d47c25.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

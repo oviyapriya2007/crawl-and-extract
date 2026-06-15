@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0hpt33f/watch
+TITLE      : Inside the largest private gothic palace in Venice
+SCRAPED    : 2026-06-11T15:12:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (78 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Inside the largest private gothic palace in Venice
+Palazzo Fortuny, the largest private gothic palace in Venice, was the home of Mariano Fortuny y Madrazo and Henriette Negrin, two artists, fashion designers and inventors with a style worthy of Arabian Nights sultans. Mariano and Henriette were partners in a business that gave the world more than 100 patents, ranging from the first silk pleated dress to a system for naval propulsion.
+Video by Anna Bressanin and Pomona Pictures
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p03znwgr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk4vbm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m4mjmh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m39rjz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fykjbk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jnv367.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kkgc2f.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m261km.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k74g51.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gjyz23.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kvbp6b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0knthx5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0f3bd42.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

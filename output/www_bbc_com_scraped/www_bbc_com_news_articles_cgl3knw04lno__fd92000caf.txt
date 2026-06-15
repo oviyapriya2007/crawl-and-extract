@@ -1,0 +1,35 @@
+URL        : https://www.bbc.com/news/articles/cgl3knw04lno
+TITLE      : Council's plan to tackle empty shops with grant offer
+SCRAPED    : 2026-06-11T15:17:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (240 words, 12 lines)
+MEDIA      : 6 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Council's plan to tackle empty shops with grant offer
+Businesses and entrepreneurs are being offered grants of up to £5,000 to help bring empty shops back into use.
+The funding has been made available by Oswestry Town Council as part of a scheme aimed at encouraging new businesses to take over vacant premises in the town centre.
+As part of of the initiative, grants can be used for a range of costs, including refurbishment work, decorating, signage, branding and accessibility improvements.
+The scheme will be open to businesses looking to move into town centre properties that have been vacant for more than six months.
+Mayor Jonathan Upton said the town centre was already in a strong position and the grants were designed to build on that success.
+"We want to ensure that any vacant property becomes an opportunity for ambitious local businesses," he said.
+"This initiative reflects the council's commitment to keeping Oswestry a place where new businesses can take root and the high street continues to thrive."
+The council said the funding was intended to help reduce the number of empty units while supporting local enterprise and investment in the town centre.
+Applications for the grants opened in June, with a deadline of 21 August. Businesses can find further information and application details through the town council.
+The council previously made the same offer to potential businesspeople last summer.
+Follow BBC Shropshire on BBC Sounds, Facebook, X and Instagram.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e526/live/ad3873a0-64cc-11f1-b6a3-ad1d6981e942.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9a8f/live/44043620-6356-11f1-8b15-6100cfbc3083.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62e1/live/77b44730-640a-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a3d/live/8e087880-6568-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3d9f/live/e0326750-6410-11f1-9216-c3eba4acaf31.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/da43/live/32545b10-6362-11f1-b1db-af71d47507d6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

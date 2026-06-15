@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0nnhw5p/watch
+TITLE      : Energy price increases challenge connectivity across Africa
+SCRAPED    : 2026-06-11T15:31:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (72 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Energy price increases challenge connectivity across Africa
+Africa's largest mobile network operator has told the BBC that inflation increases following the Strait of Hormuz conflict are creating challenges for connectivity across the continent and contributing to the increasing cost of smart phones.
+MTN Group Senior Vice President, Ebenezer Asante, told Zeinab Badawi that seven out of 10 Africans are offline, adding that it was important that measures are taken to improve this.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l36d9v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm7m61.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l3wqpr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l2jgkm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l2hksz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l6j5d3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lbrqr8.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nn5shl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfb2v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nd9551.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

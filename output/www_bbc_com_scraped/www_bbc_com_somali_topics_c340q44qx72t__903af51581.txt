@@ -1,0 +1,114 @@
+URL        : https://www.bbc.com/somali/topics/c340q44qx72t
+TITLE      : Cilm baaris caafimaad - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (402 words, 79 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Cilm baaris caafimaad
+Tallaalkii 'ugu horreeyay adduunka' oo ay naqshadeysay Garaadka Macmalka ah ee AI
+5 Juunyo 2026
+Saddex waxyaabood oo aad ku yarayn karto gabowga maskaxda
+16 Maajo 2026
+Bisaddu ma noqon kartaa furaha daaweynta kansarka
+25 Febraayo 2026
+Ilmo lagu beeray minka haweeneey dhimatay oo markii ugu horeysay ku dhashay Ingiriiska
+24 Febraayo 2026
+Maxaa ka jira in lagu caatoobo soonka?
+21 Febraayo 2026
+Dawo rajo gelisay dadka qaba Xanuunka Migraine-ka (Dhanjafka)
+12 Febraayo 2026
+Ma ogtaha fayraska ugu horreeya ee ilmaha ku dhaca marka ay dhashaan in uu u kor ugu qaado caafimaadkooda?
+26 Disembar 2025
+Horumar cusub oo laga sameeyay daaweynta kansar xun oo dhiigga ku dhaca
+10 Disembar 2025
+Dhiigga dahabka ah: Haddii aad leedahay dhiigga noocan ah waxaad leedahay dhiig qiimo badan
+13 Nofembar 2025
+Xanuunnada halista ah ee laga yaabo inay yeelan karaan dadka qoorta weyn leh
+2 Nofembar 2025
+Kabahaaga masoo uraan? Rag baa xal u helay abaal-marinna ku muteystay
+28 Sebtembar 2025
+Muxuu yahay habka cusub ee kuu ballan qaadaya luminta miisaanka jirka 16 bilood gudahood
+9 Agoosto 2025
+Quraacdu dhab ahaan ma tahay cuntada ugu muhiimsan maalinkii mise sabab ayay u tahay kororka miisaanka?
+20 Luulyo 2025
+Ma u baahannahay budada borotiinka si aan u dhisno murqo xooggan iyo jir caafimaad qaba?
+19 Luulyo 2025
+Geerida 3 malyan oo carruur ah oo lala xiriiriyey dawo aan loo qorin oo jirkoodu adkaysi u yeeshay
+15 Abriil 2025
+Ilmihii ugu horreeyey UK ee ay dhasho haweeney ilmo galeen lagu beeray
+8 Abriil 2025
+Saamaynta welwelka uu ku leeyahay jirkaaga iyo sida aad uga faa'iidi kartid
+2 Abriil 2025
+Kaniini laga yaabo inaad in badan isticmaashay oo la sheegay inuu rajo u yahay bukaannada kansarka
+10 Maarso 2025
+Bakteeriyada afka laga helo ma bidhaamin kartaa mustqabalka xanuunnada dhimirka
+20 Febraayo 2025
+Waa sidee maskaxda dadka caadeysta cayaaraha khamaarka
+29 Nofembar 2024
+Cilmi-baaris: Maxaa keena xanuunka faaligga oo kusoo badanaya qaar ka mid ah dadka Muqdisho?
+27 Sebtembar 2024
+Shukulaatadu ma waxay sababtaa finanka wejiga?
+26 Sebtembar 2024
+Maxaa laga yiri in taleefannada gacantu keenaan 'kansarka maskaxda'?
+25 Sebtembar 2024
+Maxay yihiin faa'iidooyinka caafimaad ee bakteeriyada ku dul nool maqaarka
+3 Sebtembar 2024
+Bog
+1
+of
+5
+1
+2
+3
+4
+5
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7887/live/54311510-10d4-11f1-9cf0-bd02c2c16b25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c08a/live/e5f0dba0-7531-11f0-a975-cb151ca452f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e771/live/7d67ca50-7cba-11ef-bda7-e1427314c99f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a6b4/live/f9a24bb0-fd87-11ef-896e-d7e7fb1719a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/70d4/live/618c9890-ef9e-11ef-a819-277e390a7a08.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bb1/live/5920dbb0-6575-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfd1/live/860b06a0-413f-11f0-8a46-a5d782130fea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80de/live/97a44e10-ae57-11ef-8ab9-9192db313061.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c340q44qx72t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340q44qx72t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Cilm%2520baaris%2520caafimaad]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5399/live/5dceca40-6066-11f1-89f7-47e36b8faab0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a4f/live/b54d5020-d4d9-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b9b/live/b8e65950-69ac-11ef-b43e-6916dcba5cbf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8763/live/0277b5e0-4e86-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9343/live/9ce32cd0-1255-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7e9/live/46932240-07ec-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ea8/live/9d8435f0-6489-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f16f/live/09bec250-1a14-11f0-a455-cf1d5f751d2f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de4c/live/d78b08b0-bfbe-11f0-8669-5560f5c90fbe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/acc1/live/0aecd370-0f27-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad7a/live/b2bd17b0-9c57-11f0-b741-177e3e2c2fc7.jpg.webp
+  ... and 5 more

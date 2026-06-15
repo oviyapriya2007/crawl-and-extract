@@ -1,0 +1,88 @@
+URL        : https://www.bbc.com/portuguese/articles/crepejyw5d7o
+TITLE      : Zelle: o que é o 'Pix americano' citado por Eduardo Bolsonaro - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1808 words, 53 lines)
+MEDIA      : 33 images
+────────────────────────────────────────────────────────────
+
+'Pix americano'? O que é o Zelle, sistema de pagamentos citado por Eduardo Bolsonaro para negociação entre Brasil e EUA
+Em meio às críticas do governo de Donald Trump ao Pix, o ex-deputado federal Eduardo Bolsonaro (PL-SP) sugeriu na quarta-feira (3/6) que o Brasil pode "ir para a mesa de negociação" ao mencionar o uso do Zelle, que ele chamou "o Pix americano".
+Ao canal TMC News, o filho do ex-presidente Jair Bolsonaro disse que os "EUA têm mecanismos muito semelhantes ao Pix, como por exemplo o Zelle".
+"Então dá pra você ir para uma mesa de negociação com os americanos com bons argumentos", seguiu o ex-deputado cassado que vive nos EUA há mais de um ano fazendo articulações políticas que buscam favorecer o campo bolsonarista.
+A declaração de Eduardo foi dada em meio à pressão americana sobre o Pix, que foi um dos alvos do documento em que governo Trump propõe uma nova taxação de 25% sobre produtos brasileiros.
+"O Brasil tem prejudicado injustamente as empresas americanas que atuam em serviços concorrentes de pagamento eletrônico, inclusive por meio de políticas que favorecem seu campeão nacional, o Pix", afirma o documento da investigação comercial iniciada contra o Brasil em julho do ano passado.
+O governo americano acusou o Banco Central brasileiro de exercer papel duplo no Pix — "como regulador e proprietário/operador" do Pix — criando um "conflito de interesses, na ausência de salvaguardas processuais adequadas".
+As críticas americanas seguem citando a exigência do uso do Pix por instituições financeiras com mais de 500 mil contas e a de que o sistema de pagamentos seja exibido na tela principal do aplicativo dos bancos no Brasil.
+Em pré-campanha à reeleição, o presidente Luiz Inácio Lula da Silva (PT) vem usando o argumento de que os Estados Unidos e a família Bolsonaro seriam contra o Pix.
+O senador e pré-candidato à Presidência Flávio Bolsonaro (PL-RJ), por sua vez, tem citado que o Pix foi lançado em 2020, durante o governo de Jair Bolsonaro (PL) — apesar de o projeto ter sido iniciado ainda no governo Michel Temer (MDB), em 2018.
+As declarações de Eduardo Bolsonaro repercutiram no campo governista, com o deputados do PT acusando os filhos do ex-presidente de agir contra o Brasil.
+O deputado Lindbergh Farias (PT-RJ) os chamou de "entreguistas": "Eduardo Bolsonaro confessa que quer entregar nosso Pix público e gratuito, operado pelo nosso Banco Central, aos americanos. Nós não vamos permitir".
+Já a ex-ministra Gleisi Hoffmann (PT-PR), disse que Eduardo "quer trocar o nosso Pix pelo sistema americano chamado Zelle, como ponto de negociação pra retirar a taxação americana, que eles ajudaram articular".
+Diante das críticas, Eduardo publicou nas redes sociais que jamais falou em substituir o Pix pelo Zelle.
+"Pix foi criado pelo meu pai, sem taxas e assim deve permanecer. Sou pró-PIX", escreveu na rede social X.
+O que é o Zelle e como se compara ao Pix
+Diferentemente do Pix — um sistema de pagamentos público, criado e operado pelo Banco Central brasileiro —, o Zelle é um sistema privado de pagamentos e transferências, operado por bancos americanos.
+O serviço é operado desde 2017 pela Early Warning Services, empresa que é copropriedade de sete dos maiores bancos americanos: Bank of America, Capital One, JPMorgan Chase, PNC Bank, Truist, U.S. Bank e Wells Fargo.
+Segundo a empresa, o Zelle está disponível em mais de 2,4 mil aplicativos bancários no país. Ou seja, depende de cada banco a decisão de usar ou não.
+Já no Brasil, a participação no Pix é obrigatória para todas as instituições financeiras autorizadas pelo Banco Central com mais de 500 mil contas ativas.
+O serviço americano anunciou que alcançou 151 milhões de usuários cadastrados em 2024, entre consumidores e pequenos negócios, fazendo mais de US$ 1 trilhão (cerca de R$ 5 trilhões) em transferências naquele ano.
+O Pix, por sua vez, é usado por mais de 170 milhões de pessoas físicas no Brasil, ou 80% da população do país, movimentando R$ 35,4 trilhões em transferências somente em 2025.
+A CBS News, parceira da BBC nos Estados Unidos, classifica o Zelle como uma "resposta da indústria bancária ao crescente sucesso de serviços de pagamento entre pessoas, como PayPal", uma plataforma global de pagamentos online separada dos bancos.
+Uma limitação de serviços como PayPal, Venmo e Cash App é que os usuários precisam usar o mesmo serviço para transferir dinheiro. Já com o Zelle, qualquer pessoa com uma conta bancária em uma instituição financeira participante pode enviar dinheiro.
+Assim como o Pix, o serviço americano permite que um cliente bancário envie recursos rapidamente para outra pessoa usando apenas seu endereço de e-mail ou número de telefone. No Brasil, os clientes podem usar ainda o CPF ou uma "chave aleatória" para as transferências.
+De acordo com a Early Warning Services, o dinheiro é depositado diretamente na conta bancária "em poucos minutos". Já o Pix é um serviços instantâneo, que realizar pagamentos em segundos, estando disponível 24 horas por dia, 7 dias por semana, inclusive em fins de semana e feriados.
+O Bank of America ressalta também em seu site que, "em algumas situações, a instituição financeira do destinatário pode causar um atraso no processamento da transferência" via Zelle.
+Ainda segundo a Early Warning Services, "normalmente não há tarifas para consumidores enviarem ou receberem dinheiro por meio do Zelle", mas essa não é uma regra. É possível que bancos cobrem taxas para transações, por isso é preciso verificar com as instituições financeiras.
+No Brasil, o Pix é gratuito para pessoas físicas, microempreendedores individuais (MEIs) e empresários individuais, e cobra taxas baixas de pessoas jurídicas, que variam de 0,89% a 1,45% por transação, dependendo do banco, do volume de recebimentos e do canal utilizado.
+Os limites de envio e recebimento de dinheiro pelo Zelle são definidos por cada banco ou cooperativa de crédito participante.
+No Pix, os limites para pessoas físicas são definido pelas instituições financeiras, com base no perfil de risco e de comportamento do usuário.
+Em um artigo publicado em 2025 em que elogiou o Pix, o economista americano Paul Krugman, vencedor do prêmio Nobel, disse que "o Pix é uma espécie de versão pública do Zelle".
+"Mas o Pix é muito mais fácil de usar. E, embora o Zelle seja grande, o Pix se tornou simplesmente enorme, sendo usado por 93% dos adultos brasileiros. Parece estar rapidamente substituindo dinheiro em espécie e cartões", escreveu Krugman.
+Após a citação do Pix no relatório produzido pelo Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) nesta semana, a Federação Brasileira de Bancos (Febraban) defendeu o meio de pagamento e disse que a conclusão da investigação dos EUA decorre de "informações incompletas" acerca dos objetivos e funcionamento do sistema financeiro.
+"O Pix é uma infraestrutura de pagamento, e não um produto comercial, que favorece a competição e o bom funcionamento do sistema de pagamentos e consequentemente da atividade econômica. Trata-se de um modelo aberto e não discriminatório, com participação de bancos, fintechs, instituições financeiras nacionais e estrangeiras", afirmou a entidade.
+A Febraban pontuou ainda que "não há qualquer restrição à entrada de novos participantes, de qualquer porte ou segmento da indústria financeira, desde que operem no mercado nacional".
+Por que PIX incomoda tanto o governo Trump?
+A menção ao Pix no relatório publicado pelo USTR nesta semana não foi o primeiro ataque dos EUA ao sistema de pagamentos.
+O Pix foi mencionado em outro relatório do USTR de 31 de março em que os EUA listam o que consideram barreiras comerciais de mais de 60 países contra empresas americanas. Na ocasião, o governo brasileiro reagiu e o presidente Lula afirmou que "o Pix é do Brasil".
+No relatório de março do ano passado, no entanto, o sistema de pagamentos não foi mencionado diretamente, ao contrário do que aconteceu no deste ano.
+Uma fonte ouvida pela BBC News Brasil que tem proximidade com as negociações entre Brasil e EUA comenta que uma das hipóteses para o endurecimento no tom agora foi o desfecho de uma reunião recente da Organização Mundial do Comércio (OMC) em que o Brasil bloqueou uma proposta dos EUA e outros países para estender a moratória de tarifas aduaneiras sobre transmissões eletrônicas, que inclui serviços digitais como streamings, softwares e jogos.
+Há ainda a grande derrota que o tarifaço de Trump sofreu no judiciário americano em fevereiro deste ano, quando a Suprema Corte considerou que o instrumento que vinha sendo usado para embasar as medidas (a Lei de Poderes Econômicos de Emergência Internacional, ou IEEPA, na sigla em inglês), na verdade não autorizava o governo americano a instituir as tarifas.
+Em um artigo de março deste ano, duas analistas do centro de pesquisas americano Brookings Institute pontuaram que, diante desse revés, a Seção 301, usada na investigação contra o Brasil, poderia entrar no cardápio do governo americano como opção para voltar a taxar seus parceiros comerciais.
+Do lado do setor financeiro, a jurista Camila Villard Duran chama atenção para a expansão do Pix no Brasil, "que altera diretamente o equilíbrio competitivo para empresas americanas, como Visa e Mastercard", mas especialmente para o fenômeno mais amplo no qual ele está inserido, de transformação estrutural e reorganização da ordem monetária e financeira internacional.
+"O Pix já não é apenas um sistema de pagamentos eficiente. Ele representa um modelo de infraestrutura pública, que reduz a dependência de redes privadas estrangeiras e concentra, no âmbito doméstico, o controle jurisdicional sobre dados e fluxos financeiros", destaca Duran.
+A professora aponta que, no relatório do USTR, os EUA fazem críticas semelhantes às feitas ao Brasil a países como Índia, Tailândia e Paquistão, "onde políticas públicas nacionais promovem sistemas domésticos de pagamento, impõem requisitos de localização de dados ou criam barreiras regulatórias à atuação de empresas estrangeiras".
+"Em todos esses casos, o argumento dos EUA é semelhante: tais medidas seriam discriminatórias e restringiriam o acesso de empresas americanas a mercados nacionais", completa.
+Da economia à política
+Diante desse panorama, Duran avalia que a pressão sobre o Pix e sobre sistemas de pagamentos de outros países também está ligada a uma questão ainda mais ampla, de soberania.
+O que está em jogo, diz ela, já não é apenas a concorrência entre empresas, "mas o controle sobre infraestruturas consideradas como críticas".
+"Nas minhas pesquisas, tanto sobre a criação do euro digital como sobre os projetos de plataformas alternativas para transações financeiras transfronteiriças, noto que a ideia de 'soberania monetária' está se deslocando muito rapidamente da autonomia da política monetária para o controle jurisdicional sobre as infraestruturas de pagamento e dos dados monetários que elas geram", afirma Duran.
+"A moeda, na economia digital, torna-se cada vez mais informação e, nesse contexto, o controle jurisdicional sobre esses dados passa a ser um elemento central do poder monetário estatal."
+Com informações de Vitor Tavares, Thais Carrança, Daniel Gallas e Camilla Veras Motta, da BBC News Brasil em São Paulo e em Londres.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9cb4/live/f7c677e0-5f69-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/23d2/live/9e560210-6046-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8745/live/b8a8f710-650c-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/12e9/live/38d4cce0-6001-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  ... and 13 more

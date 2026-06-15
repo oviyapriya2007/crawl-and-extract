@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/crr7mlg0vwet
+TITLE      : Maine - BBC News
+SCRAPED    : 2026-06-11T15:46:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (294 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Maine19 hrs ago'People can change': Scandal-hit Platner on Maine primary winGraham Platner, whose campaign was plagued by scandals, has won the Maine primary and will run as the state's Democratic candidate for the US Senate in the November midterms.19 hrs ago23 hrs agoWill this scandal-plagued outsider help save or sink the Democrats?Graham Platner, who won his Maine primary on a left-wing, anti-establishment message, now faces a formidable Republican in key Senate race.23 hrs ago2 days ago'There is no one else' - Platner voters on backing the controversial DemocratThe BBC spoke to voters in Maine on election day on who they want to challenge Republican Senator Susan Collins.2 days ago30 Apr 2026Mills quits Maine Senate race leaving Democrat novice in runningMills has been a popular governor in the state and was the top choice of a national Democrat establishment, but her campaign never gained momentum.30 Apr 202611 Apr 2026City takeaway boss held over 'illegal entry to US'Mohammed Sultan Saleh ran the Shuga Shuga takeaway in Toxteth.11 Apr 202627 Jan 2026Six people presumed dead in private jet crash in MainePoor visibility was reported at Bangor International Airport during a storm that has affected a large swathe of the US.27 Jan 20269 Dec 2025Canadian senator presses Ottawa on only land disputed between the US and CanadaAn American tour group saying the uninhabited Machias Seal Island is “on the Maine Coast” has upset one Canadian senator.9 Dec 202522 Oct 2025Maine Senate candidate apologises for tattoo that resembles Nazi symbolDemocratic candidate Graham Platner says he was unaware that his skull-and-crossbones tattoo looked like Nazi imagery.22 Oct 202516 Apr 2025US government sues Maine over refusing to ban transgender athletesThe suit comes after a public spat between the state's governor and Donald Trump over transgender women competing in sports.16 Apr 2025...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac96/live/21018f00-d522-11f0-bf05-2725f8fc0dac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cded/live/88fc2eb0-1ad5-11f0-a455-cf1d5f751d2f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ce3b/live/9faf3910-642e-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3fbc/live/b7763260-35b7-11f1-abb0-49ba9f510e0d.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/607f/live/10ccacf0-af57-11f0-91bd-85410fe2fa63.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a713/live/ba48b6b0-6443-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/86af/live/f61d1ca0-faab-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8bf/live/2d88d5b0-64d5-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cd91/live/ec366ba0-44a8-11f1-9b4f-919a6264e39f.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,57 @@
+URL        : https://www.bbc.com/portuguese/topics/c8e94626ednt
+TITLE      : Copa do Mundo Masculina da FIFA 2026: Notícias, Resultados, Jogos e Placar do Brasil - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (385 words, 22 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+Copa do Mundo 2026
+Copa do Mundo 2026 – tabela completa
+Confira aqui o calendário de jogos do torneio, com resultados e classificação
+Destaques
+Brasil, Messi, Klose e mais: as seleções e jogadores que detêm recordes nas Copas do Mundo
+A equipe da BBC Sport resume os países e jogadores recordistas em Copas do Mundo e analisa a possibilidade de novas marcas serem atingidas no torneio deste ano.
+O que a história revela sobre as seleções que já conquistaram a Copa do Mundo
+Dados indicam que defender o título costuma terminar mal e contratar um técnico estrangeiro é uma grande aposta de risco.
+Barrado nos EUA para a Copa, 'melhor árbitro da África' é recebido como herói na Somália
+Omar Artan estava prestes a se tornar o primeiro somali a apitar uma partida de Copa do Mundo, mas teve sua entrada negada nos EUA.
+O ranking dos países mais caros para se comprar uma camisa da Copa do Mundo — e a posição do Brasil
+Cruzamento entre a renda média mensal dos brasileiros e os R$ 749,99 cobrados pela Nike mostra que o Brasil é o país onde o preço do uniforme mais pesa no bolso do torcedor.
+Sem seleção na Copa, chineses torcem por árbitro 'campeão de cartões vermelhos'
+Ma Ning, conhecido por ser rigoroso, virou alvo de memes virais e atraiu patrocínios de grandes marcas
+Como a Copa do Mundo de futebol expõe a relação tensa entre seus três países-sede
+A Copa do Mundo 2026 será realizada em meio a um período turbulento nas relações diplomáticas entre Estados Unidos, México e Canadá.
+Preços dos ingressos da Copa estão em queda — a Fifa está tentando se livrar deles para evitar fiasco?
+Com preços em baixa, disponibilidade flutuante e falta de clareza, será que a maior Copa do Mundo da história poderá ter assentos vazios?
+Aulas de português e goleada contra o Panamá: o caminho de Ancelotti para tentar 'conquistar o Brasil'
+Carlo Ancelotti precisou trazer tranquilidade à seleção e conquistar a torcida brasileira para tentar levar o país ao hexa em 2026.
+O que 'guru' da Copa prevê para o Brasil — e qual seleção será campeã
+O economista alemão Joachim Klement desenvolveu um modelo de previsão que acertou os três últimos campeões mundiais. O que será que ele prevê para este ano?
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/179d/live/5435d1a0-6105-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d833/live/17a247f0-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d97c/live/67efab60-6026-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c19b/live/1071fe90-5b55-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c3c/live/7f657ff0-635e-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c13f/live/e4085170-64b3-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fee8/live/ee6ccf60-604e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ee3/live/19d6fc10-6410-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e942/live/7695aa30-5d9b-11f1-b199-9da46582c1b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f97c/live/243f8ae0-5435-11f1-97ae-1b4b9bb4c9eb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f875/live/e4846ca0-5357-11f1-81b7-0dafd89f1f42.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b3f/live/d3a95420-59ad-11f1-b129-29bd05ec26aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c1a4/live/0b69ad10-6575-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ef46/live/11506fd0-63e9-11f1-bb83-f9b0320ac35b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f03/live/0b0ec6f0-4b0a-11f1-aa2f-37b7f899b59a.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c8e94626ednt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac8e94626ednt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Copa%2520do%2520Mundo%25202026]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cc6/live/dc499430-52d4-11f1-a650-a94a8fc7de38.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/0122/live/e6201cd0-64d2-11f1-8e1d-bbbb1017d210.png.webp
+  ... and 5 more

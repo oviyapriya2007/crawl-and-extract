@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cwr9jr6r69gt
+TITLE      : Liibiyaa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (317 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Liibiyaa
+Godaantonni gara UK imalaa turan 300 ukkaamfamuun kaleen isaanii akka baafamu doorsifaman
+10 Waxabajjii 2026
+Handaara galaanaa Liibiyaatti bidiruun garagaluun godaantonni 53 dhuman
+10 Guraandhala 2026
+Hogganaan waraana Liibiyaa balaa xiyyaaraa Turkitti qaqqabeen du'an
+24 Muddee 2025
+Dhimmoota dinqisiisoo waa'ee Koloneel Muhammar Gadaafii muraasa
+18 Hagayya 2025
+Seenaan Iraaqiifi Liibiyaa Iraan keessatti irra deebi'uu malaa laata?
+27 Waxabajjii 2025
+'Lubbuu nama tokkoo oolchuf birrii miliyoona 1.3 gaafatamne'
+19 Caamsaa 2025
+Obbolaa lamaan Liibiyaatti ugguramanii birriin miliyoona 3.6 itti gaafatame
+11 Guraandhala 2025
+Awwaalcha jumlaa Liibiyaa keessatti reenfi baqattoota hedduu argame- Aanga'oota
+10 Guraandhala 2025
+Nahiimaa - Shamarreen Liibiyaatti ugguramte gadhiifamte, maal dubbatte?
+31 Amajjii 2025
+Haala shammarree Oromoo Libiyaatti harka wanbadee jirtuu fi dararaa dubartoota baqattoota Sudaan
+23 Amajjii 2025
+Nahiimaa: Waa'ee shamarree Liibiyaatti dararamaa jirtu kan iyyaafanne
+7 Amajjii 2025
+Waraana bara 2024 dorgomtoota walitti fide, diina haaraa uume
+2 Amajjii 2025
+Afriikaatti dursaan olola Raashiyaa maaliif to'atame?
+29 Sadaasa 2024
+Loltoonni garee mindeeffamtoota Raashiyaa ‘Waagnar’ amma eessa jiruu?
+23 Hagayya 2024
+Viidiyoo baqattoota hidhattoota Sudaaniin qabaman mul'isu keessattin obboleettii kiyya arge
+1 Adooleessa 2024
+Godaantonni Itoophiyaafi Ertiraa 50 ol humnoota Sudaaniin 'booji'aman'
+16 Ebla 2024
+Gammoojjii Liibiyaatti reenfi godaantotaa jumlaan argamuu UN ibse
+23 Bitooteessa 2024
+Godaantota galaana Meditaraaniyaaniirra imalaa turan keessaa yoo xiqqaate 60 lubbuun darbe
+15 Bitooteessa 2024
+Godaantonni 60 ol qarqara Liibiyaatti 'dhidhimanii du'an'
+17 Muddee 2023
+Lolaa Libiyaatti namootaa kumaatama galaafateen wal qabatee bulchaan Deerna to’annoo jala oole
+26 Fuulbaana 2023
+Liibiyaatti manni jireenyaa kantiibaa magaalaa Dernaa mormitootaan gubate
+20 Fuulbaana 2023
+'Namoota Liibiyaatti balaa lolaan du'an keessaa %10 baqattoota' - IOM
+19 Fuulbaana 2023
+Magaalaa fooliin du'aa ammallee fagoodhaa nama jeequ
+17 Fuulbaana 2023
+Balaan lolaa Liibiyaatti namoota 20,000 galaafachuun hin oolle
+14 Fuulbaana 2023
+Page
+1
+Keessaa
+3
+1
+2
+3
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e55b/live/3a03cf70-50e0-11f0-974b-93e719217ee4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cwr9jr6r69gt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acwr9jr6r69gt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Liibiyaa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f055/live/87f04280-e28d-11ee-8bf3-195418ba9285.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/73cb/live/5bc00dc0-5774-11ee-93bf-c758a853042c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6402/live/61480080-e8d9-11ee-8bf3-195418ba9285.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d35c/live/f6a959f0-c874-11ef-9fd6-0be88a764111.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68c5/live/626f1e40-fb57-11ee-a9f7-4d961743aa47.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad52/live/ae21daf0-e082-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b02/live/fe60a8a0-5bc0-11ee-ab9a-e59acd21f07d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c50/live/594b0e20-e830-11ef-bb33-794ac9966f19.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4caa/live/37b2b130-63c9-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/235a/live/34f76580-6119-11ef-8c32-f3c2bc7494c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/787a/live/23f22740-5524-11ee-bfd5-0997673f527f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e05/live/99f26660-52f1-11ee-8727-eb8cae6738af.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0591/live/cd079350-ccd9-11ef-87df-d575b9a434a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff42/live/0df60940-d96f-11ef-bc01-8f2c83dad217.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cebf/live/79c04e00-df92-11ef-bd1b-d536627785f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/954a/live/54352c20-2bf8-11f0-8ff1-59f5dcf8e9f5.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fcc1/live/faaa1310-36e7-11ef-bdc5-41d7421c2adf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/980b/live/9034c0d0-9ca4-11ee-b946-c740c7a879cd.jpg.webp
+  ... and 5 more

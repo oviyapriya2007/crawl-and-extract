@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/cn0pl57xlppo
+TITLE      : London Marathon: Sabastian Sawe's parents celebrate marathon world record
+SCRAPED    : 2026-06-11T15:51:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (81 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'I jumped around the house': Sabastian Sawe's parents celebrate marathon record
+Sabastian Sawe's parents have shared their pride at the runner's historic sub-two-hour London Marathon win.
+The 31-year-old Kenyan set a new world record after crossing the line in one hour 59 minutes 30 seconds on Sunday, more than a minute faster than the previous record holder's time.
+Simion and Emily told the BBC they watched the race from home in rural Kenya, and are planning celebrations for when Sabastian returns.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5e93/live/8f6485d0-d332-11ef-9fd6-0be88a764111.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3578/live/991d83f0-f2dc-11ef-8c03-7dfdbeeb2526.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6b76/live/db0e7640-c183-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/910b/live/c7c5efc0-2410-11f0-8c2e-77498b1ce297.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/df61/live/aacedbc0-1173-11f0-ac9f-c37d6fd89579.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bda5/live/b1c7c660-e7b2-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e4ec/live/c39b85b0-384e-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b95a/live/69b8ee30-1f99-11f0-9c65-a5c3dc449bf3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2ebf/live/fd9ee560-49ea-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba61/live/08c7e630-f310-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2c6b/live/c4212690-b0ed-11f0-b2a1-6f537f66f9aa.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c84b/live/dfe77650-f2eb-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d75/live/16d8e430-aab9-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ca92/live/8d8641f0-d425-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a71/live/d9d3b7d0-2174-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ebaf/live/66a69cc0-02b4-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/83f9/live/497bf8d0-5434-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3afb/live/77edd1a0-3e56-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/123c/live/d1b29f50-b63d-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/725b/live/034bb5c0-51b1-11f0-8485-7bd50fa63665.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

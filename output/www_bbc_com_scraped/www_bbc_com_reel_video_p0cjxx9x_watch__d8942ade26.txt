@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/reel/video/p0cjxx9x/watch
+TITLE      : Earth's spectacular and remote 'capital' of lightning
+SCRAPED    : 2026-06-11T15:17:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (88 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Earth's spectacular and remote 'capital' of lightning
+In a remote part of Venezuela the Catatumbo River meets Lake Maracaibo. It's a stunning location, but also home to a unique meteorological phenomenon and a storm chaser's dream - the Catatumbo lightning.
+With most experts estimating that lightning strikes occur roughly 140 to 160 nights a year, with flashes often visible seven to 10 hours per night, it's not hard to see why the area is a world record holder.
+Video by Rafael Hernandez
+Narrator and Executive Producer: Howard Timberlake
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0j749tk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hnjkgz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k8nlps.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nfl4fj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hvg2qh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kj1yks.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hpljtw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hzdtv2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l30lly.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0j4vvph.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kry34x.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0j38z9x.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

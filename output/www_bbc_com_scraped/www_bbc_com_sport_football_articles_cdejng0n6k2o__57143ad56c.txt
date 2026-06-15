@@ -1,0 +1,69 @@
+URL        : https://www.bbc.com/sport/football/articles/cdejng0n6k2o
+TITLE      : World Cup: Scotland motivated by Euro 2024 hurt - Ryan Christie - BBC Sport
+SCRAPED    : 2026-06-11T15:14:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (640 words, 34 lines)
+MEDIA      : 40 images
+────────────────────────────────────────────────────────────
+
+Scotland have chip on shoulder in search of history
+- Published
+Ryan Christie was the last Scotland player to touch the ball at Euro 2024.
+The midfielder brought it down and was dispossessed, but referee Facundo Tello blew his whistle before Christie had the chance to take the throw-in against Hungary.
+It was familiar agony for Scotland, their exit confirmed by a 1-0 defeat to a 100th-minute goal.
+Deflation and disappointment were etched on the players' faces, while the Tartan Army were devastated in the Stuttgart stands.
+It is hurt the squad are still carrying two years on as they enter their first World Cup in 28 years.
+"A few of us left that thinking 'what could have been'," Christie said on The Wayne Rooney Show.
+"So I think this time we've got a bit of a chip on our shoulder that we are going to do something at this tournament.
+"We are absolutely desperate to be the first team to get out of the group stage, take that extra step and create a bit more history."
+'I still have nightmares'
+Three days from Scotland's opening game against Haiti - live on the BBC - and the brazen optimism is in full flow.
+Two years ago Scotland faced hosts Germany in the tournament opener, a 5-1 defeat that Christie vividly recalls as a "humbling" experience.
+It's one he points to when discussing the Scots' Group C schedule, which is rounded off with an "iconic" game against Brazil.
+"Everybody's at the World Cup on merit, so there are no easy games," the Bournemouth midfielder said. "I don't think we're expecting that.
+"But it gives us the chance to get off to a good start. You probably look at the group and that's the easiest on paper.
+"You'd rather face them than Brazil first. I know that from facing Germany at the opening of the last Euros. That was a humbling experience.
+"I'm still having nightmares about that. But hopefully we can learn from that experience and start this one a bit better."
+Scotland's Super Mario and social butterfly who emerged from Man Utd cocoon
+- Published18 hours ago
+Inside the fairytale journey of Scotland captain Robertson
+- Published3 days ago
+'One of the great Scottish managers of all time'
+Christie isn't the only one to have such hopes. A nation is waiting patiently.
+It's down to the standards set by Christie, his team-mates and head coach Steve Clarke - who "completely changed the set-up" of the national team.
+"When I first joined international football, I know I was a bit younger and probably a bit quieter, but I was counting down the days until I could go back home," the 31-year-old explained.
+"It's the polar opposite now. If we're meeting up on a Monday, everyone flies up on the Saturday night to spend an extra day with each other - it's brilliant."
+Key to that is the trust Clarke has in his players. Most know he's as loyal as they come on the pitch, but off it is as important for Christie.
+"He puts a big amount of trust in us in terms of if we have a day off and play golf or something, there's full trust that we're not going to take advantage," he added.
+"Boys that are going to the World Cup now have been on a journey of five, six, seven years with the manager.
+"I think after the Denmark game was one of the rare times I've seen him properly smiling and enjoy himself a little bit, which was cool to see. For us as players, we knew how much it would mean to him to tick that off his list.
+"For me, he's got to go down as one of the great, great Scottish managers of all time."
+- Published4 days ago
+- Published1 April
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/c36f/live/630dabe0-5524-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/e302/live/e51df380-642c-11f1-b8f6-610bb0606470.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a9e/live/fe578ca0-0773-11f1-b5e2-dd58fc65f0f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 20 more

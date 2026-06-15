@@ -1,0 +1,55 @@
+URL        : https://www.bbc.com/sport/rugby-union/articles/cq61lvp4gg7o
+TITLE      : Maro Itoje: All options open for England captain's summer schedule - BBC Sport
+SCRAPED    : 2026-06-11T15:14:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (435 words, 20 lines)
+MEDIA      : 34 images
+────────────────────────────────────────────────────────────
+
+Rest? Play? All options open for Itoje's summer
+- Published
+All options are still open for Maro Itoje's summer schedule, with England's head of performance Phil Morrow saying a final decision on the captain will be taken in a fortnight's time.
+Itoje is resting at home rather than taking part in a three-day England get-together this week and made a pre-agreed early exit from a training camp in May.
+The 31-year-old has played more than 30 matches in each of the past two seasons, breaching the recommended limit of 2,400 match minutes in 2023-24 and narrowly avoiding doing so in 2024-25.
+After leading the British and Irish Lions to a series victory over Australia last summer, his arrival at England's Six Nations training camp earlier this year was delayed as he attended his mother's funeral.
+England are contemplating resting Itoje for part, or the entirety, of a demanding summer leg of the Nations Championship that begins against South Africa in Johannesburg on 4 July, before matches against Fiji in Liverpool and Argentina in Santiago del Estero on the following two weekends.
+"We will make a final decision over the next couple of weeks," said Morrow, who worked with Itoje in his previous role as performance director at Saracens.
+"Everything's still on the table at the moment.
+"There's a couple of weeks of the season left, there's some people in his position playing games still, so all these things have to be factored in, because it's not black and white, as often it's deemed to be."
+Leicester pair George Martin and Ollie Chessum, Northampton's Alex Coles and Bath's Charlie Ewels are among those taking part in the Prem semi-finals this weekend.
+England plan to announce their Nations Championship squad a few days after the final on 20 June.
+Harlequins' Chandler Cunningham-South, another of England's second row options, is currently sidelined with a calf injury, which Morrow described as "a bit more complicated".
+However, first-choice scrum-half Alex Mitchell could still make the summer tour after a hamstring strain suffered on England duty ruled him out of the remainder of Northampton's domestic campaign.
+"He's in rehab at the minute and it is progressing dead well," said Morrow.
+"We'll see what the next couple of weeks brings for him. There's a possibility [he could tour]."
+England's concerns at loose-head prop, where they have already lost Fin Baxter to a recurring foot issue and are likely to be without Sale's Bevan Rodd, have eased with Bristol's Ellis Genge set to return from a calf strain in time to face the Springboks.
+Related topics
+- Published1 day ago
+- Published23 February
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/ed16/live/b7299f50-64e6-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/d44a/live/bd423db0-63ed-11f1-abe1-f36e5ae3bba8.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/debc/live/6b1000b0-10b2-11f1-801d-ed3cff6bf876.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 14 more

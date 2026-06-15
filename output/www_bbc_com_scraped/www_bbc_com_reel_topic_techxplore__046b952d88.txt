@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/reel/topic/techxplore
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:55:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (243 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+TechXplore24 mins agoThe stadium with the world's largest screen built for sportsSoFi Stadium's 360-degree double-sided infinity screen with immersive tech is redefining the fan experience.24 mins ago1 day agoThe immersive venue putting World Cup fans pitchsideThis Los Angeles venue uses cutting-edge technology to bring the World Cup experience to life.1 day ago17 Feb 2026The tactile tech giving deaf runners a fair startA gold‑medalist has developed a vibrating starting block to give deaf athletes clearer, fairer race starts.17 Feb 202612 Feb 2026These futuristic screens help you navigate TokyoIn Tokyo, BBC TechXplore tests live translation and AI-powered displays that makes the city more navigable.12 Feb 202610 Feb 2026The wearable tech that lets spectators feel the matchAt Tokyo's Deaflympics, deaf Judo fans aren't just watching the matches, they're feeling them, thanks to Hapbeat.10 Feb 202614 Mar 2025Japan's solution to the solar panel waste problemAs billions of solar panels near the end of their lifespan, Japan looks at innovative solutions to recycle them.14 Mar 202513 Mar 2025Inside one of the world's most water-efficient citiesFukuoka, a city on Japan's Kyushu island, uses cutting-edge technology such as satellites and AI to save water.13 Mar 202512 Mar 2025The Japanese farm turning cow manure into hydrogen fuelSome dairy cattle in Hokkaido are not only producing milk but also fuelling a more sustainable future.12 Mar 202516 Aug 2024Testing out smart swim goggles for the Paris GamesA new generation of smart goggles provide real time visual feedback to enhance athletic performance.16 Aug 202412
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n0lpv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ky4vs4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jjntzt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kxwhgk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n1fdh7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n024sq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kxn6l9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,126 @@
+URL        : https://www.bbc.com/portuguese/topics/cr50y580rjxt
+TITLE      : Ciência - BBC News Brasil
+SCRAPED    : 2026-06-11T15:43:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (474 words, 91 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Página atual,
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Página atual,
+Ciência
+Tecnologia
+Ciência
+Diabetes tipo 5: a nova categoria da doença, que divide cientistas e médicos
+10 junho 2026
+Incêndio criminoso, roubo e amor: o que acontece quando agentes de IA administram uma cidade virtual?
+10 junho 2026
+'Vacina do Butantan contra dengue seria aprovada em qualquer lugar do mundo', diz ex-diretor da Anvisa
+10 junho 2026
+Como age a pílula que dá esperança contra um dos cânceres mais letais que existem
+8 junho 2026
+Como medicina veterinária e ciência do comportamento animal ajudam consultora a decifrar 'enigmas felinos'
+8 junho 2026
+Por que mulheres vivem mais do que os homens?
+7 junho 2026
+A operação secreta que tirou 13 kg de urânio enriquecido da Venezuela e levou aos EUA
+7 junho 2026
+'Mundo paralelo': as pessoas viciadas em sonhar acordadas
+6 junho 2026
+A espécie de peixe que vive sem machos há 100 mil anos
+6 junho 2026
+O que uma descoberta revolucionária sobre queda de cabelo pode significar para mulheres como eu
+4 junho 2026
+Musculação realmente pode ajudar a viver mais?
+3 junho 2026
+O experimento na Holanda que transformou santuário de animais em campo de extermínio
+1 junho 2026
+O que é a 'tarefa de seleção de Watson' — e por que ela é um dos problemas de lógica mais desconcertantes da história
+31 maio 2026
+Por que se manter em movimento é fundamental para a saúde e a felicidade das crianças
+31 maio 2026
+Por que o T. rex tinha braços 'ridiculamente pequenos'?
+30 maio 2026
+O acidente que levou farmacêutico a inventar os palitos de fósforo
+29 maio 2026
+10:14
+Áudio,
+Em áudio | Ela teve um sonho que levou ao diagnóstico de câncer: o cérebro realmente envia mensagens enquanto dormimos?
+, Duration 10,14
+28 maio 2026
+Nasa revela seus planos para construir base lunar permanente até 2032
+27 maio 2026
+Pesquisa identifica 3 tipos cerebrais diferentes de TDAH: como isso pode mudar tratamento para o transtorno
+26 maio 2026
+Como é o Jardim dos Venenos, que abriga mais de 100 plantas tóxicas, incluindo a mais venenosa do mundo
+24 maio 2026
+O 'último cidadão soviético': o cosmonauta 'abandonado' no espaço há 35 anos durante o colapso da União Soviética
+23 maio 2026
+Vacina britânica contra Ebola pode ficar pronta para testes em meses
+22 maio 2026
+'Quando as pessoas ouvem a mesma música, nossos corações e nossa atividade cerebral se sincronizam'
+22 maio 2026
+Aumento de câncer em jovens: o que estudo do Reino Unido descobriu e como resultados espelham a realidade brasileira
+21 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/349b/live/0788db20-5437-11f1-97ae-1b4b9bb4c9eb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2010/live/c1f712d0-5ec1-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfd1/live/8909cad0-55e8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4821/live/a5d1ecd0-64e6-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de4b/live/64ef6c40-58ea-11f1-aa85-913b08133db5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f540/live/a288c270-5847-11f1-9fcc-95002e18ab8a.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cr50y580rjxt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acr50y580rjxt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ci%C3%AAncia]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cf6/live/c2e09010-56cc-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc23/live/d4daf6b0-5ed9-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6311/live/f3198a40-61dd-11f1-a211-b739dafd566d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8c/live/870cecc0-4ebe-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/165e/live/0f6831b0-b059-11f0-b20a-936c1d71916e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7818/live/d5889c30-6405-11f1-9079-0f9adc5d3034.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/61c5/live/41f2fd20-55d3-11f1-9a5f-8f70d4bfa4fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2d3/live/7e0bda20-5a9c-11f1-9626-f75d5d5577d2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/37bb/live/8d1fc740-5864-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0078/live/4feea0f0-6348-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3d85/live/b585c8b0-5a85-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  ... and 5 more

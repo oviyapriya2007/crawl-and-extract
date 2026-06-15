@@ -1,0 +1,45 @@
+URL        : https://www.bbc.com/yoruba/articles/clypgl59pxvo
+TITLE      : Rògbòdìyàn ìdìbò 1983 kó wàhálà tó pọ̀ bá ẹbí mi nítorí bàbá mi díje, ṣùgbọ́n ìfẹ́ àráàlú ló mú mifẹ́ di gómìnà Ekiti - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (422 words, 10 lines)
+MEDIA      : 31 images
+────────────────────────────────────────────────────────────
+
+'Rògbòdìyàn ìdìbò 1983 kó wàhálà tó pọ̀ bá ẹbí mi nítorí bàbá mi díje, ṣùgbọ́n ìfẹ́ àráàlú ló mú mifẹ́ di gómìnà Ekiti'
+Ohun tójú ẹbí mi rí nídìí òṣèlú kìí BBC News Yoruba ba oludije fun ipo gomina ipinlẹ Ekiti labẹ aṣia ẹgbẹ oṣelu PDP, Ọgbẹni Wọle Oluyẹde sọrọ lori eto idibo sipo gomina ni ipinlẹ Ekiti ti yoo waye ni ogunjọ oṣu kẹfa.
+Ọgbẹni Oluyẹde ṣalaye pe aiṣedaada to awọn to wa nipo akoso ni ipinlẹ Ekiti lo mu ki oun gbimọran lati fẹ dije ipo gomina ni ipinlẹ naa. O ni ohun ti oju oun ati idile oun ri lasiko ti baba oun fi ṣe oṣelu ni ni igba aye rẹ ti mu ki oun dẹyẹsi ohunkohun to ba nii ṣe pẹlu oṣelu.
+O ni ohun ti oju awọn mọlẹbi oun ri nitori pe baba oun dije fun ipo oṣelu lọdun 1983 ko jẹ ki oun fi gbogbo ara kọbiara si oṣelu ṣiṣe.
+O ni Baba oun dije fun ijoko ile aṣofin ipinlẹ lọdun 1983, awọn rogbodiyan to wọ tọ̀ idibo naa lẹyin da apa ti ko ṣee gbagbe laelae si ara idile oun. O ni wọn jo ile awọn, wọn fẹ dana sun ẹgbọn oun ki awọn ẹlẹyinju aanu kan to gba a silẹ lọwọ awọn eeyan ti wọn ti gbe bẹntiroolu jade lati fi dana sun un nigba naa.
+"Nitori pe iya mi kii ṣe ọmọ ilu yii, ni ọjọ ti wọn jo ile wa, ko si ẹni to gba a sile ni ilu yii."
+Ko si ija laarin emi ati Fayose, aawọ to wa ninu ẹgbẹ lo mu ko maa ṣe atilẹyin fun APC
+Ninu ọrọ rẹ to sọ nipa ohun to le ṣe fa a ti awọn agba ẹgbẹ oṣelu naa bii Ayọ Fayọṣe ṣe lọ n ṣe atilẹyin fun oludije ẹgbẹmiran; Ọgbẹni Wọle Oluyede ni ko si aawọ laarin oun ati gomina Ekiti tẹlẹ to tun jẹ agba ẹgbẹ oṣelu PDP naa. O ṣalaye pe o ṣeeṣe ko jẹ wi pe edeaiyede to wa ninu ẹgbẹ naa lo mu ko gbe irufẹ igbesẹ bẹẹ.
+O ni to ba jẹ pe ẹniyan to n duro ṣinṣin lori ọrọ rẹ ni Fayoṣe ni, ko yẹko yipada lori awọn ohun to ti sọ.
+Ninu itẹsiwaju ọrọ rẹ, Ọgbẹni Oluyed ni ipinlẹ Ekiti ko yatọ si bo ṣe wa lọdun mẹrin sẹyin eleyi to ni oun bi awọn eeyan kan ti wọn si ṣalaye pe awọn ko ri iyatọ ilọsiwaju kankan ni ipinlẹ naa lati igba ti gomina to wa nipo nibẹ lọwọ yii ti de ori ipo.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3f66/live/eface7b0-60d6-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6169/live/a6127f30-655d-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/cb7a/live/b4fabcd0-554d-11f1-bdf3-a1cfc8f36fb3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8914/live/68a63d40-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.clypgl59pxvo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Aclypgl59pxvo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[R%C3%B2gb%C3%B2d%C3%ACy%C3%A0n%2520%C3%ACd%C3%ACb%C3%B2%25201983%2520k%C3%B3%2520w%C3%A0h%C3%A1l%C3%A0%2520t%C3%B3%2520p%E1%BB%8D%CC%80%2520b%C3%A1%2520%E1%BA%B9b%C3%AD%2520mi%2520n%C3%ADtor%C3%AD%2520b%C3%A0b%C3%A1%2520mi%2520d%C3%ADje%2C%2520%E1%B9%A3%C3%B9gb%E1%BB%8D%CC%81n%2520%C3%ACf%E1%BA%B9%CC%81%2520%C3%A0r%C3%A1%C3%A0l%C3%BA%2520l%C3%B3%2520m%C3%BA%2520mif%E1%BA%B9%CC%81%2520di%2520g%C3%B3m%C3%ACn%C3%A0%2520Ekiti]&amp;x11=[2026-05-22T10%3A35%3A52.514Z]&amp;x12=[2026-05-22T10%3A35%3A52.514Z]&amp;x13=[Nigeria~Politics~Nigeria%2Bpolitics~Ekiti%2Bstate]&amp;x14=[3d5d5e30-dd50-4041-96d5-c970b20005b9~75612fa6-147c-4a43-97fa-fcf70d9cced3~7d65828a-85c1-41f4-96cf-c758da75e401~b64a744d-66f9-4226-ae13-7088228bf1e5]&amp;x17=[Nigeria~Politics~Nigeria%2Bpolitics~Ekiti%2Bstate]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/cc26/live/cebf0640-655f-11f1-b1db-af71d47507d6.png.webp
+  ... and 11 more

@@ -1,0 +1,62 @@
+URL        : https://www.bbc.com/korean/articles/c072r833r9go
+TITLE      : 2026 월드컵: 역대 월드컵 최고령 출전 선수는 누구? - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (371 words, 27 lines)
+MEDIA      : 21 images
+────────────────────────────────────────────────────────────
+
+역대 월드컵 최고령 출전 선수는 누구일까?
+- 기자, 존티 콜먼
+- 기자, BBC 스포츠 전문기자
+- 게재 시간
+- 읽는 시간: 2 분
+96년에 이르는 남자 월드컵 역사상, 40세가 넘은 나이에 경기에 출전한 선수는 단 7명뿐이다.
+그러나 올해 월드컵의 각국 대표단 명단이 공개되면서, 최소 5명이 더 추가될 것으로 예상된다.
+현재까지 월드컵 경기에 출전한 역대 최고령 선수는 45세 161일의 나이로 경기장에 선 이집트의 골기퍼 에삼 엘 하다리 선수다. 그는 2018년 월드컵 사우디아라비아와의 조별리그 경기(1 대 2로 패)에 출전하며, 기존 기록을 2년 이상 앞당겼다.
+월드컵 역대 최고령 선수 상위 10명 모두 39.5세 이상이다.
+현재까지 발표된 2026 월드컵 최종 대표단 명단의 선수 중 단연 최고령은 스코틀랜드의 골키퍼 크레이그 고든(43, 하트 오브 미들로시언 FC 소속)이다.
+스코틀랜드가 28년 만에 월드컵 본선에 진출한 가운데, 만약 실제 출전한다면 고든은 월드컵 전체 역사상 2번째 최고령 출전 선수로 올라서게 된다.
+포르투갈 국가대표팀의 주장 크리스티아누 호날두(41) 역시 자신의 기록적인 6번째 월드컵 무대에 서게 된다면, 41세 이상의 나이로 월드컵 경기에 출전하는 몇 안 되는 선수 명단에 합류하게 된다.
+지금까지 41세 이상의 나이로 월드컵 경기에 최소 1번 이상 출전한 선수는 엘 하다리, 콜롬비아의 파리드 몬드라곤, 카메룬의 로저 밀러, 북아일랜드의 팻 제닝스뿐이다.
+일본의 수비수 나가토모 유토(39) 역시 올해 월드컵에서 실제 출전하게 된다면 역대 최고령 선수 중 한 명으로 이름을 올리게 된다.
+보스니아 헤르체고비나의 공격수 에딘 제코, 독일의 골키퍼 마누엘 노이어, 크로아티아의 미드필더 루카 모드리치 모두 현재 40세이자, 올해 월드컵에 출전할 가능성이 높은 선수들이다.
+카보베르데의 골키퍼 보지냐의 경우 자국 역사상 첫 월드컵 경기 전에 40세 생일을 맞이하므로, 실제 출전할 경우 월드컵 역사상 최고령 선수 중 한 명이 될 전망이다.
+역대 월드컵 최고령 선수 10인
+- 에삼 엘 하다리: 이집트 대 사우디아라비아 (2018년 6월 25일) – 45세 161일
+- 파리드 몬드라곤: 콜롬비아 대 일본 (2014년 6월 24일) – 43세 3일
+- 로저 밀러: 카메룬 대 러시아 (1994년 6월 28일) – 42세 39일
+- 팻 제닝스: 북아일랜드 대 브라질 (1986년 6월 12일) – 41세 0일
+- 피터 쉴튼: 잉글랜드 대 이탈리아 (1990년 7월 7일) – 40세 292일
+- 디노 조프: 이탈리아 대 독일 (1982년 7월 11일) – 40세 133일
+- 알리 부므니젤: 튀니지 대 우크라이나 (2006년 6월 23일) – 40세 71일
+- 짐 레이턴: 스코틀랜드 대 모로코 (1998년 6월 23일) – 39세 334일
+- 데이비드 제임스: 잉글랜드 대 독일 (2010년 6월 27일) – 39세 330일
+- 애티바 허친슨: 캐나다 대 모로코 (2022년 12월 1일) – 39세 296일
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/db04/live/38204990-5382-11f1-b17f-2b9f9e9ed95d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3879/live/fff73af0-f2cf-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/86f6/live/201a33b0-58e1-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0193/live/117a7180-5fc1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5b80/live/1a5466d0-55d5-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6760/production/_128046462_gettyimages-1245709222.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2e92/live/027a03d0-5f71-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/a932/live/582c10f0-5b45-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/842b/live/d224de60-5e8c-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d4f9/live/27258ee0-5fdd-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/12A6A/production/_128049367_7eb1e441-04e0-4852-898c-8448c2ed8d4f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/05af/live/aaabdc10-5678-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7455/live/ec186c30-653d-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/20fb/live/3abb52a0-4f57-11f1-8477-5bdfd2412ea9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/FAB8/production/_128048146_gettyimages-1450127105.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.articles.c072r833r9go.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac072r833r9go]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[2026%2520%EC%9B%94%EB%93%9C%EC%BB%B5%3A%2520%EC%97%AD%EB%8C%80%2520%EC%9B%94%EB%93%9C%EC%BB%B5%2520%EC%B5%9C%EA%B3%A0%EB%A0%B9%2520%EC%B6%9C%EC%A0%84%2520%EC%84%A0%EC%88%98%EB%8A%94%2520%EB%88%84%EA%B5%AC%3F]&amp;x11=[2026-05-29T07%3A18%3A40.297Z]&amp;x12=[2026-05-29T07%3A18%3A40.297Z]&amp;x13=[Sport~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~ba6e1118-f874-054e-b159-b797c16e9250~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Sport~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e696/live/6c460b30-651e-11f1-ac28-17d6b833da1d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e7c8/live/bfcf35f0-5e62-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8a70/live/2403c780-5971-11f1-8898-d9c0304099c7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/11f5/live/7dd81970-573a-11f1-8b8c-6d33e1d5abb6.png.webp
+  ... and 1 more

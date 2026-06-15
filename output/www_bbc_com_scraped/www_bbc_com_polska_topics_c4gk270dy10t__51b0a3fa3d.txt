@@ -1,0 +1,174 @@
+URL        : https://www.bbc.com/polska/topics/c4gk270dy10t
+TITLE      : Wideo - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (475 words, 139 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Wideo
+1:17
+Wideo,
+BBC News Polska odsłania nową platformę społecznościową
+, Czas trwania 1,17
+29 maja 2026
+1:01
+Wideo,
+Ma największą scenę na świecie. Co zrobi z nią Bad Bunny?
+, Czas trwania 1,01
+7 lutego 2026
+0:48
+Wideo,
+'Każda sekunda się liczy': Zegar Zagłady najbliżej północy w historii
+, Czas trwania 0,48
+28 stycznia 2026
+0:36
+Wideo,
+Trump mówi, że Maduro skopiował jego taniec. Czy rzeczywiście?
+, Czas trwania 0,36
+7 stycznia 2026
+8:25
+Wideo,
+Święta z Kasią Maderą i Tomaszem Schafernakerem z BBC
+, Czas trwania 8,25
+25 grudnia 2025
+1:41
+Wideo,
+Syryjczycy dzielą się swoimi opiniami rok po upadku Baszara al-Asada
+, Czas trwania 1,41
+8 grudnia 2025
+0:47
+Wideo,
+Moment częściowego zawalenia się nowo otwartego mostu w Chinach
+, Czas trwania 0,47
+12 listopada 2025
+0:51
+Wideo,
+Reporter BBC relacjonuje z Jamajki, podczas gdy huragan Melissa zbliża się do wyspy
+, Czas trwania 0,51
+28 października 2025
+1:27
+Wideo,
+Analityk dla BBC: UE nie zmusi Warszawy do przyjęcia migrantów
+, Czas trwania 1,27
+15 października 2025
+0:54
+Wideo,
+Spotkanie ministrów obrony NATO: 'Pokój uzyskuje się, gdy jest się silnym'
+, Czas trwania 0,54
+15 października 2025
+1:23
+Wideo,
+Szefowa dyplomacji UE: 'Widzimy nasilenie rosyjskich ataków hybrydowych na kraje europejskie'
+, Czas trwania 1,23
+14 października 2025
+0:54
+Wideo,
+Brazylijska policja ratuje jaguara z ranami postrzałowymi
+, Czas trwania 0,54
+13 października 2025
+1:16
+Wideo,
+Zwierzęta na całym świecie błogosławione z okazji święta św. Franciszka
+, Czas trwania 1,16
+6 października 2025
+Śmiertelny atak na synagogę w Manchesterze
+2 października 2025
+1:00
+Wideo,
+Dziesiątki osób zginęły w wyniku zawalenia się szkoły w Indonezji
+, Czas trwania 1,00
+2 października 2025
+0:52
+Wideo,
+Thunberg odpiera zarzuty, że flotylla do Strefy Gazy to chwyt reklamowy
+, Czas trwania 0,52
+29 września 2025
+1:15
+Wideo,
+Dania: ataki dronów na lotniskach 'wyglądają na profesjonalne,' brak wyraźnych dowodów na udział Rosji
+, Czas trwania 1,15
+25 września 2025
+1:11
+Wideo,
+Prezydent Nawrocki: Polska znów doświadcza 'rosyjskiego imperializmu'
+, Czas trwania 1,11
+24 września 2025
+1:12
+Wideo,
+Tajfun Ragasa dotarł do Chin, 17 osób zmarło na Tajwanie
+, Czas trwania 1,12
+24 września 2025
+Śledztwo BBC: Rosyjska sieć dezinformacyjna próbuje ingerować w wybory w Mołdawii
+24 września 2025
+1:19
+Wideo,
+Wielka Brytania oskarża Izrael o to, że pozwala dzieciom w Gazie umierać z głodu
+, Czas trwania 1,19
+23 września 2025
+1:08
+Wideo,
+Tusk: Polska zestrzeli rosyjskie samoloty jeśli naruszą przestrzeń powietrzną
+, Czas trwania 1,08
+22 września 2025
+1:29
+Wideo,
+Steve Rosenberg z BBC uczestniczy w 'rosyjskiej odpowiedzi na Eurowizję'
+, Czas trwania 1,29
+22 września 2025
+0:47
+Wideo,
+Wieże Notre-Dame ponownie otwarte dla zwiedzających sześć lat po pożarze
+, Czas trwania 0,47
+21 września 2025
+Strona
+1
+z
+3
+1
+2
+3
+Następna
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d74/live/023c54e0-964a-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c44f/live/940d6210-d407-11f0-a892-01d657345866.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.c4gk270dy10t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac4gk270dy10t]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Wideo]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3970/live/32e0f310-9a11-11f0-97f5-bd38218a3641.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee84/live/82a91820-993d-11f0-af62-91486a511a31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/529d/live/984e2790-b41f-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/848e/live/bc490d20-9f8b-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f065/live/759a0710-ebd7-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e39/live/e1da6cb0-9896-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3748/live/48dc65d0-e167-11f0-b67b-690eb873de1b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfe0/live/76975c20-a826-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5df6/live/6086f780-9faa-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/92c7/live/dffa8530-a915-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b785/live/58390b40-034b-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d06/live/633c78d0-97ce-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/28e0/live/5341f300-a9ae-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/26db/live/53c493a0-995f-11f0-af62-91486a511a31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81c6/live/787d83b0-59cf-11f1-94f3-bd26b0dff349.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1687/live/eb854c80-a2b4-11f0-b741-177e3e2c2fc7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a8d/live/69a05db0-97a9-11f0-928c-71dbb8619e94.jpg.webp
+  ... and 5 more

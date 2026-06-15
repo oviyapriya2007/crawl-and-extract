@@ -1,0 +1,49 @@
+URL        : https://www.bbc.com/somali/articles/cew7rx147gko
+TITLE      : TikToker 81-jir ah oo adduunka caan ka ah - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (398 words, 15 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+TikToker 81-jir ah oo adduunka caan ka ah
+Ian Smith oo 81 jir ah, ayaa bilaabay inuu muuqaallo soo dhigo internetka si uu u xayeysiiyo buug sheeko ah oo uu isagu iskiis u daabacay; wuxuuna ku guulaystay inuu helo malaayiin taageerayaal ah isagoo bixinaya talooyin nololeed oo uu soo ururiyay 80-kii sano ee uu noolaa.
+Ian Smith, oo deggan miyiga Britain, ayaa hadda maalintii laba jeer muuqaallo u soo duuba 1.5 milyan oo taageerayaashiisa ah; kuwaas oo xambaarsan farriimo togan oo dhiirigelin leh.
+Xaaskiisa ayaa ku dhiirrigelisay inuu muuqaallada soo dhigo TikTok; wuxuuna sheegay inuu "is-adkeeyay" ka dib markii ay markii hore u sheegtay inuusan waligiis heli doonin xataa 100 taageerayaal ah.
+"Waan ku tusi doonaa," ayuu si kaftan ah ugu yiri.
+"Waxaan ku iri, 'Fiiri, haddii aan heli karo 100 taageerayaal ah, waxaan heli karaa 1,000. Haddii aan heli karo 1,000, waxaan heli karaa 100 kun' - dhab ahaantii maysan iila muuqan inay taasi dhacayso; laakiin dadkii ayaa bilaabay inay i soo raacaan."
+Ka hor inta uusan Smith u soo weecan dunida baraha bulshada, wuxuu ka shaqaynayay dhakhtar ilkaha ah muddo ka badan 50 sano; wuxuuna hawlgab noqday sannadkii 2022.
+Wuxuu bilaabay inuu qoro buug sheeko ah; in kasta oo uu buuggii uu diyaariyey u diray boqollaal madbacado ah, haddana wuxuu helay saddex jawaabood oo keliya.
+Halkii uu ka quusan lahaa, wuxuu iskiis u daabacay buuggiisii, wuxuuna bilaabay inuu ku xayeysiiyo qaybta TikTok ee loogu talagalay dadka buugaagta jecel oo loo yaqaan "BookTok". 18-kii bilood ee la soo dhaafay, wuxuu madashaas si joogto ah ugu soo gudbinayay farriimo dhiirigelin ah iyo fikrado togan.
+Wuxuu sheegay inay "la yaab" ku noqotay inuusan helin wax jawaab diidmo ah ama faallooyin xun.
+Isagoo la hadlayay barnaamijka BBC Look East, wuxuu yiri: "Waa wax aad loogu hoosaysiiyo."
+"Nin 81 jir ah ayaa fadhiya isagoo ku hadlaya taleefan yar, waxaana u imaanaya jawaabo ka imaanaya adduunka oo dhan," ayuu yiri.
+Ian ayaa intaas raaciyay: "Maalinta Khamiista, siddeedda fiidnimo ayaan toos u soo galaa; waxaa jira dad uga soo biiraya Brazil . . . dad ka imaanaya adduunka oo dhan; runtii waa wax lala yaabo."
+Muuqaalka ugu daawashada badan wuxuu helay in ka badan 59 milyan oo daawasho, dadka ku jira da'da 20-ka ayaana u badan taageerayaashiisa.
+"Markaad tahay nin 81 jir ah, marna kuma fekeraysid inaad waxan oo kale samayn karto. In kastoo aan anigu gaboobayo, haddana daawadayaashaydu aad bay u kordhayaan."
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f4fe/live/07c2fcb0-2573-11ee-941e-23d1e9ab75fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b6da/live/87a15bf0-2ea3-11ee-8546-c1c7ef328df1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a5cd/live/237b7360-6553-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.cew7rx147gko.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acew7rx147gko]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[TikToker%252081-jir%2520ah%2520oo%2520adduunka%2520caan%2520ka%2520ah]&amp;x10=[england]&amp;x11=[2026-04-19T13%3A30%3A32.035Z]&amp;x12=[2026-04-19T13%3A30%3A32.035Z]&amp;x13=[United%2BKingdom~Art~TikTok~Snettisham~United%2BStates~King&#x27;s%2BLynn~Social%2Bmedia]&amp;x14=[2e91364c-5c77-4660-b76e-d76202785e64~37dcc888-51a7-4470-82d8-8ef2b811d482~452c2711-4003-4d66-9cf5-ae05c75d00d7~66e172f4-9631-4c3a-b2b9-c0604602c453~82857f8e-8134-462a-bb32-b7b14f4eab75~91bf23e9-facc-4970-8c23-57d13256aa3f~ea2c5d34-4279-4e06-b69a-e699321d7f9f]&amp;x17=[United%2BKingdom~Art~TikTok~Snettisham~United%2BStates~King&#x27;s%2BLynn~Social%2Bmedia]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d0c8/live/c2f72250-3fe9-11ee-84e2-dfda2bcceba6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6a5e/live/1db18200-651f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/512xn/p0nf3hn7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f19d/live/6e92a6e0-3a77-11f1-a60d-fbe629a6a3c1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/171f/live/72434860-64e0-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c933/live/330e86a0-ecae-11f0-ae8e-9b7561ed1466.jpg.webp

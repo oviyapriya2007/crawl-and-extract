@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/mundo/topics/c7zp57yyz25t
+TITLE      : América Latina - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (628 words, 94 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Página actual,
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Página actual,
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Matan a 5 policías en Michoacán en vísperas de la inauguración del Mundial en México
+7 horas
+"Mi abuela le practicó la ablación a mi hija a mis espaldas cuando solo tenía 6 meses": el ciclo sin fin de la mutilación genital en Colombia que una mujer lucha por terminar
+9 horas
+Elecciones en Perú: Roberto Sánchez supera a Keiko Fujimori por un estrecho margen en el reñido recuento de votos para la presidencia
+10 junio 2026
+"Han hecho lo que han querido con nosotros porque somos pobres": el pueblo de Perú al que el Vaticano pidió perdón de rodillas por el despojo de tierras atribuido al Sodalicio
+10 junio 2026
+Qué pasó en México, Colombia y Venezuela después de que sus organizaciones criminales fueran clasificadas como terroristas por EE.UU.
+9 junio 2026
+Quiénes son Roberto Sánchez y Keiko Fujimori y qué puede decidir la carrera por presidir el inestable Perú
+7 junio 2026
+"Si tuviera dinero, me iría del país": cómo la inseguridad y la inestabilidad política son los factores que más motivan a los votantes en las elecciones en Perú
+7 junio 2026
+Cómo la luz está empezando a invadir uno de los lugares más oscuros de la Tierra
+6 junio 2026
+Las denuncias por la falta de protección a las mujeres en Argentina tras el brutal asesinato de Agostina Vega
+5 junio 2026
+Los 4 de Guayaquil: la histórica disculpa de un alto cargo militar de Ecuador por la desaparición y muerte de cuatro menores afrodescendientes en 2024
+5 junio 2026
+Qué supone para Cuba la retirada de las principales multinacionales hoteleras que operaban en el país
+4 junio 2026
+Por qué Venezuela llegó a tener uranio altamente enriquecido y cómo fue la reciente operación secreta para entregárselo a EE.UU.
+3 junio 2026
+Las razones de Meliá, Iberostar y Blue Diamond, las mayores cadenas hoteleras de Cuba, para cesar operaciones en la isla "con efecto inmediato"
+3 junio 2026
+"Es un honor darle mi apoyo": el polémico respaldo de Trump a Abelardo de la Espriella de cara a la segunda vuelta de las presidenciales en Colombia
+3 junio 2026
+"La primera innovación para partos desde los años 50": el revolucionario dispositivo creado por un mecánico argentino que se empezó a usar en Europa
+2 junio 2026
+El estremecedor caso de Agostina Vega, la adolescente de 14 años que fue asesinada y descuartizada en Argentina
+2 junio 2026
+Por qué Iván Cepeda denuncia que el gobierno de Ecuador interfirió en las elecciones de Colombia
+1 junio 2026
+Qué necesitan De la Espriella y Cepeda para ganar en segunda vuelta y convertirse en presidente de Colombia
+1 junio 2026
+5 gráficos que muestran la Colombia que heredará el próximo presidente
+1 junio 2026
+Quién es Abelardo de la Espriella, el empresario que promete gobernar Colombia con "mano de hierro" inspirado en Bukele y Milei
+1 junio 2026
+Quién es Iván Cepeda, el filósofo cuyo padre fue asesinado en un crimen de Estado y ahora busca continuar la senda de Petro en Colombia
+31 mayo 2026
+Muere el líder indígena Brooklyn Rivera que ingresó en un hospital tras estar detenido en Nicaragua desde 2023
+31 mayo 2026
+Quiénes son los principales candidatos para presidir Colombia y suceder a Petro
+31 mayo 2026
+Cómo operan el Primer Comando de la Capital y el Comando Vermelho, los poderosos grupos criminales de Brasil designados como terroristas por EE.UU.
+29 mayo 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3cc/live/bdf230e0-5d57-11f1-a655-79fc8cc9f708.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/def3/live/07e81610-5c22-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2010/live/c1f712d0-5ec1-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e193/live/e3914bf0-5f3d-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc3f/live/6dc8de20-59fb-11f1-861d-1fece425dd06.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d52/live/663bce20-653a-11f1-8930-2fc51b460c39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80cf/live/84e233c0-5962-11f1-b1de-0d5db00809e5.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e61/live/de5198a0-610b-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7ba/live/f60356e0-5e73-11f1-9bb7-93b44936b5cf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aee4/live/4946ef20-5ef5-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc08/live/ce88a2e0-5b6d-11f1-a914-b7de1b16af02.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e53a/live/e26c5150-5fa8-11f1-af92-19e0296632ef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3eeb/live/66783610-6325-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c48/live/490cc1a0-396c-11f1-a650-6399b8700755.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec0b/live/89e98ae0-6109-11f1-9134-bfd933b9750c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0af/live/c023c530-5dcb-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5a4/live/f8998bb0-4e18-11f1-823b-0da99605cfd0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6ab/live/1d6586a0-60c6-11f1-80e9-dd3de3da8ef3.png.webp
+  ... and 5 more

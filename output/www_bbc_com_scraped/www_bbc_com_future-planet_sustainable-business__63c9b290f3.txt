@@ -1,0 +1,26 @@
+URL        : https://www.bbc.com/future-planet/sustainable-business
+TITLE      : BBC Earth | Sustainable Business
+SCRAPED    : 2026-06-11T15:25:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (287 words, 1 lines)
+MEDIA      : 11 images
+────────────────────────────────────────────────────────────
+
+Sustainable BusinessEveryday EVs are taking a page from Formula EThe common electric vehicle doesn't need to hit lightning speed – but Formula E race cars could usher in a new era for all.See moreGreen TechRoute change for 10 new electric buses Double-decker buses are set to operate on a different route from what was announced last year.Council invests £3.4m in electric bus expansionThe funding will upgrade infrastructure to support up to 77 new zero-emission buses.The most innovative new cars unveiled at Beijing Auto Show 2026At the world's biggest auto show, China reveals what the future of driving would look like.What it's like to drive Route 66 in an EVAs Route 66 turns 100, a growing charger network is making the Mother Road drivable by EV. But does the classic American road trip still feel the same without petrol?Latest newsViews sought on future plans for Alderney's watersCan a 'secret sauce' help store renewable energy?Sadness as airport shuts to make way for gigaparkPlans lodged for major wind farm's onshore facilitiesPlanning laws 'undermine democracy' claim villagers Thoughtful TravelAmericans are rethinking the 'big summer getaway'. Where are they going?Rising costs, fuel volatility and global uncertainty aren't stopping Americans from travelling this summer – but they are changing what feels worth the money.See moreWatchInside India’s lab-grown diamond industryWhat if there was a more sustainable way to produce diamonds?Sustainable businessSweden’s innovative solution to powering electric carsElectric roads that charge vehicles as they drive could soon be a reality.Sustainable businessThe spongy creatures cleaning Zanzibar's oceansAs ocean temperatures rise, women in Zanzibar turn to natural sea sponge farming to stay afloat.Sustainable businessHeating homes using abandoned coal minesOld coal mines across the world are being dusted off and repurposed to heat homes, offices, and more.Sustainable business
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ngf2bt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gcbp1f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2201/live/db6a2230-5e70-11f1-b682-cf91850925ea.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhs7xd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gb2q9t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nm705f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8317/live/3ea6b3e0-5dcc-11f1-ad28-eda8e494639c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fbt4ch.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gjtpt1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hrdsz0.jpg.webp

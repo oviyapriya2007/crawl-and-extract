@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/culture/books
+TITLE      : BBC Culture | Books
+SCRAPED    : 2026-06-11T15:31:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (237 words, 1 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+BooksAuthor honoured with Caribbean literature prizeTessa McWatt, whose book is inspired by her mother, describes her as her "heart's inspiration".See moreMore headlinesOverdue library book returned almost 77 years lateThe book, due back in 1949, is found in an attic and is finally available to be borrowed again.Romantasy book club helping rural readers connectReaders are sharing their love of dragons, faeries and witches in a book club sparked by the genre.Oscar-nominated Persepolis author Marjane Satrapi dies aged 56The French-Iranian author and illustrator was known for her graphic novel series and Oscar-nominated film.Children's reading festival returns to cityThe Big Malarkey Festival will see authors, artists and musicians gather at Hull's East Park.WAtchJohn Grisham on why he still writes as trends shiftThe bestselling author on what new data reveals about America’s steep decline in reading for pleasure.BooksWhy Cher has waited until now to write her memoirCher explains why she has finally written her memoir and who it's for.BooksStriking images of women in the Black Panther PartyStephen Shames' photography offers a radically new and candid picture of the militant black power organisation.BooksBraille: What is it like to read without sight?What happens to our brains when we learn to read Braille?BooksInside the abandoned city of ancient librariesThe African town of Chinguetti is home to a large collection of forgotten ancient books. BooksHow paper is making a comebackAs the world goes digital, paper might seem increasingly obsolete – but it is anything but.Books
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dyz4m6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a3f6/live/5f5bc8e0-60d4-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5348/live/80618100-63ff-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k7w1d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07phpmj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hdsr71.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08zg8xh.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1fc2/live/dc4c23f0-5e53-11f1-a8d1-c3a6936cb189.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/91ee/live/290a58d0-5ffb-11f1-8fb5-d943e40a1a99.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b52f/live/ad4cc490-6440-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mjb86r.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

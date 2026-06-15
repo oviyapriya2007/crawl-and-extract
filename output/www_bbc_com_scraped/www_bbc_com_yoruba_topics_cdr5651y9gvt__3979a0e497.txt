@@ -1,0 +1,114 @@
+URL        : https://www.bbc.com/yoruba/topics/cdr5651y9gvt
+TITLE      : Iwa Ijẹkujẹ - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (509 words, 79 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ìròyìn
+Wò
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Iwa Ijẹkujẹ
+Ìdí tí ilé ẹjọ́ fi ní ₦110bn tílé aṣòfin àpapọ̀ fi ra ọkọ̀ ayọ́kẹ́lẹ́, pín fún àjẹmọ́nú wọn, lòdì sófin
+8 Òkùdu 2026
+Kóòtù sọ Blessing CEO sí àhámọ́, fún ẹ̀sùn lílu jìbìtì N36m
+15 Èbibi 2026
+EFCC kéde wíwá Sadiya Farouq, mínísítà tẹ́lẹ̀ fún ètò ìbojú-àánú wo aráàlú
+10 Èbibi 2026
+Àbọ̀ ìwádìí EFCC rèé lórí Pasitọ Jerry Eze tó ní òjò Dọ́là àti Pọ́ùn ń rọ̀ sínú àkáǹtì rẹ̀ fún oṣù mẹ́fà
+1 Èbibi 2026
+Akẹ́kọ̀ọ́ ní òun gba máàkì 394 nínú 400 ní ìdánwò UTME, ṣe tòótọ́ọ́ ni àbí òfegè? Ohun tí a mọ̀ réè
+29 Ìgbé 2026
+Ta ni Halimat Tejuosho, gbajúmọ̀ oníṣòwò tí EFCC kéde pé òun ń wá?
+29 Ìgbé 2026
+Ìdí mẹ́rin rèé táwọn ibùdó ìfọporọ̀bì Naijiria kò fi lè ṣiṣẹ́ láéláé - Obasanjo ṣàlàyé
+28 Ìgbé 2026
+Ilé ẹjọ́ gbẹ́sẹ̀ lé ilẹ̀, ilé ìtura, àtàwọn dúkìá míì tí wọ́n ní pásítọ̀ fi ọ̀nà èrú kó jọ
+4 Ìgbé 2026
+ICPC tú El-Rufai sílẹ̀ lẹ́yìn tó pàdánù ìyá rẹ̀
+28 Ẹrẹ̀nà 2026
+Àwọn ẹlẹ́rìí EFCC sọ fún ilé ẹjọ́ bí ọ̀pọ̀ mílíọ̀nù ṣe wọ akoto owó tó nííṣe pẹ̀lú Malami
+18 Ẹrẹ̀nà 2026
+Aṣọ́bodè méjì tó fìbọn lé awakọ̀ kiri lójú pópó l‘Osun, títí tó fi kú, kó sí gbaga
+17 Ẹrẹ̀nà 2026
+Wo àwọn olóṣèlú tí ìjọba Tinubu ti fẹ̀sùn kíkó owó Naijiria sápò kan
+20 Èrèlè 2026
+Nàìjíríà gba ipò 36 nínú àwọn orílẹ̀ èdè tí ìwà àjẹbánu ti gbilẹ̀ julọ lágbàáyé
+16 Èrèlè 2026
+Ilé ẹjọ́ nỉ Eko sọ ọmọ ilẹ̀ China méjì sẹ́wọ̀n fún jìbìtì orí ayélujára
+13 Èrèlè 2026
+Gbas-gbos ní ìpínlẹ̀ Rivers àti àtunbọ̀tán òṣèlú bàbá ìsàlẹ̀ nínú òṣèlú Nàìjíríà
+12 Sẹ́rẹ́ 2026
+1:06
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,06
+10 Òkùdu 2026
+Ìdí rèé tí Abubakar Malami agbẹjọ́rò àgbà Naijiria tẹ́lẹ̀ yóò fi ṣọdún tuntun lọ́gbà ẹ̀wọ̀n Kuje
+31 Ọ̀pẹ̀̀ 2025
+Ayédèrú òṣìṣẹ́ aṣọ́bodè lu Soun Ogbomoso ní jìbìtì N39.5m, ọ̀rọ̀ di tilé ẹjọ́
+27 Ọ̀pẹ̀̀ 2025
+Ìjà àgbà méjì bẹ̀rẹ̀ láàrin Abubakar Malami àti EFCC, bó ṣe ń jẹ́jọ́ ẹ̀sùn kíkó dúkìá tó tó N212bn lọ́nà èrú jọ
+25 Ọ̀pẹ̀̀ 2025
+Ọwọ́ EFCC tẹ afurasí babaláwo márùn-ún, ká ayédèrú owó $3.4m àti €280,000 mọ́ wọn lọ́wọ́ ní ìpínlẹ̀ Osun àti Eko
+18 Ọ̀pẹ̀̀ 2025
+Primate Ayodele fèsì lórí ẹ̀sùn gbájúẹ̀ ₦150m tí Adebayo Adelabu fi kàn án
+13 Ọ̀pẹ̀̀ 2025
+Wo àwọn mínísítà tó bá Buhari ṣiṣẹ́ tó ń jẹ́jọ́ lọ́dọ̀ EFCC fẹ́sùn ìwà àjẹbánu
+11 Ọ̀pẹ̀̀ 2025
+Wo kókó ẹ̀sùn tí EFCC kà si ọrùn gómìnà àná ní Bayelsa, Timipre Sylva, tí wọn fi kéde pé wọ́n ń wá a
+11 Bélú 2025
+Ní ọjọ́ tí mo gba ọ̀pá àṣẹ Ọba ìlú Eko, ni mo ṣàdúrà pé kí Tinubu di ààrẹ Nàìjíríà - Ọba Akiolu
+11 Bélú 2025
+Page
+1
+nínú
+17
+1
+2
+3
+4
+5
+6
+7
+17
+Tókàn
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e631/live/9711d560-4219-11f1-9f6b-f30e77ac4088.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc30/live/7736b7a0-2ef3-11ef-90be-b75b34b0bbb2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1d4/live/381f5360-d7a8-11f0-bf05-37b041a8b11a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3745/live/50759cc0-e62c-11f0-8290-291e53bc4fb1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe27/live/3a19cb70-6e0b-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0bce/live/538b3170-2f7b-11f1-a6f5-1188a52986a4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/caf6/live/17bdacf0-432a-11f1-b55a-69833a1ab7a9.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.topics.cdr5651y9gvt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acdr5651y9gvt]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Iwa%2520Ij%E1%BA%B9kuj%E1%BA%B9]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/66e6/live/214fc290-dc13-11f0-8b18-cf73a8501a17.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/40a3/live/b90a3fc0-6331-11f1-8268-5574e824c854.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee0a/live/3897fb10-2a84-11f1-a79a-77e93010d956.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3638/live/887c8690-5064-11f1-b5fd-657572a40ad0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1ed/live/ddb8d200-22b8-11f1-a79a-77e93010d956.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de68/live/cc048d40-e1a1-11f0-a688-9178ad3e6963.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e52/live/f743eff0-e26e-11f0-a4f0-f9cf84d7fed7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e5f/live/55b96970-bee8-11f0-be99-cdec06ec7ca9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d6f/live/d838c210-4bdd-11f1-be41-a5619e425abe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d76/live/3d784fa0-4239-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3db1/live/504c57d0-d69f-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1dc2/live/a8facbd0-21e2-11f1-934f-036468834728.png.webp
+  ... and 5 more

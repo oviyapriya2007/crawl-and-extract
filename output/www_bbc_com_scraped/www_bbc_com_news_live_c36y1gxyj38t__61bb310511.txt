@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/news/live/c36y1gxyj38t
+TITLE      : Keir Starmer and Kemi Badenoch clash over defence spending at PMQs - BBC News
+SCRAPED    : 2026-06-11T14:59:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (311 words, 10 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+Starmer and Badenoch clash over defence spending at PMQspublished at 13:19 BST 10 Junepublished at 17:49 10 June
+That's all from Prime Minister's Questions for today, where delays to the government's defence investment plan was the main area of opposition scrutiny. Here's what happened:
+- Starmer opened PMQs by saying people were "rightly sickened" by Monday's knife attack in Belfast, adding that the "violence and arson that followed are totally unjustified"
+- Badenoch said the scenes of disorder there were "deeply, deeply disturbing", adding that "people have a right to be angry... but no one has a right to burn families out of their homes or to burn public property and attack the police"
+- The opposition leader then focused her questions on defence - asking why the delayed defence investment plan has not been published yet and accusing Starmer of "dithering"
+- Starmer said it would be published before the Nato summit in July and they want to "get this right", accusing the Tories of having cut defence spending while in government and saying Labour is increasing it
+- Badenoch asked Starmer if he would raise taxes to pay for it - Starmer did not directly say, but said he would take no lectures from the Conservatives on the economy accusing them of having "crashed" it
+- Lib Dem leader Ed Davey also tried to pin Starmer down on how the spending would be funded, asking about possible cuts to the NHS - Starmer wouldn't be drawn on that, saying only he would "take the necessary measures to defend our country"
+- Davey also asked about the role of social media platforms in the disorder in Belfast, with Starmer pledging to "crack down on anyone who is fuelling this division"
+We're ending our live coverage now - you can follow the latest from Belfast in our other live page here.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/b5c28cd7-c57d-4641-84d1-ef2a62562c54.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/a202f202-304c-41b2-bf15-63ee28f20b32.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/e9a5fa20-037b-4a40-809f-d97d29cdde5b.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/ba78ee80-98cb-44a8-833b-1dedcec33cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b6be/live/b9937a90-64be-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8307/live/1a9d05c0-64c1-11f1-8546-8f19e4fe30f4.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/news/incident-types/light-mode/bbc-verify.71bca62fc4.svg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr370f.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/285b/live/48058280-64a8-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/128/cpsprodpb//vivo/live/images/2023/11/15/b9eb2a7b-b156-46ad-b4fa-fb47dc1b0972.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/8776c632-5e97-4ee9-8e22-609f6c2e1774.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/90f30314-faeb-4bf2-81e5-c75f75ef1c32.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr1skf.jpg
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e82f/live/072f2f60-64bf-11f1-8f51-b550443b533b.png

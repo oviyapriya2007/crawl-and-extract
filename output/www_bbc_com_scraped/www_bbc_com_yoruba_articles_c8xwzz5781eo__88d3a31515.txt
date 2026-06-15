@@ -1,0 +1,104 @@
+URL        : https://www.bbc.com/yoruba/articles/c8xwzz5781eo
+TITLE      : Bọ́ọ̀lù tó ní ìmọ̀ ẹ̀rọ AI nínú làwọn agbábọ́ọ̀lù yóò lò níbi ife ẹ̀yẹ àgbáyé 2026 - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:51:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1723 words, 69 lines)
+MEDIA      : 34 images
+────────────────────────────────────────────────────────────
+
+Bọ́ọ̀lù tó ní ìmọ̀ ẹ̀rọ AI nínú làwọn agbábọ́ọ̀lù yóò lò níbi ife ẹ̀yẹ àgbáyé 2026
+- Author, Ousmane Badiane
+- Role, Digital Journalist BBC Afrique
+- Published
+- Ìye àkókó tí a fi kà á: Ìṣẹ́jú 8
+Bi eeyan ba kọkọ wo o, Trionda, iyẹn bọọlu ti wọn yoo gba nibi idije Ife Ẹyẹ Agbaye ọdun 2026 yii, dabii awọn bọọlu ẹgbẹ rẹ lasan. Amọ labẹ rẹ ni imọ ẹrọ to le mu ayipada tuntun de ba itan idije Ife Ẹyẹ Agbaye wa.
+Bọọlu ti wọn ti fi aṣẹ gbe kalẹ pe oun ni wọn yoo gba nibi idije Ife Ẹyẹ Agbaye ọdun 2026 yii ti wọn n pe ni Trionda, ni akọkọ iru rẹ ti wọn yoo ṣe to mu imọ ẹrọ AI sunmọ awọn agbabọọlu timọtimọ, atẹlẹsẹ awọn agbabọọlu naa lo wa.
+Ileeṣẹ Adidas lo gbe e kalẹ, o ni kinni kan to n ṣe odiwọn bo ṣe n yi rondo si, ati eyi ti yoo ṣe onka iṣẹ to n lọ lara rẹ ni ida ẹẹdẹgbẹta laaarin iṣẹju kan (500 data points per second). Gbogbo bi wọn ba ṣe n gba a sira wọn ati bi wọn ṣe n gba a ni ti oloke, pẹlu bo ba ṣe n lọ silẹ si ni onka rẹ n foju han lai ruju rara.
+Erongba to wa nidii eyi naa ko ruju rara: lati fun awọn rẹfiri ati ẹrọ fidio lanfaani lati ri ohun to ba n ṣẹlẹ laaarin awon agbabọọlu ati bọọlu ti won n gba lorii papa lẹsẹkẹsẹ ni.
+Imọ ẹrọ to wa lara bọọlu yii ki i ṣe pe o fi gbogbo ara jẹ tuntun. Wọn ti kọkọ ṣafihan rẹ nibi idije Ife Ẹyẹ Agbaye ọdun 2022, ni Qatar, pẹlu bọọlu Al Rihla. Ṣugbọn Adidas loun ti tẹsiwaju ninu iṣẹ bọọlu Trionda yii ju ti tẹlẹ lọ.
+Ninu atẹjade kan, ileeṣẹ to n pese awọn irinṣẹ nilẹ Germany yii ṣalaye pe irinṣẹ IMU to wa nibẹ ni oun ti gbe sinu ọkan lara ẹka bọọlu naa, pẹlu lilo ilana tuntun.
+Wọn ni eyi wa fun lati jẹ ko duro digbi, ko si ma yẹ nigba ti wọn ba gba a si ofurufu. Kika ohun to n ṣẹlẹ silẹ ko din ni ẹẹdẹgbẹta laarin iṣẹju aaya kan bi wọn ṣe sọ, ṣugbọn yoo ka a lọgan lai ṣe aṣiṣe.
+Fun ajọ FIFA, atinuda tuntun yii jẹ ọna kan to gbooro lati sọ iṣẹ rẹfiri di ohun ọtun pẹlu onka ti ko ruju. Ajọ to n ri si ọrọ bọọlu yii sọ pe oun gbagbọ pe eyi yoo mu ki igba ti agbabọọlu kan fi ọwọ kan bọọlu han, o si ṣe pataki to ba di ti pe wọn fẹẹ pinnu bọọlu to bọ si ẹyin agbo.
+Ife Ẹyẹ Agbaye ti ọdun 2026 yii, ti United States, Canada ati Mexico yoo gba alejo rẹ ki i ṣe pe o tobi ju ninu itan nikan, ti ikọ mejidinlgoji (48) n kopa ninu rẹ, amọ o tun le jẹ ibẹrẹ lilo imọ ẹrọ AI lagboo bọọlu afẹsẹgba lagbaaye.
+Lẹyin ti wọn bẹrẹ si i lo imọ ẹrọ lati mọ aala oju ile ati ti fidio ti a mọ si VAR, pẹlu eyi ti wọn n pe ni ''semi-automatic offside'', FIFA ti n gbe ara le akojọpọ awọn ẹrọ to n ṣe onka bayii, pẹlu kamẹra ayaworan ti yoo tun maa ṣe akọsilẹ bi ere bọọlu ṣe n lọ, kawọn rẹfiri le tete ṣe ipinnu to gunrege lai ni abawọn kankan.
+Lara awọn ọgbọn inu to ṣee gboriyin fun ni Trionda, bọọlu ti wọn yoo fi gba Ife Ẹyẹ Agbaye nibi idije naa.
+Ilana imọ ẹrọ tuntun to yi eré pada
+Nigba ti agbabọọlu kan ba gba a si ẹnikeji, to fọwọ kan bọọlu tabi to gbe e gba ibomi-in, lọgan ni wọn yoo ti tẹ ẹ soju opo fidio ti yoo gbe e jade.
+Bẹẹ ni bọọlu yii di orisun iroyin ati ikede, to si le ran ohun ti kamẹra ka silẹ lorii papa lọwọ.
+Ti a ba fi oju inu wo o, imọ ẹrọ ti wọn ṣe sinuu bọọlu yii fun un ni anfaani lati sọ ohun to ba kiyesi lẹsẹkẹsẹ, laaarin ibi ti nnkan ohun ti n ṣẹlẹ, yoo sọ asiko pato ti agbabọọlu fọwọ kan an.
+Bawọn to gbe e kalẹ ṣe sọ, yoo tun tete maa ri awọn ibi kọlọfin ti bọọlu ba gba, eyi ti oju lasan le ma ri i.
+Ilana yii tun n ṣeranwọ lati mọ awọn ohun to ba ṣoro lati fidi ẹ mulẹ lati ibi aworan fidio nikan. Gẹgẹ bi wọn ṣe ṣe bọọlu naa, riri nnkan lai ruju yii yoo mu otitọ ati okodoro han ninu iṣẹ awọn rẹfiri.
+Yatọ si imọ ẹrọ to ko sinu, Trionda tun yatọ pẹlu bo ṣe ni atẹ mẹrin to n gba ooru mọra ti wọn ti jó mọ ara rẹ wa, iru rẹ ko pọ ninu idije Ife Ẹyẹ Agbaye gẹgẹ bi FIFA ṣe wi.
+Wọn ni awọn atẹ bọọlu naa wa fun ko duro rẹgi bi wọn ba gba a soke, ati bi wọn ba dari rẹ gba ibo mi-in lọ.
+Iranlọwọ fun idajọ ti ko ṣègbè
+Ninu awọn idije agbaye to ti kọja lọ, wọn ti lo awon nnkan elo to jọ bayii ri lati ran awọn rẹfiri lọwọ. Ṣugbọn ti Trionda yii tun gbe igbesẹ kan tayọ tawọn iṣaaju. Eyi ri bẹẹ pẹlu bo ṣe ni irinṣẹ to le tete ka ohun to n lọ silẹ ti yoo si gbe e jade.
+Fun awọn rẹfiri to n lo fidio, bọọlu ti di afikun ọna lati mọ ohun to n lọ, to n kun awọn aworan ti wọn ba ya lọwọ pẹlu ọpọ kamẹra to wa ni papa iṣere.
+Koko rẹ naa ni lati din aṣiṣe awọn rẹfiri ku, ki ipinnu ṣiṣẹ si ya kankan.
+Yatọ si tawọn rẹfiri, Trionda tun le yi oju ti kaluku fi n wo idije pada. Awọn ohun ti wọn ba ko jọ lorii papa yoo tete di mimọ.
+Fun awọn akọnimọọgba, awoye ati awọn to n ṣiṣẹ iwadii lorii ere idaraya, ohun ti wọn ba mu jade bii akọsilẹ yii yoo ṣe iranwọ lati mọ bi agbabọọlu kan ṣe kopa si, ati ọgbọn inu ti wọn ba lo lorii papa.
+Ni ipari, wọn le ṣeranwọ fun ẹkọ nipa bọọlu gbigba, yoo si tun ran agbabọọlu kọọkan ati apapọ wọn lọwọ nipa ṣiṣẹ daadaa si i ninu ere naa.
+Amọ imọ ẹrọ to de yii tun ni awọn ibeere kan to mu lọwọ lati wa esi si. Fun igba wo ni imọ ẹrọ yoo lọwọ si ere idaraya tawọn eeyan n fi ọpọlọ tu da?
+Ohun kan tawọn eeyan n sọrọ le lori nipa fidio to n ka ohun to ba ṣẹlẹ lorii papa silẹ 'Video Assistant Refereeing' (VAR) ni pe oju ti kaluku fi n wo o ko jọra wọn, o si n mu iyapa ẹnu wa lawujọ ere bọọlu afẹsẹgba.
+Bi ayipada ṣe ti ba awọn bọọlu ti wọn lo nibi Ife Ẹyẹ Agbaye lati 2002
+Awọn bọọlu ti won ti lo fun idije Ife Ẹyẹ Agbaye lati ọdun diẹ sẹyin n jẹ kawọn to n ṣe wọn maa gbe imọ otun jade lori rẹ si i ni.
+2002: Fevernova (South Korea-Japan)
+Bọọlu yii ti wọn pe ni Fevernova ni wọn fi awọ dudu ati funfun dara si. Bo ṣe rẹwa naa ni wọn fi ṣapejuwe idanimọ Asia nibi idije naa.
+Irisi: O ni atẹ mẹtalelọgbọn ti wọn ṣe mọ ọn.
+Atinuda: Fukẹfukẹ to n mu ko rọrun lati fọwọ kan, sare tete.
+2006: Teamgeist (Germany)
+Ayipada imọ ẹrọ to ju ti iṣaaju lọ.
+Irisi: Atẹ mẹrinla pere ni wọn ṣe mọ ọn.
+Atinuda: o n dan ju ti akọkọ, o si ri rondo, o n jẹ ko rọrun lati ma ṣe tase ibi ti wọn ba gba a si.
+2010: Jabulani (South Africa)
+Eyi lo fẹrẹ jẹ bọọlu ti awuyewuye tori rẹ waye ju ninu itan igbalode bọọlu.
+Irisi: Atẹ mẹjọ pere lo ni.
+Atinuda: o ṣe e gba soke ko duro digbi, o si ṣee sun si igun.
+Ọpọ amule atawọn agbabọọlu ni wọn sọrọ nipa bo ṣe n yi, wọn ni awọn ko le sọ pe ibi bayii ni yoo balẹ si tabi gba lọ.
+2014: Brazuca (Brazil)
+Wọn gbe e kalẹ lẹyin ayẹwo finni-finni latọdọ awọn akọṣẹmọṣẹ agbabọọlu
+Irisi: Atẹ mẹfa to jọ ara wọn.
+Atinuda: o yara kankan lofurufu, o si ṣee dari kia.
+Kari aye ni wọn ti n gboriyin fun un, dipo Jabulani.
+2018: Telstar 18 (Russia)
+Wọn pada si aye orukọ to ni itumọ kan si ọpọ eeyan;Telstar.
+Irisi: Atẹ mẹfa.
+Koko atinuda rẹ: wọn fi kinni kekere kan ti wọn pe ni "NFC chip" sinu rẹ, eyi to jẹ ko ṣee ṣe fun awọn to waa ṣatilẹyin nibi ti wọn ti n woran lati maa nipa lilo foonu.
+2022: Al Rihla (Qatar)
+Eyi ni bọọlu to ya kankan ju ti wọn lo ri ni idije Ife Ẹyẹ Agbaye, gẹgẹ bi Adidas ṣe sọ.
+Irisi: Atẹ ogun.
+Atinuda: Wọn fi irinṣẹ IMU to n gbe ohun to ba n ṣẹlẹ jade lasiko si i, o si le mọ bọọlu to ba bọ si ẹyin agbo papa iṣere lọ.
+2026: Trionda (United States, Canada, Mexico)
+Eyi ni tuntun to de wayi.
+O ni amuyẹ ara ọtọ lai wuwo rara.
+Atinuda: o le pin ẹẹdẹgbẹta isọri ohun to n ṣẹlẹ laaarin iṣeju perete kan, o si tun fi aaye gba imọ ẹrọ AI ati fidio ayaworan to n ṣeranlọwọ.
+Ni ida kan ninu mẹrin sẹnturi, awọn bọọlu ti wọn n lo ni Idije Ife Ẹyẹ Agbaye ti kuro ni nnkan iṣere lasan, o ti yipada si imọ ẹrọ to le pese alaye ti yoo si tun gbe e jade loju ẹsẹ.
+Ikọọkan idije Ife Ẹyẹ Agbaye ti fi idagbasoke tiẹ han, nigba mi-in wọn yoo gba oriyin, igba mi-in si wa ti yoo ba ariyanjiyan de, bawọn to n ṣe bọọlu naa ṣe n mu tuntun jade siwaju si i.
+Pẹlu awọn bọọlu asiko yii to n gbe ohun to n ṣẹlẹ jade kia, o jọ pe aṣeyọri to lọọrin ti waye. Ife Ẹyẹ Agbaye ti 2026 yii, Trionda, ṣafihan bi ayipada ṣe ti ba de to .
+Bẹẹ ni ohun gbogbo n tọka si pe imọ tuntun ko duro: awọn ọdun to n bẹ niwaju tun le mu tuntun to tun le ju ti asiko yii lọ jade, ti yoo maa fun imọ ẹrọ atinuda ni igbega labala bọọlu afẹsẹgba.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b6b2/live/57b21340-5de8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/38eb/live/217669b0-543e-11f1-be9a-315565996c62.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.c8xwzz5781eo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac8xwzz5781eo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[B%E1%BB%8D%CC%81%E1%BB%8D%CC%80l%C3%B9%2520t%C3%B3%2520n%C3%AD%2520%C3%ACm%E1%BB%8D%CC%80%2520%E1%BA%B9%CC%80r%E1%BB%8D%2520AI%2520n%C3%ADn%C3%BA%2520l%C3%A0w%E1%BB%8Dn%2520agb%C3%A1b%E1%BB%8D%CC%81%E1%BB%8D%CC%80l%C3%B9%2520y%C3%B3%C3%B2%2520l%C3%B2%2520n%C3%ADbi%2520ife%2520%E1%BA%B9%CC%80y%E1%BA%B9%2520%C3%A0gb%C3%A1y%C3%A9%25202026]&amp;x11=[2026-06-03T12%3A53%3A03.504Z]&amp;x12=[2026-06-03T12%3A53%3A03.504Z]&amp;x13=[Sport~Fifa~Football~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~82660f42-77a5-414f-a7a7-586b1c3b7d79~ba6e1118-f874-054e-b159-b797c16e9250~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Sport~Fifa~Football~2026%2BFIFA%2BWorld%2BCup]
+  ... and 14 more

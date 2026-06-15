@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/polska/topics/cwyn8ejnnm8t
+TITLE      : Wielka Brytania - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (367 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona bieżąca,
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Strona bieżąca,
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Wielka Brytania
+Pokrzywdzona przez Epsteina: jadłam kolację w pałacowym apartamencie Andrzeja
+9 czerwca 2026
+Służby wywiadowcze pięciu państw ostrzegają przed chińskimi ofertami pracy online
+4 czerwca 2026
+Czy antyrasistowska doktryna doprowadziła do śmierci Henry'ego Nowaka? – pyta brytyjska prasa
+4 czerwca 2026
+Polska i Wielka Brytania podpisują traktat o partnerstwie w dziedzinie bezpieczeństwa i obronności
+27 maja 2026
+Rosja 'nieustannie atakuje' krytyczną infrastrukturę i demokrację – ostrzegają brytyjskie służby specjalne
+27 maja 2026
+Gisèle Pelicot 'głęboko zszokowana' decyzją o nieosadzaniu chłopców w więzieniu w sprawie gwałtu
+26 maja 2026
+Sygnał samolotu RAF z brytyjskim ministrem obrony na pokładzie zakłócony w pobliżu granicy z Rosją
+25 maja 2026
+Książę William sprzedaje 20% majątku księstwa, by sfinansować projekty mieszkaniowe i ochronę przyrody
+19 maja 2026
+Dziesiątki tysięcy ludzi przybywają do Londynu na rywalizujące protesty
+16 maja 2026
+Tłumy witają księżną Walii we Włoszech
+14 maja 2026
+Dlaczego europoseł PiS zapowiada pozew przeciwko Keirowi Starmerowi?
+14 maja 2026
+Brytyjskie wybory lokalne: sukces partii Nigela Farage'a i Zielonych. Keir Starmer pod presją
+9 maja 2026
+Księżna Walii wznawia zagraniczne podróże wizytą we Włoszech
+6 maja 2026
+Stopień zagrożenia terrorystycznego w Wielkiej Brytanii podniesiony do 'poważnego'
+1 maja 2026
+Trump i król Karol III są dalekimi kuzynami – podają brytyjskie media
+1 maja 2026
+Jak przestępstwo, do którego nigdy nie doszło, wywołało antyimigracyjne protesty
+29 kwietnia 2026
+BBC ujawnia: Epstein ukrywał wykorzystywane ofiary w londyńskich mieszkaniach
+25 kwietnia 2026
+Jak odbudować swoje życie po małżeństwie z oszustem?
+19 kwietnia 2026
+Śledztwo BBC: radcy prawni pomagają migrantom udawać osoby homoseksualne, by dostać azyl
+16 kwietnia 2026
+Były szef NATO ostrzega: bezpieczeństwo narodowe Wielkiej Brytanii jest 'zagrożone'
+15 kwietnia 2026
+'Okazjonalny' złodziej trafia do więzienia za kradzież przedmiotów Fabergé wartych 2,2 mln funtów
+12 kwietnia 2026
+Wielka Brytania oskarża Rosję o tajną operację okrętów podwodnych nad kablami i rurociągami
+10 kwietnia 2026
+Pastorka oskarżona po tym, jak mężczyzna utonął podczas chrztu
+10 kwietnia 2026
+Kontrowersyjny raper Kanye West z zakazem wjazdu do Wielkiej Brytanii
+8 kwietnia 2026
+Strona
+1
+z
+5
+1
+2
+3
+4
+5
+Następna
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9df/live/46511960-5f92-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/696a/live/61cc4550-59d1-11f1-a86d-8bf9558fa476.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4453/live/8055c300-52ad-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a633/live/60b060e0-3378-11f1-98b1-a33d5d12908a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/45da/live/271e4090-32a6-11f1-b4da-a3b95db80b81.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d35/live/608b4310-4547-11f1-8ea3-630273c214ab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d071/live/bf2ed390-388c-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d251/live/db99cf50-512b-11f1-a5d4-1388da3b9f7b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2a4/live/c13a89c0-3726-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/146c/live/ef9788b0-4b92-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d206/live/f3466fa0-4910-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3fe3/live/964d5530-58c8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/efda/live/21104df0-4ee5-11f1-88a2-2b60a3feece0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/84e5/live/ca02cac0-3f20-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0118/live/10a379f0-5954-11f1-a6fa-11d400c73a39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f8d/live/b8a1d650-4ebf-11f1-9755-7313368451f5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c937/live/96065860-5fdf-11f1-a292-23ac7fbac375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c0e7/live/e0975930-37a6-11f1-8bdb-5ddca92c62ab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/168c/live/38e8c2b0-3412-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  ... and 5 more

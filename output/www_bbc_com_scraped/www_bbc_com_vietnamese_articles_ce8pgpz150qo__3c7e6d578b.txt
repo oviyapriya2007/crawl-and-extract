@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/vietnamese/articles/ce8pgpz150qo
+TITLE      : Thảm họa hạt nhân Chernobyl: Chuyện gì đã xảy ra? - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:06
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (226 words, 6 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+Thảm họa hạt nhân Chernobyl: Chuyện gì đã xảy ra?
+40 năm sau vụ nổ hạt nhân tồi tệ nhất thế giới tại Nhà máy Điện hạt nhân Chernobyl, BBC World Service tìm hiểu điều gì đã dẫn tới một trong những thảm họa môi trường do con người gây ra nghiêm trọng nhất trong lịch sử.
+Những sự kiện xảy ra ngày 26/4/1986 đã để lại hậu quả sâu rộng – gây ô nhiễm trên diện rộng tại Ukraine, Belarus và Nga, đồng thời góp phần thúc đẩy sự sụp đổ của Liên Xô.
+Sau 40 năm, phóng viên Jordan Dunbar của BBC trở lại Chernobyl, gặp gỡ những người đã có mặt trong ngày định mệnh đó và chưa từng nói chuyện với truyền thông quốc tế trước đây.
+Trong đó có hai "liquidator" (những người tham gia xử lý hậu quả phóng xạ) được giao nhiệm vụ nguy hiểm là dọn dẹp sau thảm họa hạt nhân, khi họ gặp lại nhau và hồi tưởng những sự kiện phi thường mà mình đã trải qua.
+Trong bộ phim tài liệu này, nhà báo Jordan đặt câu hỏi liệu chúng ta có thể rút ra bài học gì từ những sự kiện ngày hôm đó, đồng thời tìm hiểu lý do vì sao quá nhiều điều đã bị che giấu trong thảm họa Chernobyl.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8550/live/84d41d90-5f42-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee35/live/2c0a8a70-5f40-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/48fb/live/eaf67f90-3a4a-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d408/live/94056a30-64bf-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/D12D/production/_114894535_f9007c0e-c9bc-48a9-abf5-863c62cfed81.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.articles.ce8pgpz150qo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ace8pgpz150qo]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Th%E1%BA%A3m%2520h%E1%BB%8Da%2520h%E1%BA%A1t%2520nh%C3%A2n%2520Chernobyl%3A%2520Chuy%E1%BB%87n%2520g%C3%AC%2520%C4%91%C3%A3%2520x%E1%BA%A3y%2520ra%3F]&amp;x11=[2026-05-21T12%3A14%3A37.320Z]&amp;x12=[2026-05-21T12%3A14%3A37.320Z]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8b/live/a80cfbc0-598d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4931/production/_108173781_p07htwhy-1.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

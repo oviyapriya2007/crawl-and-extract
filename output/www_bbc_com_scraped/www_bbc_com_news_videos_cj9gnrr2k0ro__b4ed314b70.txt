@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/cj9gnrr2k0ro
+TITLE      : Torched homes and vehicles: Destruction after Belfast protests
+SCRAPED    : 2026-06-11T15:01:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (131 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Torched homes and vehicles: Destruction after Belfast unrest
+Violent protests in Belfast saw houses, cars and bins set ablaze on Tuesday evening following a violent knife attack on Monday.
+A 30-year-old Sudanese man, Hadi Alodid, has been charged with attempted murder after a man in his 40s was seriously injured the attack. The victim, named as Stephen Ogilvie, lost his left eye and has damage to his right eye.
+Several families in Belfast have been left homeless following the disorder, with one man, whose home of 13 years was destroyed by fire, said watching it burn down was "a feeling I'll never get over".
+Police and politicians have called for calm, as more officers have been deployed across the city and public transport is closing early in anticipation of further unrest.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f146/live/74ed3c60-2338-11ef-baa7-25d483663b8e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb85/live/8a281790-3e38-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac7c/live/05f88cc0-3820-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a52a/live/dce00ff0-50f4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/core/website/assets/static/news/images/metadata/poster-1024x576.5f404a8b8b.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cde0/live/70549b60-471e-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb3a/live/e7643390-4a0d-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/00e2/live/7b4fbd00-55de-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ab99/live/71b1fd20-3ffa-11f1-a269-2b0eab1d0b0e.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0e12/live/e536adf0-4a49-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fac4/live/1cc635a0-4578-11f1-86ec-5992fe9627d8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e225/live/7bcaf0d0-5f3c-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6f87/live/0048f880-4321-11f1-89cc-ff708b4a3776.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a4c/live/1e2c2570-34e9-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f48d/live/09476830-3ff8-11f1-afbb-e15d65961cef.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c8bc/live/1ed32f10-63f5-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a2b/live/cb031580-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8fc/live/09f1c4c0-43e4-11f1-ab33-71d613cbf6ef.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dc29/live/d40af940-647b-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/future/tags/ancient-history
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:17:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (307 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Ancient history31 May 2026The real story of the Amazon's 'lost city'This sprawling ancient metropolis in the jungle of Ecuador has revealed a unique form of urbanism. The BBC visits the site for the story of this mysterious civilisation.31 May 20269 Apr 2026This metro stop is Ancient Rome's new attractionConstruction on Rome's Metro C has uncovered spectacular Roman ruins, and its new "archaeo-stations" are giving visitors a whole new way to experience the city's ancient past.9 Apr 202618 Mar 2026The ancient wisdom in Ovid's 2,000-year-old talesMetamorphoses, an ancient compendium of Greek myths, has surprising parallels with contemporary concerns, from climate change to gender-based violence.18 Mar 202624 Feb 2026The ancient US discovery predating the pyramidsA series of millennia-old canoes are being unearthed from the bottom of a lake in Wisconsin, spurring a renewed interest in Indigenous culture.24 Feb 20269 Feb 2026The dazzling discovery of Tutankhamun's tombIn a BBC archive clip, archaeologist Howard Carter describes the moment on 12 February 1924 when he and his team became the first people in 3,300 years to meet the Egyptian boy king.9 Feb 202610 Oct 2025Sardinia's sacred Neolithic 'fairy houses'Throughout Sardinia, these newly Unesco-inscribed stone necropolises tell the story of the island's pre-Roman funerary customs. But for locals, they're the enchanted homes of fairies.10 Oct 202517 Sep 2025Our 2,500-year-old mania for personality typesFirst suggested in ancient Greece, the four 'humours' personality types have shaped how we view ourselves for thousands of years – and still look oddly familiar today.17 Sep 20257 Aug 2025People returned to live in Pompeii's ruins, archaeologists sayNew evidence suggests an informal settlement was established after the eruption that buried much of the city. 7 Aug 202511 Jul 2025Italy's sunken city returning from the seaA volcanic eruption sank Aenaria nearly 2,000 years ago. Now, underwater tours and ongoing excavations are bringing Ischia's fascinating history back to the surface.11 Jul 202512
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n79qhh.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np07gg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nc52ww.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lpf1tx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2ty5p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m2z86h.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dac2/live/4228fe70-730c-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m7r7nb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mzb8k4.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

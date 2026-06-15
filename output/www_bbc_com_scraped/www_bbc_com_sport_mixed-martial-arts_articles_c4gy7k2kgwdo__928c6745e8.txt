@@ -1,0 +1,56 @@
+URL        : https://www.bbc.com/sport/mixed-martial-arts/articles/c4gy7k2kgwdo
+TITLE      : UFC White House: Preparations for UFC Freedom 250 - in pictures - BBC Sport
+SCRAPED    : 2026-06-11T15:14:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (210 words, 21 lines)
+MEDIA      : 45 images
+────────────────────────────────────────────────────────────
+
+White House prepares for UFC Freedom 250 - in pictures
+- Published
+Visitors to the White House have been greeted by a much-changed landscape over the past couple of weeks as preparations for UFC Freedom 250 come together.
+On Sunday evening in Washington DC, Illia Topuria will defend his UFC lightweight title against Justin Gaethje on the South Lawn of the historic centre of American power.
+The event marks 250 years of American Independence and also falls on President Donald Trump's 80th birthday.
+Construction on a hulking structure, nicknamed 'the claw', began in May with workers assembling domed arches over a staging area which will become the octagon.
+An unprecedented event has already thrown up countless picture-worthy moments - here are some of the most eye-catching.
+UFC structure towers over White House
+Trump compared structure to Eiffel Tower
+The National Guard are helping with security
+Temporary stands assembled on South Lawn
+Fighters to walk to the octagon from the Oval Office
+Street views of the octagon are restricted
+Topuria and Gaethje headline UFC Freedom 250
+Trump has been teasing plans over recent weeks
+A commemorative belt has been created for the event
+Related topics
+- Published17 May
+- Published28 April 2024
+More MMA from the BBC
+- Published3 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2371/live/a5ad1d30-64da-11f1-aa53-952ce05f4e6c.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 25 more

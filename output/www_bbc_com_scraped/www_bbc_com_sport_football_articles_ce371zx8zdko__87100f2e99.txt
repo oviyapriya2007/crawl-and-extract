@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/sport/football/articles/ce371zx8zdko
+TITLE      : Football gossip: Williams, Martinez, Olise, Ndiaye, Chiesa, Olmo - BBC Sport
+SCRAPED    : 2026-06-11T15:14:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (315 words, 16 lines)
+MEDIA      : 38 images
+────────────────────────────────────────────────────────────
+
+Arsenal in hunt for Williams - Thursday's gossip
+1 of 4
+- Published
+Arsenal keen to sign Athletic Club winger Nico Williams, Juventus open talks with Aston Villa over deal for keeper Emiliano Martinez, while Paris St-Germain target Bayern Munich's Michael Olise.
+Arsenal remain firmly in the hunt to sign Athletic Club and Spain winger Nico Williams, with Liverpool, Manchester City and Manchester United also interested in the 23-year-old. (Teamtalk), external
+Juventus are in talks with Aston Villa to sign their Argentina goalkeeper Emiliano Martinez, 33, who has already agreed personal terms. (Corriere dello Sport - in Italian), external
+Paris St-Germain will to try to sign Bayern Munich's 24-year-old French forward Michael Olise this summer. (L'Equipe - in French), external
+Manchester United are monitoring Everton's 26-year-old Senegal forward Iliman Ndiaye as they look to bolster their squad for a Champions League return next season (Sky Sports), external
+Liverpool are prepared to let Italy forward Federico Chiesa, 28, leave this summer for around £17m, with the player keen on a move back to Serie A. (Caughtoffside), external
+Barcelona are aware of interest from Chelsea and Arsenal in Spain winger Dani Olmo, but will only allow the 28-year-old to leave if their £60m valuation is met. (Fichajes - in Spanish), external
+France forward Mathys Tel, 21, could make a shock switch from Tottenham to Bournemouth this summer. (Teamtalk), external.
+Barcelona intend to sell Spain midfielder Marc Casado to raise money for other signings, with Bayer Leverkusen and Premier League clubs tracking the 22-year-old. (Fichajes - in Spanish), external
+Leeds United want to break their transfer record to sign Ivory Coast defender Ousmane Diomande from Sporting, with an offer of up to £35m and another £8m in add-ons. (Mirror), external
+Crystal Palace are preparing to rival Everton for Middlesbrough's English midfielder Hayden Hackney, 23, this summer with a £20m offer. (Mail), external
+Related topics
+- Published2 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/91b6/live/4a573810-8e3b-11f0-9cf6-cbf3e73ce2b9.jpg
+  ... and 18 more

@@ -1,0 +1,31 @@
+URL        : https://www.bbc.com/sport/cricket/videos/c5yzxp0jzdyo
+TITLE      : Ben Stokes &amp; Gus Atkinson: England cricket need to take accountability - Jonathan Agnew - BBC Sport
+SCRAPED    : 2026-06-11T15:14:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (54 words, 3 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+England need to take accountability after Stokes & Atkinson incident - Agnew
+BBC Sport chief cricket commentator Jonathan Agnew says Ben Stokes and Gus Atkinson's drinking incident in a London nightclub is "not on" and the team has to be accountability over England's drinking culture.
+READ MORE: Stokes and drinking give England another headache
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9e0c/live/6b0845a0-640e-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e3f2/live/144e6ff0-641d-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1ddc/live/e5a77820-64d7-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b38b/live/23e20030-650d-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6857/live/f06b8110-6429-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e326/live/892b0c90-631c-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cea2/live/b41d2bf0-6320-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/47cb/live/9706d3e0-e0a8-11f0-aae2-2191c0e48a3b.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/97e7/live/4ae2a560-da7d-11f0-b67b-690eb873de1b.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ed2/live/9981af90-64d9-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fcb9/live/3af47e10-60fd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/43a4/live/8bfc4be0-6296-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9c90/live/0023c1d0-6321-11f1-8546-8f19e4fe30f4.jpg

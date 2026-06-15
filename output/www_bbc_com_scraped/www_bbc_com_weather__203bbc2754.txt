@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/weather
+TITLE      : BBC Weather - Home
+SCRAPED    : 2026-06-11T15:29:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (226 words, 23 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+BBC Weather
+Forecast for South and Central Asia
+Latest forecast for South and Central Asia
+- Last updated16 hours ago
+Features
+How will the weather affect the opening games of the World Cup?
+Heat, humidity and storms all look set to play their part in making the 2026 World Cup memorable. Simon King outlines the what you can expect weather-wise in the first week of the tournament.
+- Attribution
+- Posted1 hour ago
+June brings more rainfall than all of spring to parts of UK
+Some places have received more rain so far in June than they did for the whole of the spring. Helen Willetts explains why we've seen such a change in our weather.
+- Attribution
+- Posted1 day ago
+Watch: Southern Lights timelapse filmed from space. Video, 00:00:45
+This occurrence of aurora australis, or Southern Lights, was captured by Nasa astronaut Jessica Meir.
+- Attribution
+- Posted2 days ago
+Weather for the week ahead Video, 00:03:29
+How warm is it going to get, and is there a heatwave on the way? Chris Fawkes has the details.
+- Attribution
+- Posted16 hours ago
+Six spectacular night sky events to put in your diary this summer
+From a lunar eclipse to one of the best meteor showers of the calendar year, there are a number of impressive sights to behold in the summer night sky.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6b09/live/8523f140-63e2-11f1-8546-8f19e4fe30f4.jpg
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=unknown&x2=[responsive]&x3=[bbc_website]&x4=[en]&x8=[reverb-3.12.0-nojs]&x11=[weather_gnl]&x12=[weather]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cs_ucfr=0&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cf96/live/b9dbcd80-6366-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5ca9/live/08c076b0-60ee-11f1-acd9-7b559af29f5d.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/weather/small/3-sunny-intervals.d0f9373379.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/weather/small/2-partly-cloudy.74d4f0193f.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/weather/small/7-light-cloud.23357fda8d.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/weather/images/maps/international-globe.3a1c1c8d75.png
+  https://static.files.bbci.co.uk/core/website/assets/static/weather/small/12-light-rain.14dbd06b2e.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/weather/small/15-heavy-rain.f31e1a7ce7.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/weather/small/29-thundery-showers.bffdb400f4.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a036/live/7863cf80-6567-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/77c9/live/069c20e0-64f0-11f1-a1ac-711fb29896f6.jpg

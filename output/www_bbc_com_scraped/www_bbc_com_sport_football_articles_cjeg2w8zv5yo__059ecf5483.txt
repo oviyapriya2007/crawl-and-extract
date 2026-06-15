@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/sport/football/articles/cjeg2w8zv5yo
+TITLE      : Brighton agree £21.5m deal for AIK Stockholm winger Zadok Yohanna - BBC Sport
+SCRAPED    : 2026-06-11T15:50:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (154 words, 7 lines)
+MEDIA      : 36 images
+────────────────────────────────────────────────────────────
+
+Brighton agree £21.5m deal for winger Yohanna
+- Published
+Brighton have agreed to sign winger Zadok Yohanna from AIK Stockholm in a deal worth £21.5m.
+The 18-year-old Nigerian is set to join the Seagulls on a five-year contract in a move which will be finalised when the summer transfer window opens on Monday, 15 June.
+"I'm looking forward to working with Zadok," said Brighton boss Fabian Hurzeler. "Having seen his games and his attributes, he is a player that can impact games in the final third.
+"He's still young, and will need time to adapt to the club and Premier League, but he's an exciting player to watch and he brings the kind of creativity we know our fans will enjoy."
+Yohanna joined AIK Stockholm from the Ikon Allah Football Academy in Nigeria and has five goals and four assists in 18 appearances, external for the Swedish club since he debut in August 2025.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/b7ca/live/a3720630-7aba-11f0-a34f-318be3fb0481.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nrb90d.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nrb53k.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e5/live/38fcf5c0-641c-11f1-b1db-af71d47507d6.png
+  ... and 16 more

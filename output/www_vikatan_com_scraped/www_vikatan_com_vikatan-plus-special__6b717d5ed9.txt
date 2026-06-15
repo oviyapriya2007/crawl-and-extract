@@ -1,0 +1,88 @@
+URL        : https://www.vikatan.com/vikatan-plus-special
+TITLE      : Exclusive Premium Tamil Content &amp; Articles | தமிழ் Premium Content
+SCRAPED    : 2026-06-11T13:41:57
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : medium (177 words, 27 lines)
+MEDIA      : 43 images, 31 videos, 1 iframes
+────────────────────────────────────────────────────────────
+
+Money Management: பட்ஜெட் மட்டும் போதாது - எளிய, ஆனால் உறுதியான பலன் தரம் 10 பணப் பழக்கங்கள்!
+Exclusive: "தி.மு.க-வினரின் மனக்காயங்களை காலம் ஆற்றும்!" - ஆறுதல் சொல்லும் மாணிக்கம் தாகூர்
+அதிக சம்பளம் தேவையில்லை! லைஃப்ஸ்டைலை மாற்றாமல் பணத்தைச் சேமிப்பது எப்படி? 7 எளிய ரகசியங்கள்!
+நண்பனிடம் கடன் வாங்குவதிலும் இவ்வளவு பெரிய சிக்கலா? 100% அபராதத்திலிருந்து தப்பிப்பது எப்படி?
+டைட்டனுக்கே டஃப் கொடுக்கும் 2 தென்னிந்திய நகைப் பங்குகள் - அதுவும் 33% முதல் 63% தள்ளுபடி விலையில்!
+பிரபலங்களின் குரல்
+CJP: போராட்டங்களாக உருவெடுக்கும் இளைஞர்களின் கோபமும், அதிருப்தியும்! இதன் சித்தாந்தம் என்ன?
+ஆர். விஜயசங்கர்
+அன்னா ஹசாரே போராட்டத்துக்குப் பின்னால் RSS இருந்தது... ‘கரப்பான்பூச்சி’க்குப் பின்னாலிருப்பது யார்?
+ஆர். விஜயசங்கர்
+கல்லாதது உலகளவு: ‘வலிமையானவர்கள்’, ‘பெருமைமிக்கவர்கள்’ - திடீரென ஈரானியர்களை ட்ரம்ப் புகழ்ந்தது ஏன்?
+இரா.கண்ணன்
+இளையராஜா சந்திக்கும் சட்டச் சிக்கல்கள்; ராயல்டி யுகத்தின் புதிய காப்புரிமைக் கணக்குகளும் சவால்களும்!
+ஜி.ஏ.கௌதம்
+புதுக் கட்சியா, புது இயக்கமா? அண்ணாமலையின் மாஸ்டர்பிளான் என்ன?
+ப்ரியன்
+In-depth Reads
+டைட்டனுக்கே டஃப் கொடுக்கும் 2 தென்னிந்திய நகைப் பங்குகள் - அதுவும் 33% முதல் 63% தள்ளுபடி விலையில்!
+சே.புகழரசி
+CJP: போராட்டங்களாக உருவெடுக்கும் இளைஞர்களின் கோபமும், அதிருப்தியும்! இதன் சித்தாந்தம் என்ன?
+ஆர். விஜயசங்கர்
+SEBI விசாரணை வளையத்தில் ராஜேஷ் எக்ஸ்போர்ட்ஸ் - அடுத்தடுத்து லோயர் சர்க்யூட்! குற்றச்சாட்டுதான் என்ன?
+சே.புகழரசி
+அன்னா ஹசாரே போராட்டத்துக்குப் பின்னால் RSS இருந்தது... ‘கரப்பான்பூச்சி’க்குப் பின்னாலிருப்பது யார்?
+ஆர். விஜயசங்கர்
+வந்தாச்சு E85 பெட்ரோல்! உங்க வண்டிக்கு செட் ஆகுமா? இது பொருளாதாரத்தை மாற்றப்போகும் புதிய எரிபொருளா?
+சே.புகழரசி
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://gumlet.vikatan.com/vikatan/2026-05-04/wd84p51t/001.jpg
+  https://fea.assettype.com/vikatan/assets/vikatan-icon-18fef6d20de07d3f0117.png
+  https://media.vikatan.com/vikatan%2F2026-06-01%2F15t2xq3y%2FMakeUp?rect=453%2C0%2C1440%2C1080&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fxbbdkuv5%2FAbhijeet-Dipke?rect=480%2C0%2C1440%2C1080&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-06-10%2Flzkveith%2Fbudgeting_127456451.jpg?rect=254%2C0%2C861%2C646&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan/2026-01-09/su7egkh9/android-chrome-192x192.png?q=100&amp;w=48
+  https://gumlet.vikatan.com/vikatan/2026-05-17/9vkepj1w/001.jpg
+  https://media.vikatan.com/vikatan%2F2026-04-19%2Fn37i6z5q%2Fhair?rect=380%2C0%2C1440%2C1080&amp;auto=format%2Ccompress&amp;w=1200
+  https://www.vikatan.com/icons/icon-192x192.png
+  https://media.vikatan.com/vikatan%2F2026-02-02%2Faj7xk0vk%2FWhatsApp_Image_2026_01_07_at_1_08_05_PM.jpeg?auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2025-04-02%2F3jz75hgc%2F226b427e_ef37_4445_9cd7_5ce478e47488.jfif?auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2025-01-24%2Fdp37x3fr%2F60139ee974ffb.jpg?rect=28%2C0%2C755%2C566&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan/2025-10-03/pco573q3/app-install-close.png?q=100&amp;w=28
+  https://media.vikatan.com/vikatan%2F2026-06-08%2F80f0zb8t%2FE85-Petrol?rect=422%2C0%2C1440%2C1080&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-06-06%2Fd0f36wq4%2FChatGPT-Image-Jun-6-2026-111222-AM.png?rect=433%2C0%2C1248%2C936&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-05-16%2F2p3i38qi%2FVijay?rect=219%2C0%2C1440%2C1080&amp;auto=format%2Ccompress&amp;w=1200
+  https://gumlet.vikatan.com/vikatan/2026-05-11/um9ytf6f/001.jpg
+  https://media.vikatan.com/vikatan%2F2026-04-12%2Fmaok6r8b%2FSummer-Drinks?rect=380%2C0%2C1440%2C1080&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-03-15%2Frc5ejd8y%2FUrinary-Incontinence?rect=65%2C0%2C1440%2C1080&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-04-27%2Fvvus25cg%2FHair-Maintenance?rect=480%2C0%2C1440%2C1080&amp;auto=format%2Ccompress&amp;w=1200
+  ... and 23 more
+
+[VIDEOS]
+  https://media.vikatan.com/vikatan%2F2026-05-22%2Fmdkm5ou6%2FP-Shanmugam?rect=296%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-08%2F80f0zb8t%2FE85-Petrol?rect=422%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-08%2Fhwe2x7lk%2FCockroach-Janta-Party?rect=319%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-01%2F15t2xq3y%2FMakeUp?rect=453%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-10%2Flzkveith%2Fbudgeting_127456451.jpg?rect=254%2C0%2C861%2C646&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-03-22%2Fup24xk4p%2FUrinary-Incontinence?rect=223%2C0%2C960%2C720&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-02-06%2Fnbjptzik%2FJeeva-digital-10.jpg?rect=238%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-02-02%2Faj7xk0vk%2FWhatsApp_Image_2026_01_07_at_1_08_05_PM.jpeg?auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-03-21%2F0h7wthu2%2FStalin-P.-Shanmugam?rect=346%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-04-27%2Fvvus25cg%2FHair-Maintenance?rect=480%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-10%2Fkrsagtpw%2Findian-money-with-wallet-isolate-white-surface181020-360.avif?rect=33%2C0%2C447%2C335&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-01-01%2F81x9iz8r%2FMGR-Karunanidhi?rect=334%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2025-05-18%2Fejq9cny8%2Fpriyan.jpg?auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2025-05-25%2Ftu1h3qrl%2FGowtham_Photo.jpg?auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-01-31%2Fx3yas3wi%2FJeeva-digital-7.jpg?rect=480%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-04-19%2Fn37i6z5q%2Fhair?rect=380%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-03-30%2F1mlupx2y%2FPelvic-Muscles?rect=411%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-03-15%2Frc5ejd8y%2FUrinary-Incontinence?rect=65%2C0%2C1440%2C1080&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2025-04-02%2F3jz75hgc%2F226b427e_ef37_4445_9cd7_5ce478e47488.jfif?auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-06%2Fd0f36wq4%2FChatGPT-Image-Jun-6-2026-111222-AM.png?rect=433%2C0%2C1248%2C936&amp;auto=format%2Ccompress
+  ... and 11 more
+
+[IFRAMES]
+  https://z134105365.webengage.co/storage-frame-1.18.htm?cdn=y&amp;cbf=webengage-engagement-callback-frame&amp;lc=~134105365

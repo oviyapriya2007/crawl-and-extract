@@ -1,0 +1,86 @@
+URL        : https://www.bbc.com/portuguese/institutional-36202452
+TITLE      : Expediente - BBC News Brasil
+SCRAPED    : 2026-06-11T15:43:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (2159 words, 51 lines)
+MEDIA      : 27 images
+────────────────────────────────────────────────────────────
+
+Expediente
+BBC Brasil
+Diretor de redação:
+Caio Quero - Jornalista formado pela Faculdade Cásper Líbero e mestre em Relações Internacionais pelo King's College London. Na BBC News Brasil, também atuou como produtor, editor-assistente, correspondente no Rio de Janeiro e repórter em Nova York. Foi editor de Internacional do portal Estadão.com.br. Tem passagem pela revista Veja São Paulo e cobriu música brasileira e erudita no Jornal da Tarde e no guia de final de semana do jornal O Estado de S. Paulo.
+Editora-chefe:
+Flávia Marreiro - Formada em jornalismo pela Universidade Federal do Ceará. Pela Folha de S. Paulo, onde cobriu política e internacional, foi correspondente em Buenos Aires e Caracas. Foi editora-chefe do El País no Brasil e do serviço brasileiro da agência Reuters. Em 2014, foi bolsista do Reuters Institute for the Study of Journalism, na Universidade de Oxford.
+Editores:
+Rogerio Wassermann - Trabalhou no jornal Folha de S.Paulo como repórter de Cidades, redator de Internacional e correspondente em Buenos Aires. Também trabalhou no jornal O Estado de S. Paulo, como repórter de Cidades, e na revista Veja, como editor-assistente de Internacional. Concluiu em 2005 mestrado em Estudos Latino-Americanos na Universidade de Londres.
+Thomas Pappon - Formado em Rádio e TV pela ECA-USP. Foi produtor na Rádio Record e na Rádio Cultura de São Paulo, antes de ser redator da revista Bizz. Também foi colaborador da redação brasileira da Deutsche Welle e do jornal O Estado de S. Paulo.
+Eric Brücher Camara - Formado em jornalismo pela Universidade Federal do Rio de Janeiro, iniciou sua carreira como freelancer na sucursal carioca do jornal Folha de S.Paulo, sendo em seguida contratado por O Globo, atuando, em 1998, como correspondente em Berlim, na Alemanha. Em 2001 conclui o mestrado na University College of London (UCL) e desde 2002 integra a equipe da BBC News Brasil.
+Nathalia Passarinho - Formada em jornalismo pelo Centro Universitário de Brasília com mestrado em Estudos da América Latina pela Universidade de Oxford. Integra a equipe da BBC News Brasil em Londres desde 2017. Antes, foi repórter de política em Brasília por quase 10 anos, produzindo matérias para G1, GloboNews e TV Globo. Cobriu a Assembleia Geral da ONU, em NY, e reuniões do G20 na Coreia do Sul e no Japão, assim como as COPs 26 e 27, em Glasgow e Sharm el Sheikh. Em 2019, ganhou o Premio Roche de Periodismo com a reportagem: Exclusivo: Por dentro de uma clínica secreta de aborto no WhatsApp. Foi jurada do Prêmio Gabo 2021.
+Cristine Kist - Formada em jornalismo pela PUC-RS e mestre em Política Comparada pela London School of Economics and Political Science (LSE). Está na BBC News Brasil desde janeiro de 2024. Antes, foi editora-chefe da revista Galileu, da Editora Globo, e editora do Fantástico, da TV Globo. Também foi roteirista do documentário Vale dos Isolados (2023) e diretora e roteirista do podcast À Mão Armada (2021), ambos do Globoplay.
+Felipe Corazza - Formado em jornalismo pela Faculdade Cásper Líbero, foi repórter no Terra Magazine, editor no Departamento de Língua Portuguesa da Rádio Internacional da China (Pequim) e subeditor da editoria Internacional no jornal O Estado de S. Paulo.
+Rafael Barifouse - Formado pela Universidade Federal do Rio de Janeiro, trabalhou por sete anos na Editora Globo, como repórter de Época, Época São Paulo e Época Negócios. Antes, esteve na TV Globo, Globo.com, Editora Abril e O Estado de S. Paulo. Na BBC News Brasil desde março de 2014.
+Redação:
+Daniel Gallas - Formado em jornalismo pela Universidade Federal do Rio Grande do Sul, com mestrado em Relações Internacionais pela mesma universidade e especialização em economia pela Birkbeck, University of London. Foi repórter da Gazeta Mercantil, editor do portal Terra e correspondente de Economia da BBC News para América do Sul.
+Laís Alegretti - Formada em Jornalismo pela Universidade de Brasília (UnB), fez curso de extensão em Economia e Finanças pela EESP da Fundação Getulio Vargas (FGV). Foi repórter em Brasília por nove anos, onde cobriu política e economia para o G1, Grupo Estado, TV Globo e Folha de S.Paulo. Passou a integrar a equipe da BBC News Brasil em 2019.
+Paula Adamo Idoeta - Formada em jornalismo pela Cásper Líbero, com pós-graduação em jornalismo pela universidade argentina Torcuato Di Tella (em parceria com o jornal La Nación, onde estagiou). Já trabalhou no jornal e no site Gazeta Esportiva, na assessoria Ex-Libris, no portal G1, onde foi repórter de Mundo, e na Folha de S.Paulo, onde foi redatora de Mundo e responsável pela edição do suplemento The New York Times. Está na BBC News Brasil desde 2010.
+Giovanni Bello - Jornalista formado pela Universidade Federal de Santa Catarina em 2013. Trabalhou nos departamentos de vídeo e fotografia da Folha de S.Paulo por quatro anos. Como freelancer, cobriu principalmente questões sociais e ambientais. Integra a equipe da BBC Brasil desde janeiro de 2020.
+João da Mata - Formado em jornalismo pela Universidade Federal do Rio de Janeiro em 2016. Trabalhou por três anos com vídeo e mídia social nos jornais O Globo e Extra. Passou também pelas redações do Globoesporte.com e Esporte Interativo. Faz parte da equipe de videojornalismo da BBC News Brasil desde janeiro de 2021.
+André Biernath - Formado em jornalismo pela PUC-SP e pós-graduado em comunicação e mídias digitais pela Escola Superior de Propaganda e Marketing (ESPM). Antes de entrar para a BBC Brasil, trabalhou durante nove anos como estagiário, repórter e repórter especial de Veja Saúde (Ed. Abril). Foi um dos fundadores e o primeiro presidente da Rede Brasileira de Jornalistas e Comunicadores de Ciência (RedeComCiência).
+Giulia Granchi - Formada em jornalismo em 2017 pela Cásper Líbero e atualmente se especializando em Relações Internacionais pela FGV (Faculdade Getúlio Vargas). Atuou como repórter no UOL, onde cobriu temas de saúde e ciência durante três anos. Também tem passagens pela Folha de S.Paulo e pela Editora Abril. Na BBC News Brasil desde janeiro de 2022.
+Luiz Fernando Toledo - Jornalista com mestrados em administração pública e governo, pela FGV-SP, e em jornalismo de dados, pela Universidade de Columbia (EUA). Trabalhou para Estadão, UOL, Piauí, Globo e CNN Brasil. Atuou como pesquisador-visitante nas universidades de Oxford, Columbia e Cambridge. Foi diretor da Associação Brasileira de Jornalismo Investigativo (2020-2023) , da Associação de Jornalistas de Educação (2024-2025) e o primeiro jornalista brasileiro membro da OCCRP (Organized Crime and Corruption Reporting Project), um dos principais consórcios de jornalismo investigativo do mundo. Foi fellow do International Center for Journalists, do Brown Institute for Media Innovation (Columbia/Stanford) e da National Endowment for Democracy (NED). Foi um dos cofundadores da agência Fiquem Sabendo.
+Mônica Vasconcelos - Integra a equipe da BBC News Brasil desde 1993 e vem se especializando em cobrir assuntos ligados à cultura e às artes. Produziu a série Um Século de Jazz, na qual entrevistou grandes nomes do circuito, como Wynton Marsalis, Chick Corea e George Russell.
+Julia Braun - Formada em jornalismo em 2016 pela Faculdade Cásper Líbero, trabalhou por oito anos como estagiária e repórter de Internacional na revista Veja, da Editora Abril. Na BBC News Brasil desde janeiro de 2022.
+Correspondentes
+Brasília:
+Mariana Schreiber - Formada em jornalismo pela UFRJ. Trabalhou por seis anos como repórter de economia para os jornais O Globo e Folha de S.Paulo. Na BBC News Brasil desde 2014, primeiramente em Londres, onde trabalhou por nove meses. Em seguida, assumiu a posição de correspondente em Brasília.
+Leandro Prazeres - Formado pela UFMT, fez mestrado em política internacional e direitos humanos na City University, em Londres. Atualmente, é doutorando em ciência política na UnB. Atuou por sete anos na Amazônia como repórter do jornal A Crítica. Em Brasília, foi repórter no UOL e no jornal O Globo. Ingressou na BBC News Brasil em 2021.
+BBC Brasil (São Paulo)
+Redação
+João Fellet - Formado pela USP, está na BBC News Brasil desde 2010. Antes, trabalhou na Folha de S.Paulo e colaborou com veículos como O Estado de S. Paulo e o Braudel Papers. Morou por um ano em Angola, onde trabalhou na implantação do Jornal de Economia & Finanças, primeiro veículo sobre economia do país, e passou seis meses viajando pela África e pelo Oriente Médio. A viagem deu origem ao livro Candongueiro, publicado pela editora Record.
+Mariana Alvim - Doutora em comunicação pela PUC-SP, mestre em sociologia pela UFRJ e graduada em jornalismo pela PUC-Rio, onde foi bolsista. Como jornalista, trabalhou no Portal Viva Favela, da ONG Viva Rio, e no jornal O Globo, passando pela editoria de reportagens especiais e pela coluna de Lauro Jardim. Está na BBC News Brasil desde 2017.
+Shin Suzuki - Formado em jornalismo na Faculdade Cásper Líbero. Atuou na Rádio Eldorado AM e FM de São Paulo, no jornal Folha de S.Paulo e fez parte da equipe fundadora do site G1, onde trabalhou por 15 anos como repórter de cultura, coordenador da home, de mídias sociais, reportagens especiais e editor de Educação. Integra a equipe da BBC Brasil desde outubro de 2021.
+Vitor Tavares - Formado em jornalismo pela Universidade Federal de Pernambuco (UFPE), passou pelas redações da TV Globo (G1) e Folha de Pernambuco, no Recife, e Estadão, em São Paulo. Trabalhou como redator, repórter e social media, colaborando em várias editorias, de política a turismo - sempre voltado ao jornalismo online. Entrou na BBC Brasil na equipe de redes sociais e hoje atua como repórter na redação de São Paulo.
+Marina Rossi - Formada em Jornalismo pela PUC-Campinas e pós-graduada em Direitos Humanos pela PUC-RS. Fez parte da equipe fundadora do El País Brasil, onde trabalhou por oito anos como repórter. Foi colunista do UOL, repórter da Repórter Brasil e das revistas Istoé e Istoé Dinheiro. Foi jurada do Prêmio Gabo de Jornalismo em 2019 e depois vencedora do Gabo em 2023. Recebeu duas vezes o prêmio da Sociedad Interamericana de Prensa (SIP), menção honrosa do Prêmio Claudio Weber Abramo de Jornalismo de Dados e foi finalista do Troféu Mulher Imprensa.
+Thais Carrança - Formada em jornalismo pela ECA-USP, tem MBA em Informações Econômico-Financeiras e Mercado de Capitais pelo Instituto Educacional BM&FBovespa e pela UBS Escola de Negócios. Antes da BBC News Brasil, passou pela Folha de S.Paulo, Valor Econômico, DCI e Rádio Brasil Atual.
+Rute Pina - Formada pela PUC-SP, faz pós-graduação em Ciência Política na FESPSP. Foi repórter do UOL, da Agência Pública de Jornalismo Investigativo e do jornal Brasil de Fato. Antes, passou pela redação do Estadão como trainee. Foi finalista do prêmio True Story Award em 2020. É repórter da BBC News Brasil desde setembro de 2024.
+Camilla Veras Mota - É repórter bilíngue da BBC News Brasil. É graduada em jornalismo e em contabilidade pela Universidade de São Paulo (USP) e tem mestrado em jornalismo econômico pela Universidade de Columbia, nos EUA. Antes da BBC, foi repórter da revista Viagem e Turismo e do jornal Valor Econômico.
+Felix Lima - Bacharel em fotografia pelo Centro de Comunicação e Artes do SENAC, fez parte da equipe que implantou o projeto de video jornalismo da Folha de S.Paulo, a TV Folha. Trabalhou como diretor de fotografia em filmes documentais, institucionais e publicitários. Está na BBC News Brasil desde 2019.
+Fernando Otto - Formado em jornalismo pela Faculdade Cásper Líbero em 2011. Trabalhou como produtor e editor no Band Sports, antes de concluir o Curso Estado de Jornalismo, em 2012. No Grupo Estado, foi videorrepórter até 2015, quando passou a trabalhar como editor de imagens na produtora G Request Entertainment, em Dublin, na Irlanda. Em 2018, teve passagem pela agência de notícias ANSA antes de, em 2019, atuar como coordenador de programas ao vivo e editor no G1.
+Ian Alves - Jornalista formado pela ECA-USP, tem trabalhado e pesquisado redes sociais desde 2019. Passou pelas redações do SBT e Folha de S.Paulo, além do Grupo Metropole, onde foi coordenador de canais digitais. Em 2022, se juntou à equipe de mídia social da BBC News Brasil.
+Isabella Vilchez - Jornalista pela Faculdade Cásper Líbero, tem passagens pelas rádios CBN e Gazeta Online. Foi community manager na ByteDance, empresa dona do TikTok. Atuou nas áreas de redes sociais e marketing digital em agências publicitárias. Faz parte do time de social media da BBC News Brasil desde 2022.
+Natanael Oliveira - Jornalista pela PUC-SP, com passagens pela CNN Brasil e Grupo Bandeirantes de Comunicação. Trabalhou como produtor e repórter de social media, colaborando em diversas editorias, de esportes a política. Faz parte da equipe de redes sociais da BBC News Brasil desde fevereiro de 2025.
+Gerente de Negócios:
+Rafael Gomez - Jornalista formado pela ECA/USP, com passagem pelas rádios Trianon e CBN em São Paulo antes de iniciar sua carreira na BBC em 1999. Foi produtor, redator e editor da BBC News Brasil nas suas redações em Londres e São Paulo. É gerente de negócios desde 2021, sendo responsável pelo desenvolvimento e administração de parcerias digitais da BBC News Brasil. Contato: rafael.gomez@bbc.co.uk.
+Endereço
+Londres
+BBC News Brasil
+London Broadcasting House, 5th Floor, zone C
+BBC London Broadcasting House, Portland Place, London W1 1AA
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8745/live/b8a8f710-650c-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/4821/live/a5d1ecd0-64e6-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/815a/live/47cce250-64d4-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3848/live/88350730-554f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/2898/live/42465e60-5872-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/269c/live/5754b970-55c3-11f1-99e4-4d92e48ba181.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/628f/live/2ae641b0-54ab-11f1-b682-cf91850925ea.jpg.webp
+  ... and 7 more

@@ -1,0 +1,66 @@
+URL        : https://www.bbc.com/news/articles/c2e22venmy7o
+TITLE      : Download Festival 2026 line-up, travel, weather and banned items
+SCRAPED    : 2026-06-11T15:21:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (816 words, 38 lines)
+MEDIA      : 10 images, 2 iframes
+────────────────────────────────────────────────────────────
+
+From bands to bags to beer bins - everything you need to know ahead of Download festival
+Rock royalty is gearing up to descend on Donington Park for the 23rd Download festival.
+The UK's biggest celebration of metal music takes place at the Leicestershire racetrack that once hosted the legendary Monsters of Rock festivals in the 1980s.
+Headliners of the festival's 2026 edition are Limp Bizkit, Guns N' Roses and Linkin Park, with campsites throwing open their gates from Wednesday 10 June.
+If you've had it in your diary since last year, or if you bagged tickets at the last minute, here's what you need to know.
+Who is in the line-up?
+Limp Bizkit are Friday's headliners, Guns N' Roses are the top billing on Saturday and Linkin Park will close out the festival on Sunday.
+While the headline slots are filled by some of the genre's biggest names, there are more than 100 other acts performing to excite fans of every strand of rock, metal, punk and alternative.
+Less typical acts for the traditionally rock and metal event include hip-hop legends Cypress Hill, Pendulum, which will perform their trademark drum and bass on Friday, techno act Scooter will take to the stage on Sunday and - perhaps most surprising of all - pop band Five will be playing the District X stage on Thursday.
+The full line up for Download's four main music stages can be viewed by choosing a specific day in the drop down menu below:
+Can I get a ticket?
+If you want to make yourself at home for the weekend, sorry, but camping tickets are all sold out.
+Day tickets are also at a premium with Friday and Sunday sold out, but at the time of writing, Saturday day tickets were still available.
+For anyone wanting to grab any resale tickets that become available, the festivals official vendors are See Tickets and Ticketmaster.
+How do I get there?
+In some previous years, the roads around the festival have become a highway to hell, with traffic management plans drawn up to keep festival-goers and Leicestershire locals on the move.
+Pinchpoints tend to be around the arrival for the weekend on Thursday and Friday.
+Car parking is available for people heading to Donington Park but spaces have to be booked in advance.
+And despite the fact the festival site is in Leicestershire, sat nav users will need to use a Derby postcode to find it. The postcode for Donington Park is DE74 2RP, but the postcode for the car park and taxi drop off is DE74 2BN.
+Public transport is also an option, with railway stations nearby at East Midlands Parkway, Derby, Nottingham and Loughborough and official shuttle buses direct to the festival.
+Remember, wheelie bins full of beer cans are not ideal - nor recommended - on public transport...
+Big Green Coach is also operating direct coaches from sites across the UK, from as far away as Aberdeen and Plymouth.
+And of course, Download is only a stone's throw from East Midlands Airport for metalheads travelling from even further afield.
+What items are banned?
+Everyone heading into the arena is limited to one bag, no bigger than A4 in size, and people should expect security searches.
+Campers - don't worry, you can bring bigger bags on to the site, just not into the main arena.
+No alcohol can be taken into the arena, and only sealed drinks smaller than 500ml or empty refillable bottles are allowed.
+In addition, no glass or cans are allowed inside the arena.
+Banned items include weapons, fireworks, flares, gas canisters, laser pens, umbrellas, flagpoles, air horns, megaphones, nitrous oxide, and excessive food and cigarettes security would think was more than "personal use".
+Drones are also banned - especially as the festival is so close to the East Midlands Airport airspace.
+Download rules state anything confiscated will not be returned.
+What is the weather forecast?
+Some Download festivals have been all about the sunscreen and bucket hats, while others have ended up being dubbed "Drownload" and "Brownload", for the amount of rain and ensuing mud.
+This year, Download looks set to get off to a wet start with rainy spells and possibly thunder on both Wednesday and Thursday, though there will still be periods of sunshine.
+The rain will continue into Friday morning, but temperatures will be warmer with a high of 21C.
+However, Saturday's weather is set to improve with sunshine and a maximum temperature of 23C, though there will still be a chance of some showers.
+That improvement is set to continue into Sunday, with a high temperature of 26C and a lower chance of rain, although cloud cover is still predicted until the afternoon.
+Listen to BBC Radio Leicester on Sounds and follow BBC Leicester on Facebook, on X, or on Instagram. Send your story ideas to eastmidsnews@bbc.co.uk or via WhatsApp on 0808 100 2210.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0d0f/live/fbef7850-58eb-11f1-8409-e1d7d8df4ed8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/26ea/live/c9e780d0-5438-11f1-be9a-315565996c62.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fe16/live/ca1e6390-4306-11f1-8d32-27ce5a537ca2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9414/live/74bddf20-601b-11f1-95e8-2f6b295436fc.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/67e5/live/986bb370-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/16e7/live/830332d0-4322-11f1-89cc-ff708b4a3776.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/798a/live/4336f250-2cb2-11ef-af93-b7f65a764945.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7bfa/live/c6fcabd0-58ec-11f1-8409-e1d7d8df4ed8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8c77/live/ee2c3120-b8cf-11f0-a7ec-e75111ff7579.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html
+  https://flo.uri.sh/visualisation/29308864/embed?auto=1

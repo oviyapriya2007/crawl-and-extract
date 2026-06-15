@@ -1,0 +1,60 @@
+URL        : https://www.bbc.com/zhongwen/simp/institutional-38652843
+TITLE      : 保密政策 - BBC News 中文
+SCRAPED    : 2026-06-11T15:10:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (24 words, 35 lines)
+MEDIA      : 11 images
+────────────────────────────────────────────────────────────
+
+# 保密政策
+
+BBC在提供服务时最关注的是妥善保护你和你家人的个人资料。
+
+为了可以向你提供BBC的所有服务，我们有时候须要搜集一些有关你的资料。
+
+你向我们提供这些资料时，我们有法律责任必须按照所有有关保护个人资料的英国法律的要求使用你提供的资料。这包括《1998年信息保护法》。
+
+网站内有一些连接到BBC以外网站的链接。BBC不为非BBC网站的内容负责。你使用这些网站，一切风险自负。
+
+## BBC会收集哪些有关我的资料？
+
+当你参加BBC的活动或表示希望得到其服务时（例如：订閱通讯；参加比赛、网上交谈或留言板），我们可能要求得到有关你的个人信息。这些资料可能包括你的姓名、电邮地址、邮寄地址、电话及/或手机号码，以及出生日期等。
+
+同样的，我们也会收集IP地址（IP address：这是每一台电脑或网络设备独有的辨别号码）。
+
+我们使用分析软件，仔细了解用户的IP地址和cookies，以便改善我们为各位提供的服务。这些信息不是为了组建有关用户的个人档案。这些数据库纪录会经常清除。
+
+我们也会利用你的IP地址来了解你是否在英国或英国以外地区到访我们的网站。
+
+如果你年龄未满16岁，请先取得你的家长/监护人的同意，以决定你是否可以向BBC的网站提供个人资料。没有这种许可的用户将不能向我们提供个人资料。
+
+## BBC将如何使用那些收集所得的有关我的资料？
+
+BBC只会在一些特定情况下使用你的个人资料，其中包括“服务管理”。这就是说，BBC可能就你要求得到的服务与你联络。
+
+除非法律有所要求，或者法律容许，否则，我们将把你的信息保密。
+
+如果你在BBC网站任何方面或者向BBC网站任何方面发送或发表冒犯他人、不适当或令人反感的材料，又或者你在BBC网站上捣乱，BBC有权利用你的个人资料停止这类行为。
+
+## BBC会保留我的个人资料多久？
+
+我们将按照有关服务所需，在系统中保留你的个人资料。如果你曾向BBC的网站提供材料，这些材料只会保留至符合你提供材料的目的的合理长度。
+
+如欲全面了解BBC保密政策的最新情况，请参閱BBC英语部的资料： http://www.bbc.co.uk/privacy。
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.crr59y89w9lo.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acrr59y89w9lo]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%E4%BF%9D%E5%AF%86%E6%94%BF%E7%AD%96]&amp;x11=[2024-09-18T16%3A14%3A44.476Z]&amp;x12=[2024-09-18T16%3A14%3A44.476Z]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0e60/live/2d8f5a40-5830-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5115/live/db707b90-6496-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5db9/live/8f499a10-63b2-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee27/live/699f8ef0-60ce-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ecf6/live/32bc89e0-64ae-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c6a0/live/9c2c4e70-5ffd-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3a80/live/357b5b10-5e74-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

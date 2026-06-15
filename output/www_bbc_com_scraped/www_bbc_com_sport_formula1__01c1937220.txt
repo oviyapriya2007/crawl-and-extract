@@ -1,0 +1,183 @@
+URL        : https://www.bbc.com/sport/formula1
+TITLE      : F1 - Latest News, Results &amp; Schedule - BBC Sport
+SCRAPED    : 2026-06-11T15:45:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (660 words, 148 lines)
+MEDIA      : 83 images
+────────────────────────────────────────────────────────────
+
+Formula 1
+Formula 1 agrees to engine design change after criticism
+Formula 1 agrees a two-step plan to change engine design in response to criticism of this year's new rules.
+- Attribution
+- Posted14 hours ago
+- Attribution
+- Posted50 minutes ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- AttributionBBC Sport
+- Available for 26 days
+Must-see video
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted25 May
+- Attribution
+- Posted25 May
+- Attribution
+- Posted8 May
+- Attribution
+- Posted4 May
+Antonelli wins Monaco from Hamilton after dramatic ending
+Kimi Antonelli wins the Monaco Grand Prix from Lewis Hamilton after a chaotic ending that featured two safety cars and a red flag.
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted1 June
+- Attribution
+- Posted3 June
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted5 days ago
+More F1 news and analysis
+Title Antonelli's to lose, says team-mate Russell
+George Russell says this year's world championship is Kimi Antonelli's "to lose" after the Briton's retirement from the last race in Canada.
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted2 June
+- Attribution
+- Posted29 May
+- Attribution
+- Posted27 May
+- AttributionBBC Radio 5 Live
+- Available for 6 months
+The title battle finally came alive - then Antonelli took control
+The Formula 1 title battle caught light in Canada - but then took a potentially decisive turn, writes Andrew Benson.
+- Attribution
+- Posted25 May
+- Attribution
+- Posted25 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted23 May
+- AttributionBBC Radio 5 Live
+- Available for 6 months
+- Attribution
+- Posted23 May
+- Attribution
+- Posted23 May
+Watch and listen
+- AttributionBBC Radio 5 Live
+- Available for 6 months
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for 6 months
+- AttributionBBC Radio 5 Live
+- Available for 6 months
+Never miss a moment
+Viewing this on mobile? Get the BBC Sport app to receive notifications and follow your team with My Sport
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+F1 features
+Meet the three Ellas racing through McLaren's F1 ranks
+Ella Häkkinen, Ella Lloyd and Ella Stevens on horses, a Welsh dragon and their Rihanna-inspired nickname.
+- Attribution
+- Posted21 May
+- Attribution
+- Posted14 May
+- Attribution
+- Posted4 May
+- Attribution
+- Posted17 April
+- Attribution
+- Posted16 April
+- Attribution
+- Posted19 April
+- Attribution
+- Posted16 April
+Prost
+- AttributionBBC Four
+- Available for over a year
+- AttributionBBC Four
+- Available for over a year
+- AttributionBBC Four
+- Available for over a year
+- AttributionBBC Four
+- Available for over a year
+- AttributionBBC Four
+- Available for over a year
+- Attribution
+- Posted5 March
+- Attribution
+- Posted28 February
+- Attribution
+- Posted17 February
+- Attribution
+- Posted10 December 2025
+- Attribution
+- Posted3 December 2025
+Elsewhere on the BBC
+Add to your watchlist on iPlayer and subscribe on Sounds
+Commentator Ian Dennis shares what tournament life is really like
+Rick Edwards and comedian Lloyd Griffith get ready for six weeks in the US together
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3b91/live/d2535c70-57bd-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lj3tc7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/76e4/live/fc5484a0-398f-11f1-9d5c-8ba507d7dbde.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/eb50/live/2c8c2220-d5ba-11f0-8c06-f5d460985095.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/23d4/live/baddecf0-544c-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8f26/live/92defe70-56d0-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/badb/live/2e75f2b0-6191-11f1-b927-d7e60ed16f70.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/71e0/live/34cefcc0-5a06-11f1-8965-453d44462d8c.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/552b/live/9d212870-582b-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6510/live/66bdf5f0-57d2-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mtrstx.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b346/live/00bfc0f0-582f-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/33fe/live/61e53980-42f1-11f1-ac78-2112837ce2aa.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nmhfqf.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/548b/live/b9edccd0-61cf-11f1-afd7-51f766d91768.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a912/live/86104ca0-5827-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ca2b/live/024780c0-6414-11f1-b1db-af71d47507d6.jpg
+  ... and 63 more

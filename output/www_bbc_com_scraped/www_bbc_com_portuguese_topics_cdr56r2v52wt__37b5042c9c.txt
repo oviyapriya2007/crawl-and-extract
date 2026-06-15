@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/portuguese/topics/cdr56r2v52wt
+TITLE      : drogas - BBC News Brasil
+SCRAPED    : 2026-06-11T15:37:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (504 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+drogas
+Tren de Aragua: como facção venezuelana na mira de Trump age no Norte do Brasil
+10 junho 2026
+O que aconteceu no México, na Colômbia e na Venezuela após organizações serem classificadas como terroristas pelos EUA
+9 junho 2026
+Por que classificar PCC e CV como terroristas pode fortalecer facções, segundo especialista dos EUA
+5 junho 2026
+Os riscos econômicos para o Brasil com a designação de facções criminosas como terroristas pelos EUA
+29 maio 2026
+Quem mais está na lista dos EUA de grupos terroristas, além de PCC e CV
+29 maio 2026
+Classificação de PCC e CV como terroristas pelos EUA abre espaço para ação da CIA no Brasil, diz Lincoln Gakiya
+29 maio 2026
+EUA classificaram PCC e CV como terroristas 'após pressão dos Bolsonaros', diz NY Times; como a imprensa internacional noticiou decisão
+29 maio 2026
+O que a disputa inesperada entre PCC e CV em São Paulo revela sobre a facção paulista
+25 maio 2026
+Como ataques dos EUA no Caribe estão mudando as rotas do narcotráfico na região
+10 maio 2026
+Como PCC e CV representam maior risco para Lula em encontro com Trump
+6 maio 2026
+Atentado com explosivos deixa 20 mortos na Colômbia
+27 abril 2026
+O avanço das facções criminosas sobre a paz de Caraíva: 'Virou um campo de guerra'
+23 abril 2026
+A bizarra história da primeira viagem de LSD do mundo
+19 abril 2026
+Por que governo da Colômbia vai sacrificar 80 hipopótamos de Pablo Escobar
+14 abril 2026
+A vida dupla da 'rainha da cetamina' que fornecia drogas para ricos e poderosos de Hollywood e foi condenada por morte de Matthew Perry
+9 abril 2026
+Como região da Bolívia virou refúgio para o PCC e por que é difícil desmantelar facções criminosas no país
+4 abril 2026
+Por que governo Trump abriu investigação contra o presidente da Colômbia
+20 março 2026
+O polêmico acordo que permite a presença de militares americanos no Paraguai
+17 março 2026
+Jogador de futebol, ligação com PCC e procurado pelos EUA: quem é o traficante uruguaio preso em megaoperação na Bolívia
+14 março 2026
+A nova declaração do governo Trump sobre PCC e CV que preocupa o governo Lula: 'Ameaças à segurança regional'
+10 março 2026
+O que é o Escudo das Américas, a nova iniciativa de Trump para o continente, liderada por secretária demitida
+7 março 2026
+Caixão dourado e milhares de flores: o funeral do narcotraficante 'El Mencho' no México
+3 março 2026
+'O medo está por todo lado': BBC visita cidade do México transformada em zona de guerra por disputa entre facções do tráfico
+28 fevereiro 2026
+Morte de El Mencho pode fortalecer PCC, 'mais profissional' que cartéis mexicanos, diz especialista
+27 fevereiro 2026
+Página
+1
+de
+16
+1
+2
+3
+4
+5
+6
+7
+16
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7984/live/6bc08370-1f41-11f1-819c-915d97098230.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3935/live/5b59f140-1318-11f1-9b9a-9d7ed2eef502.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19d3/live/07a50590-6033-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bbb2/live/96c57c10-4106-11f1-8897-fb452b13d91f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3725/live/dae4f860-377b-11f1-b240-033d26910a5c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33c5/live/c83c3810-196f-11f1-a1cd-a71e69f1cf89.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b9a3/live/7d263b30-5b43-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f16/live/170d1a60-10d1-11f1-97cc-8b3c62c7814d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81a9/live/09507010-b989-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5dfc/live/70ce0470-1cc9-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a4bd/live/dc946510-1719-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46e7/live/1d734fb0-5388-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/28dc/live/44f54360-47ab-11f1-a815-8703cc282724.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cdr56r2v52wt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acdr56r2v52wt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[drogas]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b849/live/7ed8f890-6107-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4866/live/6ab71240-3775-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/693e/live/a0c71d80-48aa-11f1-90e6-350a323e11ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba9f/live/07e99270-13f1-11f1-8487-c54ea73ffb42.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ef2e/live/ddbbbdb0-23b4-11f1-92e7-e70d0571c9f1.jpg.webp
+  ... and 5 more

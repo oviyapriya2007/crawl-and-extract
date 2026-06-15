@@ -1,0 +1,32 @@
+URL        : https://www.bbc.com/news/articles/c892vl7x08vo
+TITLE      : Plans lodged for major wind farm's onshore facilities in Lewis
+SCRAPED    : 2026-06-11T15:32:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (149 words, 8 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Plans lodged for major wind farm's onshore facilities
+Plans for onshore infrastructure for a major offshore wind farm off the Western Isles have been submitted to Comhairle nan Eilean Siar.
+The proposed Spiorad na Mara (SnM) could generate enough power to meet the average annual electricity needs of 1.2 million homes.
+Turbines would be installed about three to eight miles (5-13km) off the west coast of Lewis.
+Substations and a site where cables would come ashore between Barvas and Shader form parts of the planning application.
+Several possible landfall locations for the cables were looked at before a site was selected, according to the planning documents.
+The preferred site was chosen because it is the furthest from homes, has limited presence of peat, lower flood risk and good access from the existing road network.
+Its distance from the Clach an Truiseil standing stone and Arnol Blackhouse was also considered.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2575/live/c1cc6620-2857-11f1-937e-1d8f354c3b9a.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/df41/live/f77b2b30-5eb2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5a00/live/6503ea10-642c-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d275/live/84ac8e40-59e5-11f1-b67e-59b55f58b612.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f034/live/ff3d7c20-e83e-11ee-9bd4-e959ccdca9c8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/983a/live/08334960-5da2-11f1-baa9-1f66f2ed2a5f.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/articles/cm2r0vyg2d7o
+TITLE      : 'Performing with Ed Sheeran was like jamming with a mate'
+SCRAPED    : 2026-06-11T15:21:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (386 words, 17 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Teacher abandons holiday to duet with Ed Sheeran
+A music teacher who flew home early from her holiday to perform at a surprise gig said she did not know she would be duetting with Ed Sheeran until she arrived.
+Lianne Kaye, 30, from Chelmsford, Essex, flew from Malaga, Spain, after just two days abroad and battled a delayed flight and sleep deprivation to perform on 5 June at Ipswich Waterfront.
+Fans were treated to a pop-up gig that was teased by Sheeran the night before on Instagram, prompting hundreds of people to gather to hear the singer from Framlingham, Suffolk.
+Kaye said: "It was honestly unbelievable... I didn't know that was going to happen until on the day, we sort of figured it out the evening before."
+Sheeran surprised fans after spending nine months in the US and said he was "so happy" to be back in Suffolk.
+Posting on his Instagram story the night before, he said: "Ipswich! 9am tomorrow at the waterfront, see you there x."
+Kaye, who is originally from Holbrook, Suffolk, said she had been contacted by a manufacturer, who had organised the gig, weeks prior asking her to perform.
+"They wanted to champion upcoming songwriters and artists," she said.
+While Sheeran is a household name, he started his career busking in Ipswich and playing to tiny audiences in pubs around the county.
+When speaking to BBC Look East, Kaye said: "I was sat in the airport and my flight was delayed. My best friend sent a screenshot to our group chat and it was Ed [Sheeran] he put on his stories he was going to be in Ipswich and she was like 'I don't think you're going to be on your own'.
+"That's when the penny dropped," she said.
+Kaye has performed at BBC Introducing Suffolk and opened for Sir Tom Jones at Colchester Castle Park last year.
+After singing some of Sheeran's songs with him, she described the experience like "jamming with a mate".
+She said: "I love what I do so I'm just really, really lucky I'm able to teach and do music all the time and share my songs and my passion."
+Do you have a story suggestion for Suffolk? Contact us below.
+Follow East of England news on X, Instagram and Facebook: BBC Essex or BBC Suffolk.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8441/live/fd067190-64a7-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8c48/live/f2e17e50-64d2-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af22/live/a9a6db30-bb14-11f0-bede-791747fdab4b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c8d4/live/eb1d76c0-6503-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9d2b/live/c16cd7e0-64da-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/11ee/live/764aedc0-64bb-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/83c3/live/f6c5e530-6566-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/354d/live/c651b380-64d9-11f1-aa53-952ce05f4e6c.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,100 @@
+URL        : https://www.bbc.com/mundo/articles/czj2z9zn288o
+TITLE      : Cómo la luz está empezando a invadir uno de los lugares más oscuros de la Tierra - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (2188 words, 66 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+Cómo la luz está empezando a invadir uno de los lugares más oscuros de la Tierra
+- Autor, Richard Fisher
+- Título del autor, BBC Future
+- Fecha de publicación
+- Tiempo de lectura: 10 min
+Son las dos de la madrugada en el desierto de Atacama, en Chile, y me despierto en la oscuridad.
+Dentro de mi habitación, la oscuridad es tal que no sabes si tienes los ojos abiertos o cerrados. Busco mi teléfono, con la esperanza de encontrar algo de luz para orientarme. Pero entonces recuerdo dónde estoy.
+En cambio, me dirijo sigilosamente hacia la puerta trasera de mi habitación, que da directamente al desierto. Mis pies pisan desde las baldosas lisas hasta el crujido de la roca seca y la arena. Afuera, el paisaje está en silencio, pero las estrellas brillan con intensidad; el cielo es simplemente perfecto.
+Aquí, en este paraje salvaje, mantener las luces apagadas tiene recompensas espectaculares.
+"Hay muy pocos lugares en la Tierra con estas condiciones", afirma Itziar de Gregorio-Monsalvo, astrofísica sénior del Observatorio Europeo Austral en Chile. Astrónomos como ella acuden en masa a esta remota zona del desierto de Atacama precisamente por la vista que estoy disfrutando.
+Pero cada año, la luz artificial de las ciudades cercanas, los complejos industriales y las explotaciones mineras nubla el cielo. Los investigadores luchan por preservar la vista, pero a menos que algo cambie, uno de los últimos lugares de la Tierra libres de la contaminación lumínica humana pronto podría volverse demasiado brillante para nuevos descubrimientos.
+Lo que está en juego es nuestra comprensión del Universo mismo.
+Cuando miro al cielo desde mi casa en Londres, el resplandor artificial de millones de bombillas se cierne sobre la ciudad, ocultando todas las estrellas excepto las más brillantes. Pero en el desierto de Atacama, el cielo nocturno es más denso y vívido de lo que jamás he visto.
+Estoy de visita en Paranal, una base astronómica operada por el Observatorio Europeo Austral (ESO), que alberga algunos de los telescopios terrestres más avanzados del mundo. Con cielos despejados y poca contaminación lumínica, su ubicación en el desierto de Atacama, escasamente poblado, ofrece el entorno perfecto para la astronomía profesional.
+Al alzar la vista, veo la pálida franja blanca de la Vía Láctea dibujada sobre un lienzo de puntos deslumbrantes. Sorprendentemente, también diviso dos manchas verdes que creía imposibles de percibir a simple vista: las Nubes de Magallanes, un par de galaxias enanas. Están tan lejos que parte de su luz ha viajado por el cosmos durante aproximadamente 200.000 años.
+Cuando aún faltaban 200 años para que esa luz llegara a la Tierra, Lord Byron publicó su sombrío y apocalíptico poema "Oscuridad", una visión de pesadilla de un mundo sin luz alguna. "El brillante Sol se extinguió", escribió, "y las estrellas vagaban oscuras en el espacio eterno". Temía un universo de oscuridad total. Dos siglos después, nos encontramos ante el problema opuesto.
+Cada año, la iluminación artificial proveniente del exterior de Paranal se acerca cada vez más. Aquí, la oscuridad es preciosa y está en peligro.
+La lucha contra la creciente contaminación lumínica en el desierto de Atacama es un microcosmos de un problema global. Con la proliferación de bombillas eléctricas, alrededor del 80% de la población mundial vive actualmente bajo cielos contaminados por la luz.
+Un estudio reciente sobre la visibilidad de las estrellas reveló que, en promedio a nivel mundial, el cielo se iluminó casi un 10% anual entre 2011 y 2022 debido a la contaminación lumínica. Si una persona podía ver 250 estrellas al inicio de ese período, los investigadores descubrieron que al final solo podría observar 100.
+Los psicólogos han sugerido que la desaparición de las estrellas podría empeorar el bienestar mental al eliminar la conexión humana a largo plazo con el mundo natural.
+Y los ecólogos han demostrado que cuando la luz artificial engaña a los animales y las plantas haciéndoles creer que es de día, puede afectar su comportamiento y fisiología, alterando los ecosistemas . Por estas razones, algunos investigadores argumentan que el exceso de luz debería clasificarse ahora como un contaminante "duro", junto con la contaminación química del aire o del agua.
+En resumen, un mundo más luminoso no es necesariamente un mundo más brillante.
+Las primeras advertencias provinieron de astrónomos ya en la década de 1970, cuando investigadores en California, Estados Unidos, se percataron de que las luces de San Francisco nublarían sus observaciones telescópicas . En aquel entonces, los astrónomos predijeron que un aumento del 10% en el brillo del cielo nocturno por encima del nivel natural afectaría gravemente la astronomía terrestre.
+Para 2022, dos tercios de los principales telescopios del mundo habían superado este umbral crítico .
+"Los observatorios astronómicos pueden considerarse como el proverbial canario en una mina de carbón", advirtieron los investigadores responsables de este hallazgo.
+"Si ni siquiera somos capaces de mantener vivo al canario (que da la alerta temprana), entonces podemos olvidarnos de poder resolver el problema de la contaminación lumínica como un problema ambiental global".
+Su estudio demostró que uno de los pocos lugares astronómicos que aún se encontraban por debajo del límite del 10% era el desierto de Atacama.
+En la oscuridad
+Situado en medio del último remanso de oscuridad en un mundo luminoso, el observatorio Paranal de ESO, operado por un consorcio de estados miembros europeos, alberga varios instrumentos de primer nivel para la observación del cosmos.
+Entre ellos se encuentran el Very Large Telescope (VLT o Telescopio Muy Grande) y su hermano mayor, el Extremely Large Telescope (ELT, Telescopio Extremadamente Grande), cuya construcción finalizará en 2027.
+Algunos de los descubrimientos astronómicos más importantes del siglo XXI se han realizado aquí, desde la primera imagen directa de un exoplaneta hasta las trayectorias estelares que confirman la presencia de un agujero negro supermasivo en el centro de nuestra galaxia, la Vía Láctea.
+Nada más llegar, se percibe lo valiosa que es la oscuridad en este lugar. Persianas, contraventanas y toldos bloquean todas las ventanas por la noche.
+Todo el complejo está diseñado para evitar la entrada de luz. Repartidos por las instalaciones, carteles con el lema "La oscuridad es belleza" animan a la gente a bajar las persianas o las linternas en el exterior. Tras el anochecer, incluso se indica a los conductores que utilicen vehículos sin las luces principales encendidas.
+Situada a una altitud de 2.600 metros (8.500 pies), se tarda hasta dos horas en llegar a Paranal desde la ciudad más cercana, Antofagasta, a 130 kilómetros (81 millas) de distancia. Aparte de las carreteras, no hay señales visibles de presencia humana en ninguna dirección; solo el desierto ondulado y el océano Pacífico.
+La razón por la que este observatorio y otros en el desierto de Atacama han permanecido a oscuras es sencilla, afirma el astrónomo Eduardo Unda-Sanzana, de la Universidad de Antofagasta, una voz importante en Chile que ha alertado sobre la contaminación lumínica.
+"No se debe realmente a medidas de protección humanas, sino básicamente a la ausencia humana: las grandes distancias en el desierto de Atacama han sido mucho más efectivas que cualquier regulación. Han sido la verdadera defensa de estos lugares oscuros", dice.
+Sin embargo, últimamente la creciente influencia de Antofagasta ha comenzado a invadir los límites de las observaciones astronómicas.
+Los satélites también se han vuelto más numerosos: durante mi visita, observé una formación de más de 20 o 30 satélites sobrevolando la zona, uno tras otro, todos visibles a simple vista.
+Para los astrónomos, los satélites son manejables por ahora, pero si empresas como SpaceX logran su objetivo, pronto podría haber miles que interfieran con la observación astronómica , o incluso hasta un millón si se concretan los planes para utilizar satélites como centros de datos orbitales para inteligencia artificial.
+La mayor amenaza inminente para Paranal y otros observatorios es la industria: las instalaciones mineras y energéticas se acercan cada vez más.
+"Llevamos muchos años monitoreando el avance de la contaminación lumínica", afirma de Gregorio-Monsalvo, representante de Eso en Chile. "Hace unos cuatro o cinco años, observamos un incremento muy elevado de la contaminación lumínica, con cada vez más industrias en la zona acercándose a Paranal".
+Recientemente, estas preocupaciones se cristalizaron en una sola amenaza: un megaproyecto industrial conocido como el complejo Inna, operado por la empresa AES Andes, cuya construcción se propuso a pocos kilómetros de Paranal.
+Un análisis de Eso de 2025 advirtió que Inna amenazaba con aumentar la contaminación lumínica sobre algunos de los telescopios hasta en un 50%, además de incrementar la turbulencia atmosférica y las vibraciones, lo que degradaría aún más las observaciones.
+A principios de 2026, AES Andes anunció que había decidido no seguir adelante con el proyecto, alegando otras prioridades comerciales y no las objeciones de los científicos. "Si bien el proyecto Inna es totalmente compatible con otras actividades en la región, AES Andes ha optado por centrar sus esfuerzos en el desarrollo y la construcción de su cartera de energías renovables y almacenamiento de energía", declaró la empresa a la BBC.
+Para los astrónomos, sin embargo, la historia no termina aquí. Ante la falta de cambios en la regulación de la contaminación lumínica en Chile, temen que la situación empeore.
+"Los marcos legales son exactamente los mismos que hace un año... todavía no hay nada definitivo", afirma Unda-Sanzana. "Si perdemos la urgencia, es muy probable que se presente un nuevo proyecto en 2026 y nos enfrentemos a la misma crisis".
+Parte del problema, según Unda-Sanzana y De Gregorio-Monsalvo, radica en que las decisiones sobre el impacto ambiental de estas instalaciones industriales se basan en el umbral de contaminación lumínica de "no superar el 10% adicional", que data de la década de 1970.
+"Si no contaminan (el cielo) más del 10%, básicamente cumplen con el requisito y pueden construir el proyecto", explica De Gregorio-Monsalvo.
+Pero para un sitio como Paranal, cualquier aumento superior al 1% es una mala noticia. "En la década de 1970, no conocían sitios como Paranal. Si permites un aumento del 10%, básicamente destruyes el sitio", explica Unda-Sanzana.
+En 2025, la Unión Astronómica Internacional actualizó sus directrices, reduciendo significativamente el umbral del 10% , al establecer un límite superior para cada sitio en función de sus características.
+Dado que Paranal es uno de los seis únicos observatorios profesionales que quedan en el mundo con un nivel de contaminación lumínica inferior al 1% , las directrices recomiendan un esfuerzo adicional para preservar esta oscuridad.
+Sin embargo, incluso si la industria respetara los límites revisados, es posible que no sea suficiente, según los astrónomos, ya que la aplicación de la normativa es actualmente ineficaz.
+Además, con la normativa vigente, dos emplazamientos industriales podrían obtener la aprobación por separado, pero juntos generarían suficiente luminosidad como para superar el límite. "El efecto combinado de las luces podría arruinar el cielo", explica Unda-Sanzana.
+Los astrónomos están presionando para que se establezca una norma secundaria que permita a las autoridades chilenas intervenir si los niveles de luz en la región superan cierto umbral.
+"La norma secundaria permitiría al gobierno reaccionar y decir: 'De acuerdo, necesitamos descontaminar este lugar'... atenuar las luces, cambiar la tecnología o hacer algo para restaurar el medio ambiente", afirma Unda-Sanzana.
+Lo que ocurre en el desierto de Atacama puede parecer un problema local, pero a largo plazo podría afectar a toda la comprensión que la humanidad tiene del cosmos
+Si bien es posible lanzar telescopios al espacio para escapar de la luz, estos instrumentos cumplen funciones distintas. El Telescopio Espacial James Webb, por ejemplo, ha acaparado titulares con sus descubrimientos, pero los astrónomos también necesitan los enormes espejos de las instalaciones terrestres que proporcionan mayor detalle.
+El futuro Telescopio Extremadamente Grande (ELT), con un espejo de 39 metros de ancho, es demasiado grande para transportarlo en un cohete.
+Si permitimos que el resplandor de la luz humana se extienda cada vez más por el cielo, no solo la ciencia saldrá perjudicada, sino que los astrónomos advierten que corremos el riesgo de separarnos de la galaxia y el Universo en los que vivimos.
+Tras despertarme a las 2:00 de la madrugada y contemplar el deslumbrante cielo del desierto de Atacama, reflexioné sobre el poco tiempo que dedico a observar las estrellas hoy en día y sobre cómo el resplandor artificial en mi ciudad natal es tan omnipresente y normalizado que no me doy cuenta de lo que oculta.
+La oscuridad absoluta es cada vez más difícil de encontrar. "Es un problema de escasez", afirma Unda-Sanzana.
+"Hace cincuenta años, el mundo abundaba en cielos oscuros. Lo que antes era abundante ahora es extremadamente escaso. Se trata de entornos en peligro y estamos a punto de perderlos si no los protegemos. No tendremos un sustituto si perdemos esta batalla".
+*Este artículo se actualizó el 29 de mayo para aclarar que la luz de las nubes de Magallanes tarda 200.000 años en llegar a la Tierra, en lugar de 200 años como se afirmaba anteriormente.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c53f/live/c98b0580-5c26-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/10077/production/_122955656_atacama-39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3a99/live/fc9bd950-5c2a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3a7e/live/02558360-5c25-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/cac1/live/7222bdd0-5c29-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/025e/live/46af4b60-5c23-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.czj2z9zn288o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Aczj2z9zn288o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[C%C3%B3mo%2520la%2520luz%2520est%C3%A1%2520empezando%2520a%2520invadir%2520uno%2520de%2520los%2520lugares%2520m%C3%A1s%2520oscuros%2520de%2520la%2520Tierra]&amp;x11=[2026-06-06T09%3A27%3A09.710Z]&amp;x12=[2026-06-06T09%3A27%3A09.710Z]&amp;x13=[Environment~Astronomy~Chile~Latin%2BAmerica]&amp;x14=[0f37fb35-7f9e-4e49-b189-9d7f1d6fb11f~4fdf1711-6845-4344-98cc-1a382ed91b65~b67450e8-ed1d-434b-b01b-8aa7e159381e~e0d04166-b92f-468e-9e68-d5f9330e6ae7]&amp;x17=[Environment~Astronomy~Chile~Latin%2BAmerica]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3698/production/_121767931_gettyimages-1269733559.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/def3/live/07e81610-5c22-11f1-89a3-d1f559421220.jpg.webp

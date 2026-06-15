@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/zhongwen/articles/cx211w7zkkeo/simp
+TITLE      : FIFA世界杯2026：赛程、分组、开赛时间与场馆一览 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : minimal (10 words)
+MEDIA      : 13 images
+────────────────────────────────────────────────────────────
+
+待定
+NaN
+
+-
+
+NaN
+待定
+
+(互射12碼)
+
+NaN
+
+-
+
+NaN
+
+(洛杉磯體育場)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.cx211w7zkkeo.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acx211w7zkkeo]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[FIFA%E4%B8%96%E7%95%8C%E6%9D%AF2026%EF%BC%9A%E8%B5%9B%E7%A8%8B%E3%80%81%E5%88%86%E7%BB%84%E3%80%81%E5%BC%80%E8%B5%9B%E6%97%B6%E9%97%B4%E4%B8%8E%E5%9C%BA%E9%A6%86%E4%B8%80%E8%A7%88]&amp;x11=[2026-06-05T17%3A19%3A37.986Z]&amp;x12=[2026-06-05T17%3A19%3A37.986Z]&amp;x13=[Mexico~Sport~Canada~Fifa~United%2BStates~Sports%2Bvenue~Sport%2Bbroadcasting~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[3deb0e53-87ed-4c7d-97c8-d53b5ab50359~4063f80f-cccc-44c8-9449-5ca44e4c8592~4bc7e064-44b5-4f17-870c-8bf927f0c9bd~82660f42-77a5-414f-a7a7-586b1c3b7d79~82857f8e-8134-462a-bb32-b7b14f4eab75~a509e229-5b2c-42a8-8fae-a8474a5a358b~af053d8e-7067-4865-9f07-1be9537889da~ba6e1118-f874-054e-b159-b797c16e9250~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Mexico~Sport~Canada~Fifa~United%2BStates~Sports%2Bvenue~Sport%2Bbroadcasting~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7bad/live/7ed71440-5297-11f1-8c0e-c17580b720ed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0e6c/live/8300ca40-2c57-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d0c8/live/56467c10-c94d-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee27/live/699f8ef0-60ce-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/20fb/live/3abb52a0-4f57-11f1-8477-5bdfd2412ea9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5bb6/live/caa88930-10d4-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5db9/live/8f499a10-63b2-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3a80/live/357b5b10-5e74-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2219/live/0b4eaf30-4a93-11f1-b55d-0f258dce1735.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

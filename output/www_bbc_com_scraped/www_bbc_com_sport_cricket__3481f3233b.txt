@@ -1,0 +1,85 @@
+URL        : https://www.bbc.com/sport/cricket
+TITLE      : Cricket – Ashes, Test, T20 &amp; ODI news, scores &amp; results – BBC Sport
+SCRAPED    : 2026-06-11T15:45:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (206 words, 50 lines)
+MEDIA      : 27 images
+────────────────────────────────────────────────────────────
+
+Cricket
+England's iconic 2017 World Cup win in their own words
+Former captain Heather Knight, openers Tammy Beaumont and Lauren Winfield-Hill, plus key bowler Anya Shrubsole remember England's iconic 2017 World Cup win.
+- Attribution
+- Posted55 minutes ago
+- Attribution
+- Posted16 hours ago
+- Posted10 hours ago
+- Attribution
+- Posted20 hours ago
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted22 hours ago
+More top stories
+Stokes should not be sacked as captain - Vaughan
+Ben Stokes’ involvement in an incident in a London nightclub should not cost him his job as England Test captain, according to Michael Vaughan.
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted25 minutes ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted59 minutes ago
+- Attribution
+- Posted22 hours ago
+- Attribution
+- Posted1 day ago
+More to explore
+- Attribution
+- Posted10 May 2024
+- Attribution
+- Posted3 October 2025
+- AttributionBBC World Service
+- Available for over a year
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1372/live/ed44af60-6349-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/acf2/live/7f405ee0-64d6-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5df7/live/7feb2820-6576-11f1-8424-e7da9f0754bf.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e3f2/live/144e6ff0-641d-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/23fc/live/8dde99a0-6579-11f1-9f01-693d064aea27.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae2b/live/886ca3d0-64b7-11f1-bedc-d9888df33c20.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d283/live/ff671960-a050-11f0-b687-23a5afa8b42e.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6557/live/80507250-693e-11f0-9fe7-1d73ff11e709.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/abf0/live/7df6bd20-64b0-11f1-999e-8f2282ab1220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7136/live/5bb715a0-64cb-11f1-b6a3-ad1d6981e942.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1ded/live/a614ebe0-165b-11f1-b048-c9424b2cf5fd.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/67b1/live/ee63b2b0-63f3-11f1-8e1d-bbbb1017d210.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/318d/live/4c838870-6417-11f1-9216-c3eba4acaf31.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2b8a/live/9221ce70-6401-11f1-aa5c-5fd45cb1088c.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/678a/live/d13c3cd0-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl7c4b.jpg
+  ... and 7 more

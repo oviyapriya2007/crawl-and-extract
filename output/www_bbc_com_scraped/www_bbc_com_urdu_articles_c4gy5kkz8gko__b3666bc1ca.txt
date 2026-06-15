@@ -1,0 +1,26 @@
+URL        : https://www.bbc.com/urdu/articles/c4gy5kkz8gko
+TITLE      : پاکستان کے زیرِ انتظام کشمیر میں احتجاجی مظاہرے کیوں ہو رہے ہیں؟ - BBC News اردو
+SCRAPED    : 2026-06-11T14:47:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (164 words, 6 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+پاکستان کے زیرِ انتظام کشمیر میں احتجاجی مظاہرے کیوں ہو رہے ہیں؟
+پاکستان کے زیرِ انتظام کشمیر میں انسپیکٹر جنرل آف پولیس کے ترجمان کی جانب سے جاری کردہ بیان میں دعویٰ کیا گیا ہے کہ ’پرتشدد عناصر‘ کی فائرنگ کے نتیجے میں راولاکوٹ پولیس اور فرنٹیئر کانسٹیبلری کے چار اہلکار ہلاک ہوئے ہیں جبکہ ’کالعدم عوامی ایکشن کمیٹی کے تین افراد اپنی ہی اندھا دھند فائرنگ کے نتیجے میں ہلاک ہوئے جبکہ متعدد دیگر زخمی ہوئے ہیں۔‘
+دوسری جانب حال ہی میں کشمیر حکومت کی جانب سے کالعدم قرار دی گئی جوائنٹ عوامی ایکشن کمیٹی کا دعویٰ ہے کہ سی ایم ایچ کے باہر موجود تمام مظاہرین پُرامن تھے اور قانون نافذ کرنے والے اداروں کی جانب سے پرامن افراد پر براہ راست فائرنگ کی گئی جس سے کافی جانی نقصان ہوا ہے۔
+پاکستان کے زیر انتظام کشمیر میں یہ مظاہرے کیوں ہو رہے ہیں اور اب وہاں کیا صورتحال ہے، جانیے ہمارے ساتھی شہزاد ملک سے۔۔۔
+فلمنگ: فرقان الٰہی
+ایڈیٹنگ: نعمان مسرور
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13ee/live/aef64dd0-655c-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba2a/live/d2662ce0-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4dac/live/cd0d2c10-64a5-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=95&amp;p=urdu.articles.c4gy5kkz8gko.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac4gy5kkz8gko]&amp;x2=[responsive]&amp;x3=[news-urdu]&amp;x4=[ur]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86%2520%DA%A9%DB%92%2520%D8%B2%DB%8C%D8%B1%D9%90%2520%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D9%85%2520%DA%A9%D8%B4%D9%85%DB%8C%D8%B1%2520%D9%85%DB%8C%DA%BA%2520%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%DB%8C%2520%D9%85%D8%B8%D8%A7%DB%81%D8%B1%DB%92%2520%DA%A9%DB%8C%D9%88%DA%BA%2520%DB%81%D9%88%2520%D8%B1%DB%81%DB%92%2520%DB%81%DB%8C%DA%BA%D8%9F]&amp;x11=[2026-06-08T13%3A34%3A05.141Z]&amp;x12=[2026-06-08T13%3A34%3A05.141Z]&amp;x13=[Kashmir~Pakistan]&amp;x14=[2f5b1359-19b3-47c2-92a7-70879ac4823c~cd832879-ac76-4842-8c33-be2be67e53b8]&amp;x17=[Kashmir~Pakistan]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/effb/live/d8a97c80-640b-11f1-a17d-bf3062638caa.png.webp

@@ -1,0 +1,59 @@
+URL        : https://www.bbc.com/reel/video/p0nqp5jl/watch
+TITLE      : Inside the hidden world of rhino romance
+SCRAPED    : 2026-06-11T15:28:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (340 words, 21 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch two rhinoceroses involved in a game of 'kiss and chase'.
+SoFi Stadium's 360-degree double-sided infinity screen with immersive tech is redefining the fan experience.
+Julian Koski of New Age Alpha says he is not worried about rising inflation as 'these events don't last long'.
+This Los Angeles venue uses cutting-edge technology to bring the World Cup experience to life.
+Mackenzie Peterson at AdvisorShares says the OpenAI IPO shows continued 'hunger and desire' around AI.
+The stunning artifact displays the luxurious lifestyle of Roman nobility but exposes hidden inequality.
+Darius Dale at 42 Macro says investors have largely moved on from the Iran war as the key driver of the markets.
+Deep-sea trawling shaped the economy and daily life in Hull, England, with thousands relying on the industry.
+Katty Kay and Nilay Patel on whether negative public opinion will actually do anything to slow the spread of AI.
+Moving beyond diesel to local energy has given Rwanda a buffer against rising global energy prices.
+Cecilia Bartoli has spent 40 years at the pinnacle of classical music, a feat few artists ever achieve.
+Tech Now visits FIFA HQ in Zurich to find out how AI-powered balls and smart tracking are transforming football.
+Dan Ives at Wedbush Securities expects SpaceX to become the flagship foundation of the space sector.
+Matt Orton at Raymond James says he is optimistic about the US economy due to strong earnings growth.
+'Off-Map Destination' winner Wolfgat offers a menu made from hyper-local and foraged ingredients.
+Debbie Hippensteel at River Wealth Advisors says it is still a 'very headline-driven market.'
+East Africa urged to unite and collaborate on infrastructure in response to the global energy price volatility.
+In the Great Barrier Reef, a venomous snail catches and devours its prey in a silent, lethal game of ambush.
+The Hull patty is a distinctive dish rooted in the city's 19th Century working-class and maritime history.
+AI fuelled optimism about technology stocks is continuing to boost markets.
+New satellite networks promise phone signal anywhere, transforming how we stay connected globally.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nksh5r.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0klpfx9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jfrc8h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kg006p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l7dh59.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mtlv1h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np1tq9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k8jb3g.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfb2v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jlbp2h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kcjlr1.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

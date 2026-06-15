@@ -1,0 +1,83 @@
+URL        : https://www.bbc.com/vietnamese/articles/cg7ppvm900yo
+TITLE      : Kẻ thắng người thua: Đồng tiền nào hưởng lợi nhiều nhất từ cuộc chiến Iran? - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1695 words, 48 lines)
+MEDIA      : 26 images
+────────────────────────────────────────────────────────────
+
+Chiến sự Iran khuấy đảo tiền tệ toàn cầu: Đồng tiền nào lên ngôi?
+- Tác giả, Luis Barrucho & Julia Braun
+- Vai trò, BBC World Service
+- Được đăng
+- Thời gian đọc: 9 phút
+Khi cuộc chiến giữa Mỹ và Israel với Iran nổ ra vào cuối tháng Hai, hệ lụy không chỉ được cảm nhận ở Trung Đông.
+Với việc cuộc xung đột này làm gián đoạn hoạt động vận chuyển thương mại và dòng chảy hàng hóa trên toàn cầu, giá dầu tăng vọt, đẩy lạm phát tăng cao và làm rung chuyển các thị trường trên khắp thế giới.
+Như thường thấy trong thời kỳ bất ổn, một số nhà đầu tư đã quay lưng với các khoản đầu tư có tiềm năng rủi ro hơn ở các thị trường mới nổi, chuyển tiền của họ sang đồng đô la Mỹ, vốn từ lâu được coi là nơi trú ẩn an toàn.
+Điều này đã tác động đến nhiều loại tiền tệ - một số đồng tiền đã giảm giá trị, trong khi những đồng tiền khác biến động mạnh hơn và số thậm chí còn tăng giá.
+"Giá dầu ảnh hưởng đến tất cả mọi người… nhưng biến động tiền tệ có thể khuếch đại hoặc làm giảm nhẹ tác động đó," André Perfeito, một nhà kinh tế Brazil đứng đầu công ty tư vấn APCE, cho biết.
+Vậy, khi kết hợp với các yếu tố khác cũng ảnh hưởng đến nền kinh tế, những biến động tiền tệ này có ý nghĩa gì đối với từng quốc gia và người dân của họ?
+Những quốc gia bị ảnh hưởng nặng nề nhất
+Các quốc gia nhập khẩu phần lớn năng lượng, đặc biệt là dầu mỏ, nằm trong số những nước có đồng tiền chịu áp lực mạnh.
+Trong số đó có Ấn Độ, Indonesia, Philippines, Thái Lan và Ai Cập, tất cả đều phải đối mặt với áp lực mới từ chi phí nhiên liệu cao hơn và tình trạng thiếu hụt ngoại tệ kéo dài.
+Khi các nhà đầu tư chuyển tiền sang đô la Mỹ, nhu cầu đối với những đồng tiền này giảm xuống và giá trị của chúng suy yếu, từ đó làm tăng chi phí trả nợ phát hành bằng đô la.
+Dầu mỏ và các loại hàng hóa khác - vốn bị ảnh hưởng bởi sự phong tỏa ở eo biển Hormuz - cũng thường được định giá bằng đô la Mỹ.
+Khi một đồng tiền mất giá, hàng nhập khẩu trở nên đắt đỏ hơn, ảnh hưởng đến mọi thứ từ năng lượng đến nhựa và phân bón. Điều đó tác động đến giá cả thực phẩm và các mặt hàng thiết yếu hàng ngày trong các cửa hàng.
+Tại Ấn Độ, đồng rupee đã giảm khoảng 5% so với đô la Mỹ kể từ khi chiến tranh Iran bắt đầu và liên tục chạm mức thấp kỷ lục khi giá dầu tăng cao.
+Đồng tiền của Ấn Độ vốn đã suy yếu trước cuộc xung đột, và tác động của chiến tranh đã làm xu hướng đó trở nên trầm trọng hơn.
+Một số ngân hàng trung ương đã phản ứng bằng cách tăng lãi suất và bán ra một phần dự trữ đô la Mỹ nhằm hỗ trợ giá trị đồng tiền của họ.
+Ngân hàng Trung ương Indonesia đã liên tục bán đô la và mua đồng tiền nội tệ, đồng rupiah, để thúc đẩy nhu cầu sử dụng.
+Khi lãi suất tăng, người dân nhận được lợi tức cao hơn từ tiền tiết kiệm, nhưng đồng thời họ cũng phải trả nhiều hơn cho các khoản nợ như thế chấp và các khoản vay khác.
+Biến động mạnh và có xu hướng tăng
+Một nhóm đồng tiền khác biến động mạnh hơn, với các đợt tăng giảm lớn theo cả hai chiều.
+Các quốc gia như Nam Phi, Colombia, Chile và Mexico nằm trong nhóm này.
+Những đồng tiền này thường phản ứng mạnh với tâm lý thị trường toàn cầu: suy yếu khi nhà đầu tư tìm đến các tài sản an toàn như đô la Mỹ, nhưng có thể phục hồi nhanh chóng khi giá hàng hóa tăng hoặc khi nhu cầu chấp nhận rủi ro quay trở lại.
+Một số nước xuất khẩu năng lượng, trong đó có Brazil và Malaysia, đã phần nào hưởng lợi từ giá dầu cao hơn, điều này giúp tăng doanh thu xuất khẩu và duy trì sự quan tâm của nhà đầu tư.
+Các ngân hàng, gồm cả Goldman Sachs và Bank of America, đã nhấn mạnh nhu cầu mạnh mẽ đối với trái phiếu chính phủ Brazil và cổ phiếu doanh nghiệp trong các báo cáo gửi khách hàng vào tháng Tư, trong đó Goldman Sachs gọi Brazil là lựa chọn hàng đầu trong số các thị trường mới nổi.
+Tuy nhiên, ông Martín Castellano, người đứng đầu bộ phận nghiên cứu Mỹ Latinh tại Viện Tài chính Quốc tế, cho biết giá năng lượng cao hơn có thể đẩy lạm phát ở Brazil tăng lên, làm trì hoãn việc cắt giảm lãi suất và ảnh hưởng đến dòng vốn.
+Brazil cũng nhập khẩu các sản phẩm lọc dầu như xăng và dầu diesel, đẩy giá nhiên liệu trong nước lên cao.
+Ngoài ra, sự bất ổn chính trị trước cuộc bầu cử tổng thống vào tháng 10/2026 "sẽ làm tăng phí bù rủi ro đối với tỷ giá hối đoái", nhà kinh tế Luiza Pinese của XP, một công ty quản lý đầu tư của Brazil, đã viết trong một báo cáo gần đây.
+Một nhóm tiền tệ khác lại duy trì khả năng phục hồi tốt hơn vì những lý do khác nhau.
+Đồng tiền của Trung Quốc vẫn tương đối ổn định, một phần nhờ vào các biện pháp kiểm soát vốn và can thiệp chính sách nhằm hạn chế những biến động mạnh.
+Những biện pháp này bao gồm hạn chế dòng tiền ra vào Trung Quốc và sự can thiệp trực tiếp của ngân hàng trung ương để quản lý chặt chẽ tỷ giá hối đoái của đồng nhân dân tệ.
+Rúp Nga, một trong những đồng tiền hoạt động tốt nhất so với đô la Mỹ kể từ khi chiến tranh Iran bùng nổ, cũng được hỗ trợ bởi doanh thu từ năng lượng cao và các biện pháp kiểm soát vốn nghiêm ngặt, bao gồm các biện pháp yêu cầu các nhà xuất khẩu chuyển đổi thu nhập ngoại tệ thành rúp và hạn chế dòng tiền chảy ra khỏi đất nước.
+Còn các nền kinh tế phát triển thì sao?
+Các đồng tiền trú ẩn an toàn truyền thống đã tăng giá vào thời điểm bắt đầu khủng hoảng khi các nhà đầu tư tìm kiếm tài sản toàn. Đồng đô la Mỹ và đồng franc Thụy Sĩ đều đạt đỉnh trước khi giảm trở lại mức tương tự như trước chiến tranh.
+Trong khi đó, các đồng tiền gắn với dầu mỏ, chẳng hạn như krone của Na Uy, đã được hưởng lợi đáng kể từ giá dầu thô tăng cao.
+Trong khi đó, yên Nhật lại không trở thành một đồng tiền trú ẩn an toàn điển hình mà bị suy yếu, một phần vì Nhật Bản phụ thuộc nhiều vào năng lượng nhập khẩu.
+Đồng đô la của Canada và Úc cũng được hưởng lợi từ giá cả hàng hóa xuất khẩu của các nước này tăng mạnh, chẳng hạn như dầu thô, khí đốt, kim loại, quặng sắt và than đá, mặc dù những lo ngại về tăng trưởng toàn cầu và căng thẳng thương mại đã hạn chế phần nào các mức tăng đó.
+Euro và bảng Anh cũng trải qua những đợt biến động riêng, do lo ngại về chi phí năng lượng cao hơn, lạm phát dai dẳng và tăng trưởng chậm lại trên khắp châu Âu.
+Điều gì sẽ xảy ra tiếp theo?
+Theo các nhà kinh tế, mặc dù các cuộc không kích ban đầu nhắm vào Iran đã khiến các nhà đầu tư chuyển sang các tài sản an toàn hơn và làm đồng đô la Mỹ mạnh lên, nhưng kể từ đó đồng tiền Mỹ đã suy yếu, điều có thể giúp ích cho các thị trường mới nổi.
+"Đô la Mỹ yếu hơn thường đồng nghĩa với điều kiện tiền tệ dễ chịu hơn, nhiều dư địa hơn để cắt giảm lãi suất ở các nước đang phát triển và mức độ né tránh rủi ro thấp hơn - tất cả đều có lợi cho các thị trường mới nổi," các nhà kinh tế tại công ty đầu tư toàn cầu của Anh, AllianceBernstein, công ty quản lý đầu tư có trụ sở tại Mỹ, cho biết trong một báo cáo gần đây.
+AllianceBernstein nói thêm rằng vai trò của đô la Mỹ vẫn rất quan trọng, vì phần lớn nợ của các nền kinh tế mới nổi được vay bằng đồng tiền này và các mặt hàng chủ chốt cũng được định giá bằng USD, đồng nghĩa với việc USD yếu hơn thường cải thiện triển vọng của họ.
+Tuy nhiên, Quỹ Tiền tệ Quốc tế (IMF) hồi tháng Tư đã cảnh báo rằng những gián đoạn kéo dài từ cuộc chiến Iran đang đẩy nền kinh tế toàn cầu tiến gần tới kịch bản "bất lợi", được đánh dấu bằng sự kết hợp giữa tăng trưởng yếu và lạm phát cao hơn.
+Theo kịch bản này - trong đó giá dầu vẫn ở mức cao, lạm phát trở nên kém ổn định hơn và điều kiện tài chính bị thắt chặt - tăng trưởng toàn cầu có thể giảm còn 2,5%, trong khi lạm phát tăng lên 5,4%, so với dự báo hiện tại của IMF là tăng trưởng 3,1% và lạm phát 4,4%.
+IMF cũng đã đưa ra một kịch bản nghiêm trọng hơn, trong đó tăng trưởng toàn cầu giảm xuống còn 2% và lạm phát vượt quá 6%. Dự kiến IMF sẽ cập nhật lại dự báo vào tháng Bảy.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/496a/live/45b37f60-64ac-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1bf1/live/7dbbff70-58ba-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1abb/live/814606f0-5e54-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/99a0/live/e364a4f0-55ed-11f1-8c9d-3b2d3d323501.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/800e/live/679c7b40-5020-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.articles.cg7ppvm900yo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acg7ppvm900yo]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[K%E1%BA%BB%2520th%E1%BA%AFng%2520ng%C6%B0%E1%BB%9Di%2520thua%3A%2520%C4%90%E1%BB%93ng%2520ti%E1%BB%81n%2520n%C3%A0o%2520h%C6%B0%E1%BB%9Fng%2520l%E1%BB%A3i%2520nhi%E1%BB%81u%2520nh%E1%BA%A5t%2520t%E1%BB%AB%2520cu%E1%BB%99c%2520chi%E1%BA%BFn%2520Iran%3F]&amp;x11=[2026-05-27T01%3A40%3A36.618Z]&amp;x12=[2026-05-27T01%3A40%3A36.618Z]&amp;x13=[Oil~Iran~Inflation~2026%2BIsraeli%E2%80%93United%2BStates%2Bstrikes%2Bon%2BIran~Currency~United%2BStates~International%2BMonetary%2BFund%2B(IMF)~Financial%2Bcapital~Currency%2Bmarkets~Economics~Food%2Bprices]&amp;x14=[24c71e13-dab7-420a-a733-ad95969fd213~511accd7-6ee6-4dfb-8e2b-b236be8cb14c~5ba80305-d523-45ac-9b27-ac7ab5af3a74~7afcd92f-ed70-4f03-af20-7987298b6f75~7d90003a-a69d-4d26-abdd-bb9aea6bc5dc~82857f8e-8134-462a-bb32-b7b14f4eab75~84bab5a3-426e-4051-86a3-00f0b085ef8e~8a632608-2328-4232-a357-35e488762ca1~c34824bf-225d-4efa-ab84-53e95d40656d~ca170ae3-99c1-48db-9b67-2866f85e7342~ebb75be0-33a4-445b-8979-91cd5a658a6a]&amp;x17=[Oil~Iran~Inflation~2026%2BIsraeli%E2%80%93United%2BStates%2Bstrikes%2Bon%2BIran~Currency~United%2BStates~International%2BMonetary%2BFund%2B(IMF)~Financial%2Bcapital~Currency%2Bmarkets~Economics~Food%2Bprices]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/88da/live/fbe36820-59a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9d6c/live/c8bb5960-2c16-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a800/live/5c95f390-2828-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c3c0/live/5420af90-49e6-11f1-9921-0be54b6c608a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/80dc/live/f924dfb0-49ce-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7ea/live/5a9a0a20-421f-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8e70/live/dc017590-0c31-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2b32/live/feb611a0-55e6-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/29c7/live/e0ed31c0-6492-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/85ab/live/05369be0-55e6-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ed2e/live/e64df970-5451-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fcd2/live/254b5f90-64de-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0a8e/live/4463d8f0-59ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 6 more

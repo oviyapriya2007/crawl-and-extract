@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/arabic/topics/cdxkdwgjw2zt
+TITLE      : كأس العالم 2026 - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : minimal (19 words)
+MEDIA      : 33 images
+────────────────────────────────────────────────────────────
+
+لا تفوّت أي هدف: أوقات المباريات وحصيلة المنافسات محدّثة لحظة بلحظة.
+
+جهازك لا يدعم تشغيل الفيديو
+
+مقاطع قصيرة نهاية
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9ce4/live/29ca8e80-3f20-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/89cc/live/4a8b6220-5f5a-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56ff/live/994464f0-40e9-11f1-a082-d7855cb345fe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a1c3/live/55fb7ad0-2dde-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/63b6/live/9566ab50-5f42-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7bd2/live/4e6eab20-635d-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20fb/live/3abb52a0-4f57-11f1-8477-5bdfd2412ea9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb1f/live/8271c220-64a9-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c7f/live/b8c9dc70-64d3-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd43/live/94afdc10-617f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fa3b/live/c96d3ee0-642a-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/0e94/live/ec1d5c80-da88-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e65a/live/bb0d91d0-6068-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/2ce7/live/5020cba0-537d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b7f/live/9547e940-6172-11f1-980e-e32412a81da4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a107/live/d2bc0d80-617a-11f1-8ac1-371ebc895245.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.cdxkdwgjw2zt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acdxkdwgjw2zt]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%83%D8%A3%D8%B3%2520%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%25202026]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/12e5/live/8e0f0900-d04b-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4a2d/live/9de077d0-4eca-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c8d7/live/67018a70-640e-11f1-8546-8f19e4fe30f4.jpg.webp
+  ... and 13 more

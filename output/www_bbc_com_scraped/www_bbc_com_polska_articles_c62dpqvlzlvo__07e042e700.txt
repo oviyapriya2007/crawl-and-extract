@@ -1,0 +1,56 @@
+URL        : https://www.bbc.com/polska/articles/c62dpqvlzlvo
+TITLE      : Daraxonrasib: tabletki na raka trzustki podwajają czas przeżycia - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (482 words, 24 lines)
+MEDIA      : 18 images
+────────────────────────────────────────────────────────────
+
+Nowa tabletka na raka trzustki może podwoić czas przeżycia pacjentów
+- Autor, Chris Graham
+- Data publikacji
+- Czas czytania: 3 min
+Według badań nowa tabletka na raka trzustki niemal podwaja czas przeżycia pacjentów w zaawansowanym stadium choroby.
+Według ekspertów lek o nazwie daraxonrasib może być przełomem w leczeniu schorzenia, które cechuje się dziś najwyższą śmiertelnością spośród wszystkich głównych nowotworów.
+Daraxonrasib blokuje działanie zmutowanego genu KRAS, odpowiedzialnego za rozwój i namnażanie się komórek nowotworowych. Mutacje KRAS towarzyszą ponad 90% przypadków nowotwora trzustki.
+Według badania - obejmującego 500 pacjentów z Ameryki Północnej, Europy i Azji - średni czas przeżycia pacjentów przyjmujących daraxonrasib wynosił 13,2 miesiąca, a pacjentów poddanych chemioterapii - 6,6 miesiąca. Tabletki powodowały też mniej skutków ubocznych.
+„Te wyniki to przełom dla pacjentów z przerzutowym rakiem trzustki i mutacją genu KRAS," mówi Rachna Shroff, kierowniczka oddziału hematologii i onkologii w Centrum Onkologicznym Uniwersytetu Arizony.
+Rak trzustki - często wykrywany w późnym stadium - jest szczególnie trudny do wyleczenia. Ponad połowa pacjentów umiera w ciągu trzech miesięcy od usłyszenia diagnozy.
+Według gazety lekarskiej „Puls Medycyny" i portalu LuxMed.pl w Polsce każdego roku diagnozuje się około 4 tys. przypadków raka trzustki. Jedynie około 5% pacjentów przeżywa pięć lat od momentu postawienia diagnozy.
+Do głównych przyczyn tej sytuacji należą ograniczone opcje terapeutyczne, a także utrudniona diagnostyka. Objawy często pojawiają się dopiero w późniejszych stadiach, mogą też wskazywać na inne schorzenia.
+Na raka trzustki chorował m.in. brytyjski aktor Alan Rickman, który zmarł w 2016 r. - zaledwie pięć miesięcy po diagnozie.
+Do objawów choroby należy żółtaczka, swędzenie skóry, ciemniejszy mocz, jaśniejsze stolce, niewyjaśniona utrata wagi, zmęczenie i wysoka temperatura.
+W badaniu - prowadzonym przez amerykańskich naukowców i zaprezentowanym podczas dorocznego spotkania Amerykańskiego Towarzystwa Onkologii Klinicznej (ASCO) w Chicago - wzięło udział 248 pacjentów przyjmujących daraxonrasib i 252 poddanych chemioterapii.
+U większości stwierdzono określone mutacje genu KRAS.
+Przyjmowane raz dziennie tabletki znacznie wydłużyły czas życia pacjentów. W porównaniu z chemioterapią powodowały też mniej niepożądanych skutków.
+Dotkliwe skutki uboczne wystąpiły u 43,6% pacjentów przyjmujących daraxonrasib i 57,5% pacjentów poddanych chemioterapii.
+Według Anny Jewell - dyrektorki ds. usług, badań i innowacji w organizacji Pancreatic Cancer UK - nowa terapia to „jedno z najbardziej ekscytujących osiągnięć w tej dziedzinie od bardzo dawna".
+„Więcej czasu spędzonego z najbliższymi to coś naprawdę bezcennego. Musimy zrobić wszystko, co w naszej mocy, by zapewnić dostępność najbardziej obiecujących nowych terapii," dodała Jewell.
+Według Europejskiej Agencji Leków daraxonrasib pozostaje terapią eksperymentalną. Jak dotąd nie jest jasne, kiedy trafi do użytku klinicznego w Polsce i innych krajach Europy, w tym Wielkiej Brytanii.
+„Lek musi zostać zarejestrowany przez Europejską Agencję Leków, potem pojawi się procedura refundacyjna. Musimy być świadomi, że do momentu, gdy polski pacjent dostanie nowy lek, może minąć jeszcze nawet kilka lat," powiedział Rafał Stec, szef Kliniki Onkologii Warszawskiego Uniwersytetu Medycznego, w rozmowie z portalem RMF.fm.
+Tekst został napisany i sprawdzony przez dziennikarzy BBC. Przy tłumaczeniu użyto narzędzi AI, w ramach projektu pilotażowego.
+Edycja: Joanna Kozłowska
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ed7d/live/17dde430-13cc-11f1-b048-c9424b2cf5fd.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2b32/live/99bb9630-5d84-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/65ae/live/c20e07e0-d435-11f0-8642-e5058b210012.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/79c5/live/475185e0-a668-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e13e/live/946c4170-c973-11f0-a3b5-9d87f9d0b765.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.c62dpqvlzlvo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac62dpqvlzlvo]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Daraxonrasib%3A%2520tabletki%2520na%2520raka%2520trzustki%2520podwajaj%C4%85%2520czas%2520prze%C5%BCycia]&amp;x11=[2026-06-05T05%3A21%3A08.209Z]&amp;x12=[2026-06-05T05%3A21%3A08.209Z]&amp;x13=[Pancreatic%2Bcancer~Cancer~Health]&amp;x14=[4345f9ca-5d93-4d69-86ba-6c469edb1147~583f320b-e25a-433c-ad39-b637a4f27866~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2]&amp;x17=[Pancreatic%2Bcancer~Cancer~Health]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a45b/live/1bfc0c80-2205-11f1-901a-f7fb21330210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/cc37/live/addd00a0-0bee-11f1-abd8-edec2ed37a57.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp

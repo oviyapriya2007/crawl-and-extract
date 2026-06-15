@@ -1,0 +1,131 @@
+URL        : https://www.bbc.com/portuguese/topics/c2dwqdkpnjyt
+TITLE      : Protesto - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (489 words, 96 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Protesto
+A onda de protestos violentos na Irlanda do Norte após homem estrangeiro ser acusado de ataque com faca
+10 junho 2026
+Lula autoriza ajuda humanitária para a Bolívia; entenda a crise política no país
+26 maio 2026
+'Dinheiro acabando': brasileiro relata angústia em La Paz com protestos que não o deixam sair da Bolívia
+23 maio 2026
+Gasolina de má qualidade e outros 3 motivos que explicam a onda de protestos na Bolívia
+20 maio 2026
+As imagens dos protestos contra Donald Trump que reúnem milhares nos EUA
+28 março 2026
+1:21
+Vídeo,
+BBC revela papel de chefe da polícia em morte em ato da geração Z no Nepal
+, Duration 1,21
+16 março 2026
+Quais são os principais grupos de oposição no Irã e o que querem para o futuro do país
+2 março 2026
+1:09
+Vídeo,
+Vídeos inéditos mostram protestos no Irã que já somam milhares de mortos
+, Duration 1,09
+2 fevereiro 2026
+As fotos de rostos de centenas de mortos vazadas à BBC em meio a brutal repressão a protestos no Irã
+21 janeiro 2026
+A obscura lei que Trump ameaça usar contra manifestantes nos EUA
+15 janeiro 2026
+'Sentenciado à morte em dois dias': quem é Erfan Soltani, manifestante que pode ser executado no Irã, segundo grupo de direitos humanos
+14 janeiro 2026
+'Eram dois ou três mortos em cada beco': os relatos da violenta repressão aos protestos no Irã
+14 janeiro 2026
+Por que protestos no Irã atingiram dimensão inédita na história do país
+12 janeiro 2026
+Protestos no Irã entram no sexto dia com confrontos e 8 mortos e Trump promete 'socorrer' manifestantes
+2 janeiro 2026
+0:59
+Vídeo,
+Manifestantes invadem área da COP30 e entram em confronto com seguranças
+, Duration 0,59
+12 novembro 2025
+Geração Z está derrubando governos — mas protestos nas redes sociais geram mudanças duradouras?
+19 outubro 2025
+Protestos contra Trump levam multidão às ruas nos EUA
+18 outubro 2025
+Por que a presidente do Peru, Dina Boluarte, foi afastada do cargo em meio a onda de violência no país
+10 outubro 2025
+Os protestos da Geração Z no Peru contra reforma da previdência e anistia
+30 setembro 2025
+0:32
+Vídeo,
+Atos contra anistia e PEC da Blindagem reúnem multidões pelo Brasil
+, Duration 0,32
+22 setembro 2025
+O que é o antifa, movimento que Trump quer declarar como 'grupo terrorista'
+19 setembro 2025
+A revolta da geração Z contra 'nepo babies' que derrubou premiê no Nepal
+10 setembro 2025
+Por que bandeira da Inglaterra está sendo usada como símbolo anti-imigração?
+4 setembro 2025
+Por que desfile militar de Trump gera onda de protestos nos Estados Unidos
+14 junho 2025
+Página
+1
+de
+6
+1
+2
+3
+4
+5
+6
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f2da/live/6de3ec90-f0c6-11f0-a422-4ba8a094a8fa.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c2dwqdkpnjyt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac2dwqdkpnjyt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Protesto]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0cbb/live/cecf4600-211b-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2291/live/35f30fa0-2acd-11f1-b824-0d5a31700528.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad7a/live/47a6f200-ac80-11f0-9e6b-5f95e4a22577.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb69/live/3d320960-9496-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e2c/live/dc95e690-8daf-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4486/live/1b001130-e729-11f0-b497-893ee467f2f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b8e1/live/f1511750-f234-11f0-b0c7-71b671ae4961.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c1e2/live/e993c7f0-496b-11f0-bbaa-4bc03e0665b7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0eab/live/38d7c0e0-1f6f-11f0-9d32-873ec5346547.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f2c3/live/d48fb1a0-562d-11f1-8785-cd247fa904f8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/125d/live/d30020c0-a590-11f0-bbf9-f1d34ef91255.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a71/live/70f795b0-f6db-11f0-a4dd-a5af35a571cb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eff3/live/8bc604e0-8835-11f0-9e1d-1123d58de035.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f83/live/bc6ba930-5399-11f1-960b-071e01d068d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/85b0/live/d816ed50-fe2d-11f0-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/320c/live/7f301820-58d6-11f1-90e2-edf2febf1e9d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02d2/live/74703570-bfd7-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1771/live/bd1ee190-9e08-11f0-bc74-c938242ac6b1.png.webp
+  ... and 5 more

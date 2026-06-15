@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/reel/video/p0mddc0q/watch
+TITLE      : Watch a Utahraptor pack leader fatally distract a Gastonia
+SCRAPED    : 2026-06-11T15:35:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (73 words, 5 lines)
+MEDIA      : 41 images
+────────────────────────────────────────────────────────────
+
+Watch a Utahraptor pack leader fatally distract a Gastonia
+A Utahraptor pack leader distracts a member of a Gastonia herd, allowing another raptor to flip a Gastonia over and kill it.
+This clip is from the BBC series Walking With Dinosaurs.
+A Utahraptor pack leader distracts a member of a Gastonia herd, allowing another raptor to flip a Gastonia over and kill it.
+This clip is from the BBC series Walking With Dinosaurs.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m9tw0d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lv9dyv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m1h6v3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lg5wbb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mmy9fc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lm93g3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n1j5gd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lp0fhr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwghrc.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  ... and 21 more

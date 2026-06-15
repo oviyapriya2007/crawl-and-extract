@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/c95y3rnzwkwt
+TITLE      : Salud mental - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (528 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Salud mental
+Cómo una mujer de 34 años me engañó al hacerse pasar por una adolescente de 12 con autismo
+10 junio 2026
+Cosmeticorexia: cómo las niñas están cayendo en la peligrosa obsesión de tener una piel perfecta
+9 junio 2026
+Por qué Henry Ford creó la semana laboral de 5 días hace 100 años y cómo la medida impactó al mundo
+6 junio 2026
+Cómo estar apenas 20 minutos en contacto con la naturaleza puede mejorar tu salud
+31 mayo 2026
+Qué es el cortisol, qué función cumple esta hormona y por qué recomiendan bajar sus niveles
+28 mayo 2026
+El sufrimiento silencioso de los niños en Gaza que han perdido la capacidad de hablar
+28 mayo 2026
+5 técnicas de respiración que pueden reducir el estrés en pocos minutos y mejorar tu salud
+25 mayo 2026
+"Cuando dos personas estamos escuchando la misma canción, nuestros corazones y nuestra actividad cerebral se sincronizan"
+20 mayo 2026
+3 formas entretenidas de retrasar el envejecimiento de nuestro cerebro
+12 mayo 2026
+¿En qué medida nuestra personalidad viene determinada desde el nacimiento?
+5 mayo 2026
+Qué es el síndrome de Couvade, la extraña afección que hace a los padres sentirse embarazados
+4 mayo 2026
+"No tenía idea de lo triste que estaba": el hombre que organiza veladas en pubs para charlar con desconocidos tras el suicidio de su mejor amigo
+3 mayo 2026
+Cómo el estrés afecta a tu piel (y qué puedes hacer al respecto)
+31 marzo 2026
+Por qué Sigmund Freud recupera su popularidad en épocas de crisis y autoritarismo (como ahora)
+29 marzo 2026
+La inédita batalla legal de Catalina Giraldo, la colombiana de 30 años que pide acceder al suicidio médicamente asistido
+18 marzo 2026
+"Quería pedir perdón por lo fea que era": qué es el trastorno dismórfico por el que algunas personas no soportan ver su cuerpo
+18 febrero 2026
+Cómo responde nuestro cerebro ante las opiniones contrarias (y cómo entrenarlo para aprender a escuchar)
+18 febrero 2026
+Como sentir un destornillador en la cara: la vida con "la enfermedad más dolorosa conocida en el mundo"
+9 febrero 2026
+"Los zombis son algo patente y casi que predominante en el mundo animal"
+27 enero 2026
+"Les entregué a mi marido y me dejaron sin nada": las viudas ucranianas que luchan para que se reconozca a los soldados que se quitan la vida
+26 enero 2026
+"Salas de la furia": cómo son los espacios cada vez más populares para liberar la ira y aliviar el estrés
+23 enero 2026
+Los sorprendentes beneficios de pararse sobre una sola pierna
+20 enero 2026
+"Un hacker robó el expediente clínico de mi terapia. Ahora mis secretos más profundos están para siempre en internet"
+19 enero 2026
+"¿Estás muerto?": la aplicación viral diseñada para que los jóvenes chinos solitarios confirmen que siguen vivos
+13 enero 2026
+Página
+1
+de
+31
+1
+2
+3
+4
+5
+6
+7
+31
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20c2/live/96dd2020-faa4-11f0-a9b2-e154b2ff290d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fb6/live/144e5510-4401-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/abf1/live/2ec70ff0-587d-11f1-bde8-a359f4b76e15.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cfa/live/22732d70-0bf6-11f1-b726-1d6e709ef554.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/18cb/live/42b00520-f005-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c95y3rnzwkwt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac95y3rnzwkwt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Salud%2520mental]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/170f/live/120daac0-f2ea-11f0-b8a1-43fe5a262db0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7191/live/da727020-075a-11f1-925d-919faf925e25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d58/live/efbc5fd0-f22f-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aeb4/live/2f040fc0-47a4-11f1-a815-8703cc282724.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4305/live/4c54b210-0e69-11f1-9f23-b3f349b149c7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bc6/live/e285b9d0-5ad3-11f1-aaf0-778732b8e0fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4705/live/febf3ce0-f2df-11f0-b06f-65c69dbcfe8f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/66fd/live/acfe1270-2c94-11f1-8f37-dddc9e381c86.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eeeb/live/cd501a00-640c-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/831c/live/eca59d30-05a7-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2de/live/74226c10-61d4-11f1-afd7-51f766d91768.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9bd7/live/016e9410-59db-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82bc/live/9adae4f0-2254-11f1-b6d0-3bb01abdfc34.jpg.webp
+  ... and 5 more

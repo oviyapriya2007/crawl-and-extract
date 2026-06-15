@@ -1,0 +1,58 @@
+URL        : https://www.bbc.com/mundo/institucional-36400007
+TITLE      : Acerca de la BBC - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (697 words, 32 lines)
+MEDIA      : 12 images
+────────────────────────────────────────────────────────────
+
+Acerca de la BBC
+La British Broadcasting Corporation (Corporación Británica de Radiodifusión) es el servicio público de radio, televisión e internet de Reino Unido, con más de nueve décadas de trayectoria.
+Es independiente de controles comerciales y/o políticos y opera bajo un estatuto real que garantiza dicha independencia.
+La BBC cuenta con una red de más de 250 corresponsales en territorio británico y más de 100 ciudades capitales de todo el mundo.
+¿Qué es el Servicio Mundial de la BBC?
+El Servicio Mundial de la BBC es el brazo internacional de la corporación.
+Con transmisiones en inglés y otros 27 idiomas y una audiencia de más de 300 millones de personas, es el mayor difusor de noticias y temas de actualidad del planeta.
+Ofrece temas de actualidad, reportajes, análisis y debates en radio, televisión e internet y es conocido por la imparcialidad y precisión e independencia de su contenido.
+¿Qué es el servicio en español de la BBC?
+El servicio de la BBC en español tiene una trayectoria de más de siete décadas.
+Luego de una brillante trayectoria en radio, desde 2008 concentra su labor en su página web, BBC Mundo, una plataforma multimedia que destaca por su periodismo relevante y original, enfocado especialmente para el público hispanoparlante.
+Más de 20 millones de personas visitan BBC Mundo cada mes.
+¿Cómo nació el Servicio Mundial de la BBC?
+La BBC comenzó sus transmisiones fuera del territorio británico en diciembre de 1932, con el objetivo de unir a las personas de habla inglesa que vivían en lo que, en ese entonces, era el Imperio Británico.
+El rey Jorge V transmitió el primer mensaje de Navidad por radio en el que se dirigió a los "hombres y mujeres que están tan aislados por la nieve y por los desiertos, que sólo los pueden alcanzar las voces por el aire".
+En 1938 se crearon los primeros servicios en otros idiomas (árabe y español).
+En el inicio de la Segunda Guerra Mundial, la BBC comenzó a transmitir en siete idiomas, y ganó reputación por su visión precisa e imparcial en tiempos de conflicto.
+Hacia el final de la guerra, ya existían 45 servicios en otros idiomas y el servicio en inglés transmitía a todo el mundo 24 horas al día.
+En 1940, lo que se conocía como el "Servicio del Imperio" cambió su nombre a "Servicios Externos", y se trasladó a Bush House, en el centro de Londres, la sede que ocupó hasta 2012, año en que se mudó a nuevas y modernas dependencias en New Broadcasting House.
+En los años de la posguerra, la llegada del transistor disparó el número de radioescuchas en todo el mundo.
+Los "Servicios Externos" fueron rebautizados como "el Servicio Mundial de la BBC" en 1988.
+¿Cómo se financia el Servicio Mundial de la BBC?
+Hasta el 1 de abril de 2014, el presupuesto del Servicio Mundial provenía de una subvención parlamentaria administrada por la cancillería británica.
+Desde esa fecha, comenzó a financiarse como el resto de la BBC, a través de una licencia que debe ser pagada por todos los propietarios de televisores en Gran Bretaña.
+¿Puedo trabajar o hacer una pasantía en la BBC?
+En caso de producirse una vacante en BBC Mundo, realizamos anuncios en BBC Mundo y/o nuestra página en Facebook y el sitio de empleo de la BBC en inglés, BBC Jobs, que incluye oportunidades de trabajo en todos los departamentos.
+¿Puedo enviar mis trabajos o escritos para que ustedes los publiquen?
+En BBC Mundo sólo publicamos material producido en nuestra redacción o por nuestros corresponsales y colaboradores en el exterior.
+Sin embargo, puedes enviar sugerencias y participar en nuestras páginas en redes sociales, donde regularmente hacemos convocatorias para que los lectores envíen sus audios, videos o fotografías. Además de contribuir en nuestros foros de debate o enviar preguntas para nuestras entrevistas interactivas.
+Vi en la televisión un programa de la BBC que me gustó mucho. ¿Dónde puedo conseguirlo?
+El Servicio Mundial de la BBC no cuenta con copias de los programas, pero se pueden comprar por internet.
+Si te encuentras en la Unión Europea, debes dirigirte a BBC Shop, y en el resto del mundo puedes comprar artículos en BBC Worldwide.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.institutional.story.36400007.page&amp;x1=[urn%3Abbc%3Acps%3Acurie%3Aasset%3A319df2ca-438e-374b-ac16-06b23158857d]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Acerca%2520de%2520la%2520BBC%2520-%2520BBC%2520News%2520Mundo]&amp;x11=[2016-05-27T12%3A52%3A55.000Z]&amp;x12=[2016-05-27T12%3A52%3A55.000Z]&amp;x17=[News]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

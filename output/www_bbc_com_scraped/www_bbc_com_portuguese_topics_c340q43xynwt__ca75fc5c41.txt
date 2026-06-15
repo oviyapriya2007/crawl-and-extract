@@ -1,0 +1,142 @@
+URL        : https://www.bbc.com/portuguese/topics/c340q43xynwt
+TITLE      : Comportamento - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (535 words, 107 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Comportamento
+Diabetes tipo 5: a nova categoria da doença, que divide cientistas e médicos
+10 junho 2026
+17:48
+Áudio,
+Em áudio | Por que cada vez mais brasileiros estão deixando Portugal e recomeçando na Espanha
+, Duration 17,48
+9 junho 2026
+Como medicina veterinária e ciência do comportamento animal ajudam consultora a decifrar 'enigmas felinos'
+8 junho 2026
+As pessoas traumatizadas por divórcios repentinos: 'Você pensa que está segura, e então tudo é arrancado debaixo dos seus pés'
+8 junho 2026
+7:31
+Áudio,
+Em áudio | Os efeitos no corpo de passar muitas horas sentado e como combatê-los
+, Duration 7,31
+8 junho 2026
+'Mundo paralelo': as pessoas viciadas em sonhar acordadas
+6 junho 2026
+Guia do Everest dado como morto conta como sobreviveu 6 dias sozinho na montanha: 'Quando o oxigênio acabou, eu não conseguia andar'
+6 junho 2026
+O relato emocionante do alpinista que perdeu o guia encontrado após 6 dias no Everest
+5 junho 2026
+Jovens no Brasil são mais ou menos conservadores do que os mais velhos? O que pesquisa descobriu sobre a geração Z
+4 junho 2026
+Musculação realmente pode ajudar a viver mais?
+3 junho 2026
+'Tinha me esquecido da sensação de estar ao ar livre': como é a primeira UTI instalada no terraço de um hospital
+3 junho 2026
+7:26
+Áudio,
+Em áudio | Cegueira por desatenção: por que às vezes você não vê o que está diante dos olhos
+, Duration 7,26
+2 junho 2026
+No centenário de Marilyn Monroe, por que mistério ainda ronda sua morte?
+1 junho 2026
+Por que se manter em movimento é fundamental para a saúde e a felicidade das crianças
+31 maio 2026
+Os sinais de que você está com burnout de aplicativos de namoro — mas não consegue parar
+31 maio 2026
+Como meu irmão foi de ator liberal em Hollywood a 'messias' da machosfera
+30 maio 2026
+9:23
+Áudio,
+Em áudio | 'Chinamaxxing': moda de beber água quente de manhã realmente faz bem à saúde?
+, Duration 9,23
+26 maio 2026
+2:18
+Vídeo,
+As jovens que quase viraram freiras e hoje estão casadas: 'Nosso cupido foi Deus'
+, Duration 2,18
+25 maio 2026
+6:40
+Áudio,
+Em áudio | O exercício físico simples que pode ajudar a melhorar a memória
+, Duration 6,40
+25 maio 2026
+Mega-Sena faz 30 anos e paga R$ 300 milhões: os maiores prêmios da história e o que dá para comprar com eles
+22 maio 2026
+'Quando as pessoas ouvem a mesma música, nossos corações e nossa atividade cerebral se sincronizam'
+22 maio 2026
+'Saía de casa pensando que podia ser atacado por uma feminista': como jovem escapou da machosfera
+22 maio 2026
+Elas iam ser freiras, hoje estão casadas: 'Deus foi nosso cupido'
+21 maio 2026
+9:30
+Áudio,
+Em áudio | Por que a popularidade de Freud e da psicanálise cresce em épocas de crise e autoritarismo como agora
+, Duration 9,30
+21 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c2b/live/9546d9a0-5502-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8261/live/c71ce130-58f0-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7818/live/d5889c30-6405-11f1-9079-0f9adc5d3034.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7426/live/5a2a1cb0-630d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2df8/live/ff559ef0-59b5-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7591/live/b5f65710-580f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/44c8/live/18482800-5615-11f1-bec1-f9b39ec8a876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a302/live/a731b5d0-6002-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f15/live/4ab234a0-60c6-11f1-80e9-dd3de3da8ef3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5973/live/ff036cb0-5b28-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8c/live/870cecc0-4ebe-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8885/live/ed76fe70-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d738/live/4e7c57f0-5581-11f1-90c6-8f1050a3fec2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58e3/live/7f98e990-617d-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a67c/live/a95f0c20-5488-11f1-9e5e-41ceb78553de.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c340q43xynwt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340q43xynwt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Comportamento]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/761c/live/422c92b0-552e-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8824/live/da6d1690-63ec-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/408a/live/d5b6c190-5ac4-11f1-9795-7731afabd29b.jpg.webp
+  ... and 5 more

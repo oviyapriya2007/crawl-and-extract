@@ -1,0 +1,32 @@
+URL        : https://www.bbc.com/usingthebbc/cookies/how-can-i-stop-my-internet-browser-tracking-my-info
+TITLE      : How can I stop my internet browser tracking my info?
+SCRAPED    : 2026-06-11T15:17:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (182 words, 16 lines)
+MEDIA      : 2 images
+────────────────────────────────────────────────────────────
+
+You can change your browser’s settings so it’ll tell you when cookies get sent to it. Or it can refuse cookies altogether. Check the Help section in your browser for more info.
+You can change your BBC cookie settings here. And there’s more info about cookies in general here.
+How do web browsers track my info?
+They use various technical tools, including:
+- Cookies
+- IP addresses
+- HTTP referrer
+- Tracking scripts
+- User agents
+- Browser fingerprinting.
+The “Do Not Track” (DNT) setting
+Some internet browsers have a DNT setting. This sends a signal to websites asking them not to track your browsing.
+This doesn’t work with BBC websites at the moment. But you can always change your BBC cookie settings here.
+How to avoid web beacons and other tracking technologies
+You can normally render them ineffective by switching off cookies in your browser. There are also browser add-ons and extensions that specifically block web beacons.
+To avoid web beacons in emails, you can turn off images in your email service. Check your email’s Help section to find out how.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/400xn/p099qqv6.png
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=.backstage.usingthebbc..static.backstage.usingthebbc.cookies.how-can-i-stop-my-internet-browser-tracking-my-info..&x2=[responsive]&x3=[bbc_website]&x4=[en]&x7=[article]&x8=[reverb-3.9.2-nojs]&x11=[BBC_CORPORATE_PS]&x12=[]

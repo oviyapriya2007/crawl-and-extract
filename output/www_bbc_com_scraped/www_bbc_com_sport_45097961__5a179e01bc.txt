@@ -1,0 +1,77 @@
+URL        : https://www.bbc.com/sport/45097961
+TITLE      : BBC Sport Online Voting, Polls and Quizzes: Privacy Notice - BBC Sport
+SCRAPED    : 2026-06-11T14:52:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (831 words, 42 lines)
+MEDIA      : 32 images
+────────────────────────────────────────────────────────────
+
+BBC Sport Online Voting, Polls and Quizzes: Privacy Notice
+- Published
+Your trust is very important to us. This means the BBC is committed to protecting the privacy and security of your personal data. It is important that you read this notice so that you are aware of how and why we are using such personal data. This privacy notice describes how we collect and use personal data about you during and after your relationship with us, in accordance with data protection law. This privacy notice applies to any voting, polls, or quizzes associated with BBC Sport.
+Why are we doing this and how can you participate?
+The BBC will collect your personal data for the purposes of collecting how you vote when participating in any online voting on the BBC website.
+What personal data will the BBC collect and how will we use it?
+The BBC uses your personal data to tally the votes and to ensure we meet regulatory compliance requirements when running our votes.
+As part of our ongoing efforts to improve user experience, we are exploring ways to improve user interaction with quizzes, polls and voting. We will look at whether requiring users to sign in before participating leads to more completed responses. The data gathered during this process will be used strictly for analysis and improving our services. This will not impact your ability to access or use the BBC platform.
+Personal Data
+For online voting via your BBC account, The BBC will collect and process the following personal data about you:
+BBC Account identification
+Geographic location
+IP Address
+Your vote choice
+For other online voting, The BBC will collect and process the following personal data about you:
+Geographic location
+IP Address
+Your vote choice
+Who is the Data Controller?
+The BBC is the "data controller" of your personal data. This means that the BBC decides what your personal data is used for, and the ways in which it is processed. For the avoidance of doubt, your personal data will be collected and processed solely for the purposes set out in this privacy notice. As the data controller, the BBC has the responsibility to comply, and to demonstrate compliance with, data protection law.
+Lawful basis for processing your personal data
+The lawful basis on which the BBC processes the personal data for the purposes of your vote choice activities is the performance of its public task. The BBC's role is to act in the public interest and to serve all audiences with content which informs, educates and entertains, and to reflect the United Kingdom and its cultures and values to the world.
+The lawful basis on which the BBC processes the personal data for regulatory compliance purposes is legal obligation.
+Sharing your personal data
+The BBC works with our approved third-party providers who help us to provide some of our services. These partners only use your personal data on behalf of the BBC and not independently of the BBC. We currently use a third-party data provider to facilitate the online voting system.
+We may also share personal data with a third party where required or permitted by law.
+Retaining your personal data
+The BBC will retain your personal data for a period of two (2) years following collection for audit purposes after which time it will be deleted.
+Your personal data will be stored in the UK and the European Economic Area (EEA).
+Your rights and more information
+You have rights under data protection law:
+You can request a copy of the personal data the BBC stores about you.
+You have the right to request that we rectify any inaccurate or incomplete personal data that we hold about you.
+You have the right to ask for the personal data we collect about you to be deleted, however there are limitations and exceptions to this right which may entitle the BBC to refuse your request.
+In certain circumstances you have the right to restrict the processing of your personal data, or to object to the processing of your personal data.
+You have the right to ask that we transfer the personal data to you or to another organisation, in certain circumstances.
+You can request a copy of the personal data BBC stores about you.
+You have the right to ask for the personal data we collect about you to be deleted however there are limitations and exceptions to this right which may entitle the BBC to refuse your request.
+You can contact our, Data Protection Officer if you have questions or you wish to find out more details about your rights, please visit the BBC's Privacy and Cookies Policy at http://www.bbc.co.uk/privacy
+If you have a concern about the way the BBC has handled your personal data, you can raise your concern with the supervisory authority in the UK, the Information Commissioner's Office (ICO) https://ico.org.uk/, external
+Updating this privacy notice
+We will revise the privacy notice if there are significant changes to how we use your personal data.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/46f9/live/b1f7db30-6281-11f1-86be-0da436fa9788.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e5/live/38fcf5c0-641c-11f1-b1db-af71d47507d6.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f19/live/f3a494a0-637c-11f1-b868-41bbfe599898.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  ... and 12 more

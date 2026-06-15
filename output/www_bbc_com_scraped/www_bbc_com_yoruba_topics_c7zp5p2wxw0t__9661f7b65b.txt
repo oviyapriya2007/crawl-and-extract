@@ -1,0 +1,138 @@
+URL        : https://www.bbc.com/yoruba/topics/c7zp5p2wxw0t
+TITLE      : Aṣa - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (550 words, 103 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ìròyìn
+Wò
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Aṣa
+1:06
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,06
+10 Òkùdu 2026
+5:36
+Fídíò,
+"Àwọn agbébọn tó ń jà fún ẹ̀sìn gan ń lo òògùn ìbílẹ̀, ṣé ìjọba le fi 1000 Kùránì àti 1m Bíbélì jagun agbébọn báyìí?"
+, Duration 5,36
+10 Òkùdu 2026
+'Ẹ̀sìn àbáláyé ló le yọ Nàìjíríà kúrò nínú ìpèníjà ààbò'
+7 Òkùdu 2026
+Ẹ lo agbára àwọn alálẹ̀ láti ṣẹ́gun ìgbéṣùmọ̀mí - Ooni
+7 Òkùdu 2026
+''Tí ìjọba bá lè gba ọmọ Yoruba láyè láti lo ìlànà ti ìbílẹ̀, ilẹ̀ wa yóò bọ́ lọ́wọ́ agbéṣùnmọ̀mí''
+31 Èbibi 2026
+Báwo ni ayẹyẹ Ojude Oba 2026 ṣe rí láì sí Awujale Ijebu lórí oyè? Ohun tó ṣẹlẹ̀ níbẹ̀ rèé
+30 Èbibi 2026
+Ìtàn mánigbàgbé: Bí ilà kíkọ ṣe bẹ̀rẹ̀ nílẹ̀ Yorùbá àti bí wọn ṣe fi ilà kíkọ kó ìlú kan lógun
+29 Èbibi 2026
+Taa ni Balogun Kuku, bàbá olówó tó mú ẹ̀sìn Islam wọ ilẹ̀ Ijebu, tó tún bẹ̀rẹ̀ ọdún Ojude Ọba?
+28 Èbibi 2026
+"Ọ̀rọ̀ aláàgànná àti ọlọ́tí ni pé Oluwo wú òkú àwọn ọba tí wọ́n sín sí ààfin rẹ̀, ṣe ló tún ibòji wọn ṣe"
+27 Èbibi 2026
+"Òfin tó mú Eleha ló mú eléégún, ẹ fààyè gbàwọn ẹlẹ́sìn àbáláyé náà láti máa wọ aṣọ ìbílẹ̀ lọ ilé ẹ̀kọ́ ISI n'Ibadan"
+21 Èbibi 2026
+2:34
+Fídíò,
+Oronna, jagunjagun tó gbéra láti Oyo lọ tẹ ìlú Ilaro dó
+, Duration 2,34
+19 Èbibi 2026
+Àwọn èèyàn fi àìrọ́mọbí bú mi lójú mi rí-Ooni Ogunwusi
+18 Èbibi 2026
+Ìtàn Mánigbàgbé nípa Olorì Luwoo Gbagida, obìnrin tó ṣáájú àsìkò rẹ̀ jẹ Ooni Ife tó sì tún jẹ́ alágbára nílẹ̀ Yorùbá
+17 Èbibi 2026
+5:24
+Fídíò,
+Agbolé Akọni: Mọ̀ nípa Ogboriefon, akọni tí wọ́n rí he lórí àkìtàn tó di jagunjagun ńlá
+, Duration 5,24
+15 Èbibi 2026
+Ariwo ayọ̀ ní ààfin Ooni ti Ile Ife bí Olori Mariam ṣe bí ìbejì ọkùnrin
+15 Èbibi 2026
+Egúngun tó lé obìnrin kan láì dẹ̀yìn jìyà àjẹpọ́nnulá; Obìnrin náà ṣíṣọ lójú rẹ̀ níta gbangba ló bá di ọkọ rẹ̀
+8 Èbibi 2026
+Ọba Adeyemi Adediran, Owamiran ti ìlú Esa-oke wàjà
+7 Èbibi 2026
+3:19
+Fídíò,
+"Igede Ekiti ni ilé Osun, omi rẹ̀ sàn dé Osogbo ni, ohun tó mú u yíra padà kò di odò ńlá rèé"
+, Duration 3,19
+1 Èbibi 2026
+1:13
+Fídíò,
+Ìdí rèé tí ọ̀dà tí o fi ń kun irun rẹ sí àwọ̀ mìràn ṣe lè fa jẹjẹrẹ ọyàn fún ọ
+, Duration 1,13
+30 Ìgbé 2026
+1:59
+Fídíò,
+Ǹ jẹ́ ẹ mọ nípa Ọdún Ẹlẹ́gba Èjìwà l‘Eko níbi tí takọ-tabo kìí wọ aṣọ tàbí bàtà?
+, Duration 1,59
+28 Ìgbé 2026
+2:01
+Fídíò,
+Lisabi 2026: Wo bí àwọn ọmọ Abeokuta ṣe dábírà níbi ayẹyẹ ìrántí akọni wọn
+, Duration 2,01
+25 Ìgbé 2026
+2:48
+Fídíò,
+Awodi: Òrìṣà òjò tí abọrẹ̀ rẹ̀ kò gbọdọ̀ ru ẹrù tàbí ṣe aṣemáṣe pẹ̀lú obìnrin
+, Duration 2,48
+21 Ìgbé 2026
+A ti yanjú aáwọ̀ láàárín Makinde àti Olubadan-Ìgbìmọ̀ ọmọ Ibadan
+20 Ìgbé 2026
+Wíwẹ̀ ní àárọ̀ tàbí alẹ́: Èwo ló dára jùlọ?
+19 Ìgbé 2026
+Page
+1
+nínú
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Tókàn
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.topics.c7zp5p2wxw0t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac7zp5p2wxw0t]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[A%E1%B9%A3a]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a96/live/d2813ba0-6270-11f1-803e-eb6c61688af4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57e9/live/3e488490-627d-11f1-86be-0da436fa9788.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe27/live/3a19cb70-6e0b-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6b3/live/6d4497e0-5a88-11f1-9d44-93033094078d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c81/live/99a75b00-42e2-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b29e/live/5c82cca0-4085-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/109f/live/403d0540-3ca4-11f1-8e26-931170ebc0de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2951/live/284f2700-5014-11f1-9bc2-6d92b5e4aa2e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc0a/live/a181aab0-3671-11f1-a169-f7f3edc44bf8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a30/live/0593a7b0-504e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bc5/live/e346d7a0-4471-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9023/live/63aea770-59b1-11f1-a4b7-619c279792a3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87b7/live/b70adc20-52b0-11f1-9ab8-af14435162fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0cc9/live/1394a760-552b-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfdc/live/959f7400-5c20-11f1-92d1-ab2daf594570.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0167/live/0761a160-5cb9-11f1-910c-5f0a404016cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ed3/live/a7059e80-e13e-11ef-9132-939e55a1870d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfb5/live/0e6e35f0-541b-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/deab/live/bda004e0-3e2c-11f1-b55d-0f258dce1735.jpg.webp
+  ... and 5 more

@@ -1,0 +1,132 @@
+URL        : https://www.bbc.com/mundo/topics/cyx5krnw38vt
+TITLE      : Tecnología - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (561 words, 97 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Página actual,
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Página actual,
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Tecnología
+Cómo la nueva película "Toy Story 5" muestra el "horror" de la adicción de los niños a las pantallas
+2 junio 2026
+Cómo Nvidia desafía a Apple e Intel al anunciar un chip de IA para computadores personales
+1 junio 2026
+0:28
+Video,
+En video: el momento en el que explota un cohete de Blue Origin que iba a llevar al espacio satélites de Amazon
+, Duración 0,28
+29 mayo 2026
+La preocupante guerra invisible del GPS que está alterando el transporte aéreo
+29 mayo 2026
+Quién es Christopher Olah, el pionero de la IA y cofundador de Anthropic clave en la encíclica de León XIV sobre las amenazas de esa tecnología
+27 mayo 2026
+Kristil fue asesinada por su acosador: ¿podrían haberla salvado las compañías de redes sociales?
+25 mayo 2026
+Miles de kilómetros de datos: tu auto te está espiando y esto es solo el principio
+18 mayo 2026
+Los lentes inteligentes de Meta preocupan porque son "una invasión de la privacidad", aunque se están vendiendo más que nunca
+13 mayo 2026
+Cómo una quemadura de sol inspiró a una profesora de química a desarrollar una nueva manera de almacenar energía
+13 mayo 2026
+Robots contra robots: lo que una operación en Ucrania revela sobre cómo serán las guerras en el futuro cercano
+12 mayo 2026
+Qué revela el mayor mapa en 3D del universo que jamás se haya hecho (y qué nuevas pistas da sobre la misteriosa energía oscura)
+10 mayo 2026
+Cómo cuidar los cables de tus dispositivos electrónicos para que no se estropeen (y no es como seguramente lo estás haciendo)
+9 mayo 2026
+La revolución tecnológica del "food valley": cómo Países Bajos logró ser el tercer exportador mundial de alimentos con un territorio tan pequeño
+9 mayo 2026
+Por qué las grandes compañías de IA quieren que les tengamos miedo
+4 mayo 2026
+6 antiguas tecnologías que desconcertaron a la ciencia moderna (y aún son difíciles de replicar)
+3 mayo 2026
+Los dramas familiares que se esconden detrás de Samsung, el imperio tecnológico que comenzó como una tienda de comidas
+2 mayo 2026
+"Grok, el chatbot de IA, me convenció de que una furgoneta llena de gente venía a matarme"
+1 mayo 2026
+Por qué los chatbots de IA pueden estar volviéndote más tonto
+30 abril 2026
+"Traición, engaño y ambición desenfrenada": por qué Elon Musk y Sam Altman pasaron de ser amigos a enfrentarse en los tribunales
+28 abril 2026
+Cómo la fabricación de drones convirtió a Irán en un actor clave de la industria militar global
+28 abril 2026
+Meta anuncia que despedirá a 8.000 trabajadores mientras multiplica su inversión en IA
+23 abril 2026
+Los "padres virtuales" a los que recurren los jóvenes chinos solitarios y desilusionados
+23 abril 2026
+"Somos un experimento social": las críticas y las dudas que genera la IA que impulsa Bukele para gestionar la salud en El Salvador
+23 abril 2026
+Palantir: ¿por qué causa preocupación el creciente poder global de la compañía de IA?
+22 abril 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eee5/live/ff20d820-3c0d-11f1-891c-affae8f95aa5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de30/live/49144b90-3f26-11f1-b9c3-8be9c0df6b27.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/698d/live/4612b3b0-4fe2-11f1-b25f-11d991ea08a3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8f0b/live/75b71d60-5aa3-11f1-85f8-45bcbbbef007.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a394/live/904a0a10-58f1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d244/live/5ce6db10-5b5f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b9d0/live/bd508780-3206-11f1-9133-73493e5df2a1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/72b1/live/f79c1250-3f45-11f1-ac78-2112837ce2aa.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cyx5krnw38vt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acyx5krnw38vt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Tecnolog%C3%ADa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8681/live/8dd2e850-3c91-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b715/live/c193e9c0-441e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c1d2/live/52785130-4e90-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba6c/live/8f6c7e30-4e23-11f1-a6a1-c1a2c5a4cd39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d861/live/88b51ad0-378e-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8650/live/abd3d0d0-44de-11f1-9659-db7deca6dd11.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36dc/live/df9236d0-44ef-11f1-9cfb-6b89a04a51af.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b52c/live/167b5960-56e8-11f1-9a8a-7f19b8da2fdb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c326/live/fffea190-3fc9-11f1-b420-d1e4d9e88a70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c7c/live/e9d1b610-4347-11f1-a9cc-db8e41811dfd.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09bd/live/3bdea040-5a08-11f1-bb62-8f1e891ff72e.jpg.webp
+  ... and 5 more

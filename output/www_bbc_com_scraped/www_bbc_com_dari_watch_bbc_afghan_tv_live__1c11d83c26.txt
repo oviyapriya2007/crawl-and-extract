@@ -1,0 +1,36 @@
+URL        : https://www.bbc.com/dari/watch/bbc_afghan_tv/live
+TITLE      : تلویزیون - BBC News دری
+SCRAPED    : 2026-06-11T15:44:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (58 words, 21 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+دری
+مشاهده محتوا
+صفحه اول
+صفحه فعلی,
+ببینید
+بشنوید
+صفحه ها
+صفحه اول
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+صفحه فعلی,
+پخش زنده تلویزیون
+ویدیوها
+تلویزیون
+برنامههای تلویزیون ماهوارهای بیبیسی برای افغانستان، هر روز به طور مستقیم و زنده از طربق ماهواره و این وبسایت به زبانهای فارسیدری و پشتو پخش میشوند.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=142&amp;p=dari.bbc_afghan_tv.livetv.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acwy7r7l11wxt]&amp;x2=[responsive]&amp;x3=[news-dari]&amp;x4=[prs]&amp;x7=[player-live]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86]

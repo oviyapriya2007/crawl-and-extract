@@ -1,0 +1,54 @@
+URL        : https://www.bbc.com/sport/basketball/articles/c04ylwkg67po
+TITLE      : NBA Finals 2026: New York Knicks beat San Antonio Spurs in record comeback - BBC Sport
+SCRAPED    : 2026-06-11T15:27:16
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (385 words, 19 lines)
+MEDIA      : 34 images
+────────────────────────────────────────────────────────────
+
+Knicks beat Spurs after record NBA Finals comeback
+- Published
+NBA legend Charles Barkley branded the San Antonio Spurs "the dumbest basketball team in the history of civilisation" after the New York Knicks pulled off the biggest comeback in NBA Finals history.
+The Spurs led by 29 points as they aimed to level the best-of-seven series in New York before hosting game five, but the Knicks fought back to win 107-106.
+London-born OG Anunoby claimed a tip-in basket with 1.2 seconds left to clinch victory, much to the delight of a star-studded crowd at Madison Square Garden, which included Taylor Swift and Timothee Chalamet.
+It gave the Knicks a 3-1 lead in the series and put them within one win of their first championship since 1973.
+The previous biggest comeback in the NBA Finals was 24 points, by the Boston Celtics against the Los Angeles Lakers in 2008.
+San Antonio went 29 points up in the second quarter and their 27-point lead at half-time (76-49) was the largest for a road team in Finals history, but they then scored just 30 points in the second half.
+"That was some of the most mismanaged, stupid basketball," said ESPN analyst and former NBA most valuable player Barkley.
+"When you blow a 29-point lead, the other team has to help, and the San Antonio Spurs helped the New York Knicks win this game."
+Victor Wembanyama scored a team-high 24 points for San Antonio and claimed 13 rebounds.
+"I can't really explain it right now," said the NBA's defensive player of the year.
+"I don't know. I think it's just execution, greediness of some sort. We clearly weren't the most hungry in the second half."
+The Knicks still trailed 90-75 heading into the fourth quarter but Jalen Brunson put them in front for the first time at 105-104 with 82 seconds remaining.
+Anunoby then made a block with 11.1 seconds left, to stop the Spurs leading 108-105, before tipping in the game-clinching score after Brunson's three-point attempt struck the rim.
+"One word that caps that all is just 'belief'," Brunson told ESPN. "It was chipping away, one possession at a time. It wasn't going to be one play to get us back."
+Game five is in San Antonio on Saturday (01:30 BST, Sunday).
+Related topics
+- Published2 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/2048/cpsprodpb/9cfe/live/ef4a5920-6567-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f19/live/f3a494a0-637c-11f1-b868-41bbfe599898.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  ... and 14 more

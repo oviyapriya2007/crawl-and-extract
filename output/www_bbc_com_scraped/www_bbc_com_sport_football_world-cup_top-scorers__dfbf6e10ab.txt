@@ -1,0 +1,100 @@
+URL        : https://www.bbc.com/sport/football/world-cup/top-scorers
+TITLE      : FIFA World Cup Top Scorers - BBC Sport
+SCRAPED    : 2026-06-11T14:53:29
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (143 words, 91 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+BBC Homepage
+Skip to content
+Accessibility Help
+Your account
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+More menu
+More menu
+Search BBC
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+Close menu
+BBC Sport
+Menu
+Home
+World Cup
+Football
+Cricket
+Formula 1
+Rugby U
+Tennis
+Golf
+Cycling
+Athletics
+More
+A-Z Sports
+American Football
+Athletics
+Basketball
+Boxing
+Cricket
+Cycling
+Darts
+Disability Sport
+Football
+Formula 1
+Gaelic Games
+Golf
+Gymnastics
+Horse Racing
+Mixed Martial Arts
+Motorsport
+Netball
+Olympic Sports
+Rugby League
+Rugby Union
+Snooker
+Swimming
+Tennis
+Full Sports A-Z
+More from Sport
+England
+Scotland
+Wales
+Northern Ireland
+News Feeds
+Help & FAQs
+FIFA World Cup
+Groups & Schedule
+Scores & Fixtures
+Tables
+Team Profiles
+Top Scorers
+Wallchart
+FIFA World Cup Top Scorers
+Search
+Top Scorers and Assists will appear here

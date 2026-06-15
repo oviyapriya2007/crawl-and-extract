@@ -1,0 +1,57 @@
+URL        : https://www.bbc.com/business\
+TITLE      : BBC Business | Economy, Tech, AI, Work, Personal Finance, Market news
+SCRAPED    : 2026-06-11T14:53:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (146 words, 19 lines)
+MEDIA      : 73 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Julian Koski of New Age Alpha says he is not worried about rising inflation as 'these events don't last long'.
+19 hours agoExplore More
+US markets rise for second day as tech recovery continues
+US shares open higher as tech stocks recover
+SpaceX seeks $1.75 trillion valuation ahead of IPO
+Wall Street opens mixed after another record close
+Markets slide after hitting fresh record highs on Monday
+Shares on Wall Street open higher after record close
+Reports of 'draft deal' with Iran send oil prices down
+Wall Street opens higher as concerns over Iran crisis ease
+US shares inch higher as investors await Nvidia results
+Expert says AI stocks may have moved too fast
+Stocks slide amid inflation fears
+Inflation fears weigh on Wall Street
+US markets open lower after inflation jumps
+Investors focus on strong earnings despite Iran war worries
+More news
+More Business
+...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm9411.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwjlb3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwjlz5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af40/live/608cfde0-655e-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/news/1024/cpsprodpb/3508/live/899e5320-42e3-11f1-a889-2784bcc3471b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwjjqc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwgkt3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0764/live/7b8193f0-0c07-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mz2l6r.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mlbcqv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvwj7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwjj1z.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5001/live/a6369a80-5fe2-11f1-a292-23ac7fbac375.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a3d/live/8e087880-6568-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkt01c.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ed7c/live/3e56e6a0-64a5-11f1-b1db-af71d47507d6.jpg.webp
+  ... and 53 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

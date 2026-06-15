@@ -1,0 +1,72 @@
+URL        : https://www.bbc.com/pidgin
+TITLE      : Domot - BBC News Pidgin
+SCRAPED    : 2026-06-11T15:31:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (669 words, 37 lines)
+MEDIA      : 48 images
+────────────────────────────────────────────────────────────
+
+BBC News, Pidgin - Home
+Top Tori
+'Dem bin don attack me inside taxi, I run comot leave my phone and evritin' - Nigerian wey escape attack for South Africa
+As Nigerians wey dey South Africa dey return on Thursday , some dia how South Africans bin attack dem even though dem no be illegal immigrants.
+Six-year-old pikin, vice principal dey among pipo gunmen kpai for Kogi as Edo receive advisory on planned attack
+Kingsley Fanwo wey be di Kogi State Commissioner for Information and Communications confam di attack for im X page.
+US scata magomago birth tourism network for West Africa, North Africa and Europe
+Di US Department of State say one US embassy for West Africa bin uncover one network wey involve more dan 100 foreign nationals wey allegedly use fake documents and visa fixers to get US citizenship for dia children.
+EFCC arraign Blessing CEO sake of stage 4 cancer claim and donations
+Di anti-corruption agency arraign di influencer for di Federal High Court for Ikoyi area of Lagos bifor Justice Yelim Bogoro on Wednesday, 10 June.
+South East Development Commission: Wetin make Senate dey investigate SEDC MD Okoye?
+Di Senate Committee on di SEDC say dem dey disappointed wit di managing director of di commission, accuse am of financial recklessness.
+Twelve die for mass shooting for Johannesburg, police tok
+Anoda nine pipo injure for one informal settlement for Cleveland late on Tuesday.
+US extradite ex-CEO of Ghana Microfinance and Small Loans Centre Sedina Tamakloe wey run away from her 10-year-jail term to Ghana
+Di US don send former CEO of di Ghana Microfinance and Small Loans Centre to Ghana afta she run away from her 10-year-jail term.
+'Nigeria govment fit revenge against South Africa for xenophobic attacks against citizens'
+Nigeria Minister of Foreign Affairs tok say South African govment no protect Nigerians from xenophobic attacks and retaliatory actions "no dey off di table".
+Trapped: Di African prisoners of war wey happun for far place
+All PoWs wey agree to follow us tok get different ways dem take enta di conflict
+Special Tori
+Fifa World Cup 2026: Fixtures, tables, results
+Di 2026 Fifa World Cup go start on Thursday 11 June and Sunday 19 July.
+EFCC arraign Blessing CEO for fresh alleged 13m naira fraud afta previous arraignments - all cases against Nigerian influencer
+Dis new charges border on top accuse say she collect money by false pretence wey amount to N13million.
+African kontris wey don comot citizens from South Africa as Ghana bring back almost 1,000, Malawi welcome 150
+Zimbabwe follow di footstep of Ghana, Malawi, Mozambique wey don already airlift hundreds of dia citizens, as several oda countries dey prepare to evacuate dos wey wan return home.
+Young nuns wey meet for convent and marry demsefs share dia journey from hate to love wey lead to marriage
+As teenagers, both bin identify as bisexual but e bin no affect dia desire to bicom nuns or dia decision to enta convent.
+'If I fit live wit HIV, anybodi fit live wit am' - Chika Wonder
+Chika wey don dey live wit di virus for di past nine years say e start dis HIV awareness content creation becos e bin wan release from di dark place wia e bin dey.
+Mali announce $3.5 million bounty to capture JNIM leader, six odas for terrorism
+Di move dey come afta April coordinated attacks by JMIM militants and Tuareg separatists from di FLA group, wey kill Defence Minister Sadio Camara.
+Sixteen stadiums for USA, Canada and Mexico wia dem go play 2026 Fifa World Cup
+Di 2026 Fifa World Cup go kick off on Thursday, 11 June. To stage dis veri big event, Fifa don select 16 host cities across North America, wey show some of di world most beautiful and iconic stadiums
+BBC News Pidgin now dey on Whatsapp
+No dull yoursef, be di first to get latest tori, analysis, exclusive interviews and ogbonge coverage of Nigerian and International news from BBC News Pidgin, straight to your Whatsapp.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e022/live/6d8ee5e0-64d1-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9275/live/cbc17f20-6269-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/172b/live/89dc7390-4c65-11f1-8823-efe9fd112af6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9fd2/live/a94df100-6000-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/862f/live/947b5440-6350-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/33aa/live/af833cd0-6562-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7e3/live/a1829610-64c9-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3890/live/545990b0-628e-11f1-88d1-efdbd2057b53.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78df/live/9a103520-6282-11f1-a012-97de4dc8804e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/375a/live/c9bea700-6329-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/375b/live/a78e4a10-63fa-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a83b/live/0cf34ea0-6496-11f1-9b73-836cb1c926b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c3c/live/7f657ff0-635e-11f1-8b15-6100cfbc3083.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=70&amp;p=pidgin.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ack3yk9nz25qt]&amp;x2=[responsive]&amp;x3=[news-pidgin]&amp;x4=[pcm]&amp;x7=[index-home]&amp;x8=[simorgh-nojs]&amp;x9=[Domot%2520-%2520BBC%2520News%2520Pidgin]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7e1c/live/a1bb1460-5103-11f1-bc9a-9b49b35376d9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/2082/live/4c4992a0-2a01-11f1-a79a-77e93010d956.png.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/9e7b/live/32956420-2264-11ef-80aa-699d54c46324.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0d59/live/12cf1a70-60d1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6bd6/live/da537490-5b5b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ece0/live/ca39d4e0-64b2-11f1-999e-8f2282ab1220.jpg.webp
+  ... and 28 more

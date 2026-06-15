@@ -1,0 +1,67 @@
+URL        : https://www.bbc.com/news/articles/cwyd50g0y5zo
+TITLE      : South Africa's illegal immigration crackdown: President Ramaphosa unveils plan
+SCRAPED    : 2026-06-11T15:50:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (880 words, 42 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+South Africa's president unveils crackdown on illegal migration
+South Africa's President Cyril Ramaphosa has addressed the nation to announce a raft of new measures to crackdown on illegal migration as tensions rise over anti-foreigner marches and frustrations about high unemployment.
+These steps include jailing employers who hire undocumented workers, setting up dedicated courts to speed up deportations of undocumented migrants and having a register with biometric data "for every person in the country" to stamp out identity theft.
+But he also warned South Africans not to take the law into their own hands.
+Over the last few weeks, several African nations have been organising the evacuation of some of their nationals as fears of violence grow.
+Anti-migrant groups are demanding undocumented migrants leave the country - and have set 30 June as the deadline.
+Last weekend, several hundred African migrants fled their homes in the Overberg region of South Africa's Western Cape Province after reports of door-to-door intimidation, as well as the deaths of two Mozambicans in Mossel Bay.
+Many sought shelter in community halls, at the beach or nearby mountains. Some have opted to return home - and this weekend another group of around 140 people boarded buses to Malawi and Mozambique.
+In Durban, foreigners have been camping outside the city's home affairs department for several weeks, saying they fear for their lives.
+Ramaphosa acknowledged illegal migration was putting unfair pressure on South Africa's public services - and that the issue needed to be addressed by his government.
+He set out a five-point strategy to do so, by:
+- Cracking down on immigration law violators
+- Strengthening border security
+- Stamping out corruption within the immigration system
+- Closing loopholes in immigration law
+- Working with other African countries to tackle the problem.
+But he warned against vigilantism: "I must make it clear that only the authorised government officials may act against violations of the law, including violation of our immigration laws.
+"No other person is allowed, for example, to confront someone in the street to demand proof of nationality."
+Some analysts have suggested the resurgence of anti-migrant sentiment in South Africa could be linked to local elections scheduled for November.
+The president said the authorities would not allow groups to use legitimate concerns "to destabilise" the country by inciting violence.
+"We will act against forces who are exploiting the concerns of our people about illegal immigration to further their own political, personal or criminal agendas," he said, cautioning against social media campaigns that spread misinformation and lies about foreign nationals.
+He also told South Africans there was "no space for xenophobia, racism, sexism, Afrophobia or any other forms of intolerance in South Africa".
+"Our country - like many others throughout history - is a product of migration. It is the reason for our diversity and contributes to our vibrancy," he said.
+South Africa is home to more than three million foreigners, about 5% of the population, according to official figures - but there are believed to be many more without papers.
+During his 30-minute speech, the president pointed to the scale of the problem and how "illegal migration routes increasingly overlap with organised crime".
+"In the past year alone, the Border Management Authority managed to intercept and stop over 450,000 people who were attempting to enter South Africa illegally," he said.
+Ramaphosa explained how unscrupulous employers pay undocumented migrants well below the minimum wage and "merely" pay a fine if caught.
+Plans had been launched to hire 10,000 inspectors to crackdown on such businesses and those found guilty would face tougher penalties "including imprisonment", he said.
+Illegal migration was also often enabled by corruption, the president acknowledged, explaining how officials sold documents.
+The authorities would discontinue green ID books "which have enabled identity theft by undocumented immigrants and criminal syndicates", with the president adding it was part of plans towards having a digital ID for everyone in the future.
+Another imminent change announced was the relocation of refugee reception centres to border posts.
+Ramaphosa made reference to the anger expressed by many communities about the number of foreign nationals running small grocery stores in townships, known as spaza shops.
+These have often been targeted during waves of xenophobic violence that have erupted in South Africa over the last few decades.
+Ramaphosa said efforts would be made to ensure all informal shops were properly registered by the small business development department.
+Quotas were also to be set for "employment of foreign nationals in any economic sector or occupational category", he said.
+South Africa has one of the highest rates of unemployment in the world at around 33% - mainly affecting young people.
+Ramaphosa said he would be sending envoys to other African countries to outline these new measures - adding peace and economic growth elsewhere were important factors.
+And he ended on a positive note, saying he hoped the changes would help a build a "secure, lawful, compassionate and prosperous" country.
+"South Africa has overcome far greater challenges than this. We have overcome division. We have overcome conflict. We have overcome injustice. We will overcome this challenge too."
+You may also be interested in:
+Go to BBCAfrica.com for more news from the African continent.
+Follow us on Twitter @BBCAfrica, on Facebook at BBC Africa or on Instagram at bbcafrica
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a19/live/7c722dc0-089d-11ef-b9d8-4f52aebe147d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2390/live/7cb1e7d0-6502-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d49f/live/4d102e40-64aa-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b374/live/c2638df0-62ab-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3389/live/67ce7710-6571-11f1-b034-6181319b209d.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b1ca/live/c564de30-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/196c/live/cbfabff0-64cc-11f1-8e1d-bbbb1017d210.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

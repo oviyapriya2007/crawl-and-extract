@@ -1,0 +1,128 @@
+URL        : https://www.bbc.com/mundo/topics/c404v5z55rrt
+TITLE      : Corrupción - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (585 words, 93 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Corrupción
+Por qué Pedro Sánchez está en uno de sus peores momentos desde que es presidente del gobierno de España (y el contraste con los elogios que recibe fuera)
+2 junio 2026
+Fiscales de EE.UU. investigan a la FIFA por los desorbitados precios de las entradas para el Mundial
+28 mayo 2026
+Por qué a Venezuela le falta energía pese a su riqueza petrolera y cómo eso limita su recuperación económica
+27 mayo 2026
+Qué es el "caso Plus Ultra" por el que se imputó por blanqueo de capitales al expresidente español Zapatero (y qué vínculo tiene con Venezuela)
+20 mayo 2026
+Quién es el empresario colombiano Alex Saab, aliado y supuesto testaferro de Nicolás Maduro al que Venezuela extraditó a EE.UU.
+18 mayo 2026
+Elecciones en Perú: Keiko Fujimori encabeza la ajustada carrera y el izquierdista Roberto Sánchez escala a la segunda plaza que da acceso al balotaje
+15 abril 2026
+Presentan cargos por presunta corrupción contra Begoña Gómez, esposa del presidente español Pedro Sánchez
+14 abril 2026
+Cómo las crisis políticas llevaron a Perú a tener una "economía zombi" y acabaron con el mito de su crecimiento sin límites
+12 abril 2026
+Consuelo Porras, la polémica fiscal general saliente de Guatemala a la que la ONU pide investigar por adopción ilegal de niños indígenas
+17 febrero 2026
+Detienen al expresidente Luis Arce por una investigación de corrupción en Bolivia
+10 diciembre 2025
+Quién es Alejandro Gil, el exministro de economía de Cuba condenado a cadena perpetua por corrupción y espionaje en un juicio rodeado de secretismo
+9 diciembre 2025
+Benjamin Netanyahu le pide al presidente de Israel que lo indulte
+30 noviembre 2025
+Condenan a 14 años de prisión al expresidente Martín Vizcarra en Perú
+26 noviembre 2025
+El Tribunal Superior de Bogotá absuelve a Álvaro Uribe de todos los cargos en Colombia: qué pasa ahora
+21 octubre 2025
+Nicolas Sarkozy se convierte en el primer expresidente de Francia en ir a la cárcel
+21 octubre 2025
+Condenan a 5 años de cárcel al expresidente francés Nicolas Sarkozy por un caso de pagos vinculados a Gadafi
+25 septiembre 2025
+Un juez en Perú ordena la detención preventiva del expresidente Martín Vizcarra
+14 agosto 2025
+Quién es Sandra Heredia, la jueza que condenó al expresidente de Colombia Álvaro Uribe (y su crucial papel para que el proceso llegara a término)
+1 agosto 2025
+Un juez en Argentina ordena el enjuiciamiento por corrupción del expresidente Alberto Fernández
+11 julio 2025
+Por qué la muerte del ministro de Transporte de Rusia sirve de advertencia para la élite política del entorno de Putin
+9 julio 2025
+Cristina Kirchner comienza a cumplir prisión domiciliaria tras confirmarse su sentencia a 6 años de cárcel por corrupción en Argentina
+17 junio 2025
+España: 4 claves para entender el escándalo de corrupción que afecta al entorno del presidente Pedro Sánchez
+17 junio 2025
+5 claves de la condena por corrupción y la inhabilitación perpetua de Cristina Kirchner confirmadas por la Corte Suprema de Justicia en Argentina
+11 junio 2025
+Cristina Kirchner a prisión domiciliaria: ratifican la condena de 6 años por corrupción e inhabilitación política de por vida a la expresidenta de Argentina
+10 junio 2025
+Página
+1
+de
+9
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ede4/live/621b3d00-545d-11f1-a996-23a66636b2cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/88be/live/cff2f6e0-4650-11f0-a164-957467aa9fac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7e2b/live/72c15a60-366f-11f1-a169-f7f3edc44bf8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee64/live/94c90710-4553-11f0-a5c1-7195aee68ecb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/049c/live/8a2182a0-0205-11f1-b311-a93d45a0b96f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01fb/live/11a00eb0-d608-11f0-a170-530c17232108.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7bbe/live/022ce1d0-5df2-11f0-ba0e-7f58e86dc4d1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5288/live/e753ae70-6c06-11f0-955a-1db4c5ea923a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f27/live/9ba26cc0-5c69-11f0-9c68-3b107c6a92be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/efcd/live/79710b80-5ded-11f1-9565-ef0970da1cfe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81f3/live/c9d30bb0-cb02-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c98c/live/41156a10-4ad4-11f0-9220-e7e5512ed64c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4f2/live/9ba5f870-78b3-11f0-a20f-3b86f375586a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/26a4/live/171bff80-4bb5-11f0-885d-4db674103002.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5af6/live/08464670-36e5-11f1-9232-4b9563be44e7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5352/live/a5cdc1f0-d53a-11f0-8c40-a394cb7b88e5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/820e/live/bd2f8cb0-5ab0-11f1-9e71-27c8c1b4ed56.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1442/live/ce430030-ae8b-11f0-b0ec-2949909959e5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c94c/live/7343c9d0-5f32-11ee-85ed-b778d3a9185b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be18/live/3a42f4b0-cdfa-11f0-9fb5-5f3a3703a365.jpg.webp
+  ... and 5 more

@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c28219p8x23t
+TITLE      : D-Day - BBC News
+SCRAPED    : 2026-06-11T15:00:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (229 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+D-Day4 days agoHegseth attacks Europe over migration with beach 'invasion' D-Day speechThe US defence secretary was speaking in Normandy, 82 years after allied forces launched their operation to liberate Nazi-occupied north-western Europe.4 days ago5 days agoWreaths laid at cenotaph to mark D-DayA service was held at the Cenotaph in Hull to mark the 82nd anniversary of D-Day.5 days ago5 days ago100-year-old veteran's powerful words as D-Day markedSome of the last surviving UK veterans are commemorating the anniversary of D-Day, 82 years on.5 days ago5 days agoD-Day veterans mark anniversary as nearly 100 British names added to memorialTributes are under way to mark the largest military seaborne operation ever attempted.5 days ago5 days agoVillage's secret role in D-Day planningThe streets in Burton-upon-Stather were "full of soldiers" every night as tanks were tested.5 days ago7 days agoD-Day veteran dies aged 101Bill Redston from Wolverhampton took part in the D-Day landings, having joined the navy aged 18.7 days ago1 Jun 2026Bus named for D-Day veteran who later drove routeThe vehicle serves a similar route in East Sussex to the one the veteran once drove.1 Jun 202614 May 2026Grandchildren of Monty revisit his WW2 caravansHenry Montgomery says visiting the caravans is a "special opportunity" to evoke childhood memories.14 May 20269 May 2026Retrace steps of US D-Day paratroopersFree guided walks will take place in June at the former RAF North Witham site.9 May 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8999/live/de08e580-617c-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/702f/live/059d07a0-6193-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/40b6/live/db7298a0-601b-11f1-95e8-2f6b295436fc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/72ab/live/aa1629a0-5cf8-11f1-b214-e766cd2606c4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0ec3/live/90d9f950-486f-11f1-ba51-89e146a2916a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/708a/live/fd7cbaa0-6194-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5ae5/live/55975f30-e241-11ef-a397-d978148b5ec3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/82e7/live/c3681e00-61ed-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d950/live/52aeb190-4edf-11f1-88a2-2b60a3feece0.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

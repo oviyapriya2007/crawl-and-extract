@@ -1,0 +1,39 @@
+URL        : https://quotes.toscrape.com/tag/books/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (258 words, 30 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+“The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.”
+by Jane Austen
+(about)
+“Good friends, good books, and a sleepy conscience: this is the ideal life.”
+by Mark Twain
+(about)
+“I have always imagined that Paradise will be a kind of library.”
+by Jorge Luis Borges
+(about)
+“You can never get a cup of tea large enough or a book long enough to suit me.”
+by C.S. Lewis
+(about)
+“If you only read the books that everyone else is reading, you can only think what everyone else is thinking.”
+by Haruki Murakami
+(about)
+“There is no friend as loyal as a book.”
+by Ernest Hemingway
+(about)
+“What really knocks me out is a book that, when you're all done reading it, you wish the author that wrote it was a terrific friend of yours and you could call him up on the phone whenever you felt like it. That doesn't happen much, though.”
+by J.D. Salinger
+(about)
+“′Classic′ - a book which people praise and don't read.”
+by Mark Twain
+(about)
+“I declare after all there is no enjoyment like reading! How much sooner one tires of any thing than of a book! -- When I have a house of my own, I shall be miserable if I have not an excellent library.”
+by Jane Austen
+(about)
+“You have to write the book that wants to be written. And if the book will be too difficult for grown-ups, then you write it for children.”
+by Madeleine L'Engle
+(about)

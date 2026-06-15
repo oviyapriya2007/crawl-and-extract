@@ -1,0 +1,183 @@
+URL        : https://www.bbc.com/vietnamese/topics/cl29j0ekkvdt
+TITLE      : Video - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (642 words, 148 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Trang hiện nay,
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Trang hiện nay,
+Video
+Video
+5:40
+Video,
+Đạt điểm thăng hoa: Khi cầu thủ 'hack' não thành công
+, Thời lượng 5,40
+10 tháng 6 năm 2026
+6:32
+Video,
+Vì sao virus từ động vật lây sang người ngày càng nhiều?
+, Thời lượng 6,32
+3 tháng 6 năm 2026
+12:12
+Video,
+Vi phạm bản quyền: Vì sao Mỹ điều tra Việt Nam?
+, Thời lượng 12,12
+3 tháng 6 năm 2026
+6:53
+Video,
+Vì sao ông Tô Lâm thăm Trung Quốc sau khi nắm hai chức vụ cao nhất?
+, Thời lượng 6,53
+27 tháng 5 năm 2026
+29:45
+Video,
+Thảm họa hạt nhân Chernobyl: Chuyện gì đã xảy ra?
+, Thời lượng 29,45
+21 tháng 5 năm 2026
+16:13
+Video,
+Trung Quốc xây đảo nhân tạo lớn nhất ở Biển Đông: Việt Nam bị ngăn cách với Hoàng Sa?
+, Thời lượng 16,13
+19 tháng 5 năm 2026
+13:02
+Video,
+Dark web: Thâm nhập những góc khuất nhất của internet để cứu trẻ em bị xâm hại
+, Thời lượng 13,02
+18 tháng 5 năm 2026
+4:32
+Video,
+Trung Quốc đón ông Trump: 48 giờ quyết định quan hệ Mỹ - Trung
+, Thời lượng 4,32
+14 tháng 5 năm 2026
+9:38
+Video,
+Cuộc gặp Trump – Tập sẽ định hình quan hệ Mỹ – Trung trong nhiều năm tới ra sao
+, Thời lượng 9,38
+13 tháng 5 năm 2026
+10:19
+Video,
+'Đồng chí này là con đồng chí nào?': Câu chuyện dài trong chính trường Việt Nam
+, Thời lượng 10,19
+12 tháng 5 năm 2026
+6:55
+Video,
+Ông Lê Minh Hưng: nhìn lại một tháng lãnh đạo Chính phủ
+, Thời lượng 6,55
+12 tháng 5 năm 2026
+9:25
+Video,
+Vì sao Đài Loan mắc kẹt giữa Trung Quốc và Mỹ
+, Thời lượng 9,25
+11 tháng 5 năm 2026
+9:33
+Video,
+BBC điều tra: Đường dây ngược đãi chó để kiếm tiền ở Uganda
+, Thời lượng 9,33
+7 tháng 5 năm 2026
+7:00
+Video,
+Bữa tiệc báo chí Nhà Trắng: Chuyện gì xảy ra khi tiếng súng vang lên?
+, Thời lượng 7,00
+1 tháng 5 năm 2026
+14:32
+Video,
+Thủ tướng Lê Minh Hưng: Có thể ‘kỹ trị’ trong quỹ đạo đảng trị?
+, Thời lượng 14,32
+28 tháng 4 năm 2026
+33:01
+Video,
+Trung Quốc: Những ngôi trường hủy hoại trẻ em
+, Thời lượng 33,01
+24 tháng 4 năm 2026
+4:26
+Video,
+Ông Nguyễn Duy Ngọc: thăng tiến thần tốc, đổi việc liên tục
+, Thời lượng 4,26
+21 tháng 4 năm 2026
+12:30
+Video,
+Từ cách mạng đến đối đầu hạt nhân: Vì sao Mỹ và Cuba trở mặt
+, Thời lượng 12,30
+17 tháng 4 năm 2026
+6:23
+Video,
+Ông Tô Lâm giữ hai chức vụ: Việt Nam có giống Trung Quốc?
+, Thời lượng 6,23
+10 tháng 4 năm 2026
+9:08
+Video,
+Chính phủ mới và tân Thủ tướng Lê Minh Hưng có gì đáng chú ý?
+, Thời lượng 9,08
+10 tháng 4 năm 2026
+3:46
+Video,
+Hình ảnh công an, ngân hàng Việt Nam bên trong khu lừa đảo ở Campuchia
+, Thời lượng 3,46
+8 tháng 4 năm 2026
+11:32
+Video,
+Tân Thủ tướng Lê Minh Hưng đối mặt cơ hội, thách thức nào?
+, Thời lượng 11,32
+7 tháng 4 năm 2026
+5:31
+Video,
+Tổng Bí thư Tô Lâm làm chủ tịch nước: Đâu là điều đáng chú ý?
+, Thời lượng 5,31
+7 tháng 4 năm 2026
+10:57
+Video,
+Sau bầu cử Quốc hội khóa 16, ai sẽ ngồi vào ghế Chủ tịch nước?
+, Thời lượng 10,57
+27 tháng 3 năm 2026
+Page
+1
+của
+24
+1
+2
+3
+4
+5
+6
+7
+24
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8550/live/84d41d90-5f42-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b045/live/b6a363d0-4d36-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22b6/live/1ab46550-535d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/112b/live/1309bbb0-4eb8-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47bf/live/be869910-325f-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c7b3/live/f31fbec0-34cd-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fef2/live/49a6a850-3274-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5dd4/live/03a93ca0-4db8-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c8ab/live/6454c4f0-3a14-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bce/live/a2bddb50-349c-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cda/live/90ae7af0-4f5e-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c49/live/703379a0-44bf-11f1-b55d-0f258dce1735.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cl29j0ekkvdt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acl29j0ekkvdt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Video]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f309/live/2e8cba30-4db5-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc97/live/35e07c30-42ee-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a70c/live/da1bbe80-3eda-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb66/live/82fbfd70-52a5-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8b/live/a80cfbc0-598d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c0f/live/fc5e6ec0-49ed-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8385/live/e6f9ae10-54e6-11f1-b682-cf91850925ea.jpg.webp
+  ... and 5 more

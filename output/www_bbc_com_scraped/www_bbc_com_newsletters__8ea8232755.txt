@@ -1,0 +1,21 @@
+URL        : https://www.bbc.com/newsletters
+TITLE      : /newsletters
+SCRAPED    : 2026-06-11T15:25:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (22 words, 5 lines)
+MEDIA      : 2 images
+────────────────────────────────────────────────────────────
+
+Sorry, Newsletters are not available in your country.
+
+We hope to make them available soon. Please check back again.
+
+Return to Homepage
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://sb.scorecardresearch.com/p?c1=2&amp;c2=17986528&amp;cs_ucfr=0&amp;cv=2.0&amp;cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?&amp;col=1&amp;from=p&amp;ptag=js&amp;s=598253&amp;p=newsletters.page&amp;x2=[responsive]&amp;x3=[bbc_website]&amp;x4=[en]&amp;x8=[reverb-3.12.0-nojs]&amp;x11=[BBCS_BBC]&amp;x12=[BBCSTUDIOS]

@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/travel/destinations/australia-and-pacific
+TITLE      : BBC Travel | Destinations | Australia and Pacific
+SCRAPED    : 2026-06-11T15:26:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (760 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+DestinationsAfricaAntarcticaAsiaAustralia and PacificCaribbean & BermudaCentral AmericaEuropeMiddle EastNorth AmericaSouth AmericaMore The 333 islands opening to the worldAs of 1 December, Fiji instituted a quarantine-free travel policy to welcome vaccinated travellers from countries across the globe.21 Dec 2021TravelThe nation that's banishing lightThe Pacific nation's audacious bid to become the world's first dark sky nation might provide a blueprint for the rest of the world.3 Feb 2022TravelThe 333 islands opening to the worldAs of 1 December, Fiji instituted a quarantine-free travel policy to welcome vaccinated travellers from countries across the globe.21 Dec 2021TravelThe nation that's banishing lightThe Pacific nation's audacious bid to become the world's first dark sky nation might provide a blueprint for the rest of the world.3 Feb 2022TravelThe oldest place on Earth?Dating to around 3.6 billion years ago, the Pilbara region of Western Australia is home to the fossilised evidence of the Earth's oldest lifeforms.27 Jan 2022TravelThe Australian myth being disprovedAlthough many people believe that this ancient culture and people were lost, recent years have seen a seismic shift in recognition for indigenous Tasmanians.25 Oct 2021TravelAustralia's X-rated underwater showEach year, the small South Australian town of Whyalla becomes home to one of the most spectacular underwater events: the spawning of the giant Australian cuttlefish.The oldest place on Earth?Dating to around 3.6 billion years ago, the Pilbara region of Western Australia is home to the fossilised evidence of the Earth's oldest lifeforms.27 Jan 2022TravelThe Australian myth being disprovedAlthough many people believe that this ancient culture and people were lost, recent years have seen a seismic shift in recognition for indigenous Tasmanians.25 Oct 2021TravelMore Australia & PacificThe world's five safest countries for 2026There are now more active conflicts than at any point since World War Two. Residents in Iceland, New Zealand and elsewhere explain the qualities that make their nations so peaceful.Paddleboarders are reviving an ancient Aboriginal languageThe millennia-old language of Gumbaynggirr was critically endangered. Now, a series of tourism initiatives are helping to bring it back from the brink of disappearance.Six of the world's most stunning diving spotsFrom Fiji's kaleidoscopic reefs to shark-packed passes in French Polynesia, these destinations offer some of the most unforgettable underwater experiences.The most anticipated museum openings of 2026From a futuristic sci-fi attraction in Los Angeles to a dramatic monument to a millennia-old Aboriginal civilisation, these long-awaited museums are worth travelling for.Beat the winter blues with these escapesFrom a Maldivian island alliance to Peru's pisco heartlands, these warm-weather trips pair sunshine with soul-enriching experiences.Meaningful Christmas rituals around the worldThese seven global traditions show a different side to the season - one that's more communal, reflective and far less materialistic.More travel3 Dec 2025Five of the world's safest countries in 2025In a year marked by conflict, five nations continue to rank among the world's most peaceful. Residents reveal how policies and culture shape daily life and create a sense of calm.3 Dec 202523 Oct 2025A remote adventure on Australia’s 'other' reefAlong Western Australia's remote coast, Ningaloo Reef offers a rare experience: a multi-day kayak trip into a world of extraordinary beauty and biodiversity.23 Oct 202530 Sep 2025Five of Australia's best outdoor adventuresBindi Irwin is continuing her family's legacy of protecting the Earth. Here are her top outdoor picks, from the Dinosaur Trail to snorkelling at Lady Elliot Island.30 Sep 20255 Sep 2025Paneer to poutine: Inside the world's local McDonald'sFrom paneer wraps in India to ski-through burgers in Sweden, photojournalist Gary He's new book McAtlas shows that the world's most global chain is also one of the most local.5 Sep 202523 Jul 2025The secret to life in the world's best citiesAustralia now has three cities in the global top 10 for liveability. Residents reveal what makes daily life here so appealing – and why it's not just about the weather.23 Jul 202514 Jul 2025What it's really like to reside in the world's most liveable citiesCopenhagen has overtaken Vienna as the world's most liveable city in 2025. But what makes these places tick? Locals in five top-ranking cities share what life is really like there.14 Jul 202526 Jun 2025Four countries betting big on sports tourismFrom Spain to South Africa, nations are investing big in sports infrastructure to attract the growing wave of travelling fans.26 Jun 20259 May 2025Exploring Australia's 'magical' glow-in-the-dark worldIn Australia's Illawarra region, a ghostbusting-style night tour reveals ghost fungi, sea sparkles and tiny organisms lighting up the dark.9 May 202529 Apr 2025How a smiling animal put an island on the mapFamous for its adorable quokkas, Rottnest Island has become a global favourite. But beyond the selfies lies a rich, complex story of culture, conservation and community.29 Apr 202512345...10
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0bc2yw5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0ncgqcd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0blm65q.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lp7lh7.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/raw/p0mmmbfv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l64b44.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0ncyf2t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1376xn/p0mpf2cx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m16hdt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09wftjq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nqys8p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0jdbr7j.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0b9tbhc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lrcsqd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0bqfxyd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0l8xzxx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0ll8cgm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0m9rdw2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n264kk.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

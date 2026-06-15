@@ -1,0 +1,31 @@
+URL        : https://www.bbc.com/audio/play/p0nqxdkh
+TITLE      : BBC Audio | More Than The Score | Uzbekistan: Asia's 'heartbreak' team finally reach the World Cup
+SCRAPED    : 2026-06-11T15:27:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (228 words, 11 lines)
+MEDIA      : 3 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+More than the Score
+More Than The Score
+Uzbekistan: Asia's 'heartbreak' team finally reach the World Cup
+9 June 2026
+26 minutes
+Available for over a year
+Uzbekistan are set to finally make their World Cup debut as an independent nation - after years of near misses.
+More than the Score's Mani Djazmi speaks to Jaloliddin Masharipov, a winger who's been part of the Uzbekistan team for more than a decade, about how the team is getting ready for its big moment, and their star player - Manchester City's Abdukodir Khusanov. Jaloliddin's also looking forward to being reunited with his former teammate Cristiano Ronaldo when Uzbekistan face Portugal.
+Mani also hears from BBC Uzbek's Firuz Rahimi, who explains how much Uzbekistan has invested into building a squad that's ready for the World Cup, and what finally qualifying means for the country's national image. Is Italy legend Fabio Cannavaro the coach who can take Uzbekistan where they want to go?
+More than the Score brings you more than the men’s football World Cup - the new teams, standout stars, trends and fandoms shaping the tournament in ways the stats don’t show.
+With 48 teams competing across Mexico, the US and Canada, BBC World Service promises to take you deeper - from the group stages to the final. Search for More than the Score wherever you get your BBC podcasts.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqxdn8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr6b9j.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr418x.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

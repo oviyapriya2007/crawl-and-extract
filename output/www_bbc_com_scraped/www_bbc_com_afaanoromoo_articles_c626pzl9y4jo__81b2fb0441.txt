@@ -1,0 +1,61 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/c626pzl9y4jo
+TITLE      : Maanchister Yuunaayitid Paawondii miliyoona 35niin Edersan mallattessisuuf waliigale - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (422 words, 31 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+Maanchister Yuunaayitid Paawondii miliyoona 35niin Edersan mallattessisuuf waliigale
+Maayikil Kaarik leenjisaa Maanchister Yuunaayitid tahee dhaabbataan erga waliigaltee mallatteessee taphataa haaraa jalqabaa mallatteesisuef waliigaltee xumure.
+Edersan jedhama. Taphataa sarara gidduu yoo tahu kileba Xaaliyaanii Atalaantaa jedhamuuf taphataa ture.
+Lammii Biraazilidha. Taphataan lammii Biraazil Kaazemiiroon Maanchister Yuunaayitidiin waan gadhiisuuf kilebichi isa bakka buusuuf Edersan mallatteesisuuf waliigaleera.
+Yuunaayitid taphataa ganna 26 kana Atalaantaa irraa fudhachuuf paawondii miliyoona 35 kaffala. Kontiraata waggaa afurii kenneeraafi.
+Amma kan hafe qorannoo medikaalaa taasisuu yoo tahu jalqaba ji'a dhufuu mallatteessa jedhamee eegama. Yuunaayitid taphoota yeroo gannaa qabuuf osoo hin deemiin dura waliigalticha xumuree fudhatee deemuu barbaada.
+Edersan Waancaa Addunyaaf jalqabuuf jedhuuf biyya isaa Biraaziliif hin filamne.
+Garuu isa dura si'a sadii Biraaziliif taphateera.
+Yuunaayitid yoo xiqqaate taphattoota sarara gidduu sadii baruma kana mallatteesisa jedhamee eegama.
+Oduufi xiinxala kallattiin bilbila keessan irratti argachuuf ammuma
+Asiin seenaa
+End of podcast promotion
+Dabalataan taphataa West Haam Fernaandez mallatteessisuu kan barbaadu Yuunaayitid gatiin taphataa kanaa garuu qaalii tahe.
+West Haam yeroo Saawuzhampitan irraa mallattesisan gara paawondii miliyoona 40 itti baasan.
+Gatii isaanii kana dachaan guddisuun gurguruu barbaadu. Fernaandez Arsenaalii fi Cheelsiinis gaafataa turaniiru.
+Taphataan biraa maqaan isaa Yuunaayitid waliin ka'u kan Nootiingihaam Foorest Eeliyoot Andersanidha.
+Inni garuu gara Maanchister Siitii deemuu filata. Foorest taphatichaaf paawondii miliyoona 100 ol gaafataniiru.
+Saandiroo Toonaalii fi taphataan Riyaal maadirid Ooriyeen Shuumenii keessaa tokko kan argatu yoo tahe Yuunaayitid ni mallatteesisa jedhamee eegama.
+Edersan sarara gidduu bakka adda addaa irra taphachuu danda'a. Taphoota 180 Atalaantaaf taphate irratti goolii 16 galcheera.
+Ittisa cinaa gama bitaan ammoo Niwkaasil irraa Lewis Hool maqaan isaa ka'eera.
+Taphataan Luuk Show kan dorgomu tokko gara Yuunaayitid akka dhufu ni eegama.
+Karra eegaan Maanchister Yuunaayitid biraa Raadek Viitek ejdhamu ergisaan Biristool Siitiif taphataa ture. Achitti cimina guddaa waan agarsiiseef badhaasa taphataa cimaa hunda kilebicha keessaa mo'ateera.
+Garuu Senee Laamensitti aanee filannoo lammaffaa tahee gara Yuunaayitid deebi'uu hin barbaadu, yeroo taphaa guutuu argachuun qaba jedhe.
+Andiree Onaanaas waan deebi'uuf Yuunaayitid isas deebisee gurguu barbaada.
+Onaanaan waan Maanchister Yuunaayitid hirmaannaa Shaampiyoonsi Liigii argateef miindaan isaa 25% ni dabala. Kilebni kana guutefii fudhatu waan argamu hin fakkaatu.
+Arsenaal Morgaan Roojersiin Astoon Viilaa irraa, Juuner Kiruuppii Barnimooz irraa mallattesisuu barbaadu.
+Astoon Viilaan garuu Roojersiin barana gurguruu akks hin barbaanne ibsan. Hirmaannaa Shaampiyoonsi Liigii kan argate Viilaan Roojersi dhabuu hin barbaadu.
+Taphataa kana Cheelsiinis haalaan barbaada.
+Maarkas Raashfoord Baarseloonaa dhaabbiidhaan galuuf ammayuu eeggataa jira.
+Baarseloonaan gatuu Yuunaayitid gaafate paawondii miliyoona 25 kaffaluu hin barbaadu. Leenjisaan kilebichaa Hansii Filiikii fi daarikteri kilebichaa Deekoon garuu hatattamaan Raashfoord mallatteeisuu barbaadu.
+Yuunaayitid yoo Baarseloonaan gatii kana hin kaffalu tahu kileboota birootti gatii dabalataan gurgurachuu barbaada.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/68f7/live/0ac749f0-5ecf-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.c626pzl9y4jo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac626pzl9y4jo]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Maanchister%2520Yuunaayitid%2520Paawondii%2520miliyoona%252035niin%2520Edersan%2520mallattessisuuf%2520waliigale]&amp;x11=[2026-06-03T06%3A52%3A24.134Z]&amp;x12=[2026-06-03T06%3A52%3A24.134Z]&amp;x13=[Sport~Premier%2BLeague~Manchester%2BUnited~Manchester~Football]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~5cd4682a-7643-f445-8b1f-bcbaf450bc89~90d9a818-850b-b64f-9474-79e15a0355b8~b7498154-88a4-43ac-8790-c3bb93d5e18f~ba6e1118-f874-054e-b159-b797c16e9250]&amp;x17=[Sport~Premier%2BLeague~Manchester%2BUnited~Manchester~Football]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp

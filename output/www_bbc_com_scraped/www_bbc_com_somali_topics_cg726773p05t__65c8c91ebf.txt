@@ -1,0 +1,115 @@
+URL        : https://www.bbc.com/somali/topics/cg726773p05t
+TITLE      : Cunto - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (363 words, 80 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Cunto
+Caanaha dhirta laga sameeyo kuwee ugu fiican?
+10 Juunyo 2026
+Ma dhab baa in miisaan qaadistu kaa caawin karto inaad cimri dheer hesho?
+3 Juunyo 2026
+Sidee looga hortagi karaa wasakhda ilkaha maxayse yihiin talooyinka ay ansaxiyeen dhakhaatiirta ilkaha
+1 Juunyo 2026
+Sidee u joojin karnaa cunista xad-dhaafka ah?
+29 Maajo 2026
+Dhawr arrimood oo kaa xumayn kara hilibka ciiddul adxaha
+27 Maajo 2026
+Caleenta Matcha ma caafimaadka ayey u roon tahay? Maxayse saynisyahanadu ka sheegeen?
+25 Maajo 2026
+Sidee ayey calalintu u kordhisaa shaqada maskaxda?
+20 Maajo 2026
+Waxyeello ma u leeyihiin cabitaannada tamarta ee dhalinyaradu xoogga ka raadiyaan?
+15 Maajo 2026
+Cayilka: Maxay ka dhigan tahay in qofku u muuqda caato haddana gudaha ka cayilanyahay?
+10 Maajo 2026
+5 cunto oo ay tahay inay ka fogaadaan dumarka ku jira caado go'a si ay isaga ilaaliyaan baruurta caloosha
+1 Maajo 2026
+Cuntooyinka kor u qaadi kara niyad wanaagaaga
+23 Abriil 2026
+Maxay tahay sababta adiga oo jimicsi samaynaya haddana uusan jirkaaga isu beddelin?
+15 Abriil 2026
+Lix khuraafaad oo nafaqada ku saabsan oo ay tahay inaadan rumaysan
+12 Abriil 2026
+Sidee walbahaarku u saameeyaa maqaarka jirkeenna?
+1 Abriil 2026
+Taariikhda faynuusta Ramadaanka laga soo bilaabo waqtigii Faatimiyiinta
+9 Maarso 2026
+Maxaa dhacaya haddii ilmo yar malab la siiyo
+24 Febraayo 2026
+Maxaad ka taqanaa nuucyada suxuurta ugu caansan Afrika?
+24 Febraayo 2026
+Muhiimadda ay leedahay in hore loo sii diyaariyo Afurka iyo Saxuurta
+23 Febraayo 2026
+Sidee isaga ilaalin kartaa gaajada iyo haraadka inta lagu jiro soonka?
+19 Febraayo 2026
+Lix waxyaabood oo ay tahay in aad ku dedaasho bisha Ramadan
+18 Febraayo 2026
+Ramadan: Maxay tahay sababta aan ugu afurno timirta?
+17 Febraayo 2026
+Waxyaabahan samee haddii aad 30 jir ka weyn tahay
+9 Febraayo 2026
+Hawada oo aad iska saarto intaad lugeyneyso door intee le'eg ayay ka qaadan kartaa caafimaadkaaga?
+7 Febraayo 2026
+Talooyin ku anfacaya Ramadaanka si aad u ilaaliso caafimaadkaaga
+1 Febraayo 2026
+Bog
+1
+of
+6
+1
+2
+3
+4
+5
+6
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6cc/live/92585700-4571-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c6f/live/aef2a2b0-3759-11f1-a6a0-913b15480fa1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfb5/live/87e13070-d790-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e75f/live/4f12c9d0-d2e1-11ee-b83b-0f87a864f372.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8fef/live/699ee990-2d03-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22a7/live/02d54010-59c7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7daa/live/5faf2dc0-0ffb-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2e3/live/d6ca4f60-4f8a-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b24/live/538e8720-5f2e-11f1-9b94-1bf27e494d9e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fe6/live/f2efb9b0-3670-11f1-a169-f7f3edc44bf8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4610/live/89d5ddd0-6364-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/968e/live/a459bea0-118a-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/768b/live/a4b0c320-c6ea-11f0-b222-8b5ed945ab17.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cg726773p05t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg726773p05t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Cunto]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b00/live/dd928000-5797-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3112/live/911c65e0-3e71-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a27/live/722b6680-4c69-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7811/live/745768c0-10d5-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fde2/live/9141e930-5570-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/445a/live/3ea6f5a0-5442-11f1-89a3-d1f559421220.jpg.webp
+  ... and 5 more

@@ -1,0 +1,128 @@
+URL        : https://www.bbc.com/uzbek/topics/c1gdqdqw5qxt/cyr
+TITLE      : Қозоғистон - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:48:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (354 words, 93 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Қозоғистон
+Путиннинг Қозоғистонга сўнгги сафари нималарни кўрсатади ва нималарни яширади?
+8 июн 2026
+0:59
+Видео,
+Nega Qirg‘iziston suv uchun tovon puli so‘ramoqda?
+, Давомийлиги 0,59
+5 июн 2026
+Ўзбекистонда нечта лочин қолди?
+1 июн 2026
+Путин Қозоғистонда, ЕОИИ, геосиёсат ва миграция - дайжест
+28 май 2026
+1:22
+Видео,
+Расул Кушербаев нега Қозоғистон чегарачиларидан норози?
+, Давомийлиги 1,22
+25 май 2026
+Россияпарастлар Ўзбек, Қозоқ ва Қирғиз арбобларидан хафами?
+25 май 2026
+3:53
+Видео,
+Rossiya O‘zbekiston, Qozog‘iston va Qirg‘iziston qayg‘usidami?
+, Давомийлиги 3,53
+21 май 2026
+Туркийлар Россия томонга оғадими, Украина нега Марказий Осиёга яқинлашмоқчи, Ўзбек-Қирғиз чегарасида нима гап?
+20 май 2026
+0:23
+Видео,
+Toqayevning xitoychasi zo‘rmi - xitoyliklar hayratda...
+, Давомийлиги 0,23
+18 май 2026
+"Марказий Осиёда рақамли қатағон кенгаймоқда"
+18 май 2026
+Туркий давлатлар нима режада, Ўзбекистонда газ камайдими ва Қозоғистонда Туркия дронлари? Дайжест
+15 май 2026
+Қозоғистон: Тоқаев конституцияни нега ўзгартирди? - (Видео)
+13 май 2026
+Россия: Путин кимни ўзига кўпроқ яқин олди - Ўзбекистон ёки Қозоғистонни?
+11 май 2026
+Дайжест: Ўзбекистонда демографик пасайиш тенденцияси, ҳарбий рейтингда Ўзбекистон Қозоғистонни ортда қолдирди
+10 май 2026
+Ўзбекистон ва минтақа емаган сомсасига пул тўлайдими?
+29 апрел 2026
+Янгиликлар: Россия Қозоғистонга 'жиддий зарба' берадими, Остона ниманинг режасида ва Россия минглаб Марказий осиёликни ёлладими?
+22 апрел 2026
+Путиннинг рейтинги тушиб кетаяпти, Қозоғистон ёқилғи экспортини тақиқлади, Ўзбекистон Беларусдан ер ижарага олмоқчи
+20 апрел 2026
+Тошкент: Мирзиёев Ўзбекистонда ҳали ҳеч ким қилмаган ишни қилмоқчи ёки Россия бўлмаса, бошқасими? Видео
+7 апрел 2026
+Тошкентдаги баёнот, Бишкекдаги ҳибс ва Остонадаги "темир одамлар"
+1 апрел 2026
+Қозоғистонда янги Конституция: ислоҳотми ёки ҳокимиятнинг янада марказлашувими?
+16 март 2026
+Россиядан бошпана сўраётган ўзбеклар, порностудиялар очган қирғиз ва Қозоғистон мактабларидаги смартфонлар
+18 феврал 2026
+Минтақа ва сиёсат: Қозоғистон ҳам, президенти ҳам кучаядими? Рус тили-чи?
+12 феврал 2026
+Марказий Осиё: Ўзбекистон яна бир Россиянинг Украинадаги урушида жанг қилган фуқаросини жазолади, АҚШ махсус вакилининг ташрифи ва Қирғизистонда санкция баҳси
+4 феврал 2026
+Олтин нархида янги рекорд. Бундан Ўзбекистонга фойда
+15 январ 2026
+саҳифа
+1
+...нинг
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b94/live/62b4de80-52a8-11f1-9ab8-af14435162fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb90/live/8c039010-4d67-11f1-940e-cbf9737b8b8f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/77f2/live/d409c230-f137-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/70cf/live/355c6df0-2156-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4712/live/e7d41c70-43b7-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec83/live/d8b1f120-43c3-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f62/live/8ff40160-3e43-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6ed/live/d1e46b10-60de-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/447f/live/755ddf70-5053-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ccc4/live/57e8b410-07fb-11f1-b589-c9efaa21567b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.topics.c1gdqdqw5qxt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1gdqdqw5qxt]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D2%9A%D0%BE%D0%B7%D0%BE%D2%93%D0%B8%D1%81%D1%82%D0%BE%D0%BD]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/950f/live/803c0400-4408-11f1-8519-dfa571f73b2d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90bd/live/73f5fb60-01cd-11f1-a8b8-bdd2c5f9bcad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a6ed/live/c408cb40-52cd-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/463e/live/3854f260-3cbe-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33bf/live/7ab65f10-5521-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/785b/live/b4384d30-582c-11f1-8df1-478734c7d1a9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3531/live/44f544b0-2dd3-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4feb/live/c9521840-5430-11f1-9ede-6165d54188fd.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ef0/live/9b53bf90-2cf6-11f1-b960-35ed0ba67153.jpg.webp
+  ... and 5 more

@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/reel/video/p0dm326q/watch
+TITLE      : Braille: What is it like to read without sight?
+SCRAPED    : 2026-06-11T15:18:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (89 words, 6 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Braille: What is it like to read without sight?
+The 53-year-old Londoner Red Szell lost his sight several years ago due to the degenerative eye condition Retinitis pigmentosa – and has used audiobooks ever since.
+But earlier this year, Szell decided to learn Braille, with unexpected results. In this video Red explores what effect learning to read Braille can have on your brain, and interviews a neuroscientist whose studies have revealed surprising findings.
+Script & narration by Red Szell
+Filmed & edited by Chris Griffiths
+Animation by Archie Crofton
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06d1m80.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07phpmj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06v8p6b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hdsr71.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07cvkpg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08zg8xh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06pjdbx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06473d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k7w1d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07cvgt2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  ... and 15 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

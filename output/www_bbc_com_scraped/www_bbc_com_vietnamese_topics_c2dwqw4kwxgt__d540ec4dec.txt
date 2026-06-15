@@ -1,0 +1,118 @@
+URL        : https://www.bbc.com/vietnamese/topics/c2dwqw4kwxgt
+TITLE      : Quan hệ Việt - Mỹ - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (579 words, 83 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Quan hệ Việt - Mỹ
+Mỹ phê duyệt bán gói dịch vụ bảo trì máy bay C-130 trị giá 100 triệu USD cho Việt Nam
+4 tháng 6 năm 2026
+Bộ Công an khởi tố gần 100 người về tội vi phạm sở hữu trí tuệ trong tháng 5
+4 tháng 6 năm 2026
+12:12
+Video,
+Vi phạm bản quyền: Vì sao Mỹ điều tra Việt Nam?
+, Thời lượng 12,12
+3 tháng 6 năm 2026
+Mỹ chính thức điều tra Việt Nam về vi phạm sở hữu trí tuệ
+30 tháng 5 năm 2026
+Hàng giả, hàng nhái vẫn tràn lan bất chấp chính quyền nói ra tay trấn áp
+30 tháng 5 năm 2026
+Bà Jennifer Wicks McNamara trở thành nữ đại sứ Mỹ đầu tiên tại Việt Nam
+19 tháng 5 năm 2026
+Việt Nam siết vi phạm bản quyền trực tuyến khi Mỹ dọa áp thêm thuế
+6 tháng 5 năm 2026
+Tiến sĩ Nguyễn Đình Thắng lên tiếng khi bị tòa án Việt Nam kết tội 'khủng bố', tuyên 11 năm tù giam
+1 tháng 5 năm 2026
+Vụ tịch thu 48 cây mai ở Côn Đảo: Quyền sở hữu không sống nhờ giấy tờ
+12 tháng 4 năm 2026
+Việt Nam nhắm thỏa thuận 5G mới với Trung Quốc, bất chấp Mỹ cảnh báo
+7 tháng 3 năm 2026
+11:31
+Video,
+Ông Tô Lâm đi Mỹ: Liệu có cơ hội để Washington hạ thuế hay coi Việt Nam là nền kinh tế thị trường?
+, Thời lượng 11,31
+20 tháng 2 năm 2026
+Ông Tô Lâm liệu có thuyết phục được Mỹ hạ thuế hay coi Việt Nam là nền kinh tế thị trường?
+19 tháng 2 năm 2026
+Bộ Quốc phòng Việt Nam 'lên kịch bản ứng phó với một cuộc tấn công của Mỹ'
+4 tháng 2 năm 2026
+Mỹ sắp thay đồng loạt gần 30 đại sứ, bao gồm tại Việt Nam
+22 tháng 12 năm 2025
+Sài Gòn: Cờ đỏ và thứ Sáu đen
+15 tháng 12 năm 2025
+USS Tripoli: Từ quá khứ đến hiện tại và thông điệp chiến lược của Việt Nam
+6 tháng 12 năm 2025
+Việt Nam thuộc nhóm chống chịu tốt với thuế quan Mỹ và kỳ vọng cuộc gặp Tô Lâm-Trump
+13 tháng 11 năm 2025
+Hội thảo quốc tế Việt Nam học hạn chế học giả phát biểu vì 'lo ảnh hưởng an ninh chính trị'?
+11 tháng 11 năm 2025
+Chủ tịch nước Lương Cường trả lại hiện vật của quân nhân mất tích, phía Mỹ nói gì?
+7 tháng 11 năm 2025
+Xuất khẩu Việt Nam sang Mỹ giảm tháng thứ ba liên tiếp
+6 tháng 11 năm 2025
+Bộ trưởng Quốc phòng Mỹ Pete Hegseth thăm Việt Nam trong lúc đàm phán cung cấp vũ khí kéo dài
+2 tháng 11 năm 2025
+'Đối ứng, Công bằng và Cân bằng': Ẩn ngữ trong Khung Thỏa thuận Thương mại Mỹ–Việt
+27 tháng 10 năm 2025
+Mỹ-Việt Nam nhất trí thúc đẩy thương mại, gỡ bỏ thuế lên một số hàng hóa
+26 tháng 10 năm 2025
+Doãn Quốc Sỹ, một tâm hồn thấm đẫm tinh thần dân tộc
+19 tháng 10 năm 2025
+Page
+1
+của
+16
+1
+2
+3
+4
+5
+6
+7
+16
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc2f/live/6f7e8fa0-5fe9-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4021/live/f350b2a0-bae3-11f0-b2a1-6f537f66f9aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f75/live/4b2cc420-358a-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0989/live/12711b30-b2e6-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be14/live/bfe6b1f0-ac9f-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d368/live/eb699170-d1b7-11f0-8c06-f5d460985095.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.c2dwqw4kwxgt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac2dwqw4kwxgt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Quan%2520h%E1%BB%87%2520Vi%E1%BB%87t%2520-%2520M%E1%BB%B9]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea59/live/4cfc5ad0-0e08-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e2b/live/11edaed0-ba43-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d23/live/dd2f4b80-5b33-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b7f7/live/55fb5dc0-5bd3-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c43/live/ced3d120-0d57-11f1-9972-d3f265c101c6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47af/live/c0dec750-d972-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/edd9/live/58c7c640-5fdb-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9de4/live/1e3faf80-1934-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d36/live/5e0add20-b7d6-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9a8/live/657688c0-5367-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80dc/live/f924dfb0-49ce-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b77/live/b4df23b0-c04e-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5a82/live/a8b5ad20-b892-11f0-ba75-093eca1ac29b.png.webp
+  ... and 5 more

@@ -1,0 +1,36 @@
+URL        : https://www.bbc.com/audio/play/w3ct98gz
+TITLE      : BBC Audio | The Interview | Mohammed Dewji, billionaire: I want to give back
+SCRAPED    : 2026-06-11T15:27:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (327 words, 18 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The Interview
+The Interview
+Mohammed Dewji, billionaire: I want to give back
+10 June 2026
+23 minutes
+Available for over a year
+“I do want to make money, but I want to make money in the right way, ethically. But more importantly, I want use this money to be able to give back.”
+Charles Gitonga speaks to entrepreneur and businessman Mohammed Dewji about becoming one of Africa’s youngest billionaires and how he wants to use his wealth.
+Mohammed Dewji is a Tanzanian businessman, entrepreneur and philanthropist who has primarily accumulated his wealth from his family business, an East African conglomerate founded by his grandparents and expanded by his father in the 1970s. It deals with textile manufacturing, flour milling, beverages and edible oils.
+About twenty-five years ago, Africa had no dollar billionaires. Today, there are still only 23, not a huge number for a continent rich in mineral wealth and an abundance of relatively cheap labour. Their combined wealth has grown to more than 100 billion US dollars.
+Dewji signed the Giving Pledge in 2016 promising to donate at least half his fortune to philanthropic causes. He explains why he believes billionaires have a responsibility to give back.
+Thank you to the Focus on Africa team for its help in making this programme.
+The Interview brings you conversations with people shaping our world, from all over the world. The best interviews from the BBC, including episodes with Sierra Leone’s first lady Fatima Bio, former Sudanese leader Aisha Musa, and SungAh Lee from the International Organisation for Migration. You can listen on the BBC World Service on Mondays, Wednesdays and Fridays at 0800 GMT. Or you can listen to The Interview as a podcast, out three times a week on BBC Sounds or wherever you get your podcasts.
+Presenter: Charles Gitonga
+Producer: Cordelia Hemming
+Editor: Justine Lang
+Get in touch with us on email TheInterview@bbc.co.uk and use the hashtag #TheInterviewBBC on social media.
+(Image: Mohammed Dewji. Credit: Getty)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr08p4.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,21 @@
+URL        : https://www.bbc.com/reel/topic/bbc-select
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:56:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (87 words, 1 lines)
+MEDIA      : 3 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+BBC Select2 days agoThe rare casket that reveals Ancient Rome's extreme wealthThe stunning artifact displays the luxurious lifestyle of Roman nobility but exposes hidden inequality.2 days ago2 Jun 2026Watch the killer snail that hunts with toxic bulletsIn the Great Barrier Reef, a venomous snail catches and devours its prey in a silent, lethal game of ambush.2 Jun 202627 May 2026The unseen photos captured on the Royal Yacht BritanniaThe only photographer aboard the Royal Yacht Britannia reveals the rare images he took on the Queen's ship.27 May 2026
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczqx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmczmc.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

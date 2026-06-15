@@ -1,0 +1,124 @@
+URL        : https://www.bbc.com/portuguese/topics/c95y35496y1t
+TITLE      : Negócios - BBC News Brasil
+SCRAPED    : 2026-06-11T15:43:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (528 words, 89 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Negócios
+'Eu amo a inflação', diz Trump, enquanto preços nos EUA sobem no ritmo mais acelerado em 3 anos
+Há 23 minutos
+O economista que acreditava que trabalharíamos apenas 15h por semana — e por que sua previsão não deu certo
+9 junho 2026
+Melhor que qualquer 'hacker' humano: o que é o novo modelo de inteligência artificial que assusta o sistema financeiro
+8 junho 2026
+O que a SpaceX espera ao estrear na bolsa de valores — e como ela pode fazer de Elon Musk o primeiro trilionário
+4 junho 2026
+Quem criou o Pix? Como nasceu o sistema de pagamentos que está na mira do governo Trump
+4 junho 2026
+Como a Nvidia desafia Apple e Intel ao anunciar chip de IA para computadores pessoais
+1 junho 2026
+Os riscos econômicos para o Brasil com a designação de facções criminosas como terroristas pelos EUA
+29 maio 2026
+Funcionário do Google é acusado de usar dados internos e ganhar US$ 1 milhão com apostas
+28 maio 2026
+Como a guerra no Irã afeta o real e outras moedas locais: veja quem são os ganhadores e os perdedores com o conflito
+27 maio 2026
+Enquanto Brasil discute fim da escala 6x1, Argentina vai na contramão do mundo com reforma que retira direitos e permite jornada de até 12 horas por dia
+27 maio 2026
+Ferrari apresenta seu 1º carro elétrico: as reações após montadora italiana voltar atrás em seus planos
+26 maio 2026
+15:58
+Vídeo,
+O mercado é capaz de prever o futuro?
+, Duration 15,58
+25 maio 2026
+Diretor-executivo de um banco pede desculpas após descrever seus funcionários como 'capital humano de menor valor'
+24 maio 2026
+Como um império bilionário da moda virou palco de uma disputa familiar e de uma acusação de homicídio
+23 maio 2026
+As praias paradisíacas 'para turistas' onde o acesso de moradores é restrito
+21 maio 2026
+Como Elon Musk pode ficar trilionário com oferta de ações da SpaceX na bolsa
+21 maio 2026
+Estrela pede recuperação judicial; relembre brinquedos históricos da marca
+20 maio 2026
+O que Vladimir Putin e Xi Jinping discutiram na visita do presidente russo a Pequim uma semana após viagem de Trump à China
+20 maio 2026
+A preocupação dos proprietários de hotéis nos EUA frente ao baixo nível de reservas antes da Copa do Mundo
+20 maio 2026
+Por que o lançamento de um relógio gerou confrontos e fechou lojas ao redor do mundo
+19 maio 2026
+Por que o canal do Panamá é o grande beneficiário da crise no estreito de Ormuz
+19 maio 2026
+Por que a Itália está se tornando atraente para os ultrarricos
+16 maio 2026
+Havengate: o fundo na mira da PF que conecta Vorcaro, Flávio e Eduardo Bolsonaro
+16 maio 2026
+Como terminou o encontro entre Trump e Xi Jinping na China, mais simbólico do que prático
+15 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/775f/live/bbeccc40-592b-11f1-ac5a-ebb7f5c63280.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fba/live/32abefd0-64f5-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12e9/live/38d4cce0-6001-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81a9/live/09507010-b989-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82bc/live/570c4ee0-55fc-11f1-9773-43c89bcb1e91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf6e/live/80be6f60-4a27-11f1-bfb3-af42b3144659.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0e6/live/eb8cdf90-564b-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c95y35496y1t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac95y35496y1t]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Neg%C3%B3cios]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd19/live/7becaec0-5d7d-11f1-9ce5-234247f246fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c42/live/ad6ddc90-5a39-11f1-b445-b9f1ca9c9352.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9d3/live/8cf16e30-4ef6-11f1-85df-7fe19d922bf1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d99/live/303f3030-58ad-11f1-9cb9-b10f27a755d1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a257/live/e755c9b0-5497-11f1-b691-3398bf815b45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a5a/live/1af75870-5041-11f1-acce-79302838e29f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd91/live/33fe7860-560b-11f1-a198-53e60cb35f25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b7e/live/2858f9d0-542c-11f1-bd9c-8db586c51fbd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cc6/live/dc499430-52d4-11f1-a650-a94a8fc7de38.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb2a/live/84ae5370-3a5e-11f1-bab3-e3881342f552.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5001/live/a6369a80-5fe2-11f1-a292-23ac7fbac375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7497/live/7dc156a0-4ef6-11f1-85df-7fe19d922bf1.jpg.webp
+  ... and 5 more

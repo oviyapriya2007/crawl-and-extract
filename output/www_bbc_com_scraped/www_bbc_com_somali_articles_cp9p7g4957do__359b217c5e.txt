@@ -1,0 +1,53 @@
+URL        : https://www.bbc.com/somali/articles/cp9p7g4957do
+TITLE      : Sacuudiga oo war kasoo saaray Ciidda Carafo - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (500 words, 19 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+Sacuudiga oo war kasoo saaray Ciidda Carafo
+Maxkamadda Sare ee Sacuudiga ayaa shalay Axaddii ku dhawaaqday in Isniinta maanta ah, oo taariikhdu tahay May 18, 2026, ay noqon doonto billowga bisha Dul-Xijjah.
+Sida lagu sheegay war ay baahisay Wakaaladda Wararka Sacuudiga (SPA), maxkamaddu waxay sheegtay in xujeyda gudanaya Xajka ay istaagi doonaan Carafo Talaadada, May 26, oo ku beegan 9-ka Dul-Xijjah, halka Ciidul-Adxaa ay bilaaban doonto maalinta xigta oo ah Arbacada, May 27.
+Maalinta Carafo waxaa loo arkaa tan ugu muhiimsan ee Xajka sanadlaha ah, iyadoo malaayiin Muslimiin ah ay ku kulmaan Buurta Carafo oo u dhow magaalada barakeysan ee Maka si ay u tukadaan ugana fikiraan.
+Ciidul-Adxaa, oo ka mid ah ciidaha ugu muhiimsan Islaamka, waxay xusaysaa diyaar garowgii Nabi Ibraahim ee uu u hurayay wiilkiisa isagoo u hoggaansamaya amarka Ilaahay, ka hor inta uusan Ilaahay u bixin wan uu ku beddelo, sida ku cad dhaqanka Islaamka.
+Ciidda waxaa lagu asteeyaa salaado jamaaco ah, kulamo qoys, iyo gawraca xoolaha, iyadoo hilibka si dhaqameed loogu qaybiyo qaraabada, asxaabta, iyo dadka baahan.
+Ku dhawaaqistan waxay timid iyadoo Sacuudigu sii wadaayo diyaar garowga xillig xajka 2026, iyadoo mas'uuliyiintu hirgelinayaan qorshayaal hawleed oo ballaaran si loo maareeyo ciriiriga loona fududeeyo dhaqdhaqaaqa xujeyda ka imanaysa daafaha caalamka.
+Maxaa sanadkan ka cusub xajka?
+Maamulka Sucuudiga ayaa hirgeliyay xaddidaad da'da ah oo adag oo lagu soo rogay xujayda Xajka, iyaga oo ka mamnuucay carruurta ka yar 15 sano inay ka qayb‑galaan xajka sannadlaha ah, laga bilaabo xilliga Xajka 2025 isla markaana sii soconaya ilaa Xajka 2026.
+Mas'uuliyiintu waxay xaqiijiyeen in fiisooyinkii la siiyay codsadayaal da'doodu ka yar tahay xadka la joojiyay, iyadoo shirkadaha diyaaradaha lagu amray inay ka hor istaagaan raacitaanka diyaaradaha xujayda ka yar da'da la cayimay.
+Warbixinada qotada dheer iyo wararka BBC Somali oo toos kuugu imanaaya WhatsApp.
+Halkaan kaga soo biir
+Dhamaadka xayeysiinta
+Qoysaska ay saameysay tallaabadan ayaa heli doona lacag celin buuxda oo ku saabsan codsiyadii la laalay.
+Wasaaradda Xajka iyo Cumrada Sacuudi Carabiya ayaa sheegtay in go'aankan loo qaatay sidii loo hubin lahaa ammaanka iyo maareynta tirada dadka inta lagu guda jiro xajka, kaas oo ay ka soo qaybgalaan malaayiin cibaadaysanaya oo ka kala yimaada daafaha dunida.
+"Carruurta ka yar 15 sano waxaa loo arkaa kuwo aad u nugul oo aan u adkeysan karin culayska jireed iyo khataraha ku xeeran xajka," ayay wasaaraddu tiri, iyada oo xustay walaacyada la xiriira daal, fuuqbax iyo shilal ka dhaca goobaha aadka la isugu ciriiriyo.
+Inkastoo hadda da'da ugu yar loo dejiyay 15 sano, ma jiro xad da' oo ugu sarreeya oo xujayda ah. Si kastaba ha ahaatee, dadka ka yar 18 sano waa inay la safraan wakiil ama mas'uul daryeela.
+Xaddidaaddan ma khusayso Cumrada, taas oo weli u oggolaanaysa carruurta yaryar inay ka qaybgalaan, inkastoo xadeyn xilliyeedyo la saari karo marka ay jiraan waqtiyo gaar ah oo ciriiri uu jiro.
+Tallaabadan ayaa qayb ka ah isbeddello ballaaran oo lagu doonayo in lagu hagaajiyo nidaamka iyo badbaadada xajka, kaas oo weli ka mid ah kulannada ugu waaweyn ee sanadle ah ee dadku ku kulmaan caalamka.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6a5e/live/1db18200-651f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b68e/live/c45bb960-485d-11f1-9db4-19df36ab272c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c933/live/330e86a0-ecae-11f0-ae8e-9b7561ed1466.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6c2b/live/ea139510-5271-11f1-bf41-2f8d2a686713.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8361/production/_113133633_a3f9b2e3-6189-40e2-b9ac-47fb1a834a03.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4d60/live/f5616770-6eb6-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fca8/live/9e06ef40-5272-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/171f/live/72434860-64e0-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.cp9p7g4957do.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acp9p7g4957do]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Sacuudiga%2520oo%2520war%2520kasoo%2520saaray%2520Ciidda%2520Carafo]&amp;x11=[2026-05-18T04%3A40%3A13.600Z]&amp;x12=[2026-05-18T04%3A40%3A13.600Z]&amp;x13=[Islam~Muslims~Hajj~Mecca~Saudi%2BArabia~Religion]&amp;x14=[1b3d2a47-78c9-4fc9-aeb6-746063169674~5098b057-41c4-48dd-b8a8-56673822a206~7bfd5e62-b01e-42c2-8740-9ec60232b313~7f19780a-f398-4802-bdfe-7eefcd3d3f46~dd4fa30e-dec8-479a-8881-b480af10392c~fbcd47f3-d67a-4b69-b15c-d4b6c270adbf]&amp;x17=[Islam~Muslims~Hajj~Mecca~Saudi%2BArabia~Religion]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a5cd/live/237b7360-6553-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp

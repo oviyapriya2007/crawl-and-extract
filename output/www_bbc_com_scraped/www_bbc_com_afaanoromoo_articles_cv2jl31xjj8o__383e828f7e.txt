@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/cv2jl31xjj8o
+TITLE      : Aadde Faantuu Damissee ajjeechaa Art. Haacaaluu Hundeessaaf ammas haqni hin baane jechuun komatte - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:06
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (385 words, 21 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+'Waggaa sadi guutuu dhugaa kees gumaa kees hin argine'- Aadde Faantuu Damissee
+Sirna yaadannoo waggaa sadaffaa fi Badhaasa Haacaaluu Hundeessaa irratti duubbii taasisan irratti dhugaa fi haqni artiist Haacaaluu dhokatee jiraa jechuun haati warraa Art. Haacaaluufi walitti qabduun Faawundeeshinii Haacaaluu Hundeessaa, Aadde Faantuu Damisee komatte.
+''Erga ati nu dhiistee godaantee waggaa sadi guutuu dhugaa kees gumaa kees hin argine'' jette.
+Itti dabaluunis ''qaamaan erga nurraa fagaattee anii fi ijolleen kee yaadaafi jaalala keen ala biyya dhugaafi dhiiga namaa xuuxxurra teenyee waggaa sadii guunne," jette.
+Aadde Faantuun nama ajjeefamuu Art. Haacaaluu wajjin walqabatee shakkiin qabamuun to'annoo jala ooltee booda bilisa baate irratti koomii qabdu dhageessifteetti.
+Haasaa taasifte kanaanis, "Warri mootummaa ajjeechaa Haacaaluu warra raawwatan ni beektu baasaa," jechuunis gaafatte.
+Ajjeechaa Haacaaluu keessaa kan qooda qabu hedduudha jechuun ''anaaf eenyuyyuu qulqulluu miti'' kan jettu Aadde Faantuun, dhugaan isaa akka hin baane hunduu beektu, amantaa hordoftaniin nuu kadhadhaa jette.
+Aaddee Faantuun kana haa jedhan malee, mootummaan namoota ajjeechaa aarti Hacaaluu keessaa harka qabu jechuun shakkaman to'atee, kan balleessaan irratti mirkanaa'eera jedheerratti murtee seeraa dabarsuu ibsuunsaa ni yaadatama.
+Yaadannoon wareegamuu Art. Haacaaluu Hundeessaa waggaa sadaffaa fi sirni badhaasaa maqaa isaan mogga'e marsaan lammataa Hoteela Iskaaylaayititti gaggeefamee jira.
+Oduufi xiinxala kallattiin bilbila keessan irratti argachuuf ammuma
+Asiin seenaa
+End of podcast promotion
+Weellisaa Haacaaluu Hundeessaa waggaa sadan har'aa magaalaa Finfinnee keessatti ajjeefame.
+Ajjeefamuu isaa hordofeen amoonni shakkaman to'annoo jala oolanii dhimmi isaanii ilaalamaa erga tureen booda gadhiifamuun Laamroot Kamaal, dubartii yeroo ajjeefamu walii turte jedhamtuu komii kaasee jira.
+Maatiin ajjeefamuu weellisaa jaallatamaa kanaaf haqni hin baane jedhee komii qabu ifatti yoo beeksisu kun kan jalqabaa miti.
+Hundeeffamuu Faawundeeshinii Haacaaluu Hundeessaa booda badhaasa ogeeyyii Muuziqaaf kennamu waggaa waggaan guyyaa inni itti ajjeeffame irratti qophaahu bara darbe tokko jedhee eegale.
+Sirni yaadannoo ajjeechaa waggaa sadaffaa Artiist Haacaaluu hundeessaa fi badhaasni Haacaaluu Hundeessaa marsaa lammataa damee muuziqaa 12'n ogeeyyii dorgomsiisee badhaasuuf sagantichi eegaluu koree badhaasicha keessaa tokko kan ta'e Lalisaa Idriis BBC'tti himeera.
+Hojiilee Muuziqaa bara darbe kana uummata bira gahan damee 12'n dorgomsiisuun cinaatti, badhaasa umurii guutuu fi addatti bara kana ammoo badhaasa addaa, Music Care (dhimmamtoota Muuziqaa jedhuun) namoota sadii akka badhaasu eegama.
+Walumaagalatti Kamiisa Waxabajjii 29, 2023 galgala, Faawndeeshiniin Haacaaluu Hundeessaa badhaasota 16 kennuuf jira.
+Badhaasni bara kanaa kan bara darbeen addatti shubbistoota Muuziqaa dorgomsiiseera.
+Badhaasni kennamus bara kana qulqullinni isaa dabalee haala miidhagaan biyya alaatti hojjetamee akka dhufe dhageenyeerra.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1554/live/58a03e30-169c-11ee-8cae-4785e93eadf1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.cv2jl31xjj8o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acv2jl31xjj8o]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Aadde%2520Faantuu%2520Damissee%2520ajjeechaa%2520Art.%2520Haacaaluu%2520Hundeessaaf%2520ammas%2520haqni%2520hin%2520baane%2520jechuun%2520komatte]&amp;x11=[2023-06-29T16%3A53%3A56.341Z]&amp;x12=[2023-06-29T16%3A53%3A56.341Z]&amp;x13=[Oromo%2Bpeople~Art~Music]&amp;x14=[01be9174-f16e-4076-99eb-2a2ea4ddf695~37dcc888-51a7-4470-82d8-8ef2b811d482~de648736-7268-454c-a7b1-dbff416f2865]&amp;x17=[Oromo%2Bpeople~Art~Music]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp

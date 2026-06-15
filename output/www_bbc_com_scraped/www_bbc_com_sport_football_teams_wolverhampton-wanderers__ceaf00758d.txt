@@ -1,0 +1,54 @@
+URL        : https://www.bbc.com/sport/football/teams/wolverhampton-wanderers
+TITLE      : Wolves FC - Transfer news, results, fixtures, video and audio
+SCRAPED    : 2026-06-11T15:13:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (667 words, 19 lines)
+MEDIA      : 38 images
+────────────────────────────────────────────────────────────
+
+Jimenez return 'genius' & 'can we get Steve Bull back?'published at 17:23 BST 10 June
+We asked you if you were pleased to see Raul Jimenez back in a Wolves shirt and for the most part, you're welcoming the Mexican back with open arms.
+Here is a selection of what you had to say about the signing:
+Nathan: For experience and feel good factor - it's a genius signing! We need to look at bringing some younger players now who can be with the club moving forward long term!
+Rob: It's hard to see this being anything but positive for Wolves. If you need an example of the love for the man from fans look no further than when he got off the bench to warm up for Fulham at our last home game.
+He should get goals in the Championship, which will further cement his well earned place in club history. COYW.
+Stephen: Great idea. Perhaps they can get Steve Bull back as well. What about Derek Dougan?
+Jack: Having Raul back makes going down worth it! He was a crucial player from a period where we felt much prouder of the team and more connected with them. Everyone around Wolves loves him, and it's great that his family feel that too and wanted to come back.
+He's still been scoring in the Premier League so he's a great signing even without the sentiment!
+Jim: Raul is definitely the sort of player we need. He probably won't score as many as in his previous stint but he leads by example. He will help bring others into the game in a way we lacked last season. Plus he is so consistent with penalties.
+We also need some up and coming players. But him and Trippier are a good combination with Andre in midfield that has the start of a really good spine to the team. I do feel we need a good keeper added to the squad.
+That said Wolves have obviously listened to past criticism and are trying to get deals done early. Promotion will be a real challenge but so far they are doing the right things.
+Paul: Raul is a great striker and a great signing for the Championship. Fabio Silva would have been developed by him were it not for Raul's head injury and now Mane can benefit from his expertise.
+Wol: Raul signing is great for fan morale and atmosphere in the ground, but I don't think he is the answer to our ongoing problems within the club. We need to sell some underachievers in the squad and get some new players in with Championship experience.
+Don: There is always a gamble when signing a player in his mid-30s. Will his undoubted skill be sufficient in the Championship to make up for his inevitable lack of pace?
+Simon: The fans love him. He will be a big boost morale wise and still at 35 possesses more football intelligence than we've had in the last two years. His role will be different but nonetheless vital if we are to succeed in the Championship.
+Paul: The relationship between the fans and Fosun has deteriorated steadily over the last three to four years. This signing wasn't just wanted by the fans, it was needed. For me, this goes a long way to rebuilding this relationship (along with the Trippier signing and the beautiful new home kit).
+Robert: Not normally in favour of players returning to clubs but this one is different. Raul has always had a great relationship with us Wolves fans and a clear passion for the club. He was clearly disappointed after his form understandably dropped after his horror injury and a move seemed the right thing at the time.
+This return seemed destined to happen and I'm sure he is as keen as mustard to rekindle some of the form that made him such a fan favourite. Could be an inspirational move that helps Wolves back to the top flight. Sí Señor!
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3ce0/live/51d406f0-7b52-11f0-a34f-318be3fb0481.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1a19/live/49b5d350-0d00-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1af3/live/6ae8add0-5b49-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4caa/live/6ee04c10-584f-11f1-9a33-c313bd26e03f.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d1ec/live/f9834c30-5fef-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/329e/live/2576e440-59d9-11f1-a86d-8bf9558fa476.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2c67/live/d2c9fb00-67d6-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/55a5/live/13026c10-3aa7-11ef-bbe0-29f79e992ddd.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6a22/live/7c72d590-59d6-11f1-a86d-8bf9558fa476.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5cd3/live/14228110-64e5-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a133/live/a3c08c70-6713-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nn3441.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/deab/live/a4464860-5830-11f1-8df1-478734c7d1a9.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f141/live/c8ea01e0-0d06-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0f7e/live/5d2e1740-6565-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6067/live/d201c3e0-a42d-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3258/live/d8262610-57b2-11f1-96df-91543f9dfe88.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/563c/live/551b5da0-5918-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kt8zrc.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/76c6/live/df791b80-57b1-11f1-89a3-d1f559421220.jpg
+  ... and 18 more

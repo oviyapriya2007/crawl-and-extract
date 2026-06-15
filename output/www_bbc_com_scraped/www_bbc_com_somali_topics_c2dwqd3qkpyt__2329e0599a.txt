@@ -1,0 +1,118 @@
+URL        : https://www.bbc.com/somali/topics/c2dwqd3qkpyt
+TITLE      : Taariikh - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (436 words, 83 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Taariikh
+Wax ka ogow Tuulada Soomaalida ee UK ee aadka loo booqan jiray 1904
+8 Maajo 2026
+Yaasir Carafaat: Israa'iil way i bahdishay, hadday doonayso inay i disho sidaa ha samayso (Dukumenti)
+5 Maajo 2026
+Siddeeda waxyaabood ee Iiraan ay kusoo kordhisay caalamka
+2 Maajo 2026
+Sir qarsaneed 49 milyan oo sano: god badalay fikirkii aan ka haysanay nolosha
+23 Abriil 2026
+Sheekada ninkii dahab lagu qiimeeyay malaayiin doollar ka helay markab quusay
+23 Maarso 2026
+Dagaalkii Karameh: Isbahaysigii Falastiin iyo Urdun ee la daagallanka Israa'iil
+23 Maarso 2026
+Isbeddel: Adduunkii ma wuxuu u xuubsiibtay xaalad aan la isu tudhayn?
+18 Maarso 2026
+Markii Osama bin Laden uusan qori aqoon balse uu yaqaanay wadista cagafta: Dib-u-milicsi wajiyada noloshiisii hore
+12 Maarso 2026
+Muxuu yahay dhagaxa qoslaya ee laga helay Ingiriiska?
+24 Febraayo 2026
+Cunto laga helo guryaha Soomaalida oo ay isticmaali jireen boqorrada oo kaliya
+31 Disembar 2025
+Sidee wadaadkaan Soomaaliga ah uu 7 jeer quraanka oo dhan gacantiisa ugu qoray?
+26 Disembar 2025
+Masar oo markii ugu horreysay soo bandhigtay agabkii lala aasay mid ka mid ah boqorradii Faraaciinta
+1 Nofembar 2025
+Nin xaday qalfooftaan 60 sano ka hor ayaa haatan iska soo celiyay
+31 Oktoobar 2025
+Shil argagax leh : sidee ayey kaligeed ugu badbaaday diyaaraad lagu wada dhintay?
+30 Oktoobar 2025
+Xus la yaab leh oo ka dhaca dalkan Muslimka ee Soomaaliya xiriirka dheer la leh
+22 Oktoobar 2025
+BIRI-MA-GEYDO - Waa kuwee dadka dilka ka caaggan
+21 Oktoobar 2025
+Boqorkii Sacuudiga ee uu dilay wiil uu adeer u yahay 50 sano ka hor
+17 Oktoobar 2025
+Ma dhab baa in hadda ka hor kacbada laga xaday Xajarul Aswad, yaase xaday
+2 Oktoobar 2025
+Maxaad ka taqaan masaajidka Qiblateyn ee ka mid ah kuwa ugu faca weyn Afrika
+30 Sebtembar 2025
+Tuulo boqolaalka rag ah ay ku dileen xaasaskii ay qabeen - warbixin
+27 Agoosto 2025
+"Idaacada ayaan ka maqlay in wasiir layga dhigay" - Prof. Maxamed Siciid Gees ay ku geeriyooday Maraykanka
+25 Agoosto 2025
+Sidee ku timid madaxbanaanida Soomaaliya iyo israacii labada gobol, maxayse labada dhinac ku heshiiyeen
+2 Luulyo 2025
+Sidee soomaaliya ula jaanqaadday isbeddeladii dunida soo maray iyo danihii is diiddanaa 65kii sano ee ay madax banaanayd, halkeese maanta ka taagan tahay loollanka dunida
+1 Luulyo 2025
+4:11
+Cod,
+Dhegeyso: Maamulka Jigjiga oo taallada Sayidka ka raraya bartamaha magaalada
+, Muddada 4,11
+27 Maajo 2025
+Bog
+1
+of
+6
+1
+2
+3
+4
+5
+6
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5eba/live/43b90440-911a-11ee-9cbe-51cb1dfbb93e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b4b2/live/ae2e0e60-8358-11f0-a34f-318be3fb0481.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30a8/live/bf94f440-4aa7-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1580/live/00b3ad20-5690-11f0-9074-8989d8c97d87.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/147b/live/76b684e0-9e0a-11f0-bc74-c938242ac6b1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02a6/live/e7b53150-062a-11f0-94d4-6f954f5dcfa3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4234/live/32740f10-b66e-11f0-bb84-5d792dcc8544.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6677/live/80f1f7f0-e60d-11f0-a8dc-93c15fe68710.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80c2/live/89af72f0-a61b-11f0-860a-456736746653.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9999/live/115f95b0-3af9-11f0-96c3-cf669419a2b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c0ee/live/ba741230-b426-11ee-bc2f-cb5579b90709.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f609/live/261c9a50-9e01-11f0-aa3e-9130eeae6609.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1513/live/f98f7400-b573-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8bde/live/7c0291a0-81cc-11f0-b1b7-d5227004453f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1eb6/live/718814c0-574c-11f0-8336-adbec68af00b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a407/live/c9db3000-0500-11f1-95ed-5b98410ce4f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/154d/live/0a3c6be0-fcca-11ef-8c03-7dfdbeeb2526.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2657/live/583043f0-457e-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e651/live/20a24170-ae95-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6242/live/c74b5b30-1fcc-11f1-9c85-1d495aee893e.jpg.webp
+  ... and 5 more

@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/reel/video/p0gxknc2/watch
+TITLE      : Giving fashion from upcycled scraps
+SCRAPED    : 2026-06-11T14:51:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (72 words, 5 lines)
+MEDIA      : 29 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Giving fashion from upcycled scraps
+Want to gift sustainably, dress stylishly, and help the planet? Scraps might be the answer.
+Daniel Silverstein is the designer behind Zero Waste Daniel, a high-end clothing brand based in Brooklyn, New York, where all the pieces are handcrafted entirely from discarded fabrics and materials—an inspiration for those looking to avoid excessive shopping and discarding during the holiday season.
+Filmed by Alexander Trowbridge
+Produced by Natalia Guerrero
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hxy2c1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0frjj4d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09tpvdr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gcbn4w.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kyzgcp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dwxswx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  ... and 9 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

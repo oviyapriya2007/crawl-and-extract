@@ -1,0 +1,135 @@
+URL        : https://www.bbc.com/yoruba/topics/cpzd4d975v8t
+TITLE      : Yoruba - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (595 words, 100 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ìròyìn
+Wò
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Yoruba
+5:36
+Fídíò,
+"Àwọn agbébọn tó ń jà fún ẹ̀sìn gan ń lo òògùn ìbílẹ̀, ṣé ìjọba le fi 1000 Kùránì àti 1m Bíbélì jagun agbébọn báyìí?"
+, Duration 5,36
+10 Òkùdu 2026
+Ẹ lo agbára àwọn alálẹ̀ láti ṣẹ́gun ìgbéṣùmọ̀mí - Ooni
+7 Òkùdu 2026
+Báwo ni ayẹyẹ Ojude Oba 2026 ṣe rí láì sí Awujale Ijebu lórí oyè? Ohun tó ṣẹlẹ̀ níbẹ̀ rèé
+30 Èbibi 2026
+Ìtàn mánigbàgbé: Bí ilà kíkọ ṣe bẹ̀rẹ̀ nílẹ̀ Yorùbá àti bí wọn ṣe fi ilà kíkọ kó ìlú kan lógun
+29 Èbibi 2026
+"Ọ̀rọ̀ aláàgànná àti ọlọ́tí ni pé Oluwo wú òkú àwọn ọba tí wọ́n sín sí ààfin rẹ̀, ṣe ló tún ibòji wọn ṣe"
+27 Èbibi 2026
+Ìgbésẹ̀ tó dáa ni ikọ̀ Ìrù Ẹkùn ti Sunday Igboho dá sílẹ̀, àmọ́ ìbọn kò gbọdọ̀ di tọ́rọ́ fọ́n kálé láàrin ilú - Onímọ̀ ààbò
+25 Èbibi 2026
+Saudi yóò ṣe ògbufọ̀ wáàsí ọjọ́ Arafa Hajj ọdún yìí sí Yorùbá, Hausa àti èdè mẹ́tàlélọ́gbọ̀n míì
+22 Èbibi 2026
+Sunday Igboho ṣe àfihàn ẹ̀ṣọ́ ààbò "Ija Ekun" tó fẹ́ fi kojú àwọn agbébọn nílẹ̀ Yorùbá bí ìjọba bá fún-un láṣẹ
+21 Èbibi 2026
+2:34
+Fídíò,
+Oronna, jagunjagun tó gbéra láti Oyo lọ tẹ ìlú Ilaro dó
+, Duration 2,34
+19 Èbibi 2026
+"Agbekoya ní agbára ìbílẹ̀ láti lé àwọn jàndùkú afẹ̀míṣòfò kúrò ní gbogbo ilẹ̀ Yoruba láàrin oṣù kan péré, àmọ́..."
+19 Èbibi 2026
+Ìtàn Mánigbàgbé nípa Olorì Luwoo Gbagida, obìnrin tó ṣáájú àsìkò rẹ̀ jẹ Ooni Ife tó sì tún jẹ́ alágbára nílẹ̀ Yorùbá
+17 Èbibi 2026
+5:24
+Fídíò,
+Agbolé Akọni: Mọ̀ nípa Ogboriefon, akọni tí wọ́n rí he lórí àkìtàn tó di jagunjagun ńlá
+, Duration 5,24
+15 Èbibi 2026
+Ariwo ayọ̀ ní ààfin Ooni ti Ile Ife bí Olori Mariam ṣe bí ìbejì ọkùnrin
+15 Èbibi 2026
+Ọba Adeyemi Adediran, Owamiran ti ìlú Esa-oke wàjà
+7 Èbibi 2026
+Kí ló ṣẹlẹ̀ sí Dele Odule tó fi lọ béèrè iye tí wọ́n ń ta pósí fún ara rẹ̀? Ìdí abájọ rèé
+6 Èbibi 2026
+3:19
+Fídíò,
+"Igede Ekiti ni ilé Osun, omi rẹ̀ sàn dé Osogbo ni, ohun tó mú u yíra padà kò di odò ńlá rèé"
+, Duration 3,19
+1 Èbibi 2026
+1:59
+Fídíò,
+Ǹ jẹ́ ẹ mọ nípa Ọdún Ẹlẹ́gba Èjìwà l‘Eko níbi tí takọ-tabo kìí wọ aṣọ tàbí bàtà?
+, Duration 1,59
+28 Ìgbé 2026
+5:34
+Fídíò,
+Akanmu Epo Akara, bíríkìlà tó gbé orin Àwúrebe ga, tí ọmọ rẹ̀ tún tẹ́wọ́ gbàá
+, Duration 5,34
+22 Ìgbé 2026
+2:48
+Fídíò,
+Awodi: Òrìṣà òjò tí abọrẹ̀ rẹ̀ kò gbọdọ̀ ru ẹrù tàbí ṣe aṣemáṣe pẹ̀lú obìnrin
+, Duration 2,48
+21 Ìgbé 2026
+Nàíjíríà ti ń dojú dé, ìyapa Yoruba Nation àti Biafra lọ̀nà àbáyọ, àlàyé rèé lórí ọ̀nà tá fi gba òmìnira láàrin àádọ́rún-ún ọjọ́ - Banji Akintoye
+1 Ìgbé 2026
+Àjọ̀dún Lisabi 2026 gbọ̀rẹ̀gẹ̀jigẹ̀ lóòótọ́, àmọ́, a ṣẹ̀ṣẹ̀ ń mẹ́yẹ bọ̀ lápò ni - Amosun
+29 Ẹrẹ̀nà 2026
+Ǹjẹ́ ẹ mọ̀ pé wọ́n tún ń pe ìṣàná ní bíkèlí, ìgbálẹ̀ ní ayílẹ́ ní èdè Yorùbá bí?
+27 Ẹrẹ̀nà 2026
+Ṣé lóòótọ́ ni pé èpè Alaafin Aole sì ń ja Yorùbá títí di òní?
+21 Ẹrẹ̀nà 2026
+4:54
+Fídíò,
+Agboolé Akọni: Ohun tó fa ìjà láàárín Afonja àti Aláàfin Aole àti bí Alimi ṣe dìtẹ̀gbàjọba lọ́wọ́ Afonja nítorí ẹ̀sìn
+, Duration 4,54
+14 Ẹrẹ̀nà 2026
+Page
+1
+nínú
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Tókàn
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7104/live/8eab66a0-3f05-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a96/live/d2813ba0-6270-11f1-803e-eb6c61688af4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5a8/live/686fe320-554a-11f1-bdf3-a1cfc8f36fb3.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6b3/live/6d4497e0-5a88-11f1-9d44-93033094078d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c81/live/99a75b00-42e2-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c660/live/5e3c2390-2535-11f1-9171-4f0177f1c444.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3aa9/live/8933b470-2047-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2951/live/284f2700-5014-11f1-9bc2-6d92b5e4aa2e.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.topics.cpzd4d975v8t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acpzd4d975v8t]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Yoruba]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a30/live/0593a7b0-504e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33ad/live/d8eb4400-5342-11f1-bbfe-9d39384b3a85.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19ed/live/374ec0a0-492d-11f1-a36a-6bbcbd5b2296.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9023/live/63aea770-59b1-11f1-a4b7-619c279792a3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebbf/live/71fd7b00-2da4-11f1-b8ca-77697013b45b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09d3/live/647e4850-2ba2-11f1-b878-d327a1a30108.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfdc/live/959f7400-5c20-11f1-92d1-ab2daf594570.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe04/live/45256aa0-583f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ed3/live/a7059e80-e13e-11ef-9132-939e55a1870d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfb5/live/0e6e35f0-541b-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/702c/live/f88cbc10-550b-11f1-9922-c1ca78961024.png.webp
+  ... and 5 more

@@ -1,0 +1,23 @@
+URL        : https://www.bbc.com/technology/ai-v-the-mind
+TITLE      : BBC Technology | AI v the Mind
+SCRAPED    : 2026-06-11T15:27:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (149 words, 1 lines)
+MEDIA      : 5 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+AI v the MindMeet the world's first artist robotWe find out how AI blurs the line between creation and automation, raising questions about the essence of art.See moreMachine yearning: The one-sided truth of AI 'romance'AI can write you love poems and some people even have romantic feelings towards it. But can a machine ever love you back?What AI can teach us about listening betterAI chatbots don't interrupt and aren't judgemental – so what can they teach us about deep listening?The optical illusions that fool AI Our eyes can frequently play tricks on us, but scientists have discovered that some artificial intelligence can fall for the same illusions.How AI helped my back pain (sort of...)Back pain is one of the leading causes of disability in the world, but an AI-powered app is being used to help patients in the UK to manage their symptoms. But how does it measure up?
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/1376xn/p0kzp596.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mt4jj0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0mvww5l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n05hvg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jyp6kp.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

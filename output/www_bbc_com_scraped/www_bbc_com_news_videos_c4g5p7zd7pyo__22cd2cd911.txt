@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/c4g5p7zd7pyo
+TITLE      : How much screen time is too much for under fives?
+SCRAPED    : 2026-06-11T14:54:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (74 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+How much screen time is too much for under fives?
+The government has issued new guidance on screen time for children under the age of five.
+The BBC's Vanessa Clarke breaks down the key information parents and guardians should be aware of.
+The government has issued new guidance on screen time for children under the age of five.
+The BBC's Vanessa Clarke breaks down the key information parents and guardians should be aware of.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9edd/live/044bf3f0-7c27-11ef-8c1a-df523ba43a9a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4330/live/f6569ae0-3be0-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8e7d/live/6810cf50-0a57-11f0-94d4-6f954f5dcfa3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bb36/live/e5efd600-8810-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/53a6/live/bafd2e50-a758-11ef-8ab9-9192db313061.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/03b7/live/dc80c830-6daa-11ef-8c32-f3c2bc7494c6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9b08/live/cce075b0-d781-11ef-9fd6-0be88a764111.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a53c/live/262beaa0-fb81-11ef-8c03-7dfdbeeb2526.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0465/live/ae6e80b0-f106-11ef-8c03-7dfdbeeb2526.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1b2/live/144e19a0-925a-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fc52/live/a54f7110-79af-11f0-ab3e-bd52082cd0ae.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d174/live/8b14f280-4317-11f0-b6e6-4ddb91039da1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4645/live/1b2bc0e0-dcbc-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6329/live/73cfc5e0-5a98-11ef-997c-711b7066309d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/08e4/live/38f1ac40-9304-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b41c/live/552b7c10-e404-11ef-a819-277e390a7a08.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/938c/live/68f1d6f0-d75f-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3e8b/live/2c374310-f468-11ef-896e-d7e7fb1719a4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ca6/live/3ab7f0f0-41fd-11f0-bace-e1270fc31f5e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/81f5/live/5eb067c0-92e5-11ef-89ae-5575c76d98e6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,45 @@
+URL        : https://www.bbc.com/yoruba/articles/clyp835we3qo
+TITLE      : Àlàyé lórí ọjọ́, pápá ìṣiré àti àkókò tí àṣekágbá ife ẹ̀yẹ UEFA Champions League tí Arsenal fẹ́ gbá yóò wáyé? - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:51:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (249 words, 10 lines)
+MEDIA      : 27 images
+────────────────────────────────────────────────────────────
+
+Àlàyé lórí ọjọ́, pápá ìṣiré àti àkókò tí àṣekágbá ife ẹ̀yẹ UEFA Champions League tí Arsenal fẹ́ gbá yóò wáyé?
+Ẹgbẹ agbabọọlu Arsenal ti pegede lati kopa ninu ipele aṣekagba ife ẹyẹ UEFA Champions League saa yii to jẹ ti ọdun 2025/26.
+Arsenal nlọ si ipele aṣekagba lẹyin ti wọn bori Athletico Madrid pẹlu ami ayo kan ṣoṣo si odo ni papa iṣire Emirates lọjọ Iṣẹgun. Eyi lo sọ apapọ goolu wọn di meji si ẹyọ kan lẹyin ti wọn ta ọmi onigoolu kọọkan pẹlu Athletico Madrid ni orilẹede Spain lọsẹ to kọja.
+Ta ni Arsenal yoo pade ni ipele aṣekagba?
+Ọkan ninu Bayern Munich tabi Paris Saint Germain ni Arsenal yoo pade ni ipele aṣekagba. Bayern ati PSG yoo waa ko ni ifẹsẹwọnsẹ keji ninu ipele to kangun si aṣekagba lalẹ oni lati mọ ẹni ti yoo koju Arsenal.
+Nigba wo ni ifẹsẹwọnsẹ aṣekagba naa yoo waye ati wi pe nibo ni yoo ti waye?
+Ifẹsẹwọnsẹ aṣekagba ife ẹyẹ UEFA Champions League ọdun yii yoo waye ni ọjọ Abamẹta, ọgbọ̀n ọ̀jọ̀ oṣu karun un ọdun 2026.
+Papa iṣire Puskas Arena ni ilu Budapest lorilẹede Hungary ni yoo si ti waye.
+Eeyan to din diẹ lẹgbẹrun lọna aadọrin ni papa iṣire naa le gba to ba kun fọfọ.
+Ni oṣu kọkanla ọdun 2019 ni wọn ṣi papa iṣire naa eyi ti wọn fi sọ orukọ Ferenc Puskás, eekan agbabọọlu ẹgbẹ agbabọ̀ọ̀lu Real Madrid to jẹ ilumọọka ọmọ Hungary to wa lara ikọ agbabọọ̀lu Hungary to milẹ titi lọdun 1950.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3f66/live/eface7b0-60d6-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/21db/live/30fdad00-493d-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8a5/live/2b905000-10e1-11f1-b4ca-a9a29eb10e90.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8914/live/68a63d40-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/b469/live/d9616380-5b47-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9b6b/live/90d4c200-3780-11f1-b29d-2189adf1713e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/cc26/live/cebf0640-655f-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/61fc/live/8d3eb070-493b-11f1-861c-270dbba6d6ae.jpg.webp
+  ... and 7 more

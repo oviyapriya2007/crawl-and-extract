@@ -1,0 +1,235 @@
+URL        : https://www.bbc.com/sport/football
+TITLE      : Football - latest news today, results &amp; video highlights - BBC Sport
+SCRAPED    : 2026-06-11T15:45:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (815 words, 200 lines)
+MEDIA      : 116 images
+────────────────────────────────────────────────────────────
+
+Football
+Wolves sack Edwards after seven months
+Wolves sack head coach Rob Edwards just seven months after appointing him.
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted9 hours ago
+- Attribution
+- Posted2 hours ago
+- Attribution
+- Posted4 hours ago
+- Attribution
+- Posted11 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted3 hours ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted4 hours ago
+Get ready for the World Cup
+Football video
+- Attribution
+- Posted4 hours ago
+- Attribution
+- Posted13 hours ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted1 day ago
+More top stories
+The wild hip-hop parties that started Tuchel's journey to England boss
+Thomas Tuchel is bidding to become the first foreign manager to win the World Cup. BBC Sport charts the start of his journey to becoming England boss.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted22 hours ago
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted22 hours ago
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- Attribution
+- Posted1 day ago
+Who will win the World Cup? BBC pundits make their predictions
+Who will win, who might spring a surprise and how will England and Scotland do? BBC pundits predict what will happen at the 2026 World Cup.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted11 hours ago
+- Attribution
+- Posted3 hours ago
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted11 hours ago
+Scores & Fixtures
+- FIFA World CupplaysMexicoSouth Africa
+- FIFA World CupplaysSouth KoreaCzech Republic
+- FIFA World CupplaysCanadaBosnia-Herzegovina
+- FIFA World CupplaysUnited StatesParaguay
+- FIFA World CupplaysQatarSwitzerland
+- FIFA World CupplaysBrazilMorocco
+- FIFA World CupplaysHaitiScotland
+- FIFA World CupplaysAustraliaTurkey
+- FIFA World CupplaysGermanyCuraçao
+- FIFA World CupplaysNetherlandsJapan
+Football in 10 Years
+- Attribution
+- Posted27 March
+- Attribution
+- Posted19 March
+- Attribution
+- Posted18 March
+- Attribution
+- Posted12 March
+- Attribution
+- Posted10 March
+More football news
+World Cup quiz: How well do you remember these opening games?
+Test your knowledge of the past seven World Cup opening matches.
+- Attribution
+- Posted12 hours ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted20 hours ago
+- Attribution
+- Posted30 minutes ago
+- Attribution
+- Posted14 hours ago
+- Attribution
+- Posted20 hours ago
+- Attribution
+- Posted12 hours ago
+Football Extra newsletter
+All the latest news, insights and gossip from the Premier League, in your inbox every weekday.
+Only from the BBC
+- Attribution
+- Posted25 December 2025
+- Attribution
+- Posted21 November 2025
+- Attribution
+- Posted6 September 2025
+- Attribution
+- Posted7 June 2025
+- Attribution
+- Posted27 July 2024
+Get the latest news, fan views, analysis & gossip from the clubs that interest you
+More football video
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted2 days ago
+Insight: Must-read football stories
+How Cornish miners brought football to Mexico
+As Mexico prepares to become the first country to host or co-host the World Cup three times, BBC Sport looks at its Cornish footballing roots.
+- Attribution
+- Posted2 June
+- Posted11 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted28 March
+- Attribution
+- Posted11 February
+- Attribution
+- Posted30 January
+- Attribution
+- Posted13 November 2025
+More to explore
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted28 May
+- Attribution
+- Posted25 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted21 May
+More Scottish football news
+Scotland have chip on shoulder in search of history
+Midfielder Ryan Christie vividly remembers the pain of Scotland's Euro 2024 campaign and is using it as motivation to make history in the World Cup.
+- Attribution
+- Posted3 hours ago
+- Attribution
+- Posted2 hours ago
+- Attribution
+- Posted19 hours ago
+- AttributionBBC Radio Scotland
+- Available for 30 days
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted22 hours ago
+- Attribution
+- Posted1 day ago
+National League clubs urge FA to end proposals over academy teams
+Fifty-two Women's National League clubs sign a letter sent to the Football Association opposing proposals to bring top tier academy teams into their league.
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted22 hours ago
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted20 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/australia.794143c75a.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cd26/live/6ec9c120-6524-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c13f/live/e4085170-64b3-11f1-8e1d-bbbb1017d210.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/qatar.835b20d961.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/eb9e/live/075e4360-5842-11f1-89a3-d1f559421220.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/37ef/live/d6ebab20-4cfa-11f1-ac78-2112837ce2aa.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/south-korea.710587ad16.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6622/live/29bcdb70-8a8d-11f0-9cf6-cbf3e73ce2b9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/87bc/live/09900d60-63fc-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fe3/live/dc8e8370-644e-11f1-b1db-af71d47507d6.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/bosnia-herzegovina.4ea1da5e9d.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/da24/live/94353bc0-641a-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e3cc/live/4c8fd6e0-64fb-11f1-96e1-83394d865b23.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d3d1/live/34da5870-64bc-11f1-8f51-b550443b533b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a387/live/9146fcf0-5dad-11f1-a4c5-4b257c6c80eb.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/netherlands.b0e7f91903.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/03a3/live/eed6f090-64e8-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a491/live/cc3d0c10-63fb-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/66ee/live/c4c31a10-6522-11f1-adf9-d327fbad9a31.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cea2/live/b41d2bf0-6320-11f1-b1db-af71d47507d6.jpg
+  ... and 96 more

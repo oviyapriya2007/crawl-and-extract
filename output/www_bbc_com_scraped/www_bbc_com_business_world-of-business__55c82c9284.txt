@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/business/world-of-business
+TITLE      : BBC Business | World of Business
+SCRAPED    : 2026-06-11T15:25:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (280 words, 1 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+World of BusinessSpain's visitor numbers hit new highs as tourists avoid Middle EastThe European country had 9.1 million international visitors in April, the most ever for that month.Shift from diesel 'helping Rwanda manage price shocks'Moving beyond diesel to local energy has given Rwanda a buffer against rising global energy prices.'By the grace of God': Miners dig on as lab-grown diamonds reshape marketThe rising popularity of lab-grown diamonds heaps pressure on those hunting for the natural gems.Kenya bank CEO calls for regional response to energy shockEast Africa urged to unite and collaborate on infrastructure in response to the global energy price volatility.Is 'out of control' US tipping culture spreading overseas?As US servers increasingly expect a 20% gratuity, tips are also on the rise elsewhere, from Iceland to the UK.Energy price increases challenge connectivity across AfricaAfrica's largest mobile network operator warns that the Iran crisis could deepen Africa's connectivity gap.World of BusinessWhy the Iran crisis threatens Africa's food supplyThe head of one of East Africa's biggest banks has warned of the Iran war's impact on food security in Africa.World of Business'Energy security outweighing climate concerns globally'The head of one of Nigeria's biggest energy companies, Oando, says Iran tensions have boosted demand for African oil.World of BusinessChina's new exports take on the worldA new generation of Chinese goods are riding a new wave as they become globally recognisable brands.World of BusinessThe family-run Slovenian business that conquered ski jumpingA small Slovenian Alpine company has become a giant of ski jumping with its world-beating equipment.World of BusinessCyber criminals contact BBC to claim hack on Co-op, M&SHackers reached out to the BBC's Joe Tidy on Telegram, frustrated that their ransom demands weren't being met.World of Business
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bbd8/live/0fc580a0-5fe4-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/24bc/live/3c749e20-5e7b-11f1-ab70-cdbb605c4a31.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm7m61.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nn5shl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nfwccv.jpg.webp
+  https://ichef.bbci.co.uk/news/1024/cpsprodpb/6ac8/live/52ff5730-5772-11f1-907e-c389fdeeba6e.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ld3n72.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnj3p0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nd9551.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

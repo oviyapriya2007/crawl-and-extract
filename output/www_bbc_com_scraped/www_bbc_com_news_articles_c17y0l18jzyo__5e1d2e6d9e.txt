@@ -1,0 +1,37 @@
+URL        : https://www.bbc.com/news/articles/c17y0l18jzyo
+TITLE      : Bournemouth University to launch defence technology courses
+SCRAPED    : 2026-06-11T15:47:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (317 words, 13 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+University to launch defence technology courses
+New courses to train students in national security and defence technology threats are set to be launched by Bournemouth University.
+The Ministry of Defence (MoD) has given the university about £2.8m to develop courses, which will include the creation of two new facilities for students to gain practical experience in realistic settings.
+The Cyber Defence Intelligence and Autonomous Systems courses are due to start in September.
+Professor Alison Honour, vice-chancellor of Bournemouth University said, the courses would allow "the next generation of cyber professionals to contribute actively to national resilience".
+Students on the cyber defence intelligence course will learn how to detect and respond to simulated cyber threats in a new dedicated centre at the MoD's BattleLab at the Dorset Innovation Park, near Wool.
+The university will also develop a specialist lab on its Talbot Campus where students on the Autonomous Systems course will learn about developments in drone technology, including AI-powered systems.
+This facility will include an additional outdoor space which includes a specialised water tank so that the course can cover autonomous vehicles for land, air and sea deployment.
+A covered zone will also be created to simulate the effects of adverse weather conditions and signal disturbance.
+Addressing challenges
+Professor Christos Gatzidis, pro vice chancellor dean for the Faculty of Media, Science and Technology at BU said students would gain technical knowledge needed to "protect the UK's critical infrastructure, strengthen the country's defence capabilities and ensure the UK can lead the development of new, intelligent technologies".
+"By investing in these emerging fields, the university is preparing graduates not only for highly sought-after careers, but also to play a vital role in addressing some of the most pressing strategic challenges facing the nation today."
+The institution is are among 24 universities and colleges across England awarded a share of £80m to boost student places and improve facilities for defence-related courses.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6bb3/live/91727410-63df-11f1-b2bc-dd7ef48348fc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/03a3/live/eed6f090-64e8-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6c5a/live/f1b853b0-64ea-11f1-a1ac-711fb29896f6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/83f4/live/77ad04a0-6551-11f1-9f23-df180e53bbc9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f96a/live/727c08b0-643d-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/24e1/live/d4766170-64cc-11f1-8e1d-bbbb1017d210.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

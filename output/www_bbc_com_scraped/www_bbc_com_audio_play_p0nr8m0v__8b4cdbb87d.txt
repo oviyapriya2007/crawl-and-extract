@@ -1,0 +1,37 @@
+URL        : https://www.bbc.com/audio/play/p0nr8m0v
+TITLE      : BBC Audio | Football Daily | World Cup 2026 Preview
+SCRAPED    : 2026-06-11T15:26:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (269 words, 19 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Football Daily
+World Cup 2026 Preview
+10 June 2026
+62 minutes
+Available for 29 days
+Mark Chapman is joined by former Scotland captain Rachel Corsie, former England captain Steph Houghton and Chris Sutton out in Mexico City to preview the start of the 2026 World Cup.
+Correspondent John Murray joins the show to discuss FIFA president Gianni Infantino's press conference addressing some of the off-field issues affecting the buildup to the tournament.
+Scotland assistant coach Steven Naismith talks about how their squad has settled in the USA and former Aston Villa manager Dean Smith explains how he deals with the conditions now he's in charge at Charlotte FC in the MLS.
+Cesar Azpilicueta gives his opinion on Spain's hopes of backing up their Euro 2024 victory - and talks about working with Thomas Tuchel at Chelsea.
+And of course the panel get their crystal ball out - including Chris' much anticipated Austria v Jordan prediction!
+You can hear coverage of every game during the World Cup on 5 Live and BBC Sounds.
+Join Rick Edwards and Lloyd Griffith on Football Daily every morning from the USA, getting you closer to the biggest talking points at the World Cup 2026 — plus there’s extra insight, big-name guests and interviews from inside the England and Scotland camps. Just search ‘Football’ on BBC Sounds.
+TIMECODES -
+01:07 - John Murray breaks down FIFA president Gianni Infantino's press conference
+15:34 - The panel talk Scotland
+22:26 - Scotland assistant coach Steven Naismith
+28:27 - Charlotte FC manager Dean Smith
+42:41 - Cesar Azpilicueta on Spain's chances and Thomas Tuchel
+56:20 - Prediction time
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr8m1r.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

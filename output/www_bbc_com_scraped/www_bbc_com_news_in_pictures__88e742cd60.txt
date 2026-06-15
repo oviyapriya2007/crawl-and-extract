@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/news/in_pictures
+TITLE      : In Pictures | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:29:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (561 words, 1 lines)
+MEDIA      : 26 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NewsIn PicturesPompoms to Alexander McQueen: 10 years of Valley girls in fashion spotlightA short fashion project with working-class children becomes a 10-year odyssey and a new art show.Celebrity style meets garden design at Chelsea 2026Designers from around the world showcase their gardens at the RHS Chelsea Flower Show.Trump hosted by Xi Jinping in Beijing on two-day summitPresident Trump was welcomed by President Xi Jinping in Beijing for what will be a whirlwind tour.Spring wildlife in Cardiff and the ValePhotographer Gildas Griffiths from Barry has captured wildlife around Cardiff and the Vale in Spring 2026.Latest UpdatesPhotographers share extraordinary wildlife snapsTawny owlets, an adder, a lizard and a damselfly feature in shots shared by photographers this week.Student photographer challenges health stereotypesPoppy Bellamy wants her work to challenge the stereotype that "youth equates good health".Elephants came to say 'goodbye' to dying mumAhead of an exhibition, Peter Haygarth shares his story and why you should not delay your dreams.In Pictures: Cricketing triumph and bubble carsA selection of photographs from across the West this week.Big Picture: This week's images from the SouthThe best images sent to us from Berkshire, Dorset, Hampshire, the Isle of Wight and Oxfordshire.The Week in Pictures: PeterboroughAn exhibition in yarn has opened and we meet a super-volunteer. We'd love to see your pictures.Hidden wildlife emerges in cyclist photo challengePictures of a parakeet, a mouse, a deer, a pigeon and a fox were selected as the top five entrants.Your pictures of Scotland: 29 May - 5 JuneA selection of photographs submitted to BBC Scotland News from around the country this week.Big Picture: This week's images from the SouthThe best images sent to us from Berkshire, Dorset, Hampshire, the Isle of Wight and Oxfordshire.The Week in Pictures: PeterboroughA 90th birthday, poppies starting to bloom and a dog in a motorbike. We'd love to see your pictures.Your pictures of Scotland: 22 - 29 MayA selection of photographs submitted to BBC Scotland News from around the country this week.Blue plaque unveiled for 'first' royal photographerWilliam Constable is believed to have taken the first-ever royal photographic portrait.News-World-In Pictures-Latest updates8 Nov 2025In Pictures: The race to discover the secrets of DNAPhotos and letters show how James Watson and Francis Crick raced to uncover the double helix structure of DNA.8 Nov 202515 Oct 2025Pictured: Winning entries for Wildlife Photographer of the Year 2025South African photographer Wim van den Heever takes the main prize for his shot15 Oct 20258 Oct 2025Dazzling supermoon illuminates skylines around the worldFrom Paris to Taipei, this week's supermoon - also known as the Harvest and Hunter's moon - captured in photos. 8 Oct 20252 Aug 2025Liverpool Street photo exhibit showcases railwayThe Lens on the Line exhibit features 17 images of the railway from across the country. 2 Aug 202520 Apr 20252025 Sony World Photography Awards: Winners revealedSony Photography Awards winner explores the tension between artificial spaces and environmental destruction.20 Apr 202523 Mar 2025Your pictures on the theme of 'my best photo'Images from our readers on the theme of "my best photo".23 Mar 20259 Mar 2025Your pictures on the theme of 'monochrome' Images on the theme of "monochrome" sent in by our readers.9 Mar 20251 Mar 2025Poplar trees, the Pope and paddling: Photos of the weekA selection of news photographs from around the world.1 Mar 202525 Feb 2025Your pictures on the theme of 'glass'Images on the theme of "glass" sent in by our readers.25 Feb 202512345...11
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fb08/live/570468a0-04af-11f0-94d4-6f954f5dcfa3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8f3a/live/9d4baf30-5e9f-11f1-9c69-5be5e9be5821.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c305/live/d50b0840-4a5d-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/640f/live/a3a0a590-5b7d-11f1-bcbb-431c39a62187.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8dfd/live/ed13cef0-eebe-11ef-a819-277e390a7a08.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0de3/live/7b5c6220-609d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/44b3/live/f0433cf0-37a3-11ef-a044-9d4367d5b599.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c78/live/4b24b0b0-6554-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/33fa/live/581d12c0-fa76-11ef-896e-d7e7fb1719a4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b847/live/59d98ac0-5fe3-11f1-a292-23ac7fbac375.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c2d3/live/dc64b370-590d-11f1-8d34-d7341b720fc6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2670/live/1da8ac50-5bf3-11f1-8562-ff394aaf13b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/71bb/live/27207b60-a9aa-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/be69/live/1605c9b0-5e87-11f1-aae6-bbe5eed192d8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ada5/live/b384e5f0-60e3-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9505/live/a8dc0b20-52b4-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6e4b/live/e205a5f0-60c9-11f1-9097-edbd0b377c29.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/510a/live/24ec01d0-610a-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cc8e/live/62922470-60c3-11f1-ba0c-494087e54831.png.webp
+  ... and 6 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

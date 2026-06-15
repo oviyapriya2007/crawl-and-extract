@@ -1,0 +1,63 @@
+URL        : https://www.bbc.com/azeri
+TITLE      : Xəbərlər, Qaynar Xəbərlər, Analiz, Video - BBC News Azərbaycanca
+SCRAPED    : 2026-06-11T15:29:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (453 words, 28 lines)
+MEDIA      : 36 images
+────────────────────────────────────────────────────────────
+
+BBC News, Azərbaycanca - Xəbərlər
+Digər xəbərlər
+Video, AXCP sədri Əli Kərimli daha "5 ay həbsdə qalacaq", Duration 1,16
+AXCP sədri Əli Kərimlinin həbs müddəti daha 5 ay uzadılıb. Yerli media yazıb ki, Prezident Adminstarsiyasının keçmiş rəhbəri Ramiz Mehdiyevin ev dustaqlığı müddəti, Prezident Administrasiyasının keçmiş əməkdaşı Eldar Əmirov və AXCP Rəyasət Heyətinin üzvü Məmməd İbrahimin də həbs müddəti uzadlıb.
+Hörmüz boğazında bir Amerika helikopteri vurulandan sonra ABŞ-İran arasında qarşılıqlı hücum olub
+ABŞ Prezidenti Donald Trump hərbi helikopterin İran tərəfindən vurulduğunu və ABŞ-ın "qisas almalı" olduğunu deyib. ABŞ ordusu İrana qarşı hücumların başladığını açıqlayıb. İran da öz növbəsində "Heç bir təhdid cavabsız qalmayacaq" deyib.
+Avropa bütün planetdən daha sürətlə qızır: xüsusilə də əvvəllər həmişə soyuq olan yerlər
+Alp dağlarında və ya ötən qış Rusiyada olduğu kimi, şiddətli şaxtalar və güclü qar yağmasına baxmayaraq, soyuq qışlar keçmişdə qalıb.
+Video, Paşinyan qalib gəldi – indi o, referendum keçirə biləcək?, Duration 2,00
+Ermənistanda parlament seçkiləri arxada qaldı. İndi isə Ermənistanı növbəti mübarizə gözləyir – konstitusiya mübarizəsi. Konstitusiyada dəyişikliklər Azərbaycanla yekun sülh bağlamaq üçün lazımdır. Bəs indi Paşinyan bu referendumu keçirməyi bacaracaqmı?
+Ermənistan seçkilərində sülh və müharibə arasındakı mübarizə: Paşinyanın partiyası səslərin təxminən 50 faizini toplayıb
+Nikol Paşinyanın partiyasının parlament seçkilərində qələbəsi erməni cəmiyyətinin Qarabağın itirilməsini ona bağışladığı və ya onun siyasi kursunu qeyd-şərtsiz dəstəklədiyi anlamına gəlmir. Bu, daha çox onu göstərir ki, əvvəlki təhlükəsizlik sisteminin çöküşünü yaşayan seçicilərin əhəmiyyətli hissəsi yenə də hazırkı baş nazirə inandırıcı alternativ görməyib.
+2026 Dünya Kuboku: Oyunlar nə vaxt olacaq? - cədvəl
+Amerika Birləşmiş Ştatları, Kanada və Meksikada baş tutacaq yarışlar 11 iyun - 19 iyul tarixlərində keçiriləcək.
+Video, Paşinyanın partiyası irəlidədir. Bu, onun siyasətinə tam dəstək deməkdir? – sorğu, Duration 0,55
+Paşinyanın partiyası irəlidədir. Bu, onun siyasətinə tam dəstək deməkdir? – sorğu
+Video, Urmiyada yağan yağışlar bulaqları canlandırıb, Duration 2,29
+Urmiyada yağan yağışlar bulaqları canlandırıb
+CNN: "İsrail kəşfiyyatı Azərbaycanda yerləşdirilib"
+İsrailin İranla müharibə vaxtı İrana qarşı əməliyyatları asanlaşdırmaq üçün özünün elit hərbi və kəşfiyyat bölmələrini gizli şəkildə Azərbaycana yerləşdirdiyi iddia olunub. Azərbaycan bu iddiaları qətiyyətlə rədd edib.
+D vitamini niyə bu qədər vacibdir?
+Sümüklərin və dişlərin sağlam qalmasında böyük rol oynayan D vitaminini kifayət qədər qəbul edirikmi? Kifayət qədər qəbul etmək üçün nə etməliyik?
+Rusiya ilə boşanma, Avropa ilə nişan? Ermənistandakı seçkilərdən nə gözləməli: BBC-nin təhlili
+Moskva Ermənistandan özü ilə Avropa İttifaqı arasında seçim etməsini tələb edir, Paşinyan isə ölkə daxilində rəqiblərini "əyilməklə" hədələyir.
+İdmanla məşğul olmaq istəmirsiniz? Ola bilsin ki, günün yanlış vaxtını seçmisiniz
+Tədqiqatçılar məsləhət görürlər ki, idman zalı məşqlərindən, fitnes dərslərindən və ya qaçışdan maksimum fayda əldə etmək üçün bunu təbii bioloji saatınıza ən çox uyğun gələn vaxtda edin.
+BBC News Azərbaycancanı WhatsApp-da izləyin
+Biz Azərbaycan, region və dünyadan maraqlı və əhəmiyyətli xəbərlər, məqalələr və videoları sizə çatdırırıq. Onları birbaşa telefonunuzda oxumaq və baxmaq üçün kanalımızı WhatsApp-da izləyin
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/dc00/live/a592f330-29fa-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/b21c/live/67b845a0-6100-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/ad7a/live/b09391e0-29fa-11f1-a79a-77e93010d956.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/d361/live/6283d620-6340-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed3e/live/65cdded0-64f2-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ccda/live/8fb1b5a0-63fd-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af70/live/77ced7f0-4338-11f1-bf93-09326408c82a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08d0/live/c4d37610-488c-11f1-bcab-efc229dd9518.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fbf3/live/f3318c40-63e4-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a92/live/f9e63760-634a-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/b08a/live/c5b3e520-29fa-11f1-934f-036468834728.png.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/78d0/live/743318b0-5bfb-11f0-b5c5-012c5796682d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f463/live/39508530-64e6-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/d487/live/dbf73490-29fa-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/53ce/live/bdc4dc60-6407-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/61be/live/bc2e9dc0-5ded-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/aedd/live/8dff2230-5abe-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5d4/live/f647e8b0-60de-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/189f/live/bad46300-29fa-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a103/live/f4ab19f0-6020-11f1-89a3-d1f559421220.png.webp
+  ... and 16 more

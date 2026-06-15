@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cxnyknzyr35t
+TITLE      : Fayyaa Sammuu - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (343 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Fayyaa Sammuu
+Sababoota namoonni akka of ajjeesan taasisaniifi mallattoolee qalbeeffachuu qabnu
+25 Caamsaa 2026
+Gujiitti ogeessi fayyaa namni inni wallaanu du'uutti gaabbuun of ajjeesee?
+8 Caamsaa 2026
+Fayyummaa sammuu fooyyeffachuuf tarkaanfiiwwan akkamii fudhachuu dandeenya?
+2 Caamsaa 2026
+Namoonni tokko tokko bifaafi sansakkaa ofii maaf jibbu?
+24 Guraandhala 2026
+'Mucaan koo jaallatamtuun akkamiin ofirratti murteessite?' - Abbaa intala dhiibbaa TikTok'n of ajjeestee
+12 Guraandhala 2026
+Saawunaan dhuguma fayyaa namaa fooyyessaa?
+2 Amajjii 2026
+Negelleetti loltuun duraanii haadhasaa haala sukaneessaan 'ajjeesuun' qoratamaa jira
+30 Muddee 2025
+"Osoo haatikoo summii na nyaachisuuf jettuun irra bahe..." Hundi keenya xiqqo xiqqoo 'maraachaa' jirraa?
+27 Muddee 2025
+Dubartoonni maaliif miidhaginaaf yaala baqaqsanii hodhuu filachaa jiru?
+30 Sadaasa 2025
+Dargaggoon tokko tiraanisfoormarii elektiriikiirra bahee bu'uu didnaan ibsaan sa'aatiif adda cite
+27 Sadaasa 2025
+'ChatGPT'n akka na gargaaruuf yeroon gaafadhu akkan of ajjeesuu maaliif na gorsaa?
+16 Sadaasa 2025
+'Dhaabbanni 'CIA' ganna 16tti eeyyama koo malee qorannoo sammuu narratti taasiseef mana murtiittin himadha'
+15 Sadaasa 2025
+Waa'ee 'albuuda ajaa'ibaa' hirribaaf nama gargaara jedhame kana beektuu?
+26 Onkololeessa 2025
+Dagachuun faayidaa qabaa? Namoonni akkuma umuriin dabalaa deemuun maaliif waa dagatu?
+12 Onkololeessa 2025
+Faayidaafi miidhaa kubbaa miilaa daawwachuun qabu maali?
+13 Fuulbaana 2025
+Dargaggoon 'ChatGPT' waliin dubbachuun booda of ajjeesnaan himannaan baname
+28 Hagayya 2025
+Wantoota 10 dubartoonni ittiin dhiirota caalan
+23 Hagayya 2025
+Hirriba keessa isparmii of jalatti dhangalaasuun mallattoo maseenuutii?
+27 Adooleessa 2025
+Dhiironni haatii warraa saanii isaan caala galii qabaachuutti maaliif hin gammadan?
+26 Waxabajjii 2025
+'Lubbuukoo balleessuufan ture, amma garuu hadhoolii kaanan gargaaraa jira'
+27 Caamsaa 2025
+Hakiima dhukkubsatoonni akka du'aniif gargaartu- Dr. Isteefaanii Giriin
+25 Caamsaa 2025
+Haati waggaa 44 booda intallishee hatamtee UStti ergamteen wal agarte
+25 Caamsaa 2025
+'Sababa fuula kootiif kaaffeetti akka ekeraan mana seeneetti na ilaalan'
+21 Caamsaa 2025
+'Sadarkaa hammaataarra gahuu dura atattamaan falli haa kennamu' - Waldaa Hakiimota Itoophiyaa
+18 Caamsaa 2025
+Page
+1
+Keessaa
+8
+1
+2
+3
+4
+5
+6
+7
+8
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c078/live/f7b0fe60-6974-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2dae/live/f3bdf580-0765-11f1-b7e1-afb6d0884c18.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/865f/live/37a716f0-33e5-11f0-96c3-cf669419a2b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9a5/live/1c9cefb0-a37a-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cxnyknzyr35t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acxnyknzyr35t]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Fayyaa%2520Sammuu]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6576/live/fcfc7620-057d-11f0-8380-1b78bad7f910.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7191/live/da727020-075a-11f1-925d-919faf925e25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a84/live/4cbad760-e56b-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e08/live/45904400-b183-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3d1f/live/16c0eba0-e26d-11f0-b67b-690eb873de1b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b314/live/4c9f80d0-359b-11f0-8947-7d6241f9fce9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4947/live/1cf075a0-3597-11f0-b0ff-f7093bacd9ad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71fc/live/a38e8530-57f0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3876/live/d2c19d90-4a96-11f1-aed5-e1ecde50fe6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fefe/live/bea41960-e582-11f0-99b0-ada9be4ed6d1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f4b/live/2bd8e080-cb6e-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80a6/live/8a5fd290-cdac-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae5f/live/22cc09d0-c21e-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6374/live/d4db35b0-34bb-11f0-8947-7d6241f9fce9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/88f0/live/f3eafcb0-8b55-11f0-b391-6936825093bd.jpg.webp
+  ... and 5 more

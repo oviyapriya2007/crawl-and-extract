@@ -1,0 +1,32 @@
+URL        : https://quotes.toscrape.com/tag/success/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (42 words, 23 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+success
+“Try not to become a man of success. Rather become a man of value.”
+by
+Albert Einstein
+(about)
+Tags:
+adulthood
+success
+value
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

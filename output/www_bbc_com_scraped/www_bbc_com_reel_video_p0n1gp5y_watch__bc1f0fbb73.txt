@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/reel/video/p0n1gp5y/watch
+TITLE      : Breathtaking solar eclipse over glacier in Patagonia
+SCRAPED    : 2026-06-11T15:35:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (122 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Breathtaking solar eclipse over glacier in Patagonia
+See what is hidden in the shadows of this glacier in Patagonia, Chile. Photographer Liam Man travels across the world to capture the annular solar eclipse from a glacier that has seen dramatic recession. Equipped with a team of local ice climbers, a light drone, and his camera, he captures this breathtaking moment for the 2025 United Nations International Year of Glacier Preservation. With his drone, he lights up his subjects, which creates a stunning scene — a scene that cannot be recreated. When the next eclipse passes over, big parts of the ice will already be gone.
+Produced and edited by Manuel Scheuernstuhl
+Photographed by Liam Man
+Filmed by Kasia Zalucka and Lucas Hourton
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m9tw0d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lv9dyv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m1h6v3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lg5wbb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mmy9fc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lm93g3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lp0fhr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwghrc.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mc65ws.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

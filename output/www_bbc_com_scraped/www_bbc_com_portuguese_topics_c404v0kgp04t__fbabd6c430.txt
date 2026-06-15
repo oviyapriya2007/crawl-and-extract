@@ -1,0 +1,134 @@
+URL        : https://www.bbc.com/portuguese/topics/c404v0kgp04t
+TITLE      : Paraguai - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (503 words, 99 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Paraguai
+2:57
+Vídeo,
+A fila gigante de brasileiros que querem morar no Paraguai
+, Duration 2,57
+18 maio 2026
+2:55
+Vídeo,
+'Tenho mais medo da gordura': o mercado irregular de canetas emagrecedoras que leva brasileiros ao Paraguai
+, Duration 2,55
+11 maio 2026
+21:31
+Vídeo,
+Os brasileiros em busca do sonho paraguaio: 'A gente não está aguentando o Brasil'
+, Duration 21,31
+6 maio 2026
+4:38
+Vídeo,
+Por que brasileiros estão se mudando para o Paraguai
+, Duration 4,38
+4 maio 2026
+'Tenho mais medo de gordura': brasileiros se arriscam no Paraguai para comprar 'supercaneta' proibida no mundo
+27 abril 2026
+'Ele ficou paralisado': como polícia desmascarou assassino brasileiro que ficou foragido no Paraguai por décadas
+23 abril 2026
+'Somos oprimidos no Brasil': a onda de brasileiros rumo ao Paraguai em busca de 'sonho de direita'
+16 abril 2026
+O polêmico acordo que permite a presença de militares americanos no Paraguai
+17 março 2026
+Jogador de futebol, ligação com PCC e procurado pelos EUA: quem é o traficante uruguaio preso em megaoperação na Bolívia
+14 março 2026
+A reunião secreta no Chile que lançou a Operação Condor e uniu ditaduras do Cone Sul para eliminar opositores há 50 anos
+4 fevereiro 2026
+Por que França e outros países europeus são contra acordo entre Mercosul e União Europeia
+16 janeiro 2026
+Paraguai pode se tornar o Vale do Silício da América do Sul?
+18 outubro 2025
+Como foi o 'batismo de fogo' dos Voluntários da Pátria na Guerra do Paraguai, há 160 anos
+19 agosto 2025
+A cidade no Paraguai comprada por seita coreana
+1 junho 2025
+O que se sabe sobre presença do Hezbollah na fronteira entre Brasil, Paraguai e Argentina
+20 maio 2025
+16:08
+Áudio,
+Em áudio | Guerra do Paraguai, 160 anos: as descobertas que contradizem o que a escola ensinou sobre o conflito sangrento
+, Duration 16,08
+28 janeiro 2025
+Guerra do Paraguai, 160 anos: as descobertas que contradizem o que a escola ensinou sobre o conflito sangrento
+12 dezembro 2024
+8:19
+Vídeo,
+Qual o papel do PCC na disparada do crime organizado no Paraguai
+, Duration 8,19
+10 janeiro 2024
+Como PCC fez Paraguai virar um dos países com maior presença de crime organizado no mundo
+4 novembro 2023
+A polêmica estratégia de impostos baixos com que Paraguai atrai investimentos
+24 setembro 2023
+Por que o Brasil continuou um só enquanto a América espanhola se dividiu em vários países?
+5 setembro 2023
+Apolonia Flores, a menina de 12 anos torturada por ditadura no Paraguai por ser considerada 'guerrilheira'
+27 agosto 2023
+União Europeia, tensão com Uruguai e Venezuela: os pontos que marcaram a cúpula do Mercosul
+4 julho 2023
+Paraguai: 'Quero discutir com Lula próximos 50 anos de relação', diz presidente eleito
+3 maio 2023
+Página
+1
+de
+3
+1
+2
+3
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99ab/live/bc600a50-dd69-11ef-902e-cf9b84dc1357.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3992/live/d3ecd8c0-1e44-11f1-b6ba-eb40411f1248.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c404v0kgp04t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404v0kgp04t]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Paraguai]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/883e/live/c24c63f0-4058-11ee-8a03-cfd4fd25d29d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97de/live/e91d6cf0-31a5-11f0-95d5-251e11087ea9.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/362d/live/c44c9b20-594e-11ee-83bb-5f9bffc8f569.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7984/live/6bc08370-1f41-11f1-819c-915d97098230.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4141/live/51d94930-3772-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6de/live/ec4b1270-3564-11f0-8947-7d6241f9fce9.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e2e/live/04f06700-b890-11ef-a0f2-fd81ae5962f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b1c/live/dcaa6bd0-4bc9-11ee-86bb-754a2e9a2477.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7883/live/17d99d30-afab-11ee-bc2f-cb5579b90709.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3237/live/8d3befb0-641d-11f0-bebf-f90bcc8adca8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/355d/live/91dc06d0-47fd-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c7d/live/bb4ab5b0-ac1d-11f0-a20e-778f714a31ba.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16d2/live/13621260-7af3-11ee-84be-ad0ab12403e7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d831/live/dfaf6cb0-e998-11ed-a04b-afafea7376e6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b06/live/3a5e6ed0-50c6-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3c5/live/2b6a5ca0-48b4-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3c4/live/90cce160-1aab-11ee-87d1-5feb7aae5bea.jpg.webp
+  ... and 5 more

@@ -1,0 +1,46 @@
+URL        : https://www.bbc.com/news/articles/c79yzzvddnlo
+TITLE      : Graham Platner wins Maine primary to challenge Collins
+SCRAPED    : 2026-06-11T15:32:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (626 words, 21 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Graham Platner wins Maine primary, setting up face-off with longtime Senator Collins
+Senate candidate Graham Platner has won the Democratic primary for Maine, putting him on course to face-off against the state's longtime Republican Senator Susan Collins in the November midterm elections.
+Platner, an oyster farmer and former combat marine who has never run for office, has been plagued by a series of scandals since joining the crowded race.
+His victory comes as voters also headed to the polls in primary elections in Nevada, North Dakota, and South Carolina to determine their party's candidates for the midterms.
+The November result will determine the balance of power in Washington for the remainder of Donald Trump's presidential term.
+"If you believe, as I do, that we can change our politics and our country, then you must also believe that people can change. The reason I believe that is because I have lived it," Platner told a crowd of supporters on Tuesday night following his win.
+Platner, a political novice who was endorsed by Independent Senator Bernie Sanders, was nearly forced out of the race after he was revealed to have a tattoo that resembles a Nazi symbol.
+He apologised for the tattoo and claimed to have not known about the meaning, but it still led to claims of antisemitism, including from his own former political director.
+His campaign received a significant boost after Governor Janet Mills dropped out of the race, leading to suggestions that Democratic voters may be open to backing more non-traditional candidates.
+He also faced criticism after online comments he made dismissing rape were unearthed, and US media published stories about him being unfaithful to his wife.
+But voters appreciated his down-to-earth style, where he frequently commented on PTSD he suffered while serving in the US military, and the stress of being a small business owner.
+Platner now takes on Susan Collins, who joined the US Senate nearly 30 years ago.
+Collins has at times angered Trump's base, including when she voted to convict him during his second impeachment trial in 2021. She has become more closely-aligned with Trump in recent years, and has played a central role in helping him to confirm his political nominees.
+In other contests held on Tuesday, South Carolina Senator Lindsey Graham defeated a challenge from a candidate who accused him of not being sufficiently-aligned with Trump's agenda.
+Businessman Mark Lynch, who largely financed his own campaign with his own wealth, had run ads showing clips from 2016 of Graham praising Democrat Joe Biden and criticising Trump.
+He ran with help from former Trump ally, ex-Georgia Congresswoman Marjorie Taylor Greene, who had a falling out with Trump over the Epstein files and claims that he wasn't putting "America First".
+"I am grateful this was a decisive win. It's the most challenged I've ever been in terms of money, and the most challenged I've ever been in terms of the garbage thrown at me," Graham told a crowd of supporters on Tuesday night.
+"And the reason I'm standing here tonight as a winner is that people around me made me a winner."
+The vote comes as US fighting with Iran continues. Graham is a long-time critic of Iran, and has been calling for US military intervention in the country for years - a position that has triggered anger among some "America First" supporters who oppose any US involvement in another foreign conflict.
+In Nevada, Republicans are battling over a congressional seat that is open for the first time in 15 years, after the retirement of the outgoing congressman.
+The race pits a Trump-backed political novice against a former state senator. Both candidates - James Settelmeyer and David Flippo - have been fighting to convince voters of their loyalty to Trump's agenda.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c7a1/live/7103b4e0-635e-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac88/live/72b53350-64fc-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6dc1/live/2c0796f0-59df-11f1-b682-cf91850925ea.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fae8/live/282536f0-6443-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/891e/live/122212e0-6445-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62be/live/cf0ecc40-61e3-11f1-9d65-25806bc9fb5f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ce3b/live/9faf3910-642e-11f1-b8f6-610bb0606470.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

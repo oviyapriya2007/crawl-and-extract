@@ -1,0 +1,155 @@
+URL        : https://www.bbc.com/sport/wales
+TITLE      : Wales Sport – Latest Welsh Sports News - BBC Sport
+SCRAPED    : 2026-06-11T15:45:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (491 words, 120 lines)
+MEDIA      : 84 images
+────────────────────────────────────────────────────────────
+
+Wales Sport
+‘It was like being in Cardiff – there were Welsh fans everywhere’ Video, 00:01:01
+Wales faced Slovakia in their first match at Euro 2016 on 11 June - then Wales boss Chris Coleman relives that day in Bordeaux a decade ago.
+- Attribution
+- Posted5 hours ago
+- Attribution
+- Posted40 minutes ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted23 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted23 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted19 hours ago
+Shorts
+More top Wales stories
+Swansea agree deal for Celtic defender Welsh
+Swansea City agree to sign Celtic centre-back Stephen Welsh on a free transfer.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted4 days ago
+Watch and listen
+Highlights: Wales beat Czech Republic 3-1 to top group. Video, 00:04:45
+Watch highlights as Wales beat Czech Republic in Cardiff in Women's World Cup qualifying.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted2 June
+- Attribution
+- Posted31 May
+- Attribution
+- Posted26 May
+Wales sport podcasts and Sounds
+- AttributionBBC Radio Wales
+- Available for 1 month
+- AttributionBBC Radio Wales
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio Wales
+- Available for over a year
+- AttributionBBC Radio Wales
+- Available for over a year
+Watch Scrum V Top 5
+- AttributionBBC One
+- Available for 9 months
+- AttributionBBC One
+- Available for 8 months
+- AttributionBBC One
+- Available for 8 months
+- AttributionBBC One
+- Available for 8 months
+- AttributionBBC One
+- Available for 7 months
+Features & analysis
+Rugby league's record loss but Crusaders win survival
+North Wales Crusaders lost 134-0 at home to London Broncos - but heavy defeats have been the least of the club's problems during recent months.
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted1 June
+- Attribution
+- Posted15 hours ago
+- Attribution
+- Posted18 May
+- AttributionBBC Radio Cymru
+- AttributionBBC Two
+- AttributionBBC Radio Wales
+- AttributionBBC Radio Wales
+Welsh football on BBC Sounds
+- AttributionBBC Radio Wales
+- AttributionBBC Radio Wales
+- AttributionBBC Radio Wales
+- AttributionBBC Radio Wales
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/196a/live/7985eef0-536c-11f1-b319-63ed6ac90e5f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ebbc/live/4670aaf0-61e5-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0npjk42.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bb3f/live/91c936d0-539d-11f1-960b-071e01d068d2.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mzhgl2.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6e6c/live/ae4e6f60-643b-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3856/live/50cdab00-7100-11f0-89ea-4d6f9851f623.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lslzdg.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/415c/live/1d594980-5b53-11f1-a62b-2f41c7c3a318.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c895/live/ace46770-52c9-11f1-90ba-cb59a8072381.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fgfb1m.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ed6b/live/dbcdaa70-4e13-11f1-ac78-2112837ce2aa.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/75f5/live/517b2ad0-633c-11f1-81a3-11c500fa26e7.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jpxw3y.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n27xd7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/981c/live/a29ac030-6010-11f1-8252-657841956bfc.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4e49/live/7edce690-6430-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0njz2sg.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3777/live/fcaf1dc0-610d-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 64 more

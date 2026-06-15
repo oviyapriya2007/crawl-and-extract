@@ -1,0 +1,55 @@
+URL        : https://www.bbc.com/sport/football/articles/c3ryx74peyeo
+TITLE      : Marcus Rashford: Man Utd waiting on Barcelona's £26m transfer decision - BBC Sport
+SCRAPED    : 2026-06-11T15:14:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (409 words, 20 lines)
+MEDIA      : 36 images
+────────────────────────────────────────────────────────────
+
+Rashford future uncertain as Barca deal deadline looms
+- Published
+Manchester United are waiting to be told whether Barcelona intend to trigger the £26m clause that would make Marcus Rashford's transfer permanent.
+The Spanish champions have a 15 June deadline to activate the deal following the 28-year-old's loan spell last season.
+As yet, there has been no official communication between the clubs. However, speculation has intensified over the past 24 hours that Barca will opt against completing the signing.
+Barcelona - who are adamant a decision will come early next week - have already paid £69.3m for Newcastle forward Anthony Gordon, who is competing for an England starting spot with Rashford at the World Cup.
+United have repeatedly said they are not willing to renegotiate and even sources close to the player feel the deadline will pass without agreement.
+Potentially, that could place Rashford and the Old Trafford club in a difficult position.
+He has one of United's most lucrative contracts, which runs until 2028, and minority owner Sir Jim Ratcliffe wants to lower the top-level amounts being paid to the first-team squad.
+Last summer, Rashford was placed in the 'bomb squad' by former boss Ruben Amorim before he sealed his loan move to Barcelona.
+However, Michael Carrick's relationship with him is far deeper, given he is both a former team-mate, coach and - for three games following Ole Gunnar Solskjaer's dismissal in 2021 - manager of one of the recent stars of United's academy and currently the club's 15th all-time highest goalscorer.
+When Carrick was asked about Rashford in April, he said no decision had been made about the attacker's future.
+He added "whoever's here, I want to work with, and help them improve".
+There is some breathing space with the situation even if the 15 June deadline passes.
+Rashford would be entitled to three weeks off once England's World Cup campaign concludes.
+It means if the Three Lions went out in the quarter-finals, he wouldn't be due back at United's Carrington training ground until the first week of August, before the pre-season encounter with Paris St-Germain in Gothenburg on 8 August, which precedes a week-long training camp in the Republic of Ireland.
+That offers a period for his future to be resolved, with numerous sources feeling it is not out of the question he returns to Barcelona on a different deal to the one currently in place.
+Related topics
+- Published1 day ago
+- Published21 hours ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/c834/live/7d8c6060-64a1-11f1-8546-8f19e4fe30f4.png
+  https://ichef.bbci.co.uk/ace/standard/933/cpsprodpb/a772/live/39449710-1f05-11f1-9120-a910fc22c6ac.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/753b/live/3b5f3230-64ec-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/561c/live/2c8292a0-eeda-11ee-b0e1-b9dd5ac46984.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  ... and 16 more

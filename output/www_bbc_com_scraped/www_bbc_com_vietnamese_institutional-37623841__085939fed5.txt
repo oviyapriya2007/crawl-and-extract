@@ -1,0 +1,47 @@
+URL        : https://www.bbc.com/vietnamese/institutional-37623841
+TITLE      : Thông tin cá nhân - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:55:51
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : good (669 words, 18 lines)
+MEDIA      : 15 images
+────────────────────────────────────────────────────────────
+
+Thông tin cá nhân
+Giới thiệu và các nguyên tắc chung BBC cam kết tìm cách bảo vệ thông tin cá nhân của bạn và gia đình bạn khi sử dụng các dịch vụ của BBC.
+Để cung cấp cho bạn toàn bộ các dịch vụ của BBC thỉnh thoảng chúng tôi cần thu thập thông tin về bạn.
+Bất kỳ khi nào bạn cung cấp những thông tin như vậy, chúng tôi buộc phải sử dụng chúng theo đúng luật pháp của Anh liên quan đến việc bảo vệ thông tin cá nhân, kể cả Đạo luật Bảo vệ Dữ liệu 1998 (Data Prodection Act 1998).
+Trên website này có những kết nối với các website do người thứ ba làm chủ và quản lý. BBC không chịu trách nhiệm về nội dung của các website như vậy. Bạn chịu trách nhiệm cho việc sử dụng các website đó.
+BBC thu thập thông tin gì về tôi?
+Khi bạn đăng ký tham gia hoặc sử dụng một dịch vụ trên bất kỳ website nào của BBC, thí dụ như để nhận thông báo thường kỳ, tham gia thi đố, trò chuyện trực tuyến, tin nhắn, chúng tôi có thể cần thông tin cá nhân về bạn. Thông tin này có thể là tên, email, địa chỉ để nhận thư, điện thoại để bàn, điện thoại di động, hay ngày sinh của bạn.
+Khi điền thông tin vào các mục được yêu cầu, bạn tạo điều kiện để BBC và các nhà cung cấp dịch vụ cho BBC, cung cấp các dịch vụ mà bạn yêu cầu.
+BBC cũng sử dụng cookie. Cookie là một lượng dữ liệu nhỏ ghi nhớ những lúc bạn truy cập internet để thiết kế những website theo thị hiếu của bạn. Bạn có thể chấp nhận tất cả cookie, thông báo mỗi khi nhận cookie, hoặc không chấp nhận bất kỳ cái nào bằng cách điều chỉnh phần mềm lướt mạng của bạn.
+Tương tự, chúng tôi cũng thu thập địa chỉ IP (Địa chỉ IP là dãy số đặc thù của mỗi computer hay dụng cụ nối mạng) Chúng tôi dùng phần mềm phân tích về IP và cookie để cải thiện tiện ích truy cập của người sử dụng. Thông tin này không dùng để lập một hồ sơ cá nhân của bạn, và chúng tôi thường xuyên xóa các data thu thập được.
+Chúng tôi cũng dựa trên địa chỉ IP để biết bạn truy cập từ bên ngoài hay ở trong nước Anh. Nếu bạn 16 tuổi hoặc nhỏ hơn, vui lòng xin phép cha mẹ/người giám hộ trước khi cung cấp thông tin cá nhân cho website của BBC. Nếu không được phép, người sử dụng không được phép cung cấp thông tin cá nhân cho chúng tôi.
+BBC sẽ sử dụng thông tin cá nhân của tôi thế nào?
+BBC chỉ sử dụng thông tin cá nhân của bạn trong một số trường hợp, kể cả cho mục đích hành chính, có nghĩa là BBC có thể liên lạc với bạn về những dịch vụ mà bạn đăng ký.
+Chúng tôi sẽ bảo mật thông tin của bạn trừ khi việc tiết lộ được luật pháp yêu cầu hoặc cho phép.
+Nếu bạn gửi hoặc đăng những thông tin gây xúc phạm, không thích hợp trên wibesite của BBC, hoặc có hành động gây rối, BBC có thể sử dụng thông tin cá nhân của bạn để ngăn chặn những hành động như vậy.
+BBC sẽ lưu giữ thông tin cá nhân của tôi trong bao lâu?
+Chúng tôi sẽ cất giữ thông tin cá nhân của bạn trên máy của chúng tôi khi nào còn cần thiết cho dịch vụ bạn đăng ký. Trong khi nếu bạn gửi bài đăng trên BBC, thường bài chỉ được lưu lại tùy theo mục đích của nó mà thôi.
+Để biết thêm toàn bộ các nguyên tắc thông tin cá nhân của BBC, bạn có thể vào trang http://www.bbc.co.uk/privacy
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0a8e/live/4463d8f0-59ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/496a/live/45b37f60-64ac-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3ccd/live/9b58c0b0-64b1-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c3c0/live/5420af90-49e6-11f1-9921-0be54b6c608a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1bf1/live/7dbbff70-58ba-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7eea/live/c5071280-4455-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/29c7/live/e0ed31c0-6492-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/80dc/live/f924dfb0-49ce-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1abb/live/814606f0-5e54-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7ea/live/5a9a0a20-421f-11f1-ac78-2112837ce2aa.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.institutional.story.37623841.page&amp;x1=[urn%3Abbc%3Acps%3Acurie%3Aasset%3Af366b584-53d4-6549-a65a-1cf74b4666cf]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Th%C3%B4ng%2520tin%2520c%C3%A1%2520nh%C3%A2n%2520-%2520BBC%2520News%2520Ti%E1%BA%BFng%2520Vi%E1%BB%87t]&amp;x11=[2016-10-11T14%3A47%3A08.000Z]&amp;x12=[2016-10-11T14%3A47%3A08.000Z]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fcd2/live/254b5f90-64de-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/88da/live/fbe36820-59a0-11f1-b682-cf91850925ea.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

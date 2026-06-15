@@ -1,0 +1,45 @@
+URL        : https://www.bbc.com/polska/articles/cwyn84e4n08o
+TITLE      : O BBC - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (417 words, 22 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+BBC World Service uruchamia serwis internetowy w języku polskim
+BBC World Service rozszerza swoją dotychczasową ofertę i jako dostawca wiarygodnych informacji uruchomi wkrótce pilotażowo polskojęzyczny serwis informacyjny BBC News Polska pod adresem bbc.com/polska wraz z powiązanymi z nim kanałami społecznościowymi.
+Serwis bbc.com/polska zostanie uruchomiony 24 czerwca 2025 r. i będzie dostarczać polskim odbiorcom niezależne i bezstronne wiadomości w formie tekstowej i wideo.
+Nowy serwis internetowy w języku polskim ma za zadanie przeciwdziałać fali dezinformacji w regionie i dostarczać wiadomości oraz analizy w obszarach, które szczególnie interesują odbiorców, w tym trwających wojen i konfliktów, zdrowia, zmian klimatycznych i kosztów życia. Treści BBC News Polska będą dostępne również na kanałach społecznościowych na Facebooku i Instagramie.
+O BBC
+BBC (British Broadcasting Corporation) to brytyjski publiczny nadawca radiowy, telewizyjny i internetowy z ponad 100-letnią historią.
+To serwis wolny od wpływów komercyjnych i politycznych, a jego działalność reguluje Karta Królewska (Royal Charter), która gwarantuje tę niezależność.
+BBC News Group ma biura w 64 miastach w 54 krajach.
+Czym jest BBC World Service?
+BBC World Service dostarcza wiadomości i bieżące informacje z całego świata w 43 językach, w tym w języku angielskim, w formie materiałów wideo, audio i online.
+BBC dociera tygodniowo do 453 milionów odbiorców, głównie za pośrednictwem BBC World Service, i zajmuje u globalnych odbiorców pierwsze miejsce wśród międzynarodowych dostawców wiadomości pod względem zaufania, rzetelności i niezależności.
+Jaka jest misja BBC News Polska?
+BBC World Service poszerza swoją działalność, aby służyć odbiorcom w Polsce. Marka BBC News kieruje się bezstronnością, czerpie z największej na świecie sieci korespondentów oraz opiera się na zaangażowaniu w zwalczanie dezinformacji.
+Polskim odbiorcom oferujemy rzetelne informacje i eksperckie analizy kluczowych wydarzeń kształtujących współczesną Polskę i cały region. Naszym priorytetem jest dostarczanie treści objaśniających i analitycznych, pomagających odbiorcom zrozumieć bieżące wydarzenia w Europie i na świecie oraz odnaleźć się w środowisku pełnym niezweryfikowanych i pozbawionych kontekstu informacji.
+Jak finansowany jest BBC World Service?
+BBC World Service jest finansowany głównie z brytyjskiej opłaty abonamentowej, a także z dodatkowych dotacji z brytyjskiego Biura Spraw Zagranicznych, Wspólnoty Narodów i Rozwoju (FCDO).
+Czy można przesłać własne prace lub teksty do publikacji?
+W BBC News Polska publikujemy wyłącznie materiały przygotowane przez naszą redakcję oraz naszych korespondentów i współpracowników zagranicznych.
+Zachęcamy jednak do przesyłania sugestii oraz udziału w naszych profilach społecznościowych.
+Jak można zdobyć program BBC obejrzany w telewizji?
+BBC World Service nie posiada kopii programów, ale można je zakupić online.
+Przebywając na terenie Unii Europejskiej, należy skorzystać ze sklepu BBC Shop. W pozostałych częściach świata treści BBC można nabyć za pośrednictwem BBC Worldwide.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6073/live/2b95fe00-3627-11f0-8519-3b5a01ebe413.png.webp
+  https://ichef.bbci.co.uk/images/ic/512xn/p0lkxscz.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.cwyn84e4n08o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acwyn84e4n08o]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[O%2520BBC]&amp;x11=[2025-04-22T14%3A39%3A17.405Z]&amp;x12=[2025-04-22T14%3A39%3A17.405Z]

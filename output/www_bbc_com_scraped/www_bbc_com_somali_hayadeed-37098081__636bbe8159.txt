@@ -1,0 +1,74 @@
+URL        : https://www.bbc.com/somali/hayadeed-37098081
+TITLE      : Laanta Soomaaliga - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (410 words, 45 lines)
+MEDIA      : 15 images
+────────────────────────────────────────────────────────────
+
+Laanta Soomaaliga
+Laanta Soomaaliga ee BBC waxa ay shaqadeeda bilawday 18-kii Luuliyo 1957, waxaana lagu bilaabey in ay hadasho toddobaadkiiba laba jeer oo min 15 daqiiqo ah, hase ahaatee, si isdabajoog ah, ayaa marba loo kordhinayey muddada idaacadda ilaa ugu dambeyntii bishii Sebtember 1958-kii laga dhigey 15-kii daqiiqo ee idaacadda maalin walba.
+Markii ugu horreysay, subaxnimada waxa la sii deyn jirey wararka caalamka, gelinka dambena waxa la sii deyn jiray faallo ku saabsan wararka wakhtigaas taaganaa.
+1dii luulyo, 1961-kii (Sanadguuradii koowaad ee ka soo wareegtay gobanimada Jamhuuriyadda Soomaaliya) ayaa labadii barnaamij ee ahaa warka iyo faallada ee labada wakhti kala bixi jirey la isku darey, waxaana la kordhiyey wakhtigii barnaamijka oo halkii uu 15-ka daqiiqo ka ahaa ayaa laga dhigay 30 daqiiqadood (1430 - 1500 GMT oo ku beegan 530 - 600 pm wakhtiga Geeska Africa).
+25-kii Maarso ee 2000, ayaa la kordhiyay waqtiga Laanta Soomaaliga, ayadoo uu isku badalay sidan:
+Muddadii sanadaha ahayd ee u danbeysey ayaa Laanta waxaa u suurta gashey - markii ugu horreysey - in ay sameyso weriyeyaal wararka uga soo dira Mugdisho, Hargeysa, Boosaaso iyo Kismaayo. Taasina waxa ay keentay in Laantu xog-ogaal u ahaato arrimaha dhinaca siyaasadda iyo kuwa bulshadaba ee Soomaaliya.
+Weriyeyaashaas joogga meelaha kala gadisan waxa ay ku dadaalaan, oo mararka qaarkoodna ay naftoodaba khatar u geliyaan in ay wararka soo gaaraya soo xaqiijiyaan, isla markaana ay hubiyaan wixii run ah iyo wixii kale.
+Waxaa kaloo la soo kordhiyay Idaacadda 2-da duhurnimo saacadda geeska Afrika oo u dhiganta 11:00 GMT oo aanu ku soo qaadanno wararkii ugu dambeeyay ee caalamka.
+Wakhtigaas ayaa noqday wakhti aad ugu habboon dhegeysiga BBC-da ee dalalka Geeska Africa ee dadka Soomaaliyeed ay ku nool yihiin.
+Aakhrikii waxaa idaacadda lagu soo kordhiyay 07:00 geeska Afrika oo la dhegeysto wararkii ugu dambeeyay.
+Barta internertka ee ayaa iyaduna wararka si joogta ah u daabcda, iyada oo idaacaddana cod ahaan bartan looga dhegeysan karo meel kasta oo aad dunida ka joogto.
+Waxaa haatan BBC-da xafiiska London ka shaqeeya:
+Axmed Cabdi Nuur
+Cabdinuur Sheekh Maxamed Isxaaq
+Cabdiraxmaan Maxamed Aaden (Koronto) Tifaftire BBC Somali
+Cabdiraxmaan (Bidhaan) Xaaji Daahir
+Cabdirisaaq Xaaji Maxamed Siraad
+Cismaan Cabdi Xassan
+Farxaan Maxamed Jimcaale
+Kati Ciise
+Maxamed Maxamuud Cadde
+Xafiiska Nairobi
+Xasan Cabdullaahi Haybe
+Ahmed Xaaji Xassan
+Cabdifitaax Ibrahim Cagayare
+Cabdirisaaq Catoosh
+Cabdullaahi Sheekh
+Faarax Lamaane
+Fardowsa Maxamed Cilmi
+Maxamud Cali
+Maxamed Cabdiraxmaan
+Suheba Mohamed Badqas
+Xasan Cali Geelle
+Muqdisho
+Ibrahima Mohamed Aden
+Hargeisa
+Axmed Siciid Cige
+Garisa
+Bashkad Jugsoodhacay
+Washington/Minneapolis
+Maxamed Xaaji Xuseen
+Telefoonada London:
++442036144040
++442036144001
++442036143534
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.institutional.story.37098081.page&amp;x1=[urn%3Abbc%3Acps%3Acurie%3Aasset%3A9846035a-a713-2d47-a8d1-ed9f5a3fa260]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Laanta%2520Soomaaliga%2520-%2520BBC%2520News%2520Somali]&amp;x11=[2016-08-16T12%3A39%3A41.000Z]&amp;x12=[2016-08-16T12%3A39%3A41.000Z]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a5cd/live/237b7360-6553-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6a5e/live/1db18200-651f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c933/live/330e86a0-ecae-11f0-ae8e-9b7561ed1466.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/171f/live/72434860-64e0-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp

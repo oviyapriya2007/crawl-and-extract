@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/culture/art
+TITLE      : BBC Culture | Art &amp; Design
+SCRAPED    : 2026-06-11T15:28:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (772 words, 1 lines)
+MEDIA      : 29 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Art & DesignNine of the most striking images of 2026 so farAn expert's guide to the some of the most eye-catching photographs of the year – and how they echo masterpieces from art history.See moreFeaturesAncient engineering marvels of the world's tallest churchAntoni Gaudí was known as "God's architect", and the centuries-old arch design he drew on for Barcelona's Sagrada Família helps it soar higher than any other church in the world.10 stunning summer homes in harmony with natureFrom a sleek dream home in the Costa Rican rainforest to a stone, cliff-top retreat in the wilds of Scotland, here are 10 summer retreats that are immersed in their surroundings.The story of Marilyn Monroe's intimate final photos taken weeks before her deathOn the 100th anniversary of her birth, images from the Hollywood icon's final photoshoot reveal a carefree joyfulness that's far removed from the shocking tragedy of her death.Whistler Mother is a US icon - here's why the artist would've hated its successAt first overlooked, Whistler's 1871 painting of his mother rose to fame over decades to become considered a national masterpiece, a maternal figurehead and a diverse meme.'Hideous': The controversy over Picasso's most shocking paintingLes Demoiselles d'Avignon was met with horror, then revered. A century later, the piece was reinterpreted by US artist Henry Taylor, and Picasso's masterwork remains contentious – why?The artworks that inspired eight Met Gala looksFrom Heidi Klum as a veiled Vestal virgin to singer Ciara as a gold-encrusted bust of Nefertiti, here is the art behind the fashion at the Met Gala.Watch'I was told I had months to live. Now I've been born again'Tracey Emin, one of Britain's most uncompromising artists, reflects on survival and a renewed urgency to create.ArtIznik: The Ottoman art that captivated EuropeFind out how the ornate ceramics known as Iznik tiles hold the key to a forgotten golden age of Turkish art.Art & DesignInside Michelangelo's 'secret hiding room'The BBC gets access to Michelangelo's 'secret hiding room' under the Medici Chapel in Florence.Art & DesignStriking images capturing the 'dark underbelly of America'Why legendary crime photographer Weegee offers a crucial lens to understand the American psyche.Art & DesignHow a mythical symbol inspires Turkish artistsThe 'Shahmaran', half-woman and half-snake, is a mythical figure popular in the folklore of Turkey. Art & DesignThe Doha Hind: The charming 10th-Century garden ornamentArt critic Alastair Sooke learns about a decorative 10th-Century treasure at Doha's Museum of Islamic Art.Art & DesignLatest in Art and Design5 hrs ago'Cult' Wes Anderson film prop goes on displayArtist Michael Taylor talks about the "stroke of luck" behind the celebrated Boy with Apple.5 hrs ago19 hrs agoArt collection worth over £200m to be auctionedThe Lewis Collection is on display at Sotheby's before it goes to auction on 24 June.19 hrs ago1 day ago'Nostalgic' display unveiled at shopping centreThe artwork represents Beatrix Potter's story The Tailor of Gloucester.1 day ago1 day agoTroggs singer Reg Presley remembered in pub muralThe late star, best known for hit 'Wild Thing', used to visit the pub and nearby crop circles.1 day ago1 day agoFreud's painting of woman could fetch up to £35mSue Tilley, from St Leonards, was the model for Lucien Freud's Sleeping by the Lion Carpet. 1 day ago2 days agoTown's art installation chosen by publicThe Tidal Triplets was one of 11 art proposals for Barnstaple as part of a £3m creative boost.2 days ago4 days agoReturned artefact unveiled by Australian sleuthThe 17th Century wooden panel is back home in Flamstead after being stolen three decades ago.4 days ago4 days agoRoyal audience for radiographers' Spider-Man maskAbigail Williamson and Eve Tomlinson paint masks for their young patients during their breaks.4 days ago5 days agoGiant Indian puppets to take over Kensington streetGiant Indian puppets will parade along Exhibition Road this weekend as part of a free festival.5 days ago6 days agoMuseum revamp sparks debate over art displaysArt historian Ruth Millington criticises Birmingham Museum over its recent refurbishment.6 days ago6 days agoDementia exhibition: 'I'm still the same person'A photo exhibition aims to change perceptions of dementia by showing the joy many still experience.6 days ago6 days agoHenry Moore works to be unveiled at botanic gardenThe botanic garden says the pieces aim to encourage visitors to reflect on nature and humanity.6 days ago6 days agoArtist's gallery dream realised on eve of 96th birthdayBetsy Smith's work is going on display at Wolverhampton Art Gallery.6 days ago6 days agoNew sculpture celebrates city's porcelain heritageThe artwork is unveiled on the 275th anniversary of the founding of Royal Worcester porcelain.6 days ago6 days agoLennon drawings go on display at Beatles museumThe pop art images were used in a promotional film to accompany The Beatles hit I Feel Fine.6 days ago12345...7
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njqjck.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/355e/live/b62019f0-90a7-11ef-9a6f-f168a30a8766.png.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0npr295.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm19w0.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9d55/live/59d96410-602d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/36f3/live/36121250-6020-11f1-95e8-2f6b295436fc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0cfa/live/b94ca200-64c8-11f1-be64-d7903260be26.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0j9tv80.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ffc2/live/5ec69610-63fb-11f1-aa5c-5fd45cb1088c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1a1f/live/aebb2380-60d0-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmc4fc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0c0y.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f051/live/5266c480-5e74-11f1-929d-ad528af5a4c7.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k1vjgn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gzvt1d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5b96/live/bb457d50-5f4d-11f1-ae51-c396b5163a64.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njg0j0.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b2ff/live/d3a50d50-61cf-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a97b/live/beea23c0-635d-11f1-8b15-6100cfbc3083.png.webp
+  ... and 9 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/articles/cvgzr6pn0nko
+TITLE      : Chris Mason: Mandelson appointment continues to inflict damage
+SCRAPED    : 2026-06-11T14:59:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (409 words, 17 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Chris Mason: Decision to appoint Mandelson continues to inflict damage
+This is a snapshot, an insight into how modern government functions.
+Ministers communicating with each other by phone, by email, by WhatsApp - text exchanges a real time substitute for snatched verbal conversation.
+They capture contemporaneous mood, instinct and private views.
+The ongoing trawling of the best part of 1,500 pages has mileage in it yet and we will continue to read through those documents.
+Among the consequences already - the seizing by the Conservatives of Pat McFadden's private remarks about the alleged squeamishness of Labour MPs to cut benefits.
+The now work and pensions secretary described conversations he had with other Labour politicians about the welfare system and public spending in a pretty blunt way.
+"Every meeting I have is 'who can we tax in order to pay benefits to others'," he wrote to Lord Mandelson. "They're asking the wrong questions."
+It won't be the last we hear of that.
+And we can see there's something missing: when it comes to those stories in recent weeks about the appointment of Peter Mandelson, and his vetting, we're none the wiser on the specifics because the information about the process was not among these documents.
+But two things stand out about the context of this now, versus earlier revelations in this saga.
+Firstly, diminishing returns have kicked in - how much more capacity among the public is there really for jaw dropping revelation about the Lord Mandelson soap opera?
+And secondly, the obvious political corollary of all this - the political damage inflicted on the prime minister - happens against a backdrop of his authority draining anyway after last month's election results and a leadership race in all but name going on under his nose.
+But clearly the government's week would be rather better without all of this.
+The bad news boomerang of Lord Mandelson's appointment continues to whizz around and whack this government at regular intervals - and inflict ongoing headaches.
+And, whenever the moment comes and Sir Keir Starmer is looking back on his time at No10 (however long or short his tenure turns out to be), his decision to send Lord Mandelson to Washington will be a central part of the critique he and others offer about the big calls he made – and the ones he got wrong.
+Sign up for our Politics Essential newsletter to keep up with the inner workings of Westminster and beyond.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e1fb/live/01d68d80-6206-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ccbd/live/6c657810-5de1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/206d/live/2d349610-6423-11f1-a614-bb0f90cd931c.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9c06/live/6c31f7a0-60e4-11f1-82ca-1380a42b6773.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c9f/live/d67d32f0-6b8f-11f0-af20-030418be2ca5.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5188/live/8f19e550-6564-11f1-b1db-af71d47507d6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/efb7/live/5a183d70-64f1-11f1-a1ac-711fb29896f6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

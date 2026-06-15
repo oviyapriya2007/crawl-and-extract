@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/cdr56g852wkt
+TITLE      : Reino Unido - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (604 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Reino Unido
+"Un escenario apocalíptico": el brutal ataque con cuchillo a un hombre que desató violentas protestas en Belfast
+10 junio 2026
+"Muchos espectadores no aceptarían un James Bond negro": el actor Idris Elba pide que el agente secreto no sea "woke"
+8 junio 2026
+La indignación por el caso del joven que murió esposado por la policía mientras se desangraba tras ser apuñalado en Reino Unido
+3 junio 2026
+Por qué Venezuela llegó a tener uranio altamente enriquecido y cómo fue la reciente operación secreta para entregárselo a EE.UU.
+3 junio 2026
+Las revelaciones de la nueva película sobre la enigmática supermodelo Kate Moss
+2 junio 2026
+"La primera innovación para partos desde los años 50": el revolucionario dispositivo creado por un mecánico argentino que se empezó a usar en Europa
+2 junio 2026
+"Había olvidado lo que se siente al estar al aire libre": cómo es la primera unidad de cuidados intensivos ubicada en una azotea y rodeada de jardines
+1 junio 2026
+Un golpe de suerte: cómo un desconocido farmacéutico británico inventó por casualidad los fósforos de madera hace 200 años
+30 mayo 2026
+El canadiense que se declaró culpable de vender en internet sustancias tóxicas a personas que se querían suicidar en 41 países
+29 mayo 2026
+La restauración del monumento milenario más "obsceno" de Reino Unido
+29 mayo 2026
+"Tengo miedo de verlos de nuevo": la indignación en Reino Unido por el caso de tres adolescentes que evitaron la cárcel tras ser condenados por violar a dos menores
+28 mayo 2026
+Casi 500.000 soldados rusos han muerto en la guerra de Ucrania, según los servicios de inteligencia británicos
+27 mayo 2026
+De la pantalla al campo de juego: Cristo Fernández, el actor mexicano de la serie Ted Lasso, firma con un equipo de fútbol en EE.UU.
+26 mayo 2026
+Lo que los británicos realmente quieren decir cuando dicen "sorry"
+23 mayo 2026
+"Salía de mi casa pensando en que podía encontrarme con una feminista que me iba a atacar": la historia de un joven que escapó de la machosfera
+21 mayo 2026
+Maniatados, arrodillados y humillados: la indignación por el trato de un ministro israelí a activistas de la flotilla de Gaza interceptada
+21 mayo 2026
+¿Se está volviendo ingobernable Reino Unido?
+19 mayo 2026
+Levantan el confinamiento al crucero en el que se produjo un brote de gastroenteritis que obligó a recluir a 1.700 personas
+15 mayo 2026
+Mi madre me tuvo secuestrado durante 6 años, pero ahora estoy listo para volver a verla
+13 mayo 2026
+Cómo casi 200 barcos de la "flota fantasma" de Rusia han seguido navegando por el Canal de la Mancha a pesar de las amenazas de Reino Unido
+13 mayo 2026
+Lo que las "doulas de la muerte" nos enseñan sobre el fin de la vida
+13 mayo 2026
+Starmer se niega a dimitir como primer ministro de Reino Unido pese a las crecientes presiones de miembros de su partido y la renuncia de varios de sus ministros
+12 mayo 2026
+Partido que promete deportaciones masivas arrasa en las elecciones municipales de Reino Unido y asesta un golpe al primer ministro Keir Starmer
+8 mayo 2026
+La extraordinaria historia de Hércules, el oso al que una pareja adoptó y crio como parte de su familia
+3 mayo 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd4b/live/a7867630-5bc8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0450/live/ce6b2350-5abe-11f1-9795-7731afabd29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc3f/live/6dc8de20-59fb-11f1-861d-1fece425dd06.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4831/live/e711b550-4ec4-11f1-9226-1f41f7d44e1f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df9d/live/5e5eaa60-4d2f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5973/live/ff036cb0-5b28-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e2d0/live/853839b0-1e1f-11f1-bd56-df0cd723329e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/761c/live/422c92b0-552e-11f1-9e1e-29cb974f260a.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cdr56g852wkt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acdr56g852wkt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Reino%2520Unido]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e0d1/live/089eac80-552a-11f1-9e1e-29cb974f260a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2010/live/c1f712d0-5ec1-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/74c9/live/60daf020-5331-11f1-9710-3571817504a5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ddcd/live/0fef4870-4e0c-11f1-841e-93875f0f6355.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67d2/live/38648570-5b4c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df68/live/cea27650-5a16-11f1-842d-c9ee14a4be21.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a39/live/fb8e5d90-6354-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09df/live/858de680-4ec1-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a2ca/live/20841970-5e0d-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b874/live/0b7dddf0-5385-11f1-b17f-2b9f9e9ed95d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b380/live/69405c00-53a9-11f1-89a3-d1f559421220.jpg.webp
+  ... and 5 more

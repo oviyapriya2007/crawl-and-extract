@@ -1,0 +1,36 @@
+URL        : https://www.bbc.com/news/articles/cvgzveg0j53o
+TITLE      : Late Queen's fashion exhibit extended after demand
+SCRAPED    : 2026-06-11T14:55:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (261 words, 11 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Late Queen's fashion exhibit extended after demand
+An exhibition celebrating the life and style of Queen Elizabeth II has been extended by six months following "unprecedented" demand, organisers have announced.
+Queen Elizabeth II: Her Life in Style, held at The King's Gallery at Buckingham Palace, will now run until 18 April 2027, instead of its original closing date of 18 October 2026.
+Organised by the Royal Collection Trust, the exhibition has become the most visited in the charity's history, with tickets selling out within weeks of opening.
+Featuring more than 300 items from the late Queen's personal fashion archive, the display traces her distinctive style and its evolution over her 70-year reign.
+Tim Knox, director of the Royal Collection, said: "The response to this exhibition has been unprecedented.
+"We are delighted to extend its run, ensuring that even more people from across the UK and around the world will have the chance to experience this once-in-a-generation tribute to Queen Elizabeth II's life and legacy, in line with our charitable aim to share the Royal Collection as widely as possible."
+Visitors are being encouraged to book tickets in advance due to continued high demand.
+The centenary exhibition is part of a wider programme of events marking what would have been the Queen's 100th year.
+These also include the opening of her private apartments at the Palace of Holyroodhouse in Edinburgh, with limited tours running for 100 days.
+Listen to the best of BBC Radio London on Sounds and follow BBC London on Facebook, X and Instagram. Send your story ideas to hello.bbclondon@bbc.co.uk
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a99/live/0326fbc0-55a4-11f1-9126-4384e74964e6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/762c/live/1c37ca40-61b1-11f1-bd2b-bf85d34aede9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d7a5/live/ab617e40-61ee-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5d84/live/a09d2c40-6412-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6311/live/922d5fc0-6257-11f1-be00-fb33099ec41d.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3862/live/d50463b0-55f1-11f1-a174-f9c47fab594e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/77bd/live/b72008e0-488b-11f1-bcab-efc229dd9518.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

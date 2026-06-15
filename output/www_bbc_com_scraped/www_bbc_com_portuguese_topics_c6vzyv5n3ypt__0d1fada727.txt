@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/portuguese/topics/c6vzyv5n3ypt
+TITLE      : WhatsApp - BBC News Brasil
+SCRAPED    : 2026-06-11T15:44:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (449 words, 81 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+WhatsApp
+A relação entre Ciro Nogueira e Daniel Vorcaro, e como o senador aparece no caso Master: 'grande amigo de vida'
+7 maio 2026
+Os países onde as pessoas mais odeiam receber áudios do WhatsApp
+29 abril 2026
+Por que Rússia tentou 'bloquear completamente' WhatsApp no país
+12 fevereiro 2026
+Médica venezuelana condenada a 30 anos por criticar Maduro em áudio no WhatsApp deixa a prisão
+26 dezembro 2025
+O aplicativo indiano que quer desafiar a supremacia do WhastApp
+14 outubro 2025
+Como funciona a nova ferramenta do WhatsApp para resumir conversas com IA
+14 outubro 2025
+O que sucesso do 'Pix da Índia' revela sobre ofensiva de Trump contra o Pix brasileiro
+11 agosto 2025
+WhatsApp cancela 6,8 milhões de contas ligadas a golpes
+6 agosto 2025
+Regras mais duras sobre 'big techs': 4 pontos para entender o que muda com decisão do STF
+26 junho 2025
+STF e 'big techs': Corte tem placar de 8x2 para endurecer regras para plataformas
+25 junho 2025
+Alexandre de Moraes sobre as 'big techs': 'Se você monetiza, deve assumir a responsabilidade'
+12 junho 2025
+STF tem placar de 3x1 para endurecer regras para bigtechs; julgamento é paralisado
+5 junho 2025
+Por que Nobel de Economia Simon Johnson defende que tenhamos que pagar para usar TikTok e Instagram
+17 abril 2025
+Eleição dos EUA: a teoria da conspiração que associa vice de Kamala à bandeira da Somália
+11 setembro 2024
+O WhatsApp pirata que abre as portas do celular para hackers
+15 julho 2024
+Proibição do WhatsApp não impede que 'dezenas de milhões' usem app onde ele é banido, diz chefe da empresa
+1 maio 2024
+BBC News Brasil no WhatsApp: passo a passo para nos seguir
+15 abril 2024
+Como detectar golpes com ofertas falsas de emprego no WhatsApp e o que fazer para evitá-las
+6 fevereiro 2024
+O que big techs criticam em PL e ações sobre regulamentação das redes no Brasil
+18 maio 2023
+Como STF pode regular plataformas digitais após impasse no PL das Fake News
+15 maio 2023
+BBC se desculpa por 'gemidão do zap' durante transmissão de futebol na TV
+18 janeiro 2023
+Meta vai bloquear conteúdo pró-invasão em Brasília das redes sociais
+9 janeiro 2023
+'Me senti na inquisição': 'listas de petistas' se espalham pelo país e causam medo
+10 novembro 2022
+Eleições 2022: status do WhatsApp vira 'espaço nobre' da militância virtual para segundo turno nas eleições
+25 outubro 2022
+Página
+1
+de
+3
+1
+2
+3
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20c7/live/904febe0-c462-11ee-896d-39d9bd3cadbb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7288/live/49b78220-a272-11f0-8b37-7d2d2bc6227a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/15D13/production/_128236398_9c563f3f-0135-4cba-8030-27118b5b48f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cdcb/live/9fc25a40-f285-11ed-a142-ab0e42bfd9c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9496/live/1db28ac0-e6ea-11ee-8574-8bbd267942c7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ddc7/live/7dfe90f0-6f65-11ef-9274-898a88078355.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19fb/live/1357d0f0-07c5-11f1-a698-917cc58bf039.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/15884/production/_110669188_lineker3bbc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c738/live/347c41d0-a8de-11f0-ac7d-1f6726aa1bf5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be03/live/e6b74610-7256-11f0-845c-a908d0626256.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12FAE/production/_127324777_f34a5c7ee91ed4ab29e48627e92a10f0cdcd3776.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc27/live/7b4197e0-3b30-11ef-9b62-45f37f3092b9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7b6/live/2fe637c0-078b-11ef-b9d8-4f52aebe147d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8f8b/live/b3c7cde0-cb9f-11f0-8949-3315c2bcefc9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c4e5/live/2dcac440-42f5-11f1-9516-81393c122a1a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cda/live/dce268e0-7495-11f0-93dc-f92c19e2dbd9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7139/live/a5dab290-52ca-11f0-8485-7bd50fa63665.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/73b5/live/368d2770-f335-11ed-8d1b-a7bc7d1df32b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfcd/live/3d1485f0-1aea-11f0-84fd-f389f3c61043.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ce7/live/7d84b610-4a04-11f1-83f4-97c8f7181f14.jpg.webp
+  ... and 2 more

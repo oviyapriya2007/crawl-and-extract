@@ -1,0 +1,86 @@
+URL        : https://www.bbc.com/polska/topics/c3rpzynw28jt
+TITLE      : Korea Północna - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (254 words, 55 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Korea Północna
+Jak Korea Północna wzbogaciła się dzięki Rosji
+2 godziny temu
+Dlaczego Kim Dzong Un nigdy nie wspomina o matce?
+4 czerwca 2026
+Kim Dzong Un otwiera nowe hotele, by podkreślić postęp Korei Północnej
+24 grudnia 2025
+Amazon blokuje 1800 podań o pracę od podejrzanych agentów z Korei Północnej
+23 grudnia 2025
+Korea Północna wysłała mnie za granicę jako tajnego informatyka. Moje zarobki finansowały reżim.
+11 grudnia 2025
+Kim jest córka Kim Dzong Una, jego 'najbardziej prawdopodobna' następczyni?
+4 września 2025
+Prasa europejska: Chiny rosną w siłę, podczas gdy USA i Europa 'schodzą ze sceny'
+4 września 2025
+'Trump zostaje w tyle, wkracza Xi': Korespondenci BBC reagują na chińską paradę wojskową
+3 września 2025
+Pekin zacieśnia kontrolę przed wielkim momentem Xi na światowej scenie
+2 września 2025
+1:31
+Wideo,
+Zawartość telefonu przemyconego z Korei Północnej
+, Czas trwania 1,31
+30 sierpnia 2025
+Firma AI twierdzi, że jej technologia została użyta przez hakerów jako broń
+29 sierpnia 2025
+Wyścig o superbroń, która – według Putina – obraca cele w pył
+27 sierpnia 2025
+Korea Północna demontuje głośniki propagandowe na granicy
+9 sierpnia 2025
+Korea Północna zakazuje obcokrajowcom wstępu do nadmorskiego kurortu kilka tygodni po otwarciu
+27 lipca 2025
+Dwie Koree toczą podziemną wojnę - Kim Dzong Un w tej chwili wygląda na zwycięzcę
+18 lipca 2025
+1:18
+Wideo,
+Korea Północna otwiera kurort nad morzem
+, Czas trwania 1,18
+30 czerwca 2025
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5020/live/310dfe20-5037-11f1-89a3-d1f559421220.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.c3rpzynw28jt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac3rpzynw28jt]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Korea%2520P%C3%B3%C5%82nocna]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f622/live/f41803f0-8893-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1fea/live/9e888670-e023-11f0-997b-df531e67f496.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc83/live/77e7c420-64d7-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a72e/live/5ead2150-8957-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eec0/live/2d42b990-6f80-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3466/live/8b741000-84e2-11f0-84c8-99de564f0440.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ca4/live/085eba80-4dc4-11f0-8c47-237c2e4015f5.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/790c/live/cb6c26e0-750e-11f0-a975-cb151ca452f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6412/live/88475cd0-559d-11f0-b5c5-012c5796682d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5676/live/03c77a00-b55b-11ee-8f07-bbfdfa890097.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/773b/live/af6a0f90-4217-11f0-bace-e1270fc31f5e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99db/live/60799160-69f1-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff3c/live/6428aab0-87c1-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0074/live/2243e100-83f7-11f0-84c8-99de564f0440.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a77/live/f29f1a40-dfa0-11f0-a643-15fd7b194a0b.jpg.webp

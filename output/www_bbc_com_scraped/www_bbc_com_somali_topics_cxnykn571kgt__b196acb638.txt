@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/somali/topics/cxnykn571kgt
+TITLE      : Waxbarasho - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (437 words, 81 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Waxbarasho
+Waxaan codsanayay boqollaal shaqo - qodobkan ayaa iga caawiyay inaan mid helo
+8 Juunyo 2026
+Isla xafladda qalin-jebinta ayaa lagu siiyay saddex abaal-marin iyo shaqo
+20 Maarso 2026
+Hibo Nuura: Gabadha u istaagtay waxbarista haweenka ganacsatada ah ee aan aqoon qorista iyo akhriska
+8 Maarso 2026
+Dhegeyso: Arday Sudan ka timid oo deeq waxbarasho ka helay Soomaaliya
+3 Disembar 2025
+Somaliland: Dugsiyo u xidhmay abaarta darteed iyo kumannaan arday oo waxbarasho la'aan noqday
+24 Nofembar 2025
+Kadib aqoonsiga dowladda Falastiin, yaa hoggaamin doona?
+22 Sebtembar 2025
+Maxay Itoobiya ka tiri sababta aysan arday badan ugu baasin imtixaanka dugsiyada sare, kaalinteese ardayda DDS kaga jiraan
+15 Sebtembar 2025
+Maxkamadda sare ee gobolka Tigray oo soo saartay go'aan ka farxinaya hablaha muslimiinta ah ee waxbarta
+22 Agoosto 2025
+Sida ay iskuullada Soomaaliya dareenka u barayaan jiil uu dagaal ragaadiyay
+6 Agoosto 2025
+Saddex qodob oo kaa caawin kara sidii aad uga hortagi lahayd in dood ay isku beddesho isku dhac
+30 Luulyo 2025
+Waa kuma Soomaaliga nolosha adag ku soo koray ee hadda u tartamaya xildhibaan barlamaanka Canada ah?
+27 Abriil 2025
+"Caawi Dugsigaagii" Qorshaha isxilqaanka ee iskuulladii ay wax ku soo barteen ay dib ugu abaal celinayaan
+31 Disembar 2024
+BBC oo ogaatay in jaamacadaha UK ay qaataan ardayda shisheeye ee aan si fiican u aqoon luuqadda Ingiriiska
+5 Disembar 2024
+4:14
+Cod,
+Dhegeyso: Soomaaliya oo deeq waxbarasho u fidisay ardayda Suudaan
+, Muddada 4,14
+15 Oktoobar 2024
+Dhegeyso: Iskuul ay Soomaali leeyihiin oo laga hirgeliyay gobol ku yaalla Canada
+17 Sebtembar 2024
+Maxaa sababay in kumannaan arday oo Soomaali ah ku dhacaan imtixaanka dugsiga sare ee dawlad deegaanka
+10 Sebtembar 2024
+Waxa ka ogoow safarka barashada af Soomaaliga ee raggaan carbeed
+24 Agoosto 2024
+Caa'isha: 'Xirfadda sawir-qaadista waxaan ka dhaxlay qoyskeyga'
+2 Agoosto 2024
+Macallinkii iimaamka ahaa ee ka soo safray Boorama si uu dadka wax u baro ee lagu dilay Mudug
+28 Luulyo 2024
+Maxaad ka taqaan haweeneydii ugu horeysay adduunka ee qaadata shahaadada PhD?
+7 Luulyo 2024
+Farax Cabdi: Gabadhii imtixaanka shahaadiga ah ku gashay sariirta cisbitaalkii ay ku umushay
+28 Juunyo 2024
+Barre oo BBC da uga warramay sida isaga oo 'dhaqtar ah' uu ugu fariistay imtixaanka dugsiga sare
+24 Juunyo 2024
+Magaalada 30 ka dib looga fariistay imtixaanka qaran iyo macalimiinteeda qaar oo dareenkooda ka hadlay
+22 Juunyo 2024
+Iskuulka ay ardaydu maamulaan isla markaana shaqaaleysiiyaan macallimiintooda
+21 Juunyo 2024
+Bog
+1
+of
+4
+1
+2
+3
+4
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ab3/live/c624fd40-1ae2-11f1-b046-87d1b53a74af.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b496/live/3ec2cfa0-3c66-11ef-bbe0-29f79e992ddd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05bb/live/488eb9b0-c7a1-11ef-94cb-5f844ceb9e30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/756e/live/7b8e9360-9773-11f0-9cf6-cbf3e73ce2b9.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4fc3/live/cef175f0-6f37-11ef-8c1a-df523ba43a9a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/831f/live/f4053200-7157-11f0-b40d-2f2a77d02753.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ed6/live/ad3183c0-6d50-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ce5/live/418bd480-924f-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0fc/live/3b3a5bf0-238c-11f1-9336-9f1d049f3214.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cdf2/live/8f2b9200-6214-11ef-8c32-f3c2bc7494c6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1518/live/94b71230-4cfc-11ef-bbdb-79e7cc2bb637.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a7b/live/bd345f40-234f-11f0-9060-674316cb3a1f.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8af1/live/c0d69d80-3524-11ef-bdc5-41d7421c2adf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3973/live/aebaa700-600f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebad/live/6a45dec0-7f3a-11f0-b7ed-0b17109072b5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57c5/live/264be0b0-4fd5-11ef-aebc-6de4d31bf5cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c99a/live/b70f0740-c8fa-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/630f/live/61278ad0-d05e-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de17/live/f5f17260-3218-11ef-90be-b75b34b0bbb2.jpg.webp
+  ... and 4 more

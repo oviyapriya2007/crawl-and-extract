@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/uzbek/world-46266658
+TITLE      : Секс ва жинсий ҳаёт: Катта олат деб, эркаклар қандай рискка боришмоқда? - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:48:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (255 words, 15 lines)
+MEDIA      : 32 images
+────────────────────────────────────────────────────────────
+
+Секс ва жинсий ҳаёт: Катта олат деб, эркаклар қандай рискка боришмоқда?
+Айни мақолада Google YouTube томонидан тақдим қилинган контент мавжуд. Биз бу контент юкланмасидан аввал сизнинг розилигингизни сўраймиз, чунки улар куки ва бошқа технологиялардан фойдаланган бўлиши мумкин. Сиз Google YouTube ҳаволасида кукиларга доир ва шахсий маълумотларга оид қоидалар ҳақида аввал ўқиб, кейин қабул қилишга рози бўлишингиз мумкин. Кўриш учун “қабул қилиш ва давом этиш”ни танланг.
+Охири YouTube пост, 1
+Ҳамма эркаклар ҳам олатлари каттароқ бўлишини исташадими?
+36 ёшли Стаюрт Прайс худди ана шундай фикрда.
+Унинг наздида, бу каби амалиёт эркакларнинг ўзларига бўлган ишончларини орттиради.
+Имконлари бўлганида, ҳамма эркаклар буни истаган бўлишарди.
+Айни мақолада Google YouTube томонидан тақдим қилинган контент мавжуд. Биз бу контент юкланмасидан аввал сизнинг розилигингизни сўраймиз, чунки улар куки ва бошқа технологиялардан фойдаланган бўлиши мумкин. Сиз Google YouTube ҳаволасида кукиларга доир ва шахсий маълумотларга оид қоидалар ҳақида аввал ўқиб, кейин қабул қилишга рози бўлишингиз мумкин. Кўриш учун “қабул қилиш ва давом этиш”ни танланг.
+Охири YouTube пост, 2
+Айни мақолада Google YouTube томонидан тақдим қилинган контент мавжуд. Биз бу контент юкланмасидан аввал сизнинг розилигингизни сўраймиз, чунки улар куки ва бошқа технологиялардан фойдаланган бўлиши мумкин. Сиз Google YouTube ҳаволасида кукиларга доир ва шахсий маълумотларга оид қоидалар ҳақида аввал ўқиб, кейин қабул қилишга рози бўлишингиз мумкин. Кўриш учун “қабул қилиш ва давом этиш”ни танланг.
+Охири YouTube пост, 3
+Аксарият етакчи экспертларга кўра, эркаклар олатини катталаштиришга мўлжалланган филлерларнинг салбий оқибатлари ҳам бор.
+Аммо, бу каби огоҳлантиришларга қарамай, йил сайин филлерларга бўлган талаб кучайиб бормоқда экан.
+BBCUZBEK.COM билан Telegram орқали +44 7858860002 номери билан боғланинг.
+Telegram каналимиз: https://t.me/bbcuzbek
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dbcd/live/93df4d00-3a6c-11f1-9368-ddaac8cf7f1d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/a53b/live/533fd390-602e-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7c36/live/d5981cb0-60bc-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/1d9c/live/43212f30-64c1-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ea11/live/39ab9410-60e1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/d452/live/a1a156f0-627f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a16e/live/644977b0-618f-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8588/live/277dfe60-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/46d0/live/60443de0-6265-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f128/live/3f7bd360-634c-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.world.story.46266658.page&amp;x1=[urn%3Abbc%3Acps%3Acurie%3Aasset%3A1b57ac95-5526-dd4c-91f9-09b5ea568df6]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-Cyrl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%D0%A1%D0%B5%D0%BA%D1%81%2520%D0%B2%D0%B0%2520%D0%B6%D0%B8%D0%BD%D1%81%D0%B8%D0%B9%2520%D2%B3%D0%B0%D1%91%D1%82%3A%2520%D0%9A%D0%B0%D1%82%D1%82%D0%B0%2520%D0%BE%D0%BB%D0%B0%D1%82%2520%D0%B4%D0%B5%D0%B1%2C%2520%D1%8D%D1%80%D0%BA%D0%B0%D0%BA%D0%BB%D0%B0%D1%80%2520%D2%9B%D0%B0%D0%BD%D0%B4%D0%B0%D0%B9%2520%D1%80%D0%B8%D1%81%D0%BA%D0%BA%D0%B0%2520%D0%B1%D0%BE%D1%80%D0%B8%D1%88%D0%BC%D0%BE%D2%9B%D0%B4%D0%B0%3F%2520-%2520BBC%2520News%2520O&#x27;zbek]&amp;x11=[2018-11-19T15%3A21%3A51.000Z]&amp;x12=[2018-11-19T16%3A33%3A25.000Z]&amp;x16=[Educate%20me]&amp;x17=[News]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4541/live/1654d0b0-6340-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d15d/live/8f1fd1b0-073e-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/cd17/live/e7adf860-63d8-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ab0/live/82bcf870-5eb5-11f1-9877-71c2729415b9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e7c4/live/070907f0-0352-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/e350/live/d8c88660-5e9e-11f1-9c69-5be5e9be5821.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/e6ed/live/d1e46b10-60de-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2179/live/011b3c20-61ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 12 more

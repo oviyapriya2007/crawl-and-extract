@@ -1,0 +1,57 @@
+URL        : https://www.bbc.com/somali/articles/cvgzpx92vgro
+TITLE      : Wax ka ogow Tuulada Soomaalida ee UK ee aadka loo booqan jiray 1904 - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:07
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (489 words, 22 lines)
+MEDIA      : 21 images
+────────────────────────────────────────────────────────────
+
+Wax ka ogow Tuulada Soomaalida ee UK ee aadka loo booqan jiray 1904
+- Author, Grace Wood
+- Role, Yorkshire
+- Published
+- Waqtiga akhriska: 3 daqiiqo
+Sheekada ku saabsan sida tuulo Soomaali ah ay u noqotay xarunta bandhig weyn oo lagu qabtay Bradford sanadkii 1904 ayaa hadda lagu soo bandhigayaa meel wax yar u jirta halkii markii hore laga dhisay.
+Tuuladaas waxaa muddo lix bilood ah sanadkii 1904 lagu dejiyay 57 rag, dumar iyo carruur Muslimiin Soomaali ah oo laga keenay Somaliland kuna noolaa Lister Park, waxaana booqday tobannaan kun oo qof.
+Iyadoo qayb ka ahayd Bandhiggii Bradford ee 1904, inta badan faa'iidada laga helay Tuulada Soomaalida waxaa loo isticmaalay horumarinta ururinta farshaxanka ee Cartwright Hall ee ku taal Lister Park.
+Bandhigga Weaving Together Industry, Culture and Empire, oo ka furmaya Cartwright Hall 9-ka May, waxaa ku jira waxyaabo qadiimi ah oo la helay, iyo sidoo kale kaarar boosteejo, sawirro iyo filimaan casri ah oo laga sameeyay tuulada iyo bandhigga.
+Dadka howsha wada Yaxya Birt iyo Cabira Xuseen ayaa sheegay in noocyadan kooxaha socdaalka ah ay aad caan uga ahaayeen Yurub iyo Ameerika xilliyadii Victoria iyo Edwardian.
+Birt ayaa yiri: "Qiyaastii 39,000 qof oo la takooray lagana soo gumaystay Aasiya iyo Afrika, xitaa qaar Yurub ka yimid, ayaa la soo bandhigay."
+Bandhiggii Bradford ee 1904, oo soo jiitay 2.4 milyan oo booqdeyaal lacag bixiyay ah, wuxuu ahaa "mid aad u weyn," sida uu sheegay Birt.
+"Waxaa jiray laba tigidh. Mid waxaad ku galaysay bandhigga guud, laakiin waxaad sidoo kale iibsanaysaa tigidh gaar ah oo lagu galo Tuulada Soomaalida, taas oo iyaduna ku dhex jirtay dhisme xayndaab leh.
+"Tirada dadka tigidhka u goostay Tuulada Soomaalida waxay ka badnaayeen dadka markaas ku noolaa Bradford, sidaas darteed waa inay jireen dad marar badan booqday ama kuwo dibadda ka yimid."
+Marka laga soo tago daawashada noloshii tuulada, booqdayaasha bandhigga waxay sidoo kale arki kareen bandhigyo iyo matalaado dib loogu jilayay dagaallo.
+"Waxay ahayd dhacdo aad loo hadal hayay. Ma ahayn wax qarsoon, mana ahayn bandhigga noociisa keliya," ayuu sharxay Yaxya Birt.
+"Waxaa jiray bandhig kale saddex sano ka hor, sanadkii 1901, kaas oo dib loogu jilayay Second Boer War goobta Manningham Fields, taas oo markii dambe noqotay garoonka Bradford City AFC.
+"Waxay ahayd dib-u-jilid dagaal oo buuxda oo dhex maraysay Zulu-yada, Boer-ta iyo Ingiriiska."
+Cabira Xuseen ayaa sheegtay in bandhigga hadda socda, ee socon doono ilaa 1-da November, uu ka kooban yahay agabyo qaar "aan waligood hore loogu soo bandhigin Yurub."
+"Si uun waa arrin taariikhi ah, marka loo eego goobta iyo fursadda aan u helnay inaan sheekadan uga warranno, sidoo kale marka loo eego qisada iyo agabka aan awoodnay inaan soo bandhigno oo isu geyno," ayay raacisay.
+Cabira waxay sheegtay in bandhiggan hadda socda uu yahay markii ugu horreysay ee bandhig cabbirkan iyo muddadan intaa le'eg lagu qabto United Kingdom.
+"Waa isku darka taariikhda Bradford iyo taariikhda gumeysiga, laakiin sidoo kale waa taariikhda Soomaalida iyo taariikhda qurbo-joogta Soomaalida maanta," ayay tiri.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c44a/live/1fc6f610-4aa8-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/30a8/live/bf94f440-4aa7-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5eba/live/43b90440-911a-11ee-9cbe-51cb1dfbb93e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a5cd/live/237b7360-6553-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f609/live/261c9a50-9e01-11f0-aa3e-9130eeae6609.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.cvgzpx92vgro.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acvgzpx92vgro]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Wax%2520ka%2520ogow%2520Tuulada%2520Soomaalida%2520ee%2520UK%2520ee%2520aadka%2520loo%2520booqan%2520jiray%25201904]&amp;x11=[2026-05-08T06%3A55%3A08.224Z]&amp;x12=[2026-05-08T06%3A55%3A08.224Z]&amp;x13=[History~United%2BKingdom~Somalia~Religion]&amp;x14=[03eb3674-6190-4cd7-8104-1a00991d67a3~2e91364c-5c77-4660-b76e-d76202785e64~c4baf2ae-4576-40ad-a041-be4498e4c6fa~fbcd47f3-d67a-4b69-b15c-d4b6c270adbf]&amp;x17=[History~United%2BKingdom~Somalia~Religion]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6a5e/live/1db18200-651f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/44ce/live/384679e0-4aa8-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8bde/live/7c0291a0-81cc-11f0-b1b7-d5227004453f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/171f/live/72434860-64e0-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c933/live/330e86a0-ecae-11f0-ae8e-9b7561ed1466.jpg.webp
+  ... and 1 more

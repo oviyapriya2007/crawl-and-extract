@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/ws/languages
+TITLE      : BBC News in 43 Languages Worldwide - BBC World Service
+SCRAPED    : 2026-06-11T15:34:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (141 words, 11 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+BBC News, World Service - Home
+BBC News is in 43 languages
+BBC News is the world’s most trusted international news organisation with a weekly audience of 418 million people. BBC World Service - in 43 languages with journalists in 64 countries - reaches 313 million people every week with its independent, impartial and accurate journalism.
+Selection of language services
+Global Women
+The flagship story strand from the BBC World Service focusing on finding and sharing powerful, original and compelling stories you’ll want to talk about, across the world
+BBC World Service English
+BBC World Service English brings you news & views from the BBC's international radio station 24 hours a day.
+Watch and listen
+Global Eye
+Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fa77/live/a66a3f30-bc03-11f0-8669-5560f5c90fbe.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8cc6/live/7ea98cd0-bc03-11f0-8456-eff94716b162.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e61/live/fc1b20a0-bc05-11f0-8669-5560f5c90fbe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/10b5/live/96666aa0-bc08-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/5827/live/19b37aa0-bc00-11f0-8456-eff94716b162.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3d7a/live/8bd39b30-bc03-11f0-ae46-bd64331f0fd4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f42/live/9a949d40-bc03-11f0-8456-eff94716b162.png.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/a794/live/47eb0a60-bbeb-11f0-8456-eff94716b162.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=30&amp;p=ws.languages.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1le13lzd2qt]&amp;x2=[responsive]&amp;x3=[news]&amp;x4=[en-GB]&amp;x7=[index-home]&amp;x8=[simorgh-nojs]&amp;x9=[BBC%2520World%2520Service]
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/f343/live/b2ca2720-d1f9-11f0-9fb5-5f3a3703a365.png.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/a6c1/live/b3405e00-bbff-11f0-8456-eff94716b162.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7403/live/7eeaa8c0-bbe8-11f0-ae46-bd64331f0fd4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/b673/live/dda79d20-bbf0-11f0-8669-5560f5c90fbe.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e0b/live/692572b0-2c25-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed62/live/328ba260-2c25-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b5d/live/13adde00-bc07-11f0-8456-eff94716b162.jpg.webp

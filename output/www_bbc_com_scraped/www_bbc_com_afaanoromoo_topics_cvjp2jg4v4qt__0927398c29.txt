@@ -1,0 +1,114 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cvjp2jg4v4qt
+TITLE      : Chaayiinaa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:29
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (355 words, 79 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Chaayiinaa
+Icciitiin imala pirezidaantiin Chaayinaa gara Kooriyaa Kaabaatti taasisan duuba jiru maali?
+10 Waxabajjii 2026
+US guddina humna waraanaa Chaayinaan yaadda'uun biyyoonni Eeshiyaa humnasaanii cimsachuun akka dura dhaabbatan gaafatte
+30 Caamsaa 2026
+Xiyyaara J-10C: Xiyyaara waraanaa Chaayinaa balaa guddaa qaqqabsiisu
+19 Caamsaa 2026
+Addunyaan maallaqa Chaayinaa yuwaaniin daldaluutti ce'uufi?
+17 Caamsaa 2026
+Taayiwaan akeekkachiisa Tiraamp booda, biyya walabaa fi of dandeesse ta'uun akka itti fuftu ibsite
+Tiraamp erga pirezidantii Chaayinaa waliin dubbatee booda Iraan irratti 'obsa fixachuu' ibse
+Egeree qindoominaa fi hariiroo mishaa moo waraana- walga'iin Tiraamp fi Shii bu'uura akkamii kaa'ee darba?
+12 Caamsaa 2026
+Chaayinaan biyya tokkorraa kan hafe biyyoota Afrikaa hundarraa taarifa kaaste
+1 Caamsaa 2026
+Goondaa tokko dolaara 220'tti: Daddabarsa bineensa bosonaa seeraan alaa dabalaa dhufe
+30 Bitooteessa 2026
+Rakkoo waraanni Iraan Chaayinaafi fedhiisheerratti uume
+23 Bitooteessa 2026
+Waraana Iraan irraa biyyootni waa buufatan eenyu? Kanneen miidhaman hoo?
+13 Bitooteessa 2026
+Waraana Iraan diinagdee ishee tasgabbii dhorkeef karoorri Chaayinaa maali?
+6 Bitooteessa 2026
+Dargaggeessa Oromoo mana hidhaa taa'ee baratee amma saayintistii addunyaa ta'e- Imala Dr. Jiinenus Fiqaaduu
+28 Guraandhala 2026
+Boombii nuklaraa yaaliif dhukaasuun akkamiin gaggeeffama? Biyyoota kam fa'aatu yaalii gaggeesse?
+26 Guraandhala 2026
+J-20A: Xiyyaara Chaayinaa waraana qilleensarraa addunyaa jijjiiraa jiru
+3 Guraandhala 2026
+Waa'ee diroonii addaa Raashiyaa Itoophiyaan tibbana mul'iftee waan beeknu
+31 Amajjii 2026
+Tiraamp 'Chaayinaa waliin waliigaltee uumuun balaa itti fida' jechuun UK akeekkachiise
+30 Amajjii 2026
+Poolisiin Booranatti turisitii 'birrii naakenni' jedhee kadhate hidhaan adabame
+30 Amajjii 2026
+Jenaraalli waraanaa fi michuu dhiyoon pireezidaanti Chaayinaa akkamiin iccitii nukilaraa US'f kennuun shakkame?
+27 Amajjii 2026
+Jappaanaatti kumaatamni imimmaan buusani bineensatti maaliif nagaa dhaammatan?
+26 Amajjii 2026
+Dorgommiin olaantummaa biyyoota jajjaboo addunyaa sadan garam deemaa jira?
+26 Amajjii 2026
+Tiraamp hanga Nobeelii hin fudhannetti dhimma nagaa 'dirqama hin qabu' jedhan
+Wallagga Lixaatti 'hidhattoonni WBO' hojjettoota Itiyoo Telekoomii fi dhaabbata Chaayinaa ZTE 11 butan
+13 Amajjii 2026
+US shaakala waraanaa biyyoonni michuushee hin taane taasisan akkamitti ilaalti?
+10 Amajjii 2026
+Page
+1
+Keessaa
+25
+1
+2
+3
+4
+5
+6
+7
+25
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bf89/live/32ca6120-4d37-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2feb/live/9e0871a0-fb59-11f0-80ad-435009e66207.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bf3/live/a7ce7a70-fd3b-11f0-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ac8/live/dce70a90-6318-11f1-aecd-df176a37a192.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e1f/live/0b90f0e0-fc8a-11f0-be91-9d19f55ba3e3.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cvjp2jg4v4qt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acvjp2jg4v4qt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Chaayiinaa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2229/live/54fb9460-f622-11f0-a422-4ba8a094a8fa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33ef/live/28c72a10-fa89-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7761/live/aa82d2e0-2a1b-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/62c4/live/d67046d0-1887-11f1-aff7-a32b6621d3cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc2b/live/32624640-4480-11f1-86c2-d17d046f16a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e085/live/720275a0-0055-11f1-adb4-9762ea1fdd4d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc2d/live/72a2db60-5c0a-11f1-a104-f375fca6a93e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7ee/live/fb6c5350-1e0b-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d36/live/35ad7a50-edf4-11f0-8d2d-cb11b822919c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ffd/live/33803500-fd95-11f0-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76ae/live/aac9c8b0-51b4-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f76/live/a0190770-0d47-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0cf9/live/12e3aa50-f559-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c95b/live/210726b0-5018-11f1-b682-cf91850925ea.png.webp
+  ... and 5 more

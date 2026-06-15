@@ -1,0 +1,62 @@
+URL        : https://www.bbc.com/weather/articles/c74y8p34nvno
+TITLE      : UK temperatures are set to rise this weekend - is a heatwave on the way? - BBC Weather
+SCRAPED    : 2026-06-11T15:04:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (463 words, 30 lines)
+MEDIA      : 18 images
+────────────────────────────────────────────────────────────
+
+Is another heatwave on the way?
+- Published
+After a cool and wet start to June, temperatures are set to rise again by the end of this week - although there is uncertainty about just how warm it will get.
+With high pressure building it will turn drier and sunnier for most areas of the UK.
+Parts of England and Wales are likely to see highs in the mid-twenties Celsius, with Scotland and Northern Ireland getting into the low-twenties.
+Some computer models suggest it could get a little warmer than that but it is too early to say whether it will be warm enough for long enough for an official heatwave to be declared.
+Before the weather settles down for the end of the week, more heavy rain and thunderstorms are in the forecast.
+On Wednesday heavy showers are expected across the UK with a high chance of some of these being thundery in eastern Scotland and eastern England.
+It will feel cool for the time of year again with temperatures around 3 to 6C below average.
+Lower temperatures will persist into Thursday as a large area of rain moves in from the west across many parts of the UK.
+While it will get drier, brighter and slightly warmer on Friday, it is the weekend when high pressure gradually builds in from the south, turning things drier.
+It could turn significantly warmer too - depending on what shape that area of high pressure takes.
+June brings more rainfall than all of spring to parts of UK
+- Published1 day ago
+What does hot weather do to the body?
+- Published28 May
+Six ways to keep your home and yourself cool in hot weather
+- Published20 May
+How warm will it get?
+With just a few days to go until the weekend, computer weather models disagree about how warm it might get.
+Some allow for high pressure to move right across the UK, allowing southerly breezes to develop.
+That could lift temperatures to 25 - 27C (77 to 80F) in parts of England and Wales, which is around 6-8C above average for June, with Scotland and Northern Ireland getting into the low-twenties.
+However, other models keep high pressure to the west or south-west of the UK, which would give us more of a north or north-westerly wind.
+That would keep temperatures lower, around the low-twenties Celsius in the south and in the teens further north.
+There is certainly a lot of doubt over whether we might reach official heatwave criteria.
+However, some forecasts suggest temperatures could rise further next week, keeping the prospects of a heatwave on the table.
+So it is worth keeping up to date with the latest BBC Weather forecast here.
+- Published29 May
+- Published1 June
+- Published1 day ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a5a2/live/dbe0e370-4a25-11f1-bfb3-af42b3144659.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cf0d/live/6c618fa0-3da4-11f1-bd52-e755d604ece4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cf96/live/b9dbcd80-6366-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6b09/live/8523f140-63e2-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ce82/live/54884f60-5b1b-11f1-9c40-55a5c55bd1e9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f61/live/4ed67d70-5da6-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ecc4/live/9713ed90-2da7-11f1-a79a-77e93010d956.jpg
+  https://ichef.bbci.co.uk/ace/standard/1280/cpsprodpb/8f70/live/ecb1eb90-6415-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4178/live/1765a3b0-5dca-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ea9f/live/0b0c1e00-58e3-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4178/live/1765a3b0-5dca-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a036/live/7863cf80-6567-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5ca9/live/08c076b0-60ee-11f1-acd9-7b559af29f5d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e170/live/b13aa840-5b87-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/55ca/live/d7c85820-64b7-11f1-bedc-d9888df33c20.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2568/live/4a93dda0-5d99-11f1-b199-9da46582c1b0.png
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/1d54/live/eaa40b40-63f6-11f1-a912-830c48c544bf.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/77c9/live/069c20e0-64f0-11f1-a1ac-711fb29896f6.jpg

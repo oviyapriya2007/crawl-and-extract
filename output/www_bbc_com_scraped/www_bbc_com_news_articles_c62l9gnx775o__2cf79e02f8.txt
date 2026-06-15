@@ -1,0 +1,60 @@
+URL        : https://www.bbc.com/news/articles/c62l9gnx775o
+TITLE      : How sunburn inspired a new way to store energy
+SCRAPED    : 2026-06-11T15:32:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1114 words, 34 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+How sunburn inspired a new way to store energy
+The sun does shine, sometimes, in Boston – but not like this.
+When chemistry professor Grace Han first visited southern California from Boston some years ago, she noticed the difference. How her skin would tingle with the first signs of irritation after just a few hours outside.
+Last year, she moved to take a job at the University of California, Santa Barbara, and regularly began wearing a large-brimmed hat, sunglasses and plenty of sun cream. Being a chemistry professor, she had already done her research.
+"I was just reading about DNA photochemistry – for leisure," she recalls.
+That's when she realised that DNA molecules in people's skin that get damaged by sunburn could help her. Those molecules change shape when irradiated by the sun, flexing into a strained version of their regular form.
+For decades, scientists have sought out molecules that can twist their shape, storing energy in the process, and then be prompted to revert to their original shape, releasing the stored energy on demand.
+A bit like setting and later triggering a mousetrap. It's known as molecular solar thermal (Most) energy storage and is a potentially very cheap and emissions-free way of supplying heat. These Most systems could store energy for many months or even years.
+Researchers have previously had limited success with the technology, but, thanks to the California sun, Han knew what to try next.
+It's important to activate the shape-shifting of the energy-storing molecules in a smooth, repeatable way.
+Luckily, millions of years of evolution has perfected this process when it occurs in certain plants and animals.
+Living things are all chemistry labs, in a sense, and some organisms have evolved so that they can repair sun-contorted molecules with the help of an enzyme called photolyase.
+Han realised that such molecules were therefore perfect candidates for an energy storage system. "They are very, very small," she explains. "And can store a massive amount of energy per mass."
+In a paper published in February, she and colleagues described the most promising energy storage system of this kind to date, at least in terms of its energy density. It was powerful enough to cause a "very tiny kettle" in a vial to boil off a small amount of water rapidly, says Han.
+Her students, who carried out that part of the study, rushed to tell her how it went. "When I actually saw the video and saw how quickly the entire solution was boiling, that was really remarkable," Han recalls.
+She emphasises that computer analyses predicting how the molecule would perform, made by her collaborator Kendall Houk at the University of California, Los Angeles, and his team, were crucial to the work.
+Fellow Most experimenter Kasper Moth-Poulsen, who leads research teams at the Polytechnic University of Barcelona in Spain and other institutions, was not involved in the study but was impressed by the results.
+"I think our best systems were one megajoule [of energy per kilogram]. They had, I think, 1.6, which is really amazing," he says, referring to the energy density Han and her colleagues achieved.
+The 1.65 megajoules per kilogram recorded in their February paper is significantly greater than the energy density of lithium-ion batteries, currently the most popular type of battery for phones and electric cars.
+The Most system that Han and her colleagues came up with does have some limitations. For one thing, the wavelength of light that causes molecules at the heart of the setup to change shape is 300 nanometres – a form of "very harsh UV [ultraviolet] light", says John Griffin at Lancaster University. "That does come from the sun to us but only in very small quantities."
+Plus, the trigger used to reverse the shape of the contorted molecule in order to release its energy was hydrochloric acid – a highly corrosive substance that must be neutralised after use. "Not the most ideal choice," admits Han.
+She says she is hopeful that it will be possible to improve the system's responsiveness to natural light, and also to trigger the energy release without requiring a toxic chemical.
+The ultimate goal of work like this is to decarbonise heating, which is notoriously difficult.
+The world still relies largely on fossil fuels for heating applications. Molecular solar thermal systems and fossil fuels are actually both forms of chemical energy storage. But the Most technology "operates without burning anything" stresses Moth-Poulsen.
+Plus, Most could be made available anywhere on Earth, unlike fossil fuels, which are concentrated in some locations. That is why the blockade of the Strait of Hormuz has caused such problems recently, he points out. The fuels produced in that part of the world can't get to where people need them.
+Moth-Poulsen says that a Most energy storage system could also store energy long-term, even for multiple decades. Thermal energy stored as heat might only last a few hours, days or months at best.
+There's something else to consider, though, says Harry Hoster, at the University of Duisberg-Essen, who is also scientific director of the hydrogen-focused ZBT Center for Fuel Cell Technology in Germany.
+The light-sensitive molecules in a Most system must be spread relatively thin. Too thick and light will not be able to penetrate to all of the molecules enough within it. "In a really optimistic scenario, you could probably make this 5mm thick," estimates Hoster.
+And, packaging your molecules in a liquid means you will likely have to move or pump that liquid from one part of the system to another, to store the energy or transfer it out, for example. This adds cost and complexity. "The moment you need to pump stuff around you have more things that can get broken," says Hoster.
+Griffin says he and colleagues are working on solid state versions of Most technology. Han, who is also researching solid iterations of Most, says these could take the form of transparent window coatings, for example. That way, they could release heat to prevent condensation or even to warm up rooms.
+Hoster, though, is sceptical that Most will be able to provide all the heat required in a building. It could, however, warm up temperature-sensitive components on satellites or aircraft.
+"It's great science," he adds. "It's beautiful that they managed to get this functionality right."
+The innovations and research will likely continue, though it's worth noting that this field remains relatively niche at present. Griffin attended a conference last year on Most technology with roughly 70 attendees, he recalls. "That was basically the whole community in the world on working this stuff."
+Correction 9 May: This article was amended to clarify that only some organisms use photolyase to repair DNA.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bb18/live/06bded20-3c95-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0073/live/e8e49210-6424-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e75e/live/fed6e420-639c-11f1-a458-bdcf0d8cd59b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/da43/live/32545b10-6362-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4a86/live/e251a7d0-3c92-11f1-8606-05fe34b06e1b.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f7dc/live/e50392d0-5ffc-11f1-89a3-d1f559421220.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/83f4/live/77ad04a0-6551-11f1-9f23-df180e53bbc9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8681/live/8dd2e850-3c91-11f1-879d-1b2f5c3919b8.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

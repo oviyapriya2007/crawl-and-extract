@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cjnwl8q4ggwt
+TITLE      : Iran - BBC News
+SCRAPED    : 2026-06-11T13:51:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (316 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Iran1 hr agoThree Indian sailors killed in US strike on oil tankerThe US military had attacked the Palau-flagged tanker on Wednesday after accusing it of not complying with directions.1 hr ago1 hr agoUS and Iran exchange strikes across Middle East for second day in a rowIran says it responded to US strikes by targeting American assets in Kuwait, Jordan and Bahrain, which reported damage to its capital city overnight.1 hr ago1 hr ago'I would take a bus and drive the Iran team here' - InfantinoFifa president Gianni Infantino hailed Iran's participation in the World Cup as evidence of his organisation's efforts to navigate complex political circumstances.1 hr ago11 hrs agoTrump says US will hit Iran 'hard' again todayThe US president warns Iran "will have to pay the price" for taking too long to agree a deal, after Tehran vows retaliation to any attacks.11 hrs ago15 hrs agoThree Indian sailors missing after US says it hit tanker in Gulf of OmanIndia's government said 21 crew had been rescued after the hit on the Settebello off the coast of Oman.15 hrs ago15 hrs agoTrump: 'I love the inflation'The president also revealed that the US is 'taking out' millions of barrels of oil from Iran, saying Tehran didn't know 'until right now'.15 hrs ago23 hrs agoUS strikes Iran in response to downing of military helicopterPresident Donald Trump earlier accused Iran of shooting down the US helicopter over the Strait of Hormuz and vowed to respond. 23 hrs ago1 day agoSea drone rescues US army helicopter crew near Strait of HormuzThe uncrewed vessel - which looks similar to a speedboat - rescued the two soldiers from an Apache helicopter that went down on Monday.1 day ago2 days agoBowen: Trump and Netanyahu wanted to reshape the Middle East - now they risk a permacrisisThe US and Israeli leaders have lost control of the consequences after miscalculating the Iran war.2 days ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9b63/live/fac76750-6505-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c87/live/ab3d00b0-64eb-11f1-a1ac-711fb29896f6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/954a/live/3f94a910-64ed-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b309/live/8431d0d0-6429-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/05ad/live/e36320c0-6403-11f1-aa5c-5fd45cb1088c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bc34/live/e75b39d0-655f-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/54c4/live/bec37aa0-655a-11f1-b1db-af71d47507d6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,30 @@
+URL        : https://quotes.toscrape.com/tag/misattributed-eleanor-roosevelt/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (45 words, 21 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+misattributed-eleanor-roosevelt
+“A woman is like a tea bag; you never know how strong it is until it's in hot water.”
+by
+Eleanor Roosevelt
+(about)
+Tags:
+misattributed-eleanor-roosevelt
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

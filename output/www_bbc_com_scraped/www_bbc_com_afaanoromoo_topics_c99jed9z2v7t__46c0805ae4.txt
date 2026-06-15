@@ -1,0 +1,80 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c99jed9z2v7t
+TITLE      : Waancaa Addunyaa FIFA 2026 - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (215 words, 51 lines)
+MEDIA      : 15 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Waancaa Addunyaa FIFA 2026
+Waancaa Addunyaa 2026 – Taphaa fi Qabxii
+Isin hin darbiin: Sagantaa taphaa, galchii fi wantoota haaraa kallattiin argadhaa
+Kallattiin hordofaa
+Isin hin darbiin
+Waancaa Addunyaa moo'achuu: Taateewwan dinqisiisoo galmee seenaarraa
+Sa'aatii 5 dura
+Murteessitootni Afrikaa Waancaa Addunyaa 2026 akka taphachiisan filaman eenyu fa'i?
+10 Waxabajjii 2026
+Daanyaan Somaaliyaa US viizaa dhorkatte Waancaa Addunyaarraa akka hafu FIFAn ibse
+9 Waxabajjii 2026
+Miira waldorgomuu seenaa kubbaa miilaa jijjiire
+7 Waxabajjii 2026
+Gareen Biyyaalessaa Iraan viizaa US argate
+6 Waxabajjii 2026
+Waancaa Addunyaa 2026 waan beekuu qabdan
+5 Waxabajjii 2026
+Shakiiraan baniinsa Waancaa Addunyaa irratti weellisuuf, garuu Waakaa.. Waakaa.. miti
+5 Waxabajjii 2026
+Xaaliyaan ammas waancaa addunyaarratti hin hirmaattu, Turkiimmoo waggaa 24 booda itti deebite
+1 Ebla 2026
+Masirii fi Iraan taphi gidduusaanii kabaja jaallattoota saala walfakkaataaf adda bahuu morman
+11 Muddee 2025
+Haalaand v Imbaappee, Meesii v Roonaaldoo- Ramaddiin Waancaa Addunyaa kam walitti fide?
+6 Muddee 2025
+Haalaandiin humni dhaabu hin argamne, Osemiin waancaa addunyaaf hin dabarre
+17 Sadaasa 2025
+Biyya uummata 500,000 Waancaa Addunyaaf darbite-Keep Verdee
+14 Onkololeessa 2025
+Israa'el waancaa addunyaa 2026 irratti akka hin hirmaanne UN gaaffii simate, US ejjennoo cimaa qabatte
+26 Fuulbaana 2025
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba77/live/147a86a0-6178-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1510/live/48f184b0-63ee-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bea4/live/df3f4350-569f-11f1-82a8-f7509e7dd289.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f448/live/e4c93e20-609a-11f1-a625-459074d61b7b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b079/live/415f0cb0-63d8-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df67/live/985a95b0-a8d1-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/030d/live/7cb210f0-d41d-11f0-a892-01d657345866.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6802/live/ee423ad0-c33b-11f0-af6f-bf14f7e9837d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6ee/live/6afb6360-9a26-11f0-928c-71dbb8619e94.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.c99jed9z2v7t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac99jed9z2v7t]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Waancaa%2520Addunyaa%2520FIFA%25202026]
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/0460/live/26959400-6287-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e40/live/15b7fb80-d224-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97c7/live/66bb1960-2d99-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9212/live/20136200-6099-11f1-8b8c-6d33e1d5abb6.jpg.webp

@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/korean/topics/c8y946p5qknt
+TITLE      : 문화 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (316 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+코리아
+내용 보기
+현재 페이지,
+뉴스
+비디오
+라디오
+다운로드
+섹션
+뉴스
+국내
+북한
+세계
+건강·과학
+문화
+국내
+북한
+세계
+건강·과학
+현재 페이지,
+문화
+문화
+르세라핌: 멤버간 문제도, 대중의 비난도 음악으로 풀어내는 '피어리스'한 아이돌
+2026년 6월 5일
+'스타워즈의 시대는 끝났나?'… 7년 만의 개봉에 반응이 저조한 이유
+2026년 5월 23일
+영국인들의 '쏘리' 사용법: 실제로는 어떤 의미일까?
+2026년 5월 10일
+한국 문학계에 불어오는 여성 작가들의 '조용한 혁명'
+2026년 4월 22일
+'가상 부모'에서 유대감과 위안을 찾는 중국 청년들
+2026년 4월 22일
+0:59
+비디오,
+'경찰차 타고 참석,' BTS 광화문 공연장 바로 옆에서 열린 결혼식
+, 방송 길이 0,59
+2026년 3월 21일
+'수어와 자막으로 만날 BTS'…BTS 광화문 공연장 찾은 '농아미'
+2026년 3월 21일
+34개 도시 가는 BTS 월드 투어, 평양도 갈 수 있을까
+2026년 3월 19일
+'아내 업고 달리기' 대회의 기상천외한 세계
+2026년 3월 7일
+브리저튼 출연진, '동아시아계 가족 첫 등장은 아름다운 일'
+2026년 2월 27일
+우리에게 꼭 맞는 단 한 사람의 소울메이트가 있을까?
+2026년 2월 14일
+은퇴한 인도 공장 노동자가 200만권의 도서관을 만든 이유
+2026년 2월 7일
+4:59
+비디오,
+사찰음식 1호 명장 선재 스님이 알려주는 발우공양
+, 방송 길이 4,59
+2026년 2월 2일
+케데헌, 그래미 시상식서 새 역사를 쓰다
+2026년 2월 2일
+헤어진 연인과 친구가 될 수 있을까?
+2026년 1월 31일
+사진으로 보는 패션 거장 발렌티노의 삶, 작품, 함께한 스타들
+2026년 1월 20일
+이탈리아 패션 디자이너 발렌티노 가라바니, 93세 일기로 별세
+2026년 1월 20일
+히티드 라이벌리: 동성애 스포츠 로맨스 드라마 원작자, 'TV 방영되기에는 너무 선정적이라 생각해'
+2026년 1월 19일
+수천 년간 이어진 '아이라이너'의 놀라운 역사
+2026년 1월 16일
+대담한 색상, 태슬, 화려한 럭셔리… 2026년 패션 트렌드 키워드
+2025년 12월 31일
+우리를 다른 세계로 데려간 2025년 여행 사진들
+2025년 12월 28일
+1:15
+비디오,
+'예수생카'에 가는 청년들
+, 방송 길이 1,15
+2025년 12월 24일
+편의점 양말이 일본에서 가장 '핫한' 기념품으로 떠오른 이유
+2025년 12월 14일
+'론 위즐리의 그림자에서 완전히 벗어나기 힘들 것입니다'...루퍼트 그린트 BBC 인터뷰
+2025년 11월 24일
+Page
+1
+/
+10
+1
+2
+3
+4
+5
+6
+7
+10
+다음
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f723/live/be33f0f0-60dd-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16d9/live/5d3c6270-2517-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d99b/live/cd78e2d0-2502-11f1-9cab-fd2bc7867f0d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/04cc/live/24f4e220-22a6-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d134/live/d54005a0-d888-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58cb/live/248a3fe0-3a54-11f1-a5de-8146db4c6e12.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc2c/live/eb671e20-df65-11f0-a8dc-93c15fe68710.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/54bc/live/7f6643a0-1317-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5227/live/940c9bf0-a5ea-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a532/live/af79bce0-000a-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/192d/live/4a3c00f0-f55f-11f0-aafe-33121222cc9f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fd8/live/ceb7a200-e072-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94aa/live/a8cf4490-f467-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/923a/live/19930790-f56a-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d011/live/0afa4180-195a-11f1-9a35-7db562c1d2fd.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.topics.c8y946p5qknt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac8y946p5qknt]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%EB%AC%B8%ED%99%94]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b09/live/2984cde0-c609-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f00/live/850c0eb0-e389-11f0-aae2-2191c0e48a3b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae50/live/87a21950-563c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee0b/live/b2036200-fe6a-11f0-b7e1-afb6d0884c18.jpg.webp
+  ... and 5 more

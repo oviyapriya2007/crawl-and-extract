@@ -1,0 +1,53 @@
+URL        : https://www.bbc.com/korean/articles/cly0dq02ykvo
+TITLE      : 월드컵은 못 가도 … 레드카드 자주 꺼내는 자국 심판에 열광하는 중국 축구팬들 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (343 words, 19 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+월드컵은 못 가도 … 레드카드 꺼내는 자국 심판에 열광하는 중국팬들
+- 기자, 켈리 응
+- 게재 시간
+- 읽는 시간: 3 분
+중국 축구 국가대표팀이 또다시 월드컵 본선 진출에 실패한 가운데, 중국 축구 팬들은 오는 11일(현지시간) 개막하는 2026 FIFA 월드컵 대회의 한 심판에 주목하고 있다.
+마닝(46)은 인터넷에서 입소문을 탄 밈의 주인공으로, 기술 대기업 '레노버', 가전제품 대기업 '하이센스'를 비롯한 중국 주요 브랜드들과 스폰서 계약도 체결했다.
+마닝은 엄격한 경기 운영 스타일로 유명하다. 지난 2015년 상하이에서 열린 한 경기에서 그는 옐로카드 9장과 레드카드 3장을 꺼내 들었는데, 이를 계기로 '카드 마스터'라는 별명을 얻었다.
+4년 전 카타르에서 처음 월드컵 무대를 밟은 마닝은 올해 2번째로 월드컵에 나가게 됐다. 당시에는 경기장 밖에서 주심을 보조하는 제4심판으로 활동했다.
+중국판 인스타그램인 '샤홍수' 등 중국 SNS에서 마닝 관련 콘텐츠가 조회수 수백만 건을 기록하고 있다. 다만 일부 사용자는 그를 응원하는 한편 중국 스포츠의 현 상황을 한탄하는 이들도 있다.
+샤홍수의 한 사용자는 "우리에게는 마닝이 있다. 당신들에게는 누가 있냐"고 적었다.
+또 다른 사용자는 "다른 나라들은 자국 대표팀 경기를 보는데, 우리는 우리 심판이 카드를 꺼내는 모습만 지켜봐야 한다"고 토로했다.
+현재 마닝은 10일간의 교육 프로그램을 위해 마이애미에 머물고 있으며, 여기에는 부심인 주페이와 비디오 부심인 푸밍 등 다른 중국 출신 심판진 2명도 함께한다. 주페이와 푸밍 머 모두 경기장 밖에서 주심을 지원하는 역할이다.
+2011년부터 FIFA(국제축구연맹)로부터 국제 심판 자격을 인정받은 마닝은 현재 난징체육대학에서 강의도 하고 있다.
+그는 이번 월드컵에서의 일상을 기록하고자 2주 전 샤홍수 계정을 개설했는데, 단숨에 팔로워 수 19만7000명까지 늘어났다.
+마닝이 샤홍수에 게시한 첫 게시물은 심판 유니폼 티셔츠 앞주머니에서 작은 빨간 책자를 꺼내는 모습이다. 이는 '작은 빨간 책'이라는 뜻의 플랫폼명과 동시에 경기 중 중대한 반칙을 저지른 선수를 퇴장시키는 레드 카드를 자주 꺼내는 것으로 유명한 그의 이미지를 연상시킨다.
+이후 그는 월드컵을 준비하며 여행 가방을 챙기거나, 체육관에서 운동하는 모습을 담은 영상도 게시했는데, 극적인 음악이 곁들여진 이 영상에는 레노버 태블릿PC를 비롯한 여러 제품이 등장한다.
+그는 해당 게시물에 "자신감 있게, 침착하게 제게 주어진 임무에 나섭니다. 월드컵이여, 우리가 간다"라고 적었다.
+한편 중국은 사상 처음으로 본선에 출전했다가 단 한 점의 승점도 얻지 못한 채 조별리그에서 탈락한 2002년 이후 단 한번도 월드컵 본선 진출에 성공하지 못했다.
+지난 20여년간 중국 축구는 자금난과 만연한 부정부패 문제에 시달려 왔으며, 이 과정에서 일부 선수와 심판, 구단 관계자들이 영구 제명 처분을 받기도 했다.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/258b/live/1d2ef320-3f91-11f1-803a-036a9bbb46d5.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.articles.cly0dq02ykvo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acly0dq02ykvo]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%EC%9B%94%EB%93%9C%EC%BB%B5%EC%9D%80%2520%EB%AA%BB%2520%EA%B0%80%EB%8F%84%2520%E2%80%A6%2520%EB%A0%88%EB%93%9C%EC%B9%B4%EB%93%9C%2520%EC%9E%90%EC%A3%BC%2520%EA%BA%BC%EB%82%B4%EB%8A%94%2520%EC%9E%90%EA%B5%AD%2520%EC%8B%AC%ED%8C%90%EC%97%90%2520%EC%97%B4%EA%B4%91%ED%95%98%EB%8A%94%2520%EC%A4%91%EA%B5%AD%2520%EC%B6%95%EA%B5%AC%ED%8C%AC%EB%93%A4]&amp;x11=[2026-06-11T04%3A21%3A29.869Z]&amp;x12=[2026-06-11T04%3A21%3A29.869Z]&amp;x13=[Sport~China~Football~Asia~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~6892384e-1966-4c03-9ce3-f694a8f9f69e~ba6e1118-f874-054e-b159-b797c16e9250~ba90754a-9033-4e9c-990b-d1139e5070a3~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Sport~China~Football~Asia~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/86f6/live/201a33b0-58e1-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/179d/live/5435d1a0-6105-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/96B6/production/_122528583_gettyimages-1337935519.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0193/live/117a7180-5fc1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d833/live/17a247f0-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e942/live/7695aa30-5d9b-11f1-b199-9da46582c1b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2e92/live/027a03d0-5f71-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/a932/live/582c10f0-5b45-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/842b/live/d224de60-5e8c-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d4f9/live/27258ee0-5fdd-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/05af/live/aaabdc10-5678-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7455/live/ec186c30-653d-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e696/live/6c460b30-651e-11f1-ac28-17d6b833da1d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e7c8/live/bfcf35f0-5e62-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a390/live/8e93bd20-63ea-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8a70/live/2403c780-5971-11f1-8898-d9c0304099c7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/11f5/live/7dd81970-573a-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

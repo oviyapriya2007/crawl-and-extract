@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/travel/worlds-table
+TITLE      : BBC Travel | World's Table
+SCRAPED    : 2026-06-11T15:29:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (591 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+World’s Table10 winning pictures from the World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.The 14-course dinner redefining Zambian cuisineWhy Sri Lankans hand out free food to strangers on the side of the roadThe prized Chinese green tea that can cost $8,800 per kilogramGlobal ChefsDarjeeling Express and the force that is Asma KhanLondon's Darjeeling Express – the only all-female Indian kitchen in the world – is ground zero for Asma Khan, a champion of women's empowerment in a movement that is now global.See moreWhere 'leftovers' mean high-end mealsMassimo Bottura is one of the world's best chefs and his recent food projects bring elegant dining experiences to underserved communities – while reducing waste.Madhur Jaffrey: A true culinary iconCulinary legend Madhur Jaffrey celebrates the 50th anniversary of her seminal book, An Invitation to Indian Cooking, which put Indian food on tables around the world.The chef who created a culinary armyBefore chef José Andrés became famous for World Central Kitchen, he had already scaled the heights of his profession. His new cookbook celebrates the group's humanitarian impact.WatchWhy farm-to-table isn't just a 'trend' in AtlantaKnown as the 'city in a forest', Atlanta puts locally grown produce at the heart of its food culture.World's TableWhy Atlanta's culinary scene is getting food lovers excitedThe city's food scene is redefining southern hospitality with bold and unpretentious global flavours.World's TableSouth African Braai: What it is and why you should try itThe Braai tradition in South Africa is more than just a BBQ, it's a phenomenon that ties the nation together.World's TableThe evolution of London's oldest 'ocakbaşı' restaurantMangal 2, a fixture on the London food scene, is redefining Turkish cuisine in a city constantly evolving.World's TableWorld's first 'zero-waste' restaurant without a single binAs part of its mission, Silo uses a nose to tail and root to tip approach to cooking out of respect for nature.World's TableInto the wild: 'Everyman's right' to forage in FinlandForaging is one of Finland's favourite hobbies and an essential part of the culture.World's TableMore recipesThe recipe for a centuries-old Easter baba made with 96 eggsThe baba is often served at Easter in Poland, with the most extraordinary version – the muslin baba – made from a rich dough of flour, yeast, butter and quite a lot of egg yolks.A Korean feast that honours Buddha's birthEvery year, millions of people celebrate the founder of Buddhism's birth by enjoying free meals at temples.A time-honoured guacamole lookalikeKnown in Mexico as "fake guacamole", guacachile is a silky, delicious sauce made with just four ingredients – not including avocados. Can diners tell the difference?Greece's tasty 'Blue Zone' path to longevityIn The Ikaria Way, Greek American chef Diane Kochilas offers a roadmap for people who want to incorporate aspects of the Mediterranean island's "Blue Zone" diet into their lives.The hearty Welsh stew for St David's DayThe annual celebration to honour the patron Saint of Wales includes cawl, an easy and succulent lamb stew with potatoes and vegetables.A new Indian whisky championed by a kingGodawan whisky was created to help protect a critically endangered bird. It’s also championed by the king of the Jaisalmer royal family.A Chinese dumpling with an unexpected twistSurprising Super Bowl snacks with global flairA West African ode to a fiery chicken dishIs this curry's lighter cousin?A warming sweet for cold-flu seasonA new take on the beloved OreoA cake to celebrate Women's ChristmasThe chicken wings with a baffling nameA star-shaped bread for ChristmasA Roman way to celebrate Hanukkah
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n4dx0v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hgz193.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nk5lbl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hfkt2s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hd8wc5.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hgf174.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnd2q0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gwxkff.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jmn58d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hkwyyp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jsfx3l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0npyph6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gtfh1g.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n63mzn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gcj5s2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hv4zmn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nn9w20.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hm1sr6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hxznsy.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

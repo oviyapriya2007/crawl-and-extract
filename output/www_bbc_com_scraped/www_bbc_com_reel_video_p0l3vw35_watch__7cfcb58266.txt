@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/reel/video/p0l3vw35/watch
+TITLE      : Inside one of the world's most remote restaurants
+SCRAPED    : 2026-06-11T15:33:04
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (86 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Inside one of the world's most remote restaurants
+Wolfgat is a cottage restaurant in the small fishing village of Paternoster along South Africa's rugged west coast, just a two-hour drive from Cape Town. It won the title of the world's 'No. 1 Off-Map Destination' by the World Restaurant Awards in 2019. The restaurant offers a unique dining experience using a selection of hyper-local ingredients specific to the Western Cape and expertly executed by chef Kobus van der Merwe.
+Video by Enclave Films
+Commissioning Editor: Camelia Sadeghzadeh
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hhnc0t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0j8t9yk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n47jrs.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mdwb6l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw3t73.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mxhd64.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jd20ty.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n5r4gx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mdqd2m.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09gxwfq.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n0d4h5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

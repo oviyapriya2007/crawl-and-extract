@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/yoruba/topics/c95y3yrq0qvt
+TITLE      : Ẹgbẹ Hamas - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (435 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ìròyìn
+Wò
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Ẹgbẹ Hamas
+Ikọ̀ ọmọ ogun Isreali ṣekúpa olórí Hamas, Abu Karim
+7 Òkùdu 2026
+Israel rọ òjò àdó olóró lé Gaza lórí, èèyàn mọ́kànlá jáde láyé
+15 Èrèlè 2026
+Èèyàn tó lé ní 70,000 ni Israel ti pa ní Gaza – Hamas
+30 Bélú 2025
+1:06
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,06
+10 Òkùdu 2026
+Israel àti Hamas ti fẹnukò ní ìpele àkọ́kọ́ láti dáwọ́ ògun dúró -Trump
+9 Ọ̀wàrà 2025
+Israel yin àdó ikú mọ́ ikọ Hamas tó wà ní Doha, èèyàn mẹ́fà pàdánù ẹ̀mí
+10 Owewe 2025
+Agbébọn kọlu ibùdókọ̀ ní Jerusalem, ṣekúpa èèyàn mẹ́fà, mẹ́jọ farapa, lásìkò tí wọ́n ń lọ ibiṣẹ́
+9 Owewe 2025
+Ohun ti a mọ̀ nípa èròǹgbà Israel láti gba Gaza
+12 Ògún 2025
+Ǹjẹ́ Hamas yóò lè móríbọ́ nínú ogun Gaza?
+11 Ògún 2025
+Ìjíròrò láti dáwọ́ oogun dúró láàárín Israel àti Hamas tún gbérasọ
+30 Ẹrẹ̀nà 2025
+Ààrẹ́ Israel ní ìkọlù ṣẹ̀ṣẹ̀ bẹ̀rẹ̀ ni, bí èèyàn mẹ́tàlá míì ṣe kú lásìkò ìkọlù sí Gaza
+18 Ẹrẹ̀nà 2025
+Èèyàn 200,000 padà sí Gaza lẹ́yìn àdéhùn jógun-ó-mí láàrín Israel àti Hamas
+28 Sẹ́rẹ́ 2025
+Àwọn olùgbé Gaza ti ń padà sílé lẹ́yìn àdéhùn àlááfíà, àmọ́ àwókù ilé wọn ni wọ́n ń bá
+20 Sẹ́rẹ́ 2025
+Israel pa Yahya Sinwar, olórí ikọ̀ Hamas tó bẹ̀rẹ̀ ogun ní Gaza
+18 Ọ̀wàrà 2024
+2:22
+Fídíò,
+'Mo ṣì ń retí ọkọ mi lẹ́yìn ọdún kan tó ti wa ní àhámọ́'
+, Duration 2,22
+12 Ọ̀wàrà 2024
+A kò ní jẹ́ kí ogun ó mí títí a ó fi rẹ́yìn ikọ̀ Hamas – Natanyahu
+8 Ọ̀wàrà 2024
+Ọdún kan lẹ́yìn ìkọlù, Kibbutz Be'eri ṣì ń ṣòjòjò láti tẹ̀síwájú
+7 Ọ̀wàrà 2024
+'Bí ibòjì òkú pẹ̀lú sáàrè tó fọ́n káàkiri ìgboro ni Gaza rí'
+7 Ọ̀wàrà 2024
+Israel gba àwọn apá ibì kan ní Lebanon, ṣèkìlọ̀ fárá ìlú
+1 Ọ̀wàrà 2024
+Àwọn èèyàn n kú lọ́pọ́ ni Lebanon, bi Isreali ṣe n ju àdó olóró kiri
+30 Owewe 2024
+Ta ni olórí Hamas tuntun Yahya Sinwar tí wọ́n ṣẹ̀ṣẹ̀ yàn?
+7 Ògún 2024
+Ta ni Ismail Haniyeh, olórí ẹgbẹ́ Hamas ní Palestine tí àdó olóró Israel ṣekúpa
+31 Agẹmo 2024
+Àdó olóró Israel pa èèyàn mẹ́rìndínlógun nílé ẹ̀kọ́ Gaza
+7 Agẹmo 2024
+Àjọ ìṣọ̀kan àgbáyé fi orúkọ Israel àti Hamas sínú "ìwé orúkọ àwọn ẹlẹ́sín àti ẹlẹ́lẹ́yà” fún títẹ ẹ̀tọ́ ọmọdé lójú mọ́lẹ̀
+26 Òkùdu 2024
+Page
+1
+nínú
+3
+1
+2
+3
+Tókàn
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/175e/live/dec8cff0-3c74-11ef-bdc5-41d7421c2adf.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a30/live/625438e0-cdca-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c086/live/b9c67460-73ae-11f0-8071-1788c7e8ae0e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6c9/live/81ff2e30-8da5-11f0-bcbf-f3fb3e8bb0a7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b189/live/cd3c09f0-8260-11ef-83dd-fbf1b9732cf0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/591c/live/baad6a80-6257-11f1-be00-fb33099ec41d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b26c/live/50d40cf0-54b6-11ef-b39c-e325fe012747.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b584/live/1ed15640-7f0e-11ef-b2a5-23acf68c1074.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e2c/live/e2d4e820-8c9e-11ef-8936-1185f9e7d044.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe27/live/3a19cb70-6e0b-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/afae/live/cd215870-d743-11ef-94cb-5f844ceb9e30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/815b/live/29d230f0-0a6d-11f1-b7e1-afb6d0884c18.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/55e4/live/733bd350-8cc2-11f0-b391-6936825093bd.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f81/live/32c380e0-853c-11ef-83dd-fbf1b9732cf0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b79/live/88674c10-04b8-11f0-88b7-5556e7b55c5e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f64f/live/998b3b00-32db-11ef-9af2-d71cdccb00ef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a840/live/d71fd7e0-dcbe-11ef-acb2-1dbb5774fe31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff2d/live/1c83f1b0-a4f4-11f0-8e74-1f6664d312e9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c621/live/e090af80-88a3-11ef-b6b0-c9af5f7f16e4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/235f/live/0f955130-0d3f-11f0-b234-07dc7691c360.jpg.webp
+  ... and 5 more

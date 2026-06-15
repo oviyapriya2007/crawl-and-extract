@@ -1,0 +1,119 @@
+URL        : https://www.bbc.com/zhongwen/topics/c1ez1k4emn0t/simp
+TITLE      : 英国 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (86 words, 84 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+目前页面,
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+目前页面,
+英国
+财经
+英国
+香港“在家分娩”父母跨国虐儿疑云：我们目前所知多少
+2026年6月4日
+英国军情五处警告：中国间谍正利用招募网站锁定政府工作人员
+2026年6月4日
+美英澳三国防长宣布共同研发无人潜航器
+2026年5月31日
+英国政府通信总部称：近50万名俄罗斯士兵在乌克兰战争中阵亡
+2026年5月28日
+极端高温已在春季来袭，为什么气温纪录屡被大幅刷新？
+2026年5月27日
+《007：黎明曙光》游戏新作揭示詹士邦脆弱一面
+2026年5月25日
+《臺湾漫游录》夺布克文学奖：杨双子笔下的台湾美食与殖民记忆
+2026年5月21日
+科学家如何反击占领城市下水道的“脂肪山”
+2026年5月18日
+2026欧洲歌唱大赛：保加利亚夺冠，英国垫底
+2026年5月17日
+各国如何应对汉他病毒？
+2026年5月12日
+大卫·艾登堡爵士百岁：BBC纪录片宗师如何塑造了“绿色好莱坞”
+2026年5月11日
+基尔·斯塔默英国首相地位岌岌可危 工党权力争夺战的七个可能
+2026年5月11日
+英国首相基尔·斯塔默的领导地位正面临严重威胁吗？
+2026年5月10日
+当英国人向你说“Sorry”，背后的六种真实意思
+2026年5月10日
+英国地方选举工党惨败，首相基尔·斯塔默受逼宫压力坚拒辞职
+2026年5月9日
+伦敦香港经贸办案：卫志梁、袁松彪为中国情报部门工作，违反英国国安法罪成
+2026年5月7日
+机器人互相厮杀时代来临？乌克兰战场预告令人不安的未来战争
+2026年5月7日
+吴宜泽世锦赛夺冠背后：家人的牺牲成就其冠军之路
+2026年5月6日
+“房间里的大象”——欧洲各国谋求团结，但特朗普“阴霾不散”
+2026年5月5日
+吴宜泽斯诺克世锦赛夺冠，中国选手连续两年问鼎
+2026年5月5日
+这11种癌症在年轻人中增加，科学家首次找到原因线索
+2026年4月30日
+英王查尔斯三世访美：向美国国会发表历史性演说的五大要点
+2026年4月29日
+英王查理斯三世赴美展开国事访问，料将声言捍卫“民主价值”
+2026年4月28日
+“非凡的时间胶囊”：走进有750年历史的英国牛津大学中世纪图书馆
+2026年4月27日
+Page
+1
+的
+40
+1
+2
+3
+4
+5
+6
+7
+40
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a4f/live/50e5f220-5195-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9c1/live/321b5880-4a2e-11f1-91d3-69962f9a0625.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3f1/live/15103300-4394-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1399/live/708eb230-42c0-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ae9/live/3a2a5700-5038-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e72/live/eee78690-4845-11f1-a408-2f3a24e8f02d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8bcd/live/a4f544d0-4cf2-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d94c/live/5be09b90-480c-11f1-940e-3ffd566da2b5.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.c1ez1k4emn0t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1ez1k4emn0t]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E8%8B%B1%E5%9B%BD]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9621/live/745b6a00-4d26-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/908f/live/0f83b2e0-5924-11f1-8da3-3d26e0ea35c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/506b/live/e9b68ba0-5f90-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a07/live/cf567a30-47e5-11f1-90a4-8bc868c5f3bc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5922/live/40585c40-4d49-11f1-8d15-c7bc28bbe41c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e28d/live/18ba3e10-442a-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7922/live/32a2c2c0-41f0-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b20/live/bde74470-4acc-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/596e/live/a3fd37d0-4c03-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eeb0/live/4c463660-4ab2-11f1-abbe-696bdf3a3d1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9df/live/46511960-5f92-11f1-b682-cf91850925ea.jpg.webp
+  ... and 5 more

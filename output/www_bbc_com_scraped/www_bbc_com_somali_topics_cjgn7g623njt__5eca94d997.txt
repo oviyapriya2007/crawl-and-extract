@@ -1,0 +1,93 @@
+URL        : https://www.bbc.com/somali/topics/cjgn7g623njt
+TITLE      : Aljeeriya - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (303 words, 59 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Aljeeriya
+Maxaa sababay inuu xumaado xiriirka Imaaraadka Carabta ee Soomaaliya iyo qaar ka mid ah dalalka Carabta?
+7 Maajo 2026
+'Waxaan ahaa qofkii u dambeeyay ee la hadlay walaalkeey intii aan la waayin' - Tahriibka Soomaalida
+18 Luulyo 2025
+Maxuu salka ku hayaa iska hor imaadka cirka isku shareeray ee Aljeeriya iyo Faransiiska
+17 Abriil 2025
+Nin ku qeylinayay "Allahu Akbar" oo weerar toorreey loo adeegsaday ka geystay Faransiiska
+23 Febraayo 2025
+Qisada haweeneyda killideeda ugu 'deeqday' ninkeeda iyo abaal gudka mucjisada ah ee uu siiyay
+18 Nofembar 2023
+Hooyo ku oysay arooska wiilkeeda oo heshay jawaab lama filaan ah
+12 Oktoobar 2022
+Dumarka Aljeeriya iyo saliid-caddayda maxaa kala haysta
+29 Maarso 2022
+Yurub oo u sahan tagtay gaaska Aljeeriya, ma dabooli karaa baahideeda?
+28 Febraayo 2022
+Taariikhda hogaamiyihii ugu mudada dheeraa Aljeeriya ee geeriyooday
+19 Sebtembar 2021
+Askarigii hore ee madaxweynaha noqday haddana maxbuuska noqday
+5 Sebtembar 2021
+10 waddan oo dhaqaalahooda ugu badan ku bixiya inay hub soo iibsadaan
+27 Agoosto 2021
+Ciyaartooy carab ah oo diiday in uu ka hortago ciyaartooy kale oo u dhashay Israa'iil
+24 Luulyo 2021
+Hubkii ugu horeeyay ee Niyuukleer ee Afrika lagu isticmaalay oo uu buuq ka taaganyahay
+27 Abriil 2021
+Dumarkii ka muddaharaadsanaa kufsiga iyo dilka
+9 Oktoobar 2020
+Gabadha kufsigeeda uu gilgilay waddan ka tirsan Carabta
+6 Oktoobar 2020
+Doorashada Aljeeriya: Kumannaan qof oo ka qeybqaatay dibadbax ka dhacay Aljeris
+13 Disembar 2019
+Dowladda Aljeeriya oo xirtay laba ra'iisul wasaare oo hore
+11 Disembar 2019
+Wiil si la yaab leh u badbaadiyay ilmo yar oo meel kasoo dhacay
+28 Juunyo 2019
+Carabta ma dhabarka ayay u jeedinayaan diinta?
+25 Juunyo 2019
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb64/live/7a51c1c0-84a6-11ee-82d0-c92f0cf2b2e0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12793/production/_110076657_mediaitem110075224.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16ED0/production/_123940939_2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1721B/production/_118174749_gettyimages-106506783.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfcc/live/79d422b0-1aaf-11f0-937a-b7563ef6ccc0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a7e/live/41d6c770-498b-11ed-9ae9-959994b8a64c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/129A5/production/_107579167_ilmoyar.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/F8C6/production/_107368636_index_promo_976-nc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16EE7/production/_114772939_2002fa90-1df4-40c5-a64e-43bf8a312660.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/B5DA/production/_101145564_gettyimages-951026190.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e605/live/5490ea70-49ce-11f1-af87-c3c5d576107f.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cjgn7g623njt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acjgn7g623njt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Aljeeriya]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/145F1/production/_110114438_algeriacrowd976.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/11021/production/_123456696_57c96fe3-8893-49a1-857b-51566d33759b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4fa3/live/c0fc48c0-63f2-11f0-af20-030418be2ca5.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/150CE/production/_117822268_bouteflikagettyalgericallocalelections2017.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/128DB/production/_119559957_2bff7083-8b2c-4989-9f50-62944be3abd0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4011/live/a3cf6740-f1e8-11ef-896e-d7e7fb1719a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7D77/production/_120391123_95d1fe4a-6962-4fdb-a74c-51218c5f344b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8B61/production/_114818653_mediaitem114818652.jpg.webp

@@ -1,0 +1,71 @@
+URL        : https://www.bbc.com/mundo/institucional-51359666
+TITLE      : Cómo está trabajando la BBC para fortalecer la confianza y la transparencia en los sitios de noticias en internet - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1245 words, 42 lines)
+MEDIA      : 12 images, 1 pdfs
+────────────────────────────────────────────────────────────
+
+Cómo está trabajando la BBC para fortalecer la confianza y la transparencia en los sitios de noticias en internet
+La BBC es reconocida por las audiencias en Reino Unido y en todo el mundo como un proveedor de noticias en el que puedes confiar. Nuestro sitio web, igual que nuestros servicios de radio y TV, se esfuerzan por un periodismo preciso, imparcial, independiente y justo.
+Nuestros valores editoriales dicen: "La confianza que nuestra audiencia tiene en nuestro contenido es la base de todo lo que hacemos. Somos independientes, imparciales y honestos. Estamos comprometidos a lograr los estándares más altos de precisión e imparcialidad y nos esforzamos para evitar cualquier información que sea confusa o engañosa".
+"Nuestro compromiso con la imparcialidad está en el centro de esa relación de confianza. En toda nuestra producción tratamos de reflejar una gama completa de opiniones y de analizar los hechos relevantes de forma justa y con una mente abierta".
+Sabemos que identificar el periodismo confiable en internet puede ser compleja y que la audiencia quiere entender mejor cómo se produce el periodismo de la BBC.
+Por estas razones, estamos realizando mayores esfuerzos para explicar qué tipo de información estás leyendo o mirando en nuestro sitio web, de quién y de dónde proviene, y cómo fue generada. Al hacerlo, podemos ayudarte a juzgar por ti mismo por qué puedes confiar en BBC News.
+También estamos asegurándonos de que estos indicadores de periodismo confiable sean "legibles por máquinas", lo que quiere decir que pueden ser recogidos por motores de búsqueda y plataformas de redes sociales, para que estos también puedan identificar mejor las fuentes de información confiables.
+Mejores prácticas
+Desde hace mucho tiempo, la BBC tiene sus propias Guías Editoriales que se aplican a todo nuestro contenido y establecen los estándares que se esperan de nuestros periodistas.
+Para que puedas ver con facilidad cómo las guías de la BBC se usan en nuestra sala de redacción, enumeramos a continuación las secciones relevantes.
+Declaración de misión: la misión de la BBC es actuar en pos del interés público, servir a todas las audiencias con la provisión de una producción imparcial, de alta calidad y distintiva y con servicios que informen, eduquen y entretengan. Todos los detalles están en el Acta Constitutiva de la BBC.
+Estructura de propiedad, financiamiento y subvenciones: somos independientes de intereses y acuerdos externos que puedan socavar nuestra integridad editorial. Nuestra audiencia debe poder confiar en que nuestras decisiones no están influenciadas por intereses externos, presiones políticas y comerciales o cualquier interés personal. Conoce más sobre cómo se financia BBC News, en Reino Unido e internacionalmente, en la sección de independencia de la BBC en el Acta Constitutiva de la BBC .
+Fecha de fundación: La BBC fue fundada el 18 de octubre de 1922. Lee más sobre la historia de la BBC.
+Política de ética: Las Guías Editoriales de la BBC subrayan los valores y prácticas editoriales a los debe adherir nuestra producción.
+Política de Diversidad: Lee sobre el compromiso de BBC News a la diversidad en el Acta Constitutiva de la BBC.
+Informe sobre Diversidad del Personal: Conoce cómo está trabajando BBC News para incrementar la diversidad en el Reporte sobre Información de Igualdad.
+Correcciones: La BBC está comprometida a lograr la debida precisión.
+Nuestra producción debe estar bien investigada, basada en evidencia sólida, totalmente probada y presentada en lenguaje claro y preciso. Debemos ser honestos y transparentes acerca de lo que no sabemos y evitar especulación infundada. Los datos, hechos y citas que no pueden ser corroborados deben estar claramente atribuidos.
+Si cometemos errores los reconocemos abiertamente y alentamos una cultura de disposición a aprender de ellos.
+Si un artículo se edita después de su publicación para corregir una imprecisión, añadimos una nota al final del texto para indicar al lector que ha habido una enmienda o corrección con la fecha de ese cambio. Si hay un pequeño error en una historia que no altera su significado editorial (por ejemplo faltas de ortografía), la corrección se hace sin una nota adicional.
+A menos que el contenido esté específicamente disponible sólo por un período limitado, existe la presunción de que el material publicado en línea formará parte de un archivo permanentemente accesible y normalmente no será retirado. Las circunstancias excepcionales pueden incluir razones legales, riesgos de seguridad personal o un seria infracción de los estándares editoriales que no puede ser rectificada excepto con el retiro del material.
+Verificación/Estándares de Revisión de Datos: La política de precisión y verificación está delineada en las Guías Editoriales sobre Precisión.
+Fuentes Anónimas: La política de la BBC y guías sobre el uso de fuentes anónimas está detallada en las Guías Editoriales.
+Valoración Factible: El procedimiento de quejas a la BBC está delineado en el Marco de Quejas de la BBC.
+Liderazgo: Conoce al equipo de ejecutivos sénior que dirigen la división de noticias: Junta Directiva de BBC News.
+EXPERIENCIA PERIODÍSTICA
+Los artículos de BBC News basados en reportajes originales llevan firma de autor, igual que a menudo se hace con los artículos de periodistas que tienen una especialidad.
+Las historias de noticias generales, que tienden a combinar información de una variedad de fuentes, incluidas agencias de noticias, recopilación de noticias de la BBC y material transmitido por la BBC, o que ha sido producido por varios miembros del personal durante el curso del día, no necesariamente llevan firma de autor.
+TIPO DE TRABAJO
+BBC News distingue entre reportaje basado en hechos y opinión. Utilizamos etiquetas en seis categorías:
+- Noticias - Periodismo basado en hechos, ya sea observado y verificado directamente por el reportero, o reporteado y verificado desde fuentes informadas.
+- Análisis - Producción principalmente basada en conocimiento especializado de un autor, ya sea periodista de la BBC o experto externo, para ayudarte a entender temas de actualidad complejos y tendencias.
+- Pregúntale a la Audiencia - Contenido creado principalmente para provocar una respuesta directa de la audiencia.
+- Explicación - Contenido que ofrece una explicación basada en hechos de las causas o contexto detrás de la noticia.
+- Opinión - BBC News es imparcial y no ofrece opiniones pero en ocasiones publicamos expresiones de opiniones personales de expertos externos, para proponer ideas y presentar conclusiones basadas en la interpretación del autor de hechos y datos.
+- Crítica - Contenido basado en una valoración crítica de un evento, una obra de arte, etc., que contiene una opinión de primera mano.
+CITAS Y REFERENCIAS
+Nuestra producción, según corresponda a su tema y su naturaleza, debe estar bien investigada, basada en evidencia sólida, totalmente probada y presentada en lenguaje claro y preciso. Nos esforzamos a ser honestos y transparentes sobre lo que no sabemos y evitar la especulación.
+Cuando BBC News depende de una sola fuente para un aspecto clave de su cobertura, acreditamos la fuente, siempre que sea posible. A menudo establecemos vínculos a informes oficiales, series de estadísticas y otras fuentes de información, para permitirte que juzgues por ti mismo la información subyacente que estamos reporteando.
+Siempre que sea apropiado, también ofrecemos vínculos a sitios web de terceros que ofrezcan información adicional, material de investigación o comentarios informados.
+METODOLOGÍA
+Para las trabajos de profundidad, como investigaciones complejas o proyectos de periodismo de datos, te ayudaremos a entender cómo realizamos el trabajo mostrándote los datos subyacentes y revelando cualquier advertencia, suposición u otro marco metodológico utilizado, por ejemplo, el diseño del estudio, el tamaño de la muestra, la representatividad, margen de error; como fueron recogidos los datos, relevancia geográfica y tiempos.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.institutional.story.51359666.page&amp;x1=[urn%3Abbc%3Acps%3Acurie%3Aasset%3Ab222ae91-2f42-0946-be36-f6399ac395f4]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[C%C3%B3mo%2520est%C3%A1%2520trabajando%2520la%2520BBC%2520para%2520fortalecer%2520la%2520confianza%2520y%2520la%2520transparencia%2520en%2520los%2520sitios%2520de%2520noticias%2520en%2520internet%2520-%2520BBC%2520News%2520Mundo]&amp;x11=[2020-03-24T12%3A38%3A58.000Z]&amp;x12=[2020-03-24T12%3A38%3A58.000Z]&amp;x16=[WS%20-%20Give%20me%20perspective]&amp;x17=[Explainer]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+
+[PDFS]
+  https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/577829/57964_CM_9365_Charter_Accessible.pdf

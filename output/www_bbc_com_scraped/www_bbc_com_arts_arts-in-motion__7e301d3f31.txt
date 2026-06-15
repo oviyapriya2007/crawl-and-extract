@@ -1,0 +1,88 @@
+URL        : https://www.bbc.com/arts/arts-in-motion
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:28:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (497 words, 50 lines)
+MEDIA      : 69 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+In a pioneering new collaboration, the BBC, in partnership with Rolex, will use its unparalleled reach to bring the best arts and culture to audiences worldwide. Rolex's long-standing commitment to the arts, through its Perpetual Arts Initiative, is coupled with the BBC's storytelling heritage to support and promote artistic excellence and the transmission of artistic knowledge. This is Arts in Motion, a long-term joint project to enable and highlight creative ambition on a global scale.
+Cecilia Bartoli: A voice that defies time
+Cecilia Bartoli has spent 40 years at the pinnacle of classical music, a feat few artists ever achieve.
+6 days agoExplore More
+What it really takes to make a film from scratch
+NFTS: Inside one of the world's most elite film schools
+Marina Abramović is done with the past
+Karl Ove Knausgård: The writer who broke the rules
+Cecilia Bartoli: See the magic of Opera's 'last diva'
+The daring dance collective rewriting the rules of ballet
+'Architecture is about allowing the extraordinary to happen'
+Inside the school teaching students to slow down and observe
+Es Devlin's powerful art invites a closer look at strangers
+Nothing brings more freedom than filmmaking, Jia Zhang-Ke says
+Elif Shafak says her writing style is 'a little bit drunk'
+Architects unveil future of design at Venice Biennale 2025
+Brian Cox on why you should keep your inner child alive
+‘I really do not want to practise’
+Watch a sensational performance of Nessun Dorma
+The Paris Opera wants you to 'feel first, understand later'
+Yannick Nézet-Séguin: Mozart reveals everything
+A new golden era for opera begins at the Met
+'I can't believe anyone can dislike classical music'
+Brian Cox on the hard truth about acting
+Yannick Nézet-Séguin: From child prodigy to modern maestro
+Sinfonía por el Perú: Changing lives through music
+Steven Isserlis: 'I want to be a voice in their heads'
+'Keep going, keep going, keep going'
+Why Yinka Shonibare doesn't believe in tearing down statues
+Teatro alla Scala: See the magic and mystery of opera
+Step inside Hollywood's ultimate time capsule
+Steven Isserlis on why you're more musical than you think
+Hew Locke on why art is important in a fractious world
+Benjamin Bernheim reveals the secret to captivating crowds
+Inside the studio of Britain's most celebrated sculptor
+Whitney White on how Shakespeare still resonates today
+Antony Gormley on how play can unleash your creativity
+See behind the scenes of artist Alvaro Barrington's studio
+Inside one of the world's biggest classical music festivals
+A look behind the scenes at London's Royal Drawing School
+Explore Anoushka Shankar's genre-defying style
+An acting masterclass with Succession's Brian Cox
+A legend of contemporary art reveals his inspiration
+Architecture
+Music
+Arts in Motion
+Arts in Motion takes viewers inside the creative world of today’s most compelling artists, revealing the inspirations, challenges, and stories behind their work.
+Lina Ghotmeh on crafting the future from the past
+Architect Lina Ghotmeh brings her vision to an ambitious project, redesigning the British Museum's Western Range.
+16 January 2026
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ly1nyt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nkntpk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nkndg9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mgn9d8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mpqblz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kq87fw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mk3x8f.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kx7d04.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kkthx8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kcbhkg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k6zzsm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nkp6d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nkp6m3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0lyfpnw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nknt46.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0lyfkqh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ks7hq1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nkng6m.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lc35zp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nkndxr.jpg.webp
+  ... and 49 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

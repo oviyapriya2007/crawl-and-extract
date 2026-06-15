@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/news/topics/cywd23g0q41t
+TITLE      : Canada - BBC News
+SCRAPED    : 2026-06-11T13:52:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (40 words, 3 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Three Brits admit killing restaurant owner in Canada after 'unpaid bill' row
+Canadian police confirmed Robert Evans Jr pleaded guilty to the manslaughter of Sharif Rahman, while his father and uncle admitted being accessories to the crime.
+5 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/51ae/live/32c11cf0-5ffc-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d405/live/d3988c30-61b9-11f1-bd2b-bf85d34aede9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/75e8/live/56843df0-6193-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b68a/live/69dee600-618b-11f1-ac09-0de563e16e87.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e921/live/097d1100-6501-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4f73/live/2353fb60-5d96-11f1-b199-9da46582c1b0.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3b2a/live/f8ece660-52a2-11f0-a2ff-17a82c2e8bc4.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

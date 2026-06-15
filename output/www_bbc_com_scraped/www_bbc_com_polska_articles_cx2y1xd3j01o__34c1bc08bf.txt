@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/polska/articles/cx2y1xd3j01o
+TITLE      : Przestawiono Zegar Zagłady: nigdy nie byliśmy tak blisko północy - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:40
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : medium (131 words, 7 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+'Każda sekunda się liczy': Zegar Zagłady najbliżej północy w historii
+Zegar Zagłady (ang. Doomsday Clock) - symboliczny czasomierz wskazujący, jak bliskie jest zniszczenie ludzkości - przestawiono o cztery sekundy do przodu na 85 sekund do północy, najbliżej w dziejach do katastrofy.
+W zeszłym roku zegar, ustawiany przez organizację Bulletin of the Atomic Scientists, wskazywał 89 sekund do północy. Rok wcześniej było to 90 sekund.
+,,Każda sekunda się liczy, a czas nam się kończy," ostrzegła Alexandra Bell, prezeska Bulletin of the Atomic Scientists - organizacji non-profit z siedzibą w Chicago.
+Zegar Zagłady stworzono w 1947 roku, podczas zimnej wojny, gdy rozpoczynał się wyścig zbrojeń nuklearnych między USA a Związkiem Radzieckim.
+Ten tekst został napisany i sprawdzony przez dziennikarzy BBC. Przy tłumaczeniu zostały użyte narzędzia AI, jako część projektu pilotażowego.
+Edycja: Joanna Kozłowska
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f065/live/759a0710-ebd7-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81c6/live/787d83b0-59cf-11f1-94f3-bd26b0dff349.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.cx2y1xd3j01o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acx2y1xd3j01o]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Przestawiono%2520Zegar%2520Zag%C5%82ady%3A%2520nigdy%2520nie%2520byli%C5%9Bmy%2520tak%2520blisko%2520p%C3%B3%C5%82nocy]&amp;x11=[2026-01-28T10%3A34%3A13.967Z]&amp;x12=[2026-01-28T10%3A34%3A13.967Z]&amp;x13=[Science~Nuclear%2Bweapons~Technology~Artificial%2Bintelligence~United%2BStates~Scientist~Climate%2Bchange]&amp;x14=[0f469e6a-d4a6-46f2-b727-2bd039cb6b53~16161b86-757f-4539-80a4-05e76681bcc0~31684f19-84d6-41f6-b033-7ae08098572a~6a57de69-8b35-4777-9a42-621da0e39310~82857f8e-8134-462a-bb32-b7b14f4eab75~df578a3d-a8eb-4fbc-84b2-fd2b9094ae39~e6369e45-f838-49cc-b5ac-857ed182e549]&amp;x17=[Science~Nuclear%2Bweapons~Technology~Artificial%2Bintelligence~United%2BStates~Scientist~Climate%2Bchange]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b785/live/58390b40-034b-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1400/live/0cdc7700-fbb6-11f0-a422-4ba8a094a8fa.jpg.webp

@@ -1,0 +1,48 @@
+URL        : https://www.bbc.com/yoruba/articles/c78q2nldw64o
+TITLE      : INEC àti DSS bẹ̀rẹ̀ ìwádìí lẹ́yìn tí àlàyé nípa olùdìbò lu síta lórí ayélujára - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (400 words, 13 lines)
+MEDIA      : 30 images
+────────────────────────────────────────────────────────────
+
+INEC àti DSS bẹ̀rẹ̀ ìwádìí lẹ́yìn tí àlàyé nípa olùdìbò lu síta lórí ayélujára
+Ajọ to n ri si eto idibo ni Naijiria, INEC ti sọ pe oun to bẹrẹ iwadii bi alaye nipa oludibo kan ṣe lu sita lati oju opo ayelujara oun.
+Ninu atẹjade kan lọjọ Iṣẹgun, INEC sọ pe oun gbe igbesẹ yii lẹyin ti iroyin nipa oloṣelu kan to tun jẹ gbajugbaja oṣere tiata, Emeke Ike, lu sita loju opo Continuous Voter Registration (CVR) ajọ naa.
+Ṣaaju ni Emeka Ike ti kọkọ dunkoko pe oun yoo pe Lere Olayinka, to jẹ agbẹnusọ minisita fun FCT, Nyesom Wike lẹjọ lẹyin ti alaye nipa oun lu jade lori ẹrọ INEC, eyii ti Olayinka fi soju opo X rẹ.
+Oṣere tiata naa lo dije fun ipo ile igbimọ aṣojuṣofin fun ẹkun AMAC/Bwari labẹ asia ẹgbẹ NDC.
+Ọrọ kan Lere Olayinka lẹyin to gbe ohun to jọ alaye nipa Ike sita loju opo X rẹ, eyii ti igbagbọ wa pe o mu loju opo ayelujara INEC bo tilẹ jẹ pe ko yẹ ko ni anfani lati ri alaye ọhun.
+Loju opo X Olayinka to fi alaye naa si ni alaye nipa nọmba iforukọsilẹ Ike wa, to fi mọ awọn alaye mii bii nọmba idanimọ idibo rẹ, aworan rẹ, orukọ ati ọjọ to fi orukọ silẹ, eyi to n ṣafihan pe oju opo ayelujara INEC lo ti ri alaye ọhun.
+INEC ati DSS bẹrẹ iwadii
+Ninu atẹjade ti ẹni to ṣoju INEC, Mohammed Haruna, fi sita, o sọ pe pe INEC ko fi ọrọ naa ṣere rara.
+INEC sọ pe ni itẹsiwaju ifọrukosilẹ awọn oludibo, wọn fun awọn to n ṣiṣẹ iforukọsilẹ naa lanfani lati ri awọn iroyin kan nipa awọn ti wọn n fi orukọ wọn silẹ amọ awọn oṣiṣẹ naa ko ni lanfani naa si alaye naa mọ lẹyin ti eto iforukọsilẹ ọhun ba ti pari.
+Wọn ni iwadii yajoyajo ti awọn ṣe ti fun wọn lanfani lati mọ ẹni to wọ oju opo naa lati mu iroyin nipa Emeka Ike to lu sita.
+INEC tẹsiwaju pe "Gẹgẹ bo ṣe eyẹ, a ti fi ọrọ wa awọn oṣiṣẹ wa ti ọrọ kan lẹnuwo, bẹẹ ni gbogbo awọn ẹka ti ọrọ kan n fọwọsowọpọ lori iwadii ti a n ṣe."
+Ninu alaye rẹ, INEC ni ajọ ọtẹlẹmuyẹ DSS naa ti bẹrẹ iwadii tirẹ lori ọrọ ọhun, oun si ti ṣeleri lati fọwọsọwọpọ pẹlu DSS lori iwadii rẹ to n ṣe.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3f66/live/eface7b0-60d6-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6169/live/a6127f30-655d-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1dcf/live/36b29d60-5e86-11f1-82d1-3f140356d043.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ed68/live/43961290-5e96-11f1-926a-77cd300adf90.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8914/live/68a63d40-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1d0c/live/35249d90-5f3a-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  ... and 10 more

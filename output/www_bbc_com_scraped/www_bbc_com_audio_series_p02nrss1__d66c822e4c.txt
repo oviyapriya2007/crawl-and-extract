@@ -1,0 +1,49 @@
+URL        : https://www.bbc.com/audio/series/p02nrss1
+TITLE      : BBC Audio | More or Less
+SCRAPED    : 2026-06-11T13:55:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (161 words, 23 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+More or Less
+Tim Harford explains the numbers and statistics in the news and in life.
+Episodes (790 available)
+Tim Harford investigates migrants and jobs, VAT and private schools, and a hard maths exam
+29 mins
+Looking into the numbers behind claims of attacks on churches
+9 mins
+Tim Harford investigates migration and housing, Welsh literacy, and bond market drama
+29 mins
+The data race to find out how fast Ebola is spreading
+9 mins
+Tim Harford explores healthy life expectancy, HS2 costs, VAT cuts and his marathon time
+29 mins
+We investigate if loneliness is increasing at epidemic rates
+9 mins
+Asylum seekers, nuclear power plants and fish, Sir David Attenborough and blue tit chicks
+28 mins
+How a 23-year-old mathematician used AI to crack an unsolved maths problem
+9 mins
+Vaping vs smoking: how the evidence on cancer and other health risks compare
+9 mins
+How a stat about cows and water is not all it seems
+9 mins
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np2hf1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lgb4qd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqdf2m.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlhny8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk4sjk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhtjsx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmy6qz.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lgh95t.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

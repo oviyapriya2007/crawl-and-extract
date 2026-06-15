@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/technology/tech-now
+TITLE      : Tech Now | BBC Technology
+SCRAPED    : 2026-06-11T15:26:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (43 words, 3 lines)
+MEDIA      : 25 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Tech Now visits Fifa's headquarters in Zurich to find out how AI-powered balls and smart tracking are transforming football.
+6 days agoTech Now visits Fifa's headquarters in Zurich to find out how AI-powered balls and smart tracking are transforming football.
+6 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhs7xd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n09hk5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw1102.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mmh11p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mn7wsc.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2btf0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nb89rn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mzhq8v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xck0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mn7wyn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mp4yzm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njx5yg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xht8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xk7n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mp4sc3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7sbcl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mn5361.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2bmcb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ncmyvk.jpg.webp
+  ... and 5 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

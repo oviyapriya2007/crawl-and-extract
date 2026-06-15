@@ -1,0 +1,71 @@
+URL        : https://www.bbc.com/news/articles/cvgzrr2jkg2o
+TITLE      : Aberdeen South by-election: What next for oil and gas?
+SCRAPED    : 2026-06-11T15:18:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (964 words, 43 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Will Aberdeen's energy future decide the by-election?
+As the ships at Aberdeen Harbour come and go, they pass a memorial to 103 deep sea divers who lost their lives working in the North Sea.
+That's where we met James, who was cleaning the bronze figure.
+A former diver himself, he was actually the model for the statue. His career saw him descend to depths of over 200 metres, sometimes carrying explosives, to carry out pipeline repairs.
+It was a dangerous job which he concedes could "bite you" if you were not careful.
+And he's keen to reflect on the significance of oil and gas, an industry he says is "massively important" to this part of the world.
+Perhaps that's why it seems to be the terrain on which a looming by-election is being fought.
+Voters in Aberdeen South will head to the polls on 18 June.
+It's one of three by-elections that day. There's one in nearby Arbroath and Broughty Ferry and another in Makerfield, Greater Manchester.
+That final contest could have big political ramifications, with Andy Burnham trying to get into Westminster to rock the Labour Party boat.
+But we shouldn't underplay the importance of Aberdeen South.
+It's at the heart of the debate around the UK's energy future. A fact emphasised when the UK government chose the city as the home of GB Energy, the fledgling publicly-owned energy company.
+Despite Labour's intervention here, this seat, which is up for grabs after the SNP's former Westminster leader Stephen Flynn made the switch to Holyrood, is likely to play out as a fight between the Conservatives and the SNP.
+And candidates from both parties are insisting they are best placed to push forward Aberdeen's energy potential, whether in renewables or oil and gas.
+But there are voices in both parties who think their own side has been getting the debate wrong.
+Geoff Aberdein used to be Alex Salmond's top advisor - he was chief of staff to the former first minister of Scotland.
+These days he's an energy consultant, advising both oil and gas and renewables companies.
+He's keen to stress he's fully behind renewables. But he believes oil and gas need to be maintained to oversee the transition to different types of energy.
+And he's furious that the SNP government under Nicola Sturgeon adopted an "assumption against" new oil and gas drilling.
+He accuses the party of "going with the latest fad" when they made that policy shift.
+"I just can't believe any leader of a national party of Scotland would take that decision," he says, branding it a "completely misguided" call that cost thousands of Scottish jobs.
+We're still waiting on the Scottish government to outline its current energy strategy. That's been overdue for some time.
+Energy policy is reserved to the UK government, but there's an expectation that Scottish ministers state clearly their position on the North Sea.
+They want more devolution in this area, after all.
+Aberdein says he detects a little bit more positivity on oil and gas from the current SNP leadership and he's calling on them to make clear they'll support the industry as transition to renewables takes place.
+John Swinney recently said that proposed projects "must take into account the need for energy security for households and businesses in Scotland", suggesting he's becoming more sympathetic to Aberdein's position.
+Aberdein thinks more positivity on oil and gas can secure the SNP victory in this by-election, but warns "the Tories are really smelling blood".
+When it comes to messaging in this area, not everyone is on the same page inside the Scottish Conservatives.
+They characterise this by-election as a "referendum" on oil and gas. And UK party leader Kemi Badenoch has pledged to "get Britain drilling".
+It's not quite Donald Trump's "drill, baby, drill", but it sits uneasily as a slogan for some.
+Maurice Golden is a former Conservative MSP who represented the north-east of Scotland until the recent election, when he stood down from Holyrood.
+Golden was always a bit of a "green" Tory, and he finds some of his party's slogans "deeply concerning" on this topic.
+He worries it's "bordering on jingoism and Trump-esque language" and shows the Conservatives are looking to "mimic Reform" in moving away from net zero.
+He thinks the Conservatives previously led the way when it came to the environment and would like to see them go back in this direction.
+After all, this is the party that introduced the energy profits levy, often called the "windfall tax".
+All the discussions we've had so far have been about balancing carbon industries with renewables, but some in Aberdeen think there has to be a much swifter pivot to the latter.
+Ainhoa Burgos Aguilera is an environmental campaigner who lives in the city. She's frustrated that the debate at this by-election seems to be about weighing up fossil fuels and renewables.
+"Keeping oil and gas as an industry is just going to delay achieving the climate targets and will only make global warming worse," she warns.
+And she believes that only renewables can ultimately lower bills in Scotland, since any increased drilling in the North Sea will lead to oil and gas being sold on international markets.
+By-elections are, by their nature, localised events. But sometimes they tap into broader issues that go far beyond constituency boundaries.
+At the heart of the contest in Aberdeen South is the future of the North Sea, our energy security, and what that could mean for our bills.
+It may be that constituents here want their say on the transition from an oil and gas industry that brought significant jobs and investment to a renewables future they hope will do the same.
+But how quickly do they want to do that? And which party best reflects that desire?
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0b88/live/1a6bb280-5ea0-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4a4b/live/c0c99840-6404-11f1-aa5c-5fd45cb1088c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f81c/live/4fcd6ef0-64a9-11f1-9c89-85486d952f7c.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7fff/live/4c975340-5ea0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a915/live/d4e3dcb0-5e9f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b961/live/eede2590-2447-11f1-8350-0b57c2d91bf3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e7ff/live/28a1f990-5ec8-11f1-9a1b-293f5ae3cc4e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/609a/live/3e529070-01b6-11f1-8162-915dd1b9ab69.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ade9/live/75ffae40-5eb8-11f1-9877-71c2729415b9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1b9b/live/e2327e80-7449-11f0-a20f-3b86f375586a.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

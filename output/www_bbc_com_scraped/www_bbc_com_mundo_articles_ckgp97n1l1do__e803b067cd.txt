@@ -1,0 +1,101 @@
+URL        : https://www.bbc.com/mundo/articles/ckgp97n1l1do
+TITLE      : Por qué a Venezuela le falta energía pese a su riqueza petrolera y cómo eso limita su recuperación económica - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (2178 words, 68 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+Por qué a Venezuela le falta energía pese a su riqueza petrolera y cómo eso limita su recuperación económica
+- Autor, Ángel Bermúdez
+- Título del autor, BBC News Mundo
+- Fecha de publicación
+- Tiempo de lectura: 10 min
+María tenía la esperanza de que el día de su cumpleaños la única vela que iba a necesitar era la que colocaría encima del pastel.
+Pero el pasado 5 de mayo, cuando la llamé para felicitarla, estaba interrumpido el servicio eléctrico de su casa en Maracaibo, la segunda ciudad más poblada de Venezuela, ubicada en el occidente de ese país.
+"Yo creía que hoy no nos iban a cortar la luz porque ya nos la habían quitado ayer y las semanas anteriores los apagones habían sido interdiarios", me comentó resignada.
+El corte se extendió desde las 8 p.m. hasta la medianoche, por lo que cuando llegó la hora de cantar el "Ay, qué noche tan preciosa" —la larga canción de cumpleaños tradicional de Venezuela— seguían sin tener luz.
+Por suerte, no necesitaron muchas más velas que la del pastel pues, luego de años con fallas constantes en el servicio eléctrico, María compró algunas lámparas que funcionan con baterías. También compró ventiladores, que le ayudan a lidiar con el sofocante calor de su ciudad, cuya temperatura promedio anual se ubica en torno a los 30 °C.
+El problema de la falta de electricidad no es exclusivo de Maracaibo. De acuerdo con la más reciente edición de la Encuesta de Condiciones de Vida (Encovi), publicada en 2025 por la Universidad Católica Andrés Bello de Caracas, 9 de cada 10 hogares en Venezuela reportaban sufrir interrupciones del servicio eléctrico y 4 de cada 10 afirmaban que esos cortes eran diarios y se extendían durante varias horas.
+No es un problema nuevo tampoco. Al menos desde 2009, durante la presidencia de Hugo Chávez, el gobierno venezolano empezó a aplicar medidas para racionar el consumo eléctrico y, poco después, en 2010 declaró la llamada "emergencia eléctrica" para supuestamente facilitar las inversiones requeridas por este sector.
+Más de 15 años más tarde, los venezolanos siguen sufriendo de problemas de electricidad y, de hecho, los cortes parecen haber aumentado en este 2026.
+¿Crecimiento sin energía?
+Durante el primer trimestre de 2026, hubo 36 protestas en Venezuela por fallas de electricidad. De esas, 24 ocurrieron en marzo, según el Observatorio Venezolano de Conflictividad Social, que atribuyó las manifestaciones a los cortes eléctricos frecuentes y sin anuncios programados "que afectan las actividades domésticas, comerciales y de servicios, además de generar pérdidas económicas y daños en equipos".
+El gobierno de la presidenta interina, Delcy Rodríguez, atribuye estos problemas de electricidad al incremento de las temperaturas y al aumento de la actividad económica en el país.
+"Estamos viendo la apertura y el desarrollo económico que está teniendo el país en los últimos meses y esta apertura trae consigo un aumento en el consumo. Los venezolanos tienen mayores ingresos y eso les permite comprar más artefactos electrodomésticos. Al existir más cantidad de equipos conectados a la red, sube la demanda", dijo el ministro para la Energía Eléctrica, Rolando Alcalá, en una entrevista con la televisora estatal VTV a inicios de mayo.
+Alcalá dijo que la demanda eléctrica había aumentado hasta llegar a los 15.579 megavatios, y lo atribuyó a la reactivación del sector industrial y comercial.
+"Desde el punto de vista industrial y comercial, aquellas empresas y comercios que estaban trabajando en un 50% han incrementado sus actividades, y eso incrementa el consumo eléctrico", dijo.
+Miguel Lara, un ingeniero que durante tres décadas —hasta 2004— trabajó en la oficina responsable de coordinar la operación y la planificación del sistema eléctrico venezolano, señala que una demanda de 15.579 megavatios representa apenas un aumento de poco más del 5% en relación con la demanda de 2025, que era de unos 14.724 megavatios.
+Si un aumento tan pequeño de la demanda está provocando estos cortes recurrentes, que en algunas ciudades se extienden hasta por ocho horas al día, ¿cómo puede Venezuela avanzar en la recuperación económica y petrolera prometida tanto por Rodríguez como por el presidente de EE.UU., Donald Trump?
+Ni potencia, ni transmisión
+Miguel Lara, quien encabezó el equipo técnico que asesoró el programa de María Corina Machado en el área eléctrica, señala que Venezuela tiene en teoría una capacidad instalada para generar unos 36.000 megavatios, pero que la capacidad realmente disponible se ubica entre los 13.000 o 13.500 megavatios.
+"El sistema eléctrico está en una fase crítica, quizás ya es deficitario continuo. Llegó a su límite. Ya no soporta la incorporación de ningún requerimiento de suministro de electricidad nuevo, ni en potencia ni en energía", señala.
+Aunque Venezuela tiene las reservas probadas de petróleo más grandes del mundo, el grueso de su energía eléctrica proviene de fuentes hidroeléctricas.
+Lara explica que, en la actualidad, las fuentes renovables —básicamente las hidroeléctricas— generan unos 17.000 megavatios, pero solamente se puede usar un máximo de 10.000 megavatios, pues el sistema de transmisión no está apto para transmitir más.
+Los otros 3.000 megavatios disponibles proceden de plantas termoeléctricas que, según cifras citadas por la agencia Reuters operan en torno a 13% de su capacidad.
+Así, la disponibilidad real de electricidad se ubica muy por debajo de la capacidad instalada que teóricamente tiene el país.
+"¿Cómo vas a reactivar un país que no tiene electricidad? No puedes. El aparato productivo no está en capacidad ahorita de ser reactivado porque no tienes los megavatios, ni los puedes tener en el corto plazo. No hay manera", señala Lara.
+Esta limitación también afecta la posibilidad de Venezuela de aumentar su producción petrolera, aparentemente el principal objetivo de la intervención que lleva adelante el gobierno de Trump desde que capturó el pasado 3 de enero al entonces presidente de Venezuela, Nicolás Maduro.
+Trump ha abogado por hacer inversiones por US$100.000 millones para recuperar la industria petrolera venezolana, pero sin luz no hay petróleo.
+"Sin electricidad no hay manera de que los taladros funcionen, que es la pieza fundamental para empezar la producción", dice Miguel Lara a BBC News Mundo.
+"Las refinerías y todos los procesos desde la explotación hasta la comercialización, mover los gasoductos e impulsar todo eso necesita motores", agrega.
+El experto asegura que para contar con electricidad en los campos petroleros, las empresas extranjeras que quieren invertir en Venezuela tendrán que importar sus propias plantas eléctricas e, incluso, su propio combustible.
+Según afirma, el combustible que les puede ofrecer PDVSA es de muy mala calidad, por lo que las plantas eléctricas que lo utilizan requieren de un mantenimiento más frecuente y costoso.
+Susana Brugada, gerente de asuntos corporativos de Chevron en Venezuela, explicó que los campos petroleros que ellos operan están conectados directamente a la red eléctrica por lo que la produción resulta afectada cuando ocurre una falla.
+"Cada vez que ocurre uno de los fallos de luz que hacen que las neveras de todos nosotros empiecen a sufrir y que se nos caiga la computadora, imagínense lo que eso le hace a los pozos de petróleo", dijo.
+"Cada flickeo (parpadeo) de luz nos puede tumbar 40 pozos de un solo pestañazo, que [luego] no es que volvió la luz y los 40 pozos se levantaron. Sacamos la calculadora de lo que puede producir y estamos hablando de que eso realmente es una merma de la producción nacional", agregó en declaraciones divulgadas el 21 de mayo por la televisora Televen.
+Brugada destacó que mientras hay pozos que cuentan con plantas eléctricas independientes, la mayor parte del crudo venezolano se produce en la Faja Petrolífera del Orinoco que depende de la red eléctrica venezolana.
+La falta de energía podría convertirse en un problema incluso mayor si regresan al país sudamericano parte de los ocho millones de venezolanos que han emigrado.
+"El país no tiene electricidad para toda la gente que vive ahora aquí. Imagínate que regrese la mitad de los que se fueron. Eso son 4 millones, equivalente a la población de Caracas. Ahora no tienes para suplir de luz a más gente", afirma Miguel Lara.
+Soluciones a medio y largo plazo
+Los cortes de electricidad ya están teniendo un impacto negativo en la economía venezolana.
+Ernesto Abbass Sosa, presidente de la Cámara de Comercio de Valencia, señala que en esa ciudad —la tercera más poblada de Venezuela— los cortes de luz se extienden por entre 5 y 8 horas diarias.
+"Es una situación complicada, es un desafío que tenemos todas las personas en el sector comercial de la ciudad. Aunque los establecimientos comerciales o de servicios no tienen operatividad durante esas horas, de igual manera tienen que pagar alquileres, impuestos fiscales, parafiscales, los servicios de energía eléctrica, de agua, de aseo, tienen que pagar nómina, todo lo que forma parte del gasto fijo", dice Abbas en conversación con BBC News Mundo.
+Abbass indica que la situación también tiene un impacto en los ciudadanos que no tienen un negocio por la frustración y el agotamiento que genera.
+"El agotamiento físico y mental de esa persona como factor de producción, como factor social, como factor familiar, va en detrimento del desarrollo de un país", señala.
+Y agrega que, desde la Cámara de Comercio de Valencia, han propuesto al Ejecutivo nacional que establezca un mecanismo para facilitar créditos a los comercios para que adquieran los equipos básicos —plantas eléctricas, paneles solares, etc.— para poder operar, aunque se haya ido la electricidad.
+Mientras tanto, indica, muchos comercios están avisando a los potenciales clientes vía redes sociales cuando tienen o les falta el servicio eléctrico y están alargando las horas de operación para poder compensar parcialmente las horas de cierre.
+Pero, ¿cuáles son las opciones que tiene Venezuela para volver a tener un sistema eléctrico confiable que sea capaz de impulsar la recuperación económica?
+Tiempo, dinero y planificación
+Miguel Lara estima que para tener un sistema eléctrico con esas características hace falta tener un equipo gerencial profesional con capacidad de ejecución que cuente con "un plan bien estructurado, con todos los subproyectos, con todas las posibilidades, todas las acciones que hay que tomar desde el punto de vista legal, técnico, en todos los aspectos".
+Además, haría falta dinero procedente de organismos multilaterales y del sector privado.
+¿Y cuánto dinero y tiempo se necesitarían? El experto estima que unos US$45.000 millones y unos seis años para contar con un sistema eléctrico en capacidad de soportar un crecimiento del 15% de la demanda interanual y un aumento del PIB de 10 puntos por año.
+Lara apunta que los primeros dos o tres años pueden ser suficientes para estabilizar el sistema y recuperar parte de la capacidad instalada que existe en el país, pero que no está operativa en este momento.
+El experto considera, sin embargo, que el primer paso en esa ruta implica un cambio político en el país, pues opina que el estado de deterioro en el que ha caído el servicio eléctrico en Venezuela no obedece a una falta de recursos sino a un modelo de gestión.
+"El cambio político positivo es el primer elemento, aunque no suficiente, para cambiar ese modelo autoritario, sin conocimiento, sin mérito, sin mantenimiento, con un sistema de opacidad en el que que tú no sabes las cifras, donde hay despilfarro, donde hay impunidad", dice.
+Asegura que el deterioro no se debe a que hayan faltado los recursos y explica que todo el sistema eléctrico que se instaló en Venezuela durante la segunda mitad del siglo XX costó unos US$48.250 millones (a precios de 1998) entre inversión pública y privada, mientras que el chavismo invirtió entre 1999 y 2025 unos US$117.040 millones.
+Pese a ello, 80% del suministro actual sigue generándose a través de lo que existía antes de la llegada de Chávez al poder.
+"Dinero ha sobrado y lo han despilfarrado en obras inconvenientes", afirma.
+Lara refiere, por ejemplo, que Venezuela compró durante el gobierno de Chávez unas plantas eléctricas que Cuba le revendía y que tenían potencial para unos 1.800 megavatios, pero que de esas plantas ya ninguna funciona.
+Asegura que las plantas eran inadecuadas para un país como Venezuela y que, en la práctica, la operación sirvió como una transferencia de dinero a La Habana.
+"Después empezaron a incorporar gabarras y máquinas en lugares donde no había combustible, máquinas que no tenían sistema de transmisión y máquinas arrumadas que se han perdido", afirma.
+En materia hidroeléctrica señala que el chavismo destinó US$9.000 millones a la central de Tocoma —"tres veces más de lo que asegura costó la central de Caruachi que es un desarrollo idéntico en obras civiles y electromecánicas"—. Esta debía estar lista para 2010, pero 16 años después sigue sin funcionar.
+En todo caso, con o sin cambio político, lo que parece claro es que María seguirá necesitando sus lámparas y ventiladores a pilas para asegurarse de no pasar sus próximos cumpleaños a la luz de las velas.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7cac/live/ad71d940-545c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c44e/live/f2c0a550-53ba-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/67cd/live/bb437cd0-545d-11f1-b682-cf91850925ea.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b349/live/a61b1010-5459-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/411f/live/70ee1220-5549-11f1-bdf3-a1cfc8f36fb3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9bf0/live/e486f0e0-5458-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4d79/live/78e48cb0-545a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.ckgp97n1l1do.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ackgp97n1l1do]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Por%2520qu%C3%A9%2520a%2520Venezuela%2520le%2520falta%2520energ%C3%ADa%2520pese%2520a%2520su%2520riqueza%2520petrolera%2520y%2520c%C3%B3mo%2520eso%2520limita%2520su%2520recuperaci%C3%B3n%2520econ%C3%B3mica]&amp;x11=[2026-05-27T11%3A02%3A56.233Z]&amp;x12=[2026-05-27T11%3A02%3A56.233Z]&amp;x13=[Renewable%2Benergy~Oil%2B%26%2BGas%2Bindustry~Corruption~Economics~Venezuela~Latin%2BAmerica]&amp;x14=[7a198bf4-40e2-4131-b2e5-8027f5497bf1~b3f4238f-ae69-4c19-8f0e-8bef7d4f359c~b8531a4d-7de6-4b29-b5f2-34f77b47b359~ca170ae3-99c1-48db-9b67-2866f85e7342~caa1642e-2b53-4005-b590-d109a61f6234~e0d04166-b92f-468e-9e68-d5f9330e6ae7]&amp;x17=[Renewable%2Benergy~Oil%2B%26%2BGas%2Bindustry~Corruption~Economics~Venezuela~Latin%2BAmerica]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp

@@ -1,0 +1,118 @@
+URL        : https://www.bbc.com/somali/topics/c7zp5zz9xnjt
+TITLE      : Dhaqan - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (427 words, 83 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Dhaqan
+Wax ka ogow toddobada dal ee ugu yar adduunka
+4 Maajo 2026
+5:06
+Cod,
+Dhegeyso: Siciid Saalax oo ka hadlaya shaqsiyadda Buuni iyo Qoraa Dr Cali Jimcaale
+, Muddada 5,06
+3 Abriil 2026
+Isla xafladda qalin-jebinta ayaa lagu siiyay saddex abaal-marin iyo shaqo
+20 Maarso 2026
+Caadada ku salaysan in la uleeyo dadka lagu helo khaladaad ka baxsan dhaqamada bulshada
+5 Febraayo 2026
+Muxuu yahay walaaca ay qabaan farsamayaqaannada tumi jiray agabka la isticmaalo
+19 Jannaayo 2026
+Cunto laga helo guryaha Soomaalida oo ay isticmaali jireen boqorrada oo kaliya
+31 Disembar 2025
+Soomaali ka carootay shaqaale Itoobiyaan ah oo ku kacay fal anshax xumo ah iyo musaafurin ka dhalatay
+5 Disembar 2025
+Jilaaga aflaamta Hindiga ee Soomaalidu aadka u taqaano, jacayl dartiina u islaamay oo geeriyooday
+24 Nofembar 2025
+BBC-da oo raalli-gelin siisay Trump laakiin diidday in ay lacag magdhow ah siiso
+14 Nofembar 2025
+Maxay yihiin caanaha liska ah ee uu dhamay Haaland ee hadalhaynta badan dhaliyay?
+1 Nofembar 2025
+Dadka daawada mareeg baahisa muuqaalo qaawani ah oo hoos u dhacay '77%' gudaha UK.
+31 Oktoobar 2025
+Xus la yaab leh oo ka dhaca dalkan Muslimka ee Soomaaliya xiriirka dheer la leh
+22 Oktoobar 2025
+BIRI-MA-GEYDO - Waa kuwee dadka dilka ka caaggan
+21 Oktoobar 2025
+Maxaa lagu xalliyay xiisadii ka dhalatay xafladda xeerka Ciise ee Seylac
+7 Oktoobar 2025
+Deegaan Soomaaliyeed oo jaangooyey kharashka ku baxa guurka. Ciddii diidda maxay mutaysan kartaa
+19 Maajo 2025
+Dalka ugu farxadda badan adduunka: Soomaalida ku nool Finland ma dareemaan farxadda lagu sheegay dalkaas?
+22 Abriil 2025
+Sida musqushan dahabka ka sameyysan ee qiimaheedu yahay lix malyan oo doolar loogu xaday shan daqiiqo
+2 Maarso 2025
+Wax ka ogow daawadan laga yaabo in aad u cuntid gaas, laakiin loo adeegsado ilma iska soo xaaqidda
+21 Febraayo 2025
+Sida qoraal bakhtiyaa-nasiib ah ka dib uu ugu dhammaaday farxad waligeed ah
+26 Jannaayo 2025
+Boqorad ku guuldarreysatay inay ninkeeda ka hor istaagto inuu la guursado
+20 Jannaayo 2025
+Muxuu yahay isu imaatinka bani'aadannimo ee ugu weyn adduunka ee ka dhacaya Hindiya?
+14 Jannaayo 2025
+Mustafe: 50 jirka ay guurkiisa gabdhaha badan diideen, haddase helay gabadh aqbasha
+10 Jannaayo 2025
+Muhiimadda ay leedahay shahaadada ay UNESCO guddoonsiisay Ugaaska beesha Ciise
+16 Disembar 2024
+QM oo aqoonsatay xeer ay qarniyaal ku dhaqmayeen bulsho Soomaali ah
+6 Disembar 2024
+Bog
+1
+of
+6
+1
+2
+3
+4
+5
+6
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e651/live/20a24170-ae95-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/269a/live/9cf06dc0-cf15-11ef-848b-8f2c42cdf3d1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/284b/live/12629fd0-f737-11ef-8f95-49270627b5cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/773c/live/7c54ca50-dc0a-11ef-902e-cf9b84dc1357.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b40b/live/22b8a680-f52f-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80c2/live/89af72f0-a61b-11f0-860a-456736746653.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6aaf/live/e55c9550-34cf-11f0-8519-3b5a01ebe413.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dae5/live/eeac8610-b3d3-11ef-aff0-072ce821b6ab.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c7zp5zz9xnjt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac7zp5zz9xnjt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Dhaqan]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b8da/live/f4de4bb0-d185-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f807/live/ce2f7420-ee9c-11ef-a819-277e390a7a08.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6677/live/80f1f7f0-e60d-11f0-a8dc-93c15fe68710.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/07e0/live/c28ab740-2f61-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a5c/live/b087fa10-d276-11ef-87df-d575b9a434a4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6bc3/live/693b5d70-c945-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4668/live/5e429070-1f2f-11f0-b1b3-7358f8d35a35.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5710/live/cb0fa290-d75b-11ef-9fd6-0be88a764111.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/535a/live/63a05d40-c0ab-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e577/live/75f6eee0-4702-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0fc/live/3b3a5bf0-238c-11f1-9336-9f1d049f3214.jpg.webp
+  ... and 5 more

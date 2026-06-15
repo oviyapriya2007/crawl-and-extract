@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/cx219p72x3xo
+TITLE      : Why is the Princess of Wales in Italy this week?
+SCRAPED    : 2026-06-11T15:48:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (89 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Why is the Princess of Wales in Italy this week?
+The Princess of Wales received an enthusiastic welcome from Italian crowds, on her first visit overseas following her treatment for cancer.
+During a walkabout in Reggio Emilia she shook hands and posed for selfies, with some in the noisy crowd holding up babies and flowers, and many others holding up their phones to capture the moment.
+It is more than three years since Catherine last appeared at such an event overseas, our senior royal correspondent Daniela Relph told us.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a1fd/live/22475f40-0cb6-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dda6/live/872407f0-55f5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c34a/live/a4ef7140-5414-11f0-b4be-8f7caf53b80c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/012a/live/337345d0-6b9f-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0b18/live/32f341a0-85d0-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3a09/live/0ed609a0-532c-11f0-8485-7bd50fa63665.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1b38/live/991dfc70-493c-11f0-84b6-6bf0f66205f1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8a33/live/f493da20-3fef-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/393f/live/b6c9edb0-0b42-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5054/live/d7324cd0-b8d8-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6130/live/3c877910-188e-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f6f1/live/7d53f9e0-4d60-11f0-8c47-237c2e4015f5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ba9/live/21274a60-434a-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0b6c/live/1ea71460-003c-11f1-a8b8-bdd2c5f9bcad.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

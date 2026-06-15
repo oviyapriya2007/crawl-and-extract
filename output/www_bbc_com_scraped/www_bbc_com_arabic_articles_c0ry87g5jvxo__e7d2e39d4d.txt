@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/arabic/articles/c0ry87g5jvxo
+TITLE      : كأس العالم 2026: كيف سيلعب المنتخب الإيراني في الولايات المتحدة في المونديال؟ - BBC News عربي
+SCRAPED    : 2026-06-11T15:33:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (113 words, 7 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+كيف سيلعب المنتخب الإيراني في الولايات المتحدة في كأس العالم 2026؟
+كيف سيلعب المنتخب الإيراني في الولايات المتحدة في كأس العالم 2026؟
+Published
+وصل المنتخب الإيراني لكرة القدم، المشارك في كأس العالم 2026، إلى المكسيك وسط خلاف مستمر حول التأشيرات ودخول الملاعب الأمريكية التي سيخوض فيها مبارياته.
+ستُقام جميع مباريات إيران الثلاث في دور المجموعات بالولايات المتحدة، إلا أن اللاعبين والجهاز الفني أُبلغوا بضرورة السفر جواً من وإلى البلاد في يوم المباراة.
+وتقول إيران إن 15 مسؤولاً وعضواً آخر من الجهاز الفني رُفضت تأشيراتهم نهائياً، وهو ما وصفه مسؤول بأنه تدخل سياسي في الرياضة بأبشع صوره.
+فيما قالت واشنطن إنه لن يُسمح لإيران باستغلال البطولة "لعبور الإرهابيين إلى الولايات المتحدة تحت ذرائع كاذبة".
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/862b/live/d549a1d0-631d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/193b/live/49288570-64fa-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e46/live/a60b2aa0-64f9-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0cd4/live/a614c130-6280-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f125/live/9a779030-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.articles.c0ry87g5jvxo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac0ry87g5jvxo]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%83%D8%A3%D8%B3%2520%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%25202026%3A%2520%D9%83%D9%8A%D9%81%2520%D8%B3%D9%8A%D9%84%D8%B9%D8%A8%2520%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8%2520%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%2520%D9%81%D9%8A%2520%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA%2520%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9%2520%D9%81%D9%8A%2520%D8%A7%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84%D8%9F]&amp;x11=[2026-06-08T14%3A55%3A03.280Z]&amp;x12=[2026-06-08T14%3A55%3A03.280Z]&amp;x13=[Mexico~Iran~Fifa~United%2BStates~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[3deb0e53-87ed-4c7d-97c8-d53b5ab50359~511accd7-6ee6-4dfb-8e2b-b236be8cb14c~82660f42-77a5-414f-a7a7-586b1c3b7d79~82857f8e-8134-462a-bb32-b7b14f4eab75~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Mexico~Iran~Fifa~United%2BStates~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd43/live/94afdc10-617f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f96/live/2fe897d0-64fa-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

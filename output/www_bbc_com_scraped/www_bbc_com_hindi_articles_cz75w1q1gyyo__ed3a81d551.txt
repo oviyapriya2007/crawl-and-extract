@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/hindi/articles/cz75w1q1gyyo
+TITLE      : सुष्मिता देव ने टीएमसी से दिया इस्तीफ़ा - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:06:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (130 words, 8 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+सुष्मिता देव ने टीएमसी से दिया इस्तीफ़ा
+सुष्मिता देव ने टीएमसी से दिया इस्तीफ़ा
+प्रकाशित
+तृणमूल कांग्रेस की सांसद सुष्मिता देव ने राज्यसभा की सदस्यता से इस्तीफ़ा दे दिया है. उन्होंने अपना इस्तीफ़ा बुधवार को राज्यसभा के सभापति सीपी राधाकृष्णन को सौंपा.
+सुष्मिता देव ने मीडिया से बातचीत में बताया कि उन्होंने राज्यसभा की सदस्यता के साथ-साथ तृणमूल कांग्रेस की सदस्यता से भी इस्तीफ़ा दिया है.
+इस बीच समाचार एजेंसी पीटीआई ने एक वीडियो साझा किया है, जिसमें सुष्मिता देव असम के मुख्यमंत्री हिमंत बिस्वा सरमा के साथ बैठक करते नज़र आ रही हैं.
+बीबीसी के लिए कलेक्टिव न्यूज़रूम की ओर से प्रकाशित.
+(बीबीसी हिन्दी के एंड्रॉएड ऐप के लिए आप यहां क्लिक कर सकते हैं. आप हमें फ़ेसबुक, एक्स, इंस्टाग्राम, यूट्यूब और व्हॉट्सऐप पर फ़ॉलो भी कर सकते हैं.)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9864/live/654cc220-6559-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=hindi.articles.cz75w1q1gyyo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acz75w1q1gyyo]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%B8%E0%A5%81%E0%A4%B7%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BE%2520%E0%A4%A6%E0%A5%87%E0%A4%B5%2520%E0%A4%A8%E0%A5%87%2520%E0%A4%9F%E0%A5%80%E0%A4%8F%E0%A4%AE%E0%A4%B8%E0%A5%80%2520%E0%A4%B8%E0%A5%87%2520%E0%A4%A6%E0%A4%BF%E0%A4%AF%E0%A4%BE%2520%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%80%E0%A4%AB%E0%A4%BC%E0%A4%BE]&amp;x11=[2026-06-10T09%3A17%3A03.073Z]&amp;x12=[2026-06-10T09%3A17%3A03.073Z]&amp;x13=[India~Politics~North%2BEast%2BIndia~West%2BBengal~Assam~Mamata%2BBanerjee~Bharatiya%2BJanata%2BParty~Indian%2BNational%2BCongress]&amp;x14=[5a08f030-710f-4168-acee-67294a90fc75~75612fa6-147c-4a43-97fa-fcf70d9cced3~7d2f9e3c-32ea-4695-9efc-38389ce2c1c8~7d60cfef-35c6-42a7-b7a6-16b61ea2bda4~8c6957f1-0a4a-418c-955c-52e36122b2a5~a0234018-b93b-4170-beaa-1b1fdaebda99~be29b70d-39b5-4875-9bbb-fe13adf2d69b~d99ecec8-58db-400f-b51c-66845df0ee5b]&amp;x17=[India~Politics~North%2BEast%2BIndia~West%2BBengal~Assam~Mamata%2BBanerjee~Bharatiya%2BJanata%2BParty~Indian%2BNational%2BCongress]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35c6/live/0745cad0-64a2-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f7d7/live/23529ea0-64a3-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b02e/live/daa2a270-64d1-11f1-b7c0-7f8add30666b.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

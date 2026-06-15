@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/vietnamese/topics/cwr9j96753qt
+TITLE      : Công nghệ - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (512 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Công nghệ
+Robot hình người sắp tiến ra chiến trường?
+9 tháng 6 năm 2026
+Âm mưu, thư tình và các bài thuốc: Những bí mật thời trung cổ được AI hé lộ
+6 tháng 6 năm 2026
+BMW: robot hình người là tương lai ngành ô tô
+31 tháng 5 năm 2026
+Phía sau cao điểm trấn áp vi phạm bản quyền phần mềm ở Việt Nam
+21 tháng 5 năm 2026
+Làm thế nào để ngăn AI khiến não bạn trở nên ì ạch?
+18 tháng 5 năm 2026
+Đảng Cộng sản Việt Nam huy động người nổi tiếng để 'đổi mới công tác tuyên truyền'
+8 tháng 5 năm 2026
+'AI của ông Musk nói có người sắp giết tôi, tôi cầm búa và sẵn sàng ra trận'
+4 tháng 5 năm 2026
+Vén màn drama thừa kế trong đế chế Samsung
+1 tháng 5 năm 2026
+Nhà Trắng cáo buộc các công ty Trung Quốc đánh cắp AI quy mô lớn
+24 tháng 4 năm 2026
+Cô đơn và vỡ mộng, giới trẻ Trung Quốc tìm kiếm hơi ấm từ 'cha mẹ ảo'
+21 tháng 4 năm 2026
+Công cụ AI Claude Mythos là gì và đâu là những rủi ro tiềm ẩn?
+19 tháng 4 năm 2026
+BBC phỏng vấn tác giả những video AI Lego chế tuyên truyền cho Iran mà chuyên gia gọi là 'hiệu quả'
+12 tháng 4 năm 2026
+Dân Trung Quốc mê mẩn 'trợ lý AI tôm hùm': Bắc Kinh tham vọng điều gì?
+8 tháng 4 năm 2026
+Vì sao các CEO công nghệ đổ lỗi cho AI về việc sa thải hàng loạt?
+30 tháng 3 năm 2026
+Việt Nam nhắm thỏa thuận 5G mới với Trung Quốc, bất chấp Mỹ cảnh báo
+7 tháng 3 năm 2026
+Video từ AI tiếp sức cho chiến dịch tin giả của Nga
+2 tháng 3 năm 2026
+Tôi đã hack ChatGPT và AI của Google – và chỉ mất có 20 phút
+21 tháng 2 năm 2026
+Trung Quốc: Seedance là gì mà khiến Hollywood 'hoảng loạn'
+20 tháng 2 năm 2026
+Vụ kiện về nghiện mạng xã hội: Mark Zuckerberg bào chữa như thế nào?
+20 tháng 2 năm 2026
+Musk cắt quyền truy cập Starlink của Nga – tạo lợi thế cho Ukraine trên tiền tuyến
+19 tháng 2 năm 2026
+Elon Musk mở công ty tại Việt Nam, bổ nhiệm CEO 9x người Việt
+16 tháng 2 năm 2026
+Trung Quốc đang âm thầm chiến thắng cuộc đua AI?
+26 tháng 1 năm 2026
+Trung Quốc sẽ trừng phạt mạnh công ty AI để bảo vệ trẻ em
+31 tháng 12 năm 2025
+Lo ngại bong bóng AI Mỹ phát nổ, giới đầu tư tìm về Trung Quốc
+25 tháng 12 năm 2025
+Page
+1
+của
+11
+1
+2
+3
+4
+5
+6
+7
+11
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0583/live/740dafc0-35db-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f39/live/c3ebb4a0-e082-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d78/live/f2f74de0-5387-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1892/live/f6ae7000-3139-11f1-819d-c96a4978551d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6255/live/1413e9f0-23dd-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/363f/live/d4c448b0-3f90-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/733a/live/0970f1e0-4369-11f1-bd5c-f7e837bf2c66.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5df4/live/b21d07e0-4560-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82c7/live/8a085560-f77d-11f0-b7ec-55c1cb544783.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/49cb/live/c3d6beb0-0cc4-11f1-8eb2-b590a831a663.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e67f/live/ab9416e0-e532-11f0-a47e-f7aba0edf0a2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c2f/live/48e23e10-4dd7-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/684f/live/cfe405c0-1343-11f1-801d-ed3cff6bf876.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cwr9j96753qt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acwr9j96753qt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[C%C3%B4ng%2520ngh%E1%BB%87]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/45d8/live/ef0186b0-0e3b-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fbbb/live/42221e60-4a99-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb2a/live/84ae5370-3a5e-11f1-bab3-e3881342f552.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9de4/live/1e3faf80-1934-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/963c/live/e31fbd90-1e93-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f29/live/375c6e30-4f6d-11f1-b797-599076ff87aa.jpg.webp
+  ... and 5 more

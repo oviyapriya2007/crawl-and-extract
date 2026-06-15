@@ -1,0 +1,99 @@
+URL        : https://www.bbc.com/yoruba/topics/c2dwqw91pp0t
+TITLE      : Rogbodiyan arun Ebọla - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (370 words, 64 lines)
+MEDIA      : 21 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ìròyìn
+Wò
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Rogbodiyan arun Ebọla
+Ẹ gbaradì! Ó ṣeéṣe kí Ebola padà wọ Naijiria lẹ́yìn tó ti búrẹ́kẹ ní DR Congo àti Uganda – NCDC kìlọ̀
+26 Èbibi 2026
+1:06
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,06
+10 Òkùdu 2026
+Ìbẹ̀rù gbalẹ̀ kan bí àrùn Ebola ṣe rán èèyàn 100 sọ́run ọ̀sánangan
+25 Èbibi 2026
+2:31
+Fídíò,
+Wo ohun tó yẹ kí o mọ̀ nípa àrùn Ebola tuntun
+, Duration 2,31
+19 Èbibi 2026
+Ààrùn Ebola tún gbòde, gbẹ̀mí èèyàn 65
+15 Èbibi 2026
+Ṣé lóòótọ́ ni èèyàn méjì ti lùgbàdì ààrùn Ebola ní Naijiria? Àlàyé rèé
+20 Owewe 2025
+Àlàyé nípa àrùn Ebola, bó ṣe burú tó, àpẹrẹ rẹ̀ àti bí o ṣe lè dáàbò bo ara rẹ lọ́wọ́ rẹ̀
+7 Owewe 2025
+Àrùn Ebola tún ṣẹ́yọ, pa èèyàn 15 ní DR Congo
+5 Owewe 2025
+Wo ohun tó yẹ ko mọ̀ nípa àrùn pọ̀jẹ̀-pọ̀jẹ̀ Marburg tó ṣekúpa èèyàn mẹ́fà ní Rwanda
+29 Owewe 2024
+Wo ohun tó yẹ kí o mọ̀ nípa àrùn Ebola àti bí o ṣe lè dáàbò bo ara rẹ lọ́wọ́ àrùn náà
+30 Owewe 2022
+Adúpé àjakálẹ̀ ààrùn Ebola ti dópin ní DR Congo
+5 Agẹmo 2022
+Kínni Ebola? Báwo ló ṣe bẹ̀rẹ̀?
+16 Èrèlè 2021
+Kìí ṣe torí gbígba àmì ẹ̀yẹ ni ọmọ wa ṣe kú, a dúpẹ́ lọ́wọ́ ìjọba tẹ rántí rẹ̀ - Ẹbí Adadevoh
+20 Èrèlè 2020
+Ààrùn ‘Coronavirus’: Ẹ yé rìnrìn àjò lọ sí ìlú Wuhan mọ́
+22 Sẹ́rẹ́ 2020
+Koko iroyin: awon elere tiata sedaro aisha abimbola, ‘Fani-Kayode n fa Cocaine’
+24 Èbibi 2018
+Bí alárùn Ebola bá wọ Nàíjíríà, kò sí gìrì, a ti múra sílẹ̀ láti paná rẹ̀ - Àjọ NCDC
+6 Bélú 2019
+Àwọn òṣìsẹ́ ètò ìlera tó n kojú ewu ikú láti gba ẹ̀mí là
+1 Ògún 2019
+Àìsàn Ebola tún ti padà dé sí Goma!
+1 Ògún 2019
+Buhari fi àmì ẹ̀yẹ dá olóògbé Adadevoh tó dènà Ebola l'ọ́lá
+29 Òkùdu 2019
+1:44
+Fídíò,
+Ọmọ Naijiria, ẹ ṣọ́ra lórí ọ̀rọ̀ Ebola
+, Duration 1,44
+22 Òkùdu 2019
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/182e/live/a648d030-8a4d-11f0-94f4-77b666520245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/346F/production/_108132431_ebola11.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/B6B1/production/_107496764_p07dw2nf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe27/live/3a19cb70-6e0b-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/694C/production/_116965962_ebola.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb0c/live/061355f0-58c8-11f1-bd85-fdb4eb90d195.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6876/production/_101724762_3728abcf-c007-4a93-8da2-0818eee34cfb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17A4C/production/_109544869_ebola.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4848/production/_108140581_mediaitem108140580.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca54/live/2b738ae0-5369-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/44db/live/dd4671c0-fbb0-11ec-9559-b7f281b31c23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/171F3/production/_110970749_adade3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/43ad/live/3e2d1ef0-5056-11f1-82d0-dba52fc3f32a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/099c/live/82034e30-95fb-11f0-8c1c-7378e68e216c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/C664/production/_133588705_marburg.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/FD24/production/_107640846_capture.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1FD4/production/_110584180_hi059290335.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a2ca/live/b4aa1340-8b43-11f0-a23b-03b8d466a85d.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.topics.c2dwqw91pp0t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac2dwqw91pp0t]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Rogbodiyan%2520arun%2520Eb%E1%BB%8Dla]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e983/live/fa283170-581d-11f1-89a3-d1f559421220.jpg.webp
+  ... and 1 more

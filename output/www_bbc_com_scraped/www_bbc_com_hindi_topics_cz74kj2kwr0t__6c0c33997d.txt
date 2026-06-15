@@ -1,0 +1,134 @@
+URL        : https://www.bbc.com/hindi/topics/cz74kj2kwr0t
+TITLE      : मेडिसिन - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:05:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (453 words, 99 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+हिंदी
+सामग्री को स्किप करें
+साइन इन
+सेक्शन
+होम पेज
+भारत
+विदेश
+लाइव टीवी
+हेल्थ
+मनोरंजन
+करियर
+फ़ाइनेंस
+खेल
+विज्ञान-टेक्नॉलॉजी
+सोशल
+वीडियो
+पॉडकास्ट
+होम पेज
+भारत
+विदेश
+लाइव टीवी
+हेल्थ
+मनोरंजन
+करियर
+फ़ाइनेंस
+खेल
+विज्ञान-टेक्नॉलॉजी
+सोशल
+वीडियो
+पॉडकास्ट
+मेडिसिन
+दिल्ली आग: मालवीय नगर में इतने विदेशी नागरिकों की जान क्यों गई?
+9 जून 2026
+स्तन कैंसर के लाखों मरीज़ बच सकते हैं थैरेपी से... जानिए क्या कहता है नया शोध
+31 मई 2026
+1:12
+वीडियो,
+डीहाइड्रेशन से बचाने के लिए नमक-चीनी का सॉल्यूशन कौन से डॉक्टर ने बनाया?
+, अवधि 1,12
+30 मई 2026
+नीट यूजी 2026 की नई तारीख़ घोषित, परीक्षा के बारे में और क्या-क्या बोले धर्मेंद्र प्रधान
+15 मई 2026
+इम्यूनोथेरेपी क्या है और कैंसर के इलाज में कितनी असरदार है?
+12 मई 2026
+कुत्ते क्या सूंघकर पहचान सकते हैं कैंसर, भारत में कहां चल रहा है इस पर काम
+3 मई 2026
+मौसम बदलते ही होने वाली एलर्जी से बचने के 9 तरीक़े
+2 मई 2026
+एस्पिरिन से कैंसर का ख़तरा कम होता है, जानिए कैसे
+23 अप्रैल 2026
+दवा लेने का सही तरीका क्या है, जानिए डॉक्टरों की राय
+19 अप्रैल 2026
+कैंसर के ख़िलाफ़ कितनी असरदार साबित हो रही इम्यूनोथेरेपी
+16 अप्रैल 2026
+1:11
+वीडियो,
+पेन-किलर लेते ही मिनटों में कैसे ख़त्म हो जाता है दर्द?
+, अवधि 1,11
+6 अप्रैल 2026
+ईरान जंग : तेल के अलावा रोज़मर्रा की ये चीजें हो जाएंगी महंगी?
+22 मार्च 2026
+एनल कैंसरः 'इलाज के छह साल बाद भी मैं असहनीय पीड़ा में हूं'
+22 मार्च 2026
+केरल में 10 महीने की बच्ची ने बचाई पाँच लोगों की जान, जानिए पूरी कहानी
+17 फ़रवरी 2026
+यूट्यूब देखकर वज़न घटाने की दवाई खाने से छात्रा की मौत, जानिए पूरा मामला
+24 जनवरी 2026
+हम रोते क्यों हैं, आँखों से आँसू निकलने के पीछे क्या है साइंस?
+20 जनवरी 2026
+मशहूर न्यूरोसर्जन डॉ पाखमोडे की मौत बताती है कि ईसीजी सही होना ही सबकुछ नहीं
+8 जनवरी 2026
+उत्तर प्रदेश में एक ट्रक के पकड़े जाने से कफ़ सिरप के अंतरराष्ट्रीय रैकेट का कैसे पता चला?
+10 दिसंबर 2025
+भारत के ये परिवार रूस से क्या उम्मीद लगाए बैठे हैं?
+5 दिसंबर 2025
+भारत में कैसे मिला था एड्स का पहला मामला, राजीव गांधी को दी गई थी जानकारी
+1 दिसंबर 2025
+'गोल्डन ब्लड' ग्रुप क्या है, जिसे लैब में तैयार करने की कोशिश कर रहे हैं वैज्ञानिक
+17 नवंबर 2025
+मॉलेक्यूल: रूस में वायरल वज़न घटाने की ख़तरनाक गोली, अस्पताल पहुँचे कई बच्चे
+3 नवंबर 2025
+दूध पीते ही कुछ लोगों के पेट में दर्द क्यों होने लगता है?
+28 अक्टूबर 2025
+एक कीड़ा जिससे हो रही है ख़तरनाक बीमारी, वैज्ञानिक भी परेशान
+14 अक्टूबर 2025
+Page
+1
+र
+16
+1
+2
+3
+4
+5
+6
+7
+16
+अगला
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c77/live/70d134f0-4dee-11f1-8191-8bac3ae59130.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2f4/live/e6436c50-4612-11f1-bb43-9bd603ff2e0c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b58a/live/f199ce80-d116-11f0-ab13-adb9c125df74.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f18/live/a6ad0480-3edc-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fbc5/live/26f4d7c0-31c3-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/43a5/live/1f691660-221e-11f1-ba1b-c11f35d24abc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc43/live/0a44c6c0-0bbd-11f1-b7c2-c32090b527bf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3d59/live/cddebba0-f6c2-11f0-9af0-6331be72883e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a28/live/31834740-f5b8-11f0-aff0-c554ccd51d31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/51ef/live/07a8b490-b3d8-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a774/live/b3093560-5c45-11f1-aa7a-8946e5cbf1e0.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=hindi.topics.cz74kj2kwr0t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acz74kj2kwr0t]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%AE%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A4%BF%E0%A4%A8]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f136/live/32cff280-d5ae-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8047/live/ecc27a20-3c04-11f1-808b-d530aa7a4025.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fe9/live/aa080190-c365-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3e4/live/867dc970-5c22-11f1-92d1-ab2daf594570.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9653/live/341e5d50-63bd-11f1-9da2-67f039688aec.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e60d/live/ea46b240-25eb-11f1-a3f0-379050aefd37.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79e0/live/c9f3ded0-b8a6-11f0-9418-d155a3381a50.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a519/live/dbc48fc0-eb18-11f0-992c-75363ad17690.jpg.webp
+  ... and 5 more

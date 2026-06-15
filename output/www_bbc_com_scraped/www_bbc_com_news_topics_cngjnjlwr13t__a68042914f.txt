@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cngjnjlwr13t
+TITLE      : Wearable technology - BBC News
+SCRAPED    : 2026-06-11T14:56:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (251 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Wearable technology6 days agoSmart tech could make exam cheating 'harder to detect'The growing use of smart technology could make cheating in exams harder to detect, the head of England's exams regulator has warned.6 days ago3 Jun 2026Microsoft testing wearable AI gadget aimed at office workersThe company said its own workers are testing a "wearable access badge" and a desktop device. 3 Jun 202620 May 2026Google to release first smart glasses since Google Glass flopThe glasses will go on sale sometime in autumn and allow Google's artificial intelligence product to interact with a user.20 May 202613 May 2026Smart glasses are 'an invasion of privacy' - Meta's are selling better than everThe biggest tech firms are set to sell millions of smart glasses despite growing privacy concerns.13 May 20267 May 2026Woman covertly filmed for 'humiliating' social media content - then told to pay7 May 20265 Apr 2026Apple at 50: Three products that changed how we live - and three that really didn'tOn the tech giant's 50th year, we ask analysts to give their top three Apple successes and misses5 Apr 20268 Jan 2026'I was secretly filmed with smart glasses and then trolled online'8 Jan 20267 Jan 2026AI robots and plastic made from peas - science to watch in 2026Why scientists in Cambridge are "optimistic" they can improve our lives and the UK economy in 2026.7 Jan 20266 Dec 2025Am I addicted to my smartwatch?Millions of us strap them on our wrists 24/7, but they could be making us more stressed. 6 Dec 202512345
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/275b/live/126e0c90-4a05-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5206/live/c9af3520-df3c-11f0-82f2-37a7e38e07b1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2698/live/6ad41db0-60d6-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5143/live/9472cb30-541a-11f1-9a06-e9b999966857.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1650/live/d3a09840-d2bb-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f1a4/live/e0ba4220-5ec4-11f1-b588-45cc931ea6f1.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9ee7/live/6a634ad0-2f4f-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1d2/live/52785130-4e90-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f4ea/live/15cd0bc0-ec9f-11f0-a422-4ba8a094a8fa.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

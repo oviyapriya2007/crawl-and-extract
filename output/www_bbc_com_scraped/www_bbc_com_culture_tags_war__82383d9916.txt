@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/war
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:00:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (340 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+War23 hrs agoThe woman who hid on a ship to report on D-DayUS journalist Martha Gellhorn tricked officers so that she could write firsthand dispatches from Normandy in June 1944. In 1991, she told the BBC about her daring subterfuge.23 hrs ago30 May 2026The weatherman crucial to D-Day victoryHistory's boldest military operation hinged on weather forecaster James Stagg. A new film with Andrew Scott and Brendan Fraser explores his role in the end of World War Two.30 May 20262 Apr 2026'Brutal' toll of war on Dubai's tourist tradeThe US-Israel war with Iran has had a devastating impact on visitor numbers to Dubai, and local businesses are suffering.2 Apr 20261 Mar 2026The Churchill speech that launched the Cold WarIn 1946, less than a year after the end of World War Two, Britain's wartime leader sounded an urgent warning about the Soviet threat to the West.1 Mar 202629 Dec 2025How fascist Lord Haw-Haw was tried for treasonWith his mocking English accent, the mysterious radio host broadcast to the UK from a German station, spreading rumours and exaggeration in the early days of World War Two.29 Dec 202531 Oct 2025The trail-blazing photos of a daredevil WW1 pilotAviator Alfred Buckham created some of the earliest and most awe-inspiring bird's-eye images – to achieve them, he employed perilous, death-defying acts of ingenuity.31 Oct 202524 Oct 2025The real story behind the Nuremberg trialsThe Nazi high command was put on trial 80 years ago in 1945. The new film Nuremberg draws on a little-known detail of the tribunal to ask enduring questions about the nature of evil.24 Oct 202513 Oct 2025How Hitler's architect escaped the death penaltyAlbert Speer distanced himself from the Nazis' atrocities at the Nuremberg war crimes tribunal in October 1946. In History revisits a 1970 BBC interview with Hitler's former friend.13 Oct 20257 Oct 2025How Lee Miller's photos captured the horror of WW2The unflinching gaze of the fearless US artist and war photographer bore witness to both beauty and brutality. Now she is the subject of a major exhibition at Tate Britain.7 Oct 20251234
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n3hfvm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m72bvq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mqg2fl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mcs8nb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mb4sbh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n9vzpb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvr4k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m7phgl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np04lk.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

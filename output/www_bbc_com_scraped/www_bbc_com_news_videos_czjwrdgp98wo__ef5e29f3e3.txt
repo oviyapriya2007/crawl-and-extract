@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/czjwrdgp98wo
+TITLE      : BBC visits Chernobyl ghost city 40 years after world's worst nuclear accident
+SCRAPED    : 2026-06-11T15:48:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (126 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+BBC visits Chernobyl ghost city 40 years after world's worst nuclear accident
+On Sunday, Ukraine marks the 40th anniversary of the Chernobyl nuclear accident. Reactor number 4 at the plant exploded on 26 April 1986, spewing out radioactive material that would spread across swathes of Europe.
+The official death toll from the incident in Chornobyl - as it is known in Ukrainian - is 31, but the wider impact of the accident remains contested and difficult to determine.
+In 2005, a study by several UN agencies concluded 4,000 people could die as a result of the accident. Other estimates suggest the number could be higher.
+The BBC's Jessica Parker visited the nearby city of Pripyat where Chernobyl's workers lived, but was abandoned shortly after the disaster.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3989/live/32eaf550-5536-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d16d/live/9cfa9420-591c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/340e/live/97db3510-4a0a-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/29c4/live/e85a34b0-1b9c-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5274/live/4172d710-132c-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d0b/live/c9366980-4b96-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f65/live/e04aa9a0-5aa1-11f1-9626-f75d5d5577d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f0c/live/6c3abf20-521b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5c41/live/e8d390d0-2457-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/64f7/live/165dbbc0-3619-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6130/live/3c877910-188e-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a6b/live/4d2b8430-0841-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/800e/live/a5f44ed0-5193-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3673/live/82a77060-2eac-11f1-b61b-b75b7cb9c2c8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

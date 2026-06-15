@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/zhongwen/topics/c32p4kj2yzqt/simp
+TITLE      : 科学天地 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (108 words, 94 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+科学天地
+5:38
+视频,
+球员大脑揭秘：“心流状态”现代足球的致胜关键？
+, 节目全长 5,38
+4 小时前
+人形机械人会走向战场吗？
+2026年6月9日
+3:32
+视频,
+气候变迁加剧厄尔尼诺现象 2027或成“最炎热的一年”
+, 节目全长 3,32
+2026年6月3日
+沉迷白日梦的人 生活在两个平行世界里
+2026年6月3日
+美国佛罗里达州起诉OpenAI，指控其容许ChatGPT协助和教唆大规模枪击案
+2026年6月2日
+阴谋、情书与疗方：人工智慧揭示的中世纪秘密
+2026年6月2日
+一次偶然的幸运：一位名不见经传的英国药剂师如何意外发明了现代火柴
+2026年5月28日
+极端高温已在春季来袭，为什么气温纪录屡被大幅刷新？
+2026年5月27日
+NASA公布永久月球基地多项细节，美中登月竞争日趋白热化
+2026年5月27日
+人在死后会被记住什么？现在思考你的遗产可能对你有益
+2026年5月26日
+黎家盈：首位香港太空人被寄望激发民族主义浪潮
+2026年5月25日
+6:32
+视频,
+伊波拉、新冠至汉他病毒：为何动物传染人类引发越来越多疫情？
+, 节目全长 6,32
+2026年5月22日
+FIFA世界杯2026：美加墨赛场的草地，是科学家数十年的心血
+2026年5月19日
+科学家如何反击占领城市下水道的“脂肪山”
+2026年5月18日
+比萨斜塔为什么不会倒下？
+2026年5月15日
+7:34
+视频,
+前线的机器人：令人不安的战争未来
+, 节目全长 7,34
+2026年5月8日
+“跳出机器人思维”：用科学回答人工智慧是否让你变笨，以及解决办法
+2026年5月8日
+中国发布东海海底科研报告 展示“军民融合”战略巨大弹性
+2026年5月6日
+什么是AI蒸馏：一项关键技术为何成为美中科技竞争的新战场
+2026年5月5日
+“迷幻蘑菇”可能有助戒烟？
+2026年5月4日
+为什么AI公司想让你害怕？
+2026年5月1日
+AI冲击教育：中国家长怕孩子成了“科举被废后的秀才”
+2026年4月30日
+阿波罗计划与阿提米丝计划：58 年间地球发生了怎样的变化
+2026年4月21日
+手机萤幕发出的蓝光并不会影响你的睡眠
+2026年4月21日
+Page
+1
+的
+30
+1
+2
+3
+4
+5
+6
+7
+30
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac60/live/1edf23a0-64be-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f5c/live/13853a20-437c-11f1-acef-2f3f988d1704.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b874/live/0b7dddf0-5385-11f1-b17f-2b9f9e9ed95d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0ed/live/68ae94b0-597a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c44b/live/b628a750-55c2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0d5a/live/98201f80-4858-11f1-9db4-19df36ab272c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b11/live/db6d9060-5d7a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7bad/live/7ed71440-5297-11f1-8c0e-c17580b720ed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3acc/live/c5e40920-49f4-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/64b8/live/bba81b40-57f0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bed8/live/4904d310-5810-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d78/live/f2f74de0-5387-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b01d/live/66b85600-445d-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d03a/live/12ed2640-33cd-11f1-b12c-fd95a1226b92.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3479/live/2466dee0-49f6-11f1-a9e7-0f8f590f205b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd17/live/938574a0-5e44-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.c32p4kj2yzqt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac32p4kj2yzqt]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E7%A7%91%E5%AD%A6%E5%A4%A9%E5%9C%B0]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6449/live/7c5b5330-4841-11f1-bff2-217d16becbe5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/908f/live/0f83b2e0-5924-11f1-8da3-3d26e0ea35c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8cde/live/a64b25a0-3d40-11f1-879d-1b2f5c3919b8.jpg.webp
+  ... and 5 more

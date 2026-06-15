@@ -1,0 +1,45 @@
+URL        : https://www.bbc.com/news/videos/cx214kxw2y4o
+TITLE      : Timelapse footage shows giant 'cave' inflated over Paris bridge
+SCRAPED    : 2026-06-11T15:48:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (153 words, 7 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Timelapse footage shows 'giant cave' inflating on Paris bridge
+Timelapse footage shows Paris' oldest bridge being transformed overnight into a giant inflatable cave structure.
+The 17th-century Pont Neuf bridge is a familiar landmark spanning the River Seine, but was left almost unrecognisable to Parisians on Thursday.
+Titled 'La Caverne' or 'The Cave', it was created by French artist Jene-René - better known by his pseudonym JR. It's the latest in a series of large scale art installations across the city, measuring 120m in length and ranging from 12-18m in height.
+Speaking to AP News, JR said he wanted the piece, which opens to the public on 6 June, to "juxtapose the rough and the wild with the refined elegance of Paris".
+"There's also a kind of unknown," he added, "of fear, of entering into a cave - and at the same time, a fascination."
+The installation, once opened, will run until 28 June.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/075d/live/9ab469c0-3914-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cf60/live/c99ee5b0-ad9d-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dda6/live/872407f0-55f5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4516/live/d1c1d450-ada7-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5dc0/live/f2dade80-4b7d-11ef-b2d2-cdb23d5d7c5b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8000/live/d9b779a0-3037-11f0-8519-3b5a01ebe413.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/40d8/live/8a2331b0-6d57-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/88a9/live/e0f2fa10-ae67-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8a33/live/f493da20-3fef-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8e2d/live/a8fc6bd0-ba8f-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ba9/live/21274a60-434a-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3cf8/live/97c06bc0-2a91-11f0-b26b-ab62c890638b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3989/live/32eaf550-5536-11f1-a125-a1007a98f90d.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

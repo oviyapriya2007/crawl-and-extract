@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/news/videos/cwye99eymmmo
+TITLE      : Watch: Platner voters on why they're backing the controversial Democrat
+SCRAPED    : 2026-06-11T15:34:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (76 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'There is no one else' - Platner voters on backing the controversial Democrat
+Maine voters are heading to the polls today to cast their ballots in the state's senate primary races. Graham Platner, the leading Democratic candidate, has made headlines in recent weeks after allegations of misconduct surfaced. Earlier in 2025, he had apologised for a tattoo that resembled a Nazi symbol.
+The BBC spoke to voters in Maine as they cast their ballot for Platner.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/65a0/live/542dc800-644a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ca9/live/89af29a0-642d-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5f01/live/7ee743e0-913e-11ef-b3c2-754b6219680e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a12/live/a82caa90-5a02-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8bf/live/2d88d5b0-64d5-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4586/live/6e061a10-5835-11f0-9074-8989d8c97d87.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af2c/live/09dd2ec0-5bb3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d91a/live/045fd1a0-9c06-11ef-9260-19e6a950e830.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7c5a/live/1bc4f3c0-5a28-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9256/live/991df9f0-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7ec0/live/cf80b5f0-651a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/67d4/live/f33e1ff0-f08b-11ef-9e61-71ee71f26eb1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4ee1/live/2fbd43b0-9c0f-11ef-82c3-45a801b7330b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1a6/live/9f466470-5df4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7ae1/live/bb403910-60ff-11ef-b43e-6916dcba5cbf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bcaf/live/ba7c7410-6124-11ef-b970-9f202720b57a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b800/live/fd48f800-5d84-11f1-9eb5-ab3a963c44d3.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

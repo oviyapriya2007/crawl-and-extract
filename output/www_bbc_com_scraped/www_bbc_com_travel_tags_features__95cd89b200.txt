@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/travel/tags/features
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:49:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (341 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Features20 hrs agoThe Queer Eye chef still dreams about these meals"One of the best bites I've ever had in my life": celebrity chef Antoni Porowski's favourite meals from around the world and why he always looks for a grandma when he travels.20 hrs ago22 hrs agoThe woman who hid on a ship to report on D-DayUS journalist Martha Gellhorn tricked officers so that she could write firsthand dispatches from Normandy in June 1944. In 1991, she told the BBC about her daring subterfuge.22 hrs ago23 hrs agoHow to complete the World Cup sticker bookCollecting stickers of players ahead of the World Cup is a much-loved fan tradition. This tournament's sticker book is the largest ever – this is what it takes to collect them all.23 hrs ago1 day agoWhy you are never too old for therapyWe assume therapy belongs to youth, yet older people may be particularly likely to benefit from psychological support.1 day ago2 days agoDisclosure Day is like 'a drab X-Files episode'Steven Spielberg has returned to the subject of extraterrestrial life with his new blockbuster. But, falling far short of Close Encounters and ET, it's a major disappointment.2 days ago2 days agoThe world's five safest countries for 2026There are now more active conflicts than at any point since World War Two. Residents in Iceland, New Zealand and elsewhere explain the qualities that make their nations so peaceful.2 days ago2 days agoEngineering marvels of the world's tallest churchAntoni Gaudí was known as "God's architect", and the centuries-old arch design he drew on for Barcelona's Sagrada Família helps it soar higher than any other church in the world.2 days ago3 days agoThe horror films causing a Hollywood earthquakeThe last few weeks have been an extraordinary time for cinema – with a pair of indie horrors by Gen Z directors making massive profits, while traditional blockbusters have flopped.3 days ago3 days agoHoliday divers are helping save sharks in JapanPadi's new citizen-science diving programme is turning holidaymakers into ocean researchers as warming seas put reefs, sharks and rays under mounting pressure.3 days ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqv7st.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqs78p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqxhy4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqzryb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqqmv1.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvr4k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq90vt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr1b2d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr06sm.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

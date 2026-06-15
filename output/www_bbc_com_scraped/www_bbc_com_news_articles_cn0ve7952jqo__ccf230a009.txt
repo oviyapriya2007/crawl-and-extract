@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/news/articles/cn0ve7952jqo
+TITLE      : Ariana Grande and Ethan Slater: Wicked co-stars split after three years
+SCRAPED    : 2026-06-11T15:21:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (340 words, 15 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Ariana Grande and Ethan Slater split after three years
+Ariana Grande and Ethan Slater have ended their relationship after nearly three years together.
+The couple separated "quietly" and in an "amicable" manner several months ago, a source told US magazine People.
+"They gave lots of time and careful consideration and decided to go their separate ways," the source told the publication. "They are still friends and very supportive of one another."
+The performing pair met while starring together in the modern film adaptation of the stage musical Wicked. BBC News has asked Grande and Slater's representatives for comment.
+The singer and actress, 32, first met Slater, 34, in 2023 while they were shooting the Wizard of Oz spin-off in the UK.
+Grande starred as Glinda the good witch in the two films, while Slater portrayed Boq Woodsman, who is later turned into the Tin Man.
+After going Instagram official in real life in 2024, the couple appeared together at promotional events for both Wicked and its sequel, Wicked: For Good.
+Both stars finalised divorces from their former partners during their time together.
+Last weekend, Grande began her long-awaited Eternal Sunshine tour - her first since 2019.
+The live shows come three years after the Eternal Sunshine album was released, and ahead of Grande's forthcoming album Petal, which drops next month and has been preceded by a new single, Hate That I Made You Love Me.
+The pop star, also known for hits including Twilight Zone and Side To Side, has focused more on acting in recent years and said in November that the tour would be her last for a "long time".
+She received an Oscar nomination for best supporting actress for her role in the first Wicked movie.
+Fellow actor and singer Slater was nominated, along with the entire Wicked ensemble, for outstanding performance by a cast in the same movie at the Actor Awards, formerly known as the Screen Actors Guild (SAG) Awards.
+He was also nominated for a Tony Award for his Broadway debut as SpongeBob SquarePants.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/83c3/live/f6c5e530-6566-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1681/live/3cb21e10-63e6-11f1-a3a0-bfd230095adb.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7056/live/79871190-63ed-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8c48/live/f2e17e50-64d2-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/22ed/live/336c83c0-5f2e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a451/live/57f2dd60-63e9-11f1-bb83-f9b0320ac35b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9d2b/live/c16cd7e0-64da-11f1-aa53-952ce05f4e6c.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

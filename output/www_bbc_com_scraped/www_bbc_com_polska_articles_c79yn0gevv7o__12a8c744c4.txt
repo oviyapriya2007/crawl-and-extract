@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/polska/articles/c79yn0gevv7o
+TITLE      : Idris Elba: 'Nie próbujcie robić z Jamesa Bonda postaci 'woke'' - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (446 words, 23 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+Idris Elba: 'Nie próbujcie robić z Jamesa Bonda postaci 'woke''
+- Autor, Emma Saunders
+- Stanowisko, Reporterka ds. kultury
+- Data publikacji
+- Czas czytania: 2 min
+Brytyjski aktor Idris Elba mówi, że James Bond nie powinien stać się „woke" oraz że część widowni nie zaakceptowałaby czarnoskórego agenta 007.
+Idris podkreślał wcześniej, że „nigdy nie brał udziału w wyścigu" o rolę Bonda, mimo wieloletnich spekulacji. W rozmowie z GQ przyznał jednak, że mimo wszystko czuł się zaszczycony takimi sugestiami.
+Powiedział, że Bond „został napisany w określony sposób nie bez powodu". Dodał jednak, że łączenie go z tą rolą odbierał jako komplement.
+„Realnie rzecz biorąc, niektóre rynki po prostu tego nie akceptują," powiedział Idris, odnosząc się do idei obsadzenia w roli Bonda czarnoskórego aktora.
+„Bond jest popularny na całym świecie. I [nie wszyscy widzowie] zaakceptują w tej roli czarnoskórego mężczyznę, Afrykańczyka. To nie odpowiada ich preferencjom kulturowym. Kropka."
+Idris kontynuował: „Bond jest tak nierealistyczny, że odrobina realizmu jest dobra, ale nie próbujmy robić z niego postaci 'woke'. Myślę, że trzeba pozostać wiernym temu, czym jest: formą eskapizmu. Nie próbujmy odpowiadać na gusta całego świata. Niech będzie po prostu Bondem."
+Aktor, który obecnie gra w filmie „Władcy Wszechświata" jako Man-at-Arms, zażartował z faktu, że jego najnowsza postać - bohater kreskówki z lat 80. z rudym wąsem - jest do niego zupełnie niepodobna.
+„Trochę się nad tym zastanawiałem. Ale potem pomyślałem: 'O czym ja mówię?! Man-at-Arms może być dowolnego koloru! Przecież ma zielone nogi, na miłość boską!'"
+Domniemana obsada
+Poszukiwania nowego odtwórcy roli agenta 007 rozpoczęły się oficjalnie w ubiegłym miesiącu - po latach spekulacji i oczekiwania na to, kto zastąpi Daniela Craiga.
+Jak podaje hollywoodzki serwis Variety, od kilku tygodni odbywają się castingi. To może oznaczać, że długie oczekiwanie na nowego Jamesa Bonda powoli dobiega końca.
+„Choć nie planujemy komentować szczegółów w trakcie procesu castingowego, z niecierpliwością czekamy, by podzielić się kolejnymi informacjami z fanami 007, gdy nadejdzie odpowiedni moment," przekazała firma Amazon.
+Od premiery filmu „Nie czas umierać" - w którym Craig pojawił się w roli Bonda po raz ostatni - minęło już pięć lat.
+Od tej pory studio ogłosiło, że reżyserią kolejnej części zajmie się Denis Villeneuve, znany z filmu „Diuna", a scenariusz napisze twórca „Peaky Blinders" – Steven Knight.
+Variety informuje też, że za poszukiwania nowego odtwórcy głównej roli odpowiada Nina Gold – jedna z czołowych dyrektorek castingu w Hollywood. Gold pracowała przy takich produkcjach jak „Paddington", „Gwiezdne wojny", „Park Jurajski" czy „Mamma Mia!"
+Wśród potencjalnych kandydatów do roli wymienia się Calluma Turnera, który niedawno poślubił Duę Lipę, a także Henry'ego Cavilla i Aarona Taylora-Johnsona.
+Tekst został napisany i sprawdzony przez dziennikarzy BBC. Przy tłumaczeniu użyto narzędzi AI, w ramach projektu pilotażowego.
+Edycja: Nicole Frydrych
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.c79yn0gevv7o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac79yn0gevv7o]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Idris%2520Elba%3A%2520&#x27;Nie%2520pr%C3%B3bujcie%2520robi%C4%87%2520z%2520Jamesa%2520Bonda%2520postaci%2520&#x27;woke&#x27;&#x27;]&amp;x11=[2026-06-11T06%3A11%3A29.735Z]&amp;x12=[2026-06-11T06%3A11%3A29.735Z]&amp;x13=[Entertainment~James%2BBond~Film~Idris%2BElba~Television]&amp;x14=[1c3b60a9-14eb-484b-a750-9f5b1aeaac31~236cef80-e4ab-4e83-ad96-2bfaceb05e5e~2611f753-ece7-47ea-9782-f912bc1e4088~5cd321cc-43b3-46aa-8294-77f366b30326~c85b2a53-395d-4055-829a-f042f4d3ec0d]&amp;x17=[Entertainment~James%2BBond~Film~Idris%2BElba~Television]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/43a4/live/6f7604d0-7bc3-11f0-9ba0-cb1cdc075b66.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3c87/live/4b521ae0-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1a39/live/fb8e5d90-6354-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/23c3/live/58bec370-527a-11f0-a2ff-17a82c2e8bc4.jpg.webp

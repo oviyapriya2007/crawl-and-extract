@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0j19qfy/watch
+TITLE      : 'Weed nuns' v narcos: Meet Mexico's Sisters of the Valley
+SCRAPED    : 2026-06-11T14:50:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (77 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'Weed nuns' v narcos: Meet Mexico's Sisters of the Valley
+The Sisters of the Valley, a group of women dressed as Catholic nuns, legally grow and sell weed in Mexico. Despite their license, they operate covertly to avoid retaliation from narco traffickers. Their religious attire serves as both a provocation and disguise, while they aim to de-stigmatize weed and challenge the country's machismo culture. Reuters photographer Raquel Cunha captured striking images of them.
+Video by Anna Bressanin
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cjdny4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0blym1r.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0973vkp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08y6bpr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09f7kx3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07psh3h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07lgpdy.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0bvz062.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0bvpmyw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p081hy4m.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

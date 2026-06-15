@@ -1,0 +1,49 @@
+URL        : https://www.bbc.com/polska/articles/cr4wlw747vyo
+TITLE      : Długa historia nadawania dla – i słuchania - Polski przez BBC - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (457 words, 21 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+Długa historia nadawania dla – i słuchania - Polski przez BBC
+- Autor, Chris Greenway
+- Stanowisko, BBC Monitoring
+- Data publikacji
+- Czas czytania: 2 min
+Wraz z uruchomieniem BBC News Polska wspominamy naszą dawną polską sekcję, która działała w latach 1939–2005.
+Podobnie jak inne sekcje BBC skierowane do Europy podczas II wojny światowej, redakcja polska nadawała zaszyfrowane komunikaty dla lokalnego ruchu oporu.
+Polski oficer wojskowy stacjonujący w Londynie odwiedzał BBC dwa razy dziennie z płytą gramofonową, która miała zostać odtworzona na antenie. Wybór utworu muzycznego przekazywał określony komunikat polskiemu ruchowi oporu.
+Notatka z 1941 r., przechowywana w archiwach BBC, instruowała pracowników, by byli gotowi na przyjęcie płyty od oficera podającego się za postać z książki dla dzieci – Petera Peterkina.
+BBC nie tylko nadawało do Polski, ale również jej słuchało. Założona w sierpniu 1939 r. sekcja BBC Monitoring nasłuchiwała zagranicznych transmisji radiowych, aby przekazywać ich treść i charakter dziennikarzom BBC oraz rządowi brytyjskiemu.
+Dzięki nasłuchiwaniu Radia Błyskawica – podziemnej rozgłośni Armii Krajowej podczas Powstania Warszawskiego w 1944 r. – polska sekcja BBC mogła nadawać informacje o powstaniu z powrotem do kraju.
+Polski zespół w ramach BBC Monitoring odegrał szczególnie istotną rolę w burzliwej dekadzie po powstaniu Solidarności w 1980 r.
+Jeden z najważniejszych momentów miał miejsce pod koniec kolejnego roku. W sobotę 12 grudnia 1981 r. wieczorem, jedna z członkiń zespołu, Iwona Jakul, miała przeczucie i została w pracy przez całą noc.
+Następnego ranka, o godzinie 5:00 czasu brytyjskiego, Jakul usłyszała w Polskim Radiu zapowiedź, że „rozpoczyna się szczególny dzień w historii naszego państwa i naszego narodu,” po czym generał Wojciech Jaruzelski ogłosił wprowadzenie stanu wojennego.
+Polski zespół BBC Monitoring liczył wówczas 13 osób (jego liczebność wzrosła ponad dwukrotnie w ciągu poprzednich 18 miesięcy) i był drugim co do wielkości po zespole zajmującym się całodobowym nasłuchem mediów radzieckich.
+Dramatyczne wydarzenia w Polsce w grudniu 1981 r. miały miejsce przed pojawieniem się internetu. Zdarzenia te były monitorowane przez tradycyjny nasłuch radia i telewizji.
+Prace zespołu BBC Monitoring były prowadzone przede wszystkim w dawnej siedzibie redakcji w Caversham Park, na zachód od Londynu. Działania polskiego zespołu w Caversham były wspierane przez małe biuro w Berlinie Zachodnim.
+Mieściło się ono w siedzibie brytyjskich władz okupacyjnych na dawnym Stadionie Olimpijskim i umożliwiało odbiór sygnałów naziemnych zarówno z polskiej telewizji, jak i z lokalnych stacji radiowych.
+Kilka lat później polski zespół BBC Monitoring spisał wszystkie transmisje z procesu czterech funkcjonariuszy Służby Bezpieczeństwa oskarżonych o zamordowanie księdza Jerzego Popiełuszki, które było jednym z kluczowych wydarzeń poprzedzających upadek komunizmu.
+Transkrypcje posłużyły jako podstawa do sądowego dramatu BBC zatytułowanego Trial at Torun (Proces toruński).
+Redakcja BBC Monitoring nadal obserwuje polskie i europejskie media. Z nadzieją patrzymy na nową erę współpracy między zespołami BBC Monitoring a BBC World Service, w szczególności BBC News Polska.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d1a5/live/cde2d850-50d4-11f0-8b56-497f4379fbb9.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/825c/live/14534030-4df2-11f0-b3d1-27126d8691d8.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8174/live/7c5b7ff0-4deb-11f0-8f25-e7d421518093.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.cr4wlw747vyo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acr4wlw747vyo]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[D%C5%82uga%2520historia%2520nadawania%2520dla%2520%E2%80%93%2520i%2520s%C5%82uchania%2520-%2520Polski%2520przez%2520BBC]&amp;x11=[2025-06-23T08%3A09%3A21.554Z]&amp;x12=[2025-06-23T08%3A09%3A21.554Z]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp

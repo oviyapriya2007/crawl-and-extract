@@ -1,0 +1,23 @@
+URL        : https://www.bbc.com/news/live/cly7nr3jzv5t
+TITLE      : Three Indian sailors killed by US missile near Oman, as US and Iran exchange strikes - BBC News
+SCRAPED    : 2026-06-11T15:31:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (118 words, 6 lines)
+MEDIA      : 3 images
+────────────────────────────────────────────────────────────
+
+What is the Strait of Hormuz?published at 10:54 BST
+Sandwiched between Iran, Oman and the United Arab Emirates, the Strait of Hormuz is one of the most vital shipping lanes in the world.
+Around 20% of the world's oil and liquefied natural gas usually passes through the tight waterway but it was effectively cut off by Iran after the US and Israel launched wide-ranging strikes on 28 February.
+The closing of the strait has sent oil prices soaring globally.
+The US established a blockade of Iranian ports in early April after a ceasefire was agreed.
+US President Donald Trump has said the blockade will remain "in full force and effect until an agreement is reached, certified, and signed".
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/7a45df25-8ba6-4243-b804-e655a23ce07a.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1026/live/b75bad90-656f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/a0456de8-31e4-4a7e-acd1-c1119892d552.png.webp

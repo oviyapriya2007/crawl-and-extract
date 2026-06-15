@@ -1,0 +1,31 @@
+URL        : https://www.bbc.com/korean/downloads
+TITLE      : 파일 다운로드 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (50 words, 16 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+오늘의 뉴스를 다운받아 보실 수 있습니다
+파일 다운로드
+- korean-2026-06-10-HQ.zip 14.3Mb
+- korean-2026-06-09-HQ.zip 14.2Mb
+- korean-2026-06-08-HQ.zip 14.1Mb
+- korean-2026-06-05-HQ.zip 14.2Mb
+- korean-2026-06-04-HQ.zip 14.1Mb
+- korean-2026-06-03-HQ.zip 14.3Mb
+- korean-2026-06-02-HQ.zip 14.1Mb
+- korean-2026-06-01-HQ.zip 14.3Mb
+- korean-2026-05-29-HQ.zip 14.1Mb
+- korean-2026-05-28-HQ.zip 14.0Mb
+- korean-2026-05-27-HQ.zip 14.3Mb
+- korean-2026-05-26-HQ.zip 14.2Mb
+- korean-2026-05-25-HQ.zip 13.8Mb
+- korean-2026-05-22-HQ.zip 14.2Mb
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.downloads.page&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko-KO]&amp;x7=[downloads]&amp;x8=[simorgh-nojs]&amp;x9=[%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C%2520-%2520BBC%2520News%2520%EC%BD%94%EB%A6%AC%EC%95%84]

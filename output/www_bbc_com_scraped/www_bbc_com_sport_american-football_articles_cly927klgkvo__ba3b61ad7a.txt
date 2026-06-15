@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/sport/american-football/articles/cly927klgkvo
+TITLE      : Patrick Mahomes: Kansas City Chiefs star to become NFL's first $500m player - BBC Sport
+SCRAPED    : 2026-06-11T15:32:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (341 words, 16 lines)
+MEDIA      : 34 images
+────────────────────────────────────────────────────────────
+
+Mahomes to become NFL's first $500m player
+- Published
+Patrick Mahomes is set to become the first NFL player to have a contract worth more than $500m after agreeing a new deal with the Kansas City Chiefs.
+The 30-year-old quarterback, who has guided the Chiefs to five Super Bowls, winning three, has agreed to a two-year extension, which will take his guaranteed earnings to $504.75m and tie him to the franchise until 2033.
+His previous 10-year deal was reportedly worth $450m, with an additional $50m available in incentives.
+According to reports,, external Mahomes' contract will have an average annual value of $64m a year from 2027.
+It eclipses the $60m (£46m) a year deal agreed in 2024 between the Dallas Cowboys and quarterback Dak Prescott, which made him the highest-paid player in NFL history.
+"I'm just so excited to be here for life and to be a part of Chiefs kingdom for even longer," said Mahomes.
+"We have so much more to do. Let's go out and do it. Let's go win some more."
+Mahomes tore the anterior cruciate ligament (ACL) in his left knee in December last year as the Chiefs missed out on the NFL play-offs for the first time since the 2014 season.
+He led the Chiefs to the Super Bowl titles in 2020, 2023, and 2024 and they were stopped from becoming the first team to win three in a row by the Philadelphia Eagles in 2025.
+"Over the past decade Patrick has become one of the most iconic, beloved sports figures of all-time," said Chiefs chief executive Clark Hunt.
+"He has helped lead our franchise to five Super Bowl appearances and three championships, he has been instrumental in shaping the Chiefs brand and putting Kansas City on the world stage, and on top of it all he has been an outstanding role model in the community.
+"Patrick is a generational talent and an elite human being, and I'm so excited he will continue to lead our team into the future."
+Related topics
+- Published3 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f19/live/f3a494a0-637c-11f1-b868-41bbfe599898.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/46fc/live/8caf2e40-6561-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/46f9/live/b1f7db30-6281-11f1-86be-0da436fa9788.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  ... and 14 more

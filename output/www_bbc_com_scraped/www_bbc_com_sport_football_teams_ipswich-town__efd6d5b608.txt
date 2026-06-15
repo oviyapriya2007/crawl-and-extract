@@ -1,0 +1,47 @@
+URL        : https://www.bbc.com/sport/football/teams/ipswich-town
+TITLE      : Ipswich Town - BBC Sport
+SCRAPED    : 2026-06-11T15:14:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (312 words, 12 lines)
+MEDIA      : 33 images
+────────────────────────────────────────────────────────────
+
+Is McKenna's departure 'a surprise'?published at 09:34 BST
+Former Ipswich Town striker Alex Mathie told BBC Radio Suffolk he is "a bit surprised" by Kieran McKenna's resignation and reasoning.
+"I must admit, I did say at the end of last season he may go to a bigger club. I am a bit surprised at the step down - I thought when he was at his peak he would keep going," he said.
+"You don't know what toll the past five years have taken on him. I don't think he took the decision lightly. He has a young family.
+"I'm sure he will be back within the next year or so. He will want to keep improving."
+Ex-midfielder Alan Judge is not surprised though by McKenna's decision to have a break from football management.
+"Funnily enough, I came across Kieran a few weeks ago in town and I spoke to him a little and he just said how much the season had taken out of him," Judge said speaking to BBC Radio Suffolk.
+"Maybe he's looking at other managers that have coached for eight, nine, 10 years in a row and [thought] 'if I have a break now, that will give me a bit more longevity coaching-wise'. We know Kieran was 24/7, wasn't he?"
+Judge, who played 91 times for the Blues between 2019 and 2021, added McKenna "elevated the club from the lowest to the best".
+"I was there before he came in. We could all probably say Paul Cook made a little bit of a mess of what was going on and the turnover, and Kieran came in and he turned it right around.
+"Not only are people saying he's a good coach but his man-management is top notch. He has done so much for the club."
+Listen back to the Blue Hour Special on BBC Sounds or hit play below
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a4ef/live/378a02c0-64f6-11f1-96e1-83394d865b23.jpg.webp
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/football/ipswich-town.bca4209a4a.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ac2f/live/612c87e0-635e-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7e16/live/271af6c0-632e-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/729f/live/fe4fb980-63ee-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9afd/live/2086d0a0-64f4-11f1-a217-4d0ee1197e2c.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5394/live/1e9a7160-5f4b-11f1-89a3-d1f559421220.png
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cc95/live/4139a150-5dac-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3e66/live/2f570e80-633f-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a4b2/live/192095c0-5dac-11f1-8132-9508271dd882.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1032/live/b4ea7a30-6003-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3224/live/a36d5270-64f2-11f1-bd2c-31771051a1f5.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a70a/live/60aa0170-640e-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c9a1/live/0d07a190-63f4-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9bea/live/a1fddfa0-6410-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/763a/live/38fbceb0-6558-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8c0c/live/08099f10-6339-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n0h9xq.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/91ca/live/ad584b50-5db3-11f1-8cbd-e536833a0523.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c11c/live/a4d46d70-5da8-11f1-89a3-d1f559421220.jpg.webp
+  ... and 13 more

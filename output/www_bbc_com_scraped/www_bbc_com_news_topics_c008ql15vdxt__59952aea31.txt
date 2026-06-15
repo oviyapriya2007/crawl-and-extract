@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/news/topics/c008ql15vdxt
+TITLE      : Gaming - BBC News
+SCRAPED    : 2026-06-11T15:51:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (266 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Gaming5 hrs agoSocial media on trial: Four important cases to watchSocial media firms face thousands of lawsuits, the BBC looks at four which could be significant.5 hrs ago20 hrs ago'I met my wife playing Destiny 2'Some of Destiny 2's biggest streamers have reflected on the game as Bungie releases the final content update, with the game now "at the end of the road".20 hrs ago1 day agoGaming arcade approved for old legal officeArcade Time Machine would be a "family-friendly" centre of retro and modern games, planners say.1 day ago2 days ago'Birdwatching saved me from my gaming addiction'At his lowest ebb Edward Bartlett was playing video games 20 hours a day. Now he goes birdwatching.2 days ago4 days agoThe gamers taking on the industry to stop it switching off gamesStop Killing Games is challenging the idea publishers can shut down a game without making sure it's still playable.4 days ago5 days agoHow a virtual space battle lost gamers £400,000One of the most violent chapters in EVE Online history wiped out an empire that had taken years to build.5 days ago8 days agoA talking cube, female God of War & Wolverine among PlayStation announcementsThe new instalment of God of War will star Kratos' wife Laufey, but some fans have questioned the call.8 days ago30 May 2026City recreated in Minecraft with help of residentsThe co-built virtual world will be presented at DocFest's Alternative Realities Exhibition in June. 30 May 202629 May 2026Endless creepy yellow corridors, 30bn TikTok views - and now a Hollywood filmYouTuber Kane Parsons' eerie YouTube series has been adapted for a film called Backrooms.29 May 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6056/live/502f8810-6328-11f1-b31a-bb3d090df46a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3410/live/8683bc90-64d8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f7dc/live/e50392d0-5ffc-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/514b/live/1dd0c530-60be-11f1-bca0-e975c953fcd1.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a8d6/live/3268ff30-5f6a-11f1-94f2-15925644642f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/adc7/live/00ebd5c0-5b6b-11f1-a914-b7de1b16af02.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f590/live/03c52e90-64ad-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a54e/live/ce042a60-59dd-11f1-b9b7-274764de012f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c049/live/f8e5b880-60f3-11f1-b682-cf91850925ea.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

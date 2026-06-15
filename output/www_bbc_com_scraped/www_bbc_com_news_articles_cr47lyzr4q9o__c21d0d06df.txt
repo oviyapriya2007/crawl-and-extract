@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/news/articles/cr47lyzr4q9o
+TITLE      : Knicks fans go wild as New York team makes biggest comeback in NBA Finals history
+SCRAPED    : 2026-06-11T15:25:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (413 words, 12 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Knicks fans go wild as New York team makes biggest comeback in NBA Finals history
+A star-studded crowd saw the New York Knicks record the biggest comeback in NBA Finals history on Wednesday night, beating the San Antonio Spurs by one point in the last 1.2 seconds of the game, after trailing by 29 points.
+It was game four of the feverish best-of-seven NBA Finals – the first finals the Knicks have hosted in 27 years.
+The final score of 107-106 means the Knicks now enjoy a 3-1 lead and are just one win away from a famous series victory.
+Famous and not so famous fans erupted in chants of "O-G! O-G!" for player OG Anunoby, who scored the winning three points. Taylor Swift, Timothee Chalamet and director Spike Lee were all watching in the Madison Square Garden stadium.
+New York Mayor Zohran Mamdani posted on X in all caps, "SPEECHLESS", while Swift, who was wearing a T-shirt that said "Stevie Knicks" – a play on the name of the team and the Fleetwood Mac frontwoman – jumped for joy as she left the court, stopping to be twirled by one of the Knicks City Dancers.
+Knicks coach Mike Brown OG Anunoby's move "has to be the most iconic shot in the history of New York basketball," Brown said. "It was just unbelievable."
+This season has represented a stunning reversal of fortune for the Knicks who haven't been in the finals since 1999, when they lost to the Spurs. New Yorkers have been out in the streets celebrating each win.
+"The city is electric," a fan told the BBC earlier in the week. New York has been decorated in a Knicks theme from the top of the Empire State Building to the paws of the marble lions outside the New York Public Library's Fifth Avenue branch.
+"I can't say I've ever seen anything like this before because in 1999 I was 4 years old. I'm just trying to soak it all in," Resident Sol, 31, told the BBC earlier this week, saying he couldn't be more excited.
+After Wednesday's result, the team need to win just one more game to win the national championship for the first time since 1973. Their first chance will come on Saturday night, when they will play Game five in San Antonio.
+But comebacks can work both ways – San Antonio may be the new underdogs, but they could still win, if they take the next three matches.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9fbb/live/5ec31ee0-6554-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/59af/live/3178fb30-654f-11f1-a6c4-5b723c32aa98.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3d07/live/f1133ed0-6552-11f1-9f23-df180e53bbc9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1c5c/live/c9e57310-6551-11f1-9f23-df180e53bbc9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bf15/live/9f3a9910-6551-11f1-9f23-df180e53bbc9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ca8b/live/680137f0-6552-11f1-9f23-df180e53bbc9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/14e1/live/dee5cd20-654f-11f1-a6c4-5b723c32aa98.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/91a5/live/f2cf4e10-654f-11f1-a6c4-5b723c32aa98.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dfa4/live/11ae5f40-6552-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c0e0/live/9d090bb0-6554-11f1-8e1d-bbbb1017d210.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/crz4004j5zet
+TITLE      : Air travel - BBC News
+SCRAPED    : 2026-06-11T13:51:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (259 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Air travel44 mins agoRyanair investigated over charging parents to sit with childrenThe UK's competition regulator is investigating the airline over charges it imposes on parents to sit next to their child.44 mins ago9 hrs agoThe furious dispute over what caused Air India flight 171 to crashThe final conclusions of the investigation have yet to be published, although more could become apparent in the coming days. 9 hrs ago2 days agoAir Canada pilot accused of flying for 17 years without correct licencePolice said the pilot was discovered to have flown with forged credentials since he was promoted to captain in 2009. He faces several fraud-related charges.2 days ago3 days agoAurigny flight forced into emergency landingThe Guernsey to Manchester flight was diverted after a windscreen cracked, said the airline.3 days ago3 days agoCity Airport faces opposition to large jet plansA committee of the London Assembly wants London City Airport's plans halted due to noise concerns.3 days ago7 days agoJobs lost as freight firm enters administrationThe company operates from both Bournemouth and Teesside airports and says 178 jobs will be lost.7 days ago8 days agoAirport radar upgrade to unlock drone testingConstruction starts on a new radar system to help open the door to testing drones.8 days ago8 days agoIslanders extremely unhappy with Skybus serviceTourism and business leaders say a deal struck with Aurginy in Guernsey is exacerbating issues.8 days ago8 days agoParalympic champion backs plans to fine airlines which fail disabled travellersThe Paralympic champion said an airline staff member once asked her if she had "ever tried to walk". 8 days ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b819/live/22847b50-6305-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c87/live/3b961aa0-6110-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ed7c/live/3e56e6a0-64a5-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a4e0/live/5d1f1fa0-5a8f-11f1-b5ae-83d5964726ad.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9797/live/2f61fd80-602a-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af40/live/608cfde0-655e-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6336/live/df742080-622f-11f0-b903-f515e3045d80.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/262e/live/783e2f50-5f36-11f1-b9e6-7bbc2b9cb9c1.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

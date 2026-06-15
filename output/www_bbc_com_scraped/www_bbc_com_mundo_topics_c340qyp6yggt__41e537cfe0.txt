@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/c340qyp6yggt
+TITLE      : México - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (595 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+México
+El Mundial "más caro y más politizado": 4 claves del conflictivo megatorneo en Norteamérica
+6 horas
+Matan a 5 policías en Michoacán en vísperas de la inauguración del Mundial en México
+7 horas
+Cambios en 10 segundos y otras 6 normas nuevas que se aplicarán en el Mundial 2026
+9 junio 2026
+Qué pasó en México, Colombia y Venezuela después de que sus organizaciones criminales fueran clasificadas como terroristas por EE.UU.
+9 junio 2026
+Mundial de fútbol 2026: consulta los resultados, tabla de posiciones y el calendario de partidos de tu selección (con el horario de tu país)
+9 junio 2026
+La ciencia (y psicología) detrás de la ola, el fenómeno que el público mexicano universalizó hace 40 años
+6 junio 2026
+Cómo el Mundial de fútbol expone la tensa relación que mantienen los 3 países vecinos de Norteamérica
+4 junio 2026
+Cuándo comienza el Mundial 2026 y otras preguntas sobre la primera Copa del Mundo con 48 selecciones
+4 junio 2026
+"Mi hermano ahora es una persona completamente distinta": la metamorfosis del mexicano Temach para convertirse en la mayor estrella de la machosfera en América Latina
+29 mayo 2026
+"El balón vuelve a la cancha, ¿y nuestros desaparecidos?": el "álbum mundialista" de víctimas buscadas por sus familiares en México
+26 mayo 2026
+De la pantalla al campo de juego: Cristo Fernández, el actor mexicano de la serie Ted Lasso, firma con un equipo de fútbol en EE.UU.
+26 mayo 2026
+"Todos los que se han ido están aquí": por qué 1980 es un año clave para entender la crisis migratoria que conecta a Centroamérica y EE.UU.
+24 mayo 2026
+Por qué México importa más del 50% de la gasolina que consume, pese a ser uno de los mayores productores de petróleo de América Latina
+21 mayo 2026
+"Cuando dos personas estamos escuchando la misma canción, nuestros corazones y nuestra actividad cerebral se sincronizan"
+20 mayo 2026
+Qué cambia en la nueva estrategia contra las drogas del gobierno de Trump y cómo impacta en México y Colombia
+19 mayo 2026
+Cómo operaba desde México la red de tráfico de migrantes de "Doña Lupe", condenada en EE.UU. a 11 años de cárcel
+15 mayo 2026
+Cuáles son las mejores ciudades del mundo para el arte y la cultura, según la revista "Time Out" (y las dos que están en América Latina)
+14 mayo 2026
+Condenan en EE.UU. a la mexicana Ofelia Hernández Salas, "Doña Lupe", por encabezar una "prolífica" red de tráfico de migrantes
+13 mayo 2026
+México cancela sus planes de cerrar anticipadamente el año escolar por el Mundial tras protestas de padres de familia
+13 mayo 2026
+Por qué 500 años después la figura de Hernán Cortés sigue generando disputas entre México y España
+10 mayo 2026
+Anna Jarvis, la mujer que inventó el Día de la Madre y se arrepintió
+10 mayo 2026
+"México Moderno": 8 espectaculares casas que muestran la riqueza arquitectónica del país
+9 mayo 2026
+"Un país importante, un país débil": cómo la tradición de no tomar partido define el lugar de México en el mundo
+8 mayo 2026
+"Todo el mundo quiere ser latino, pero para nosotros las fronteras están más difíciles que nunca": entrevista a la cantautora mexicana Silvana Estrada
+8 mayo 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5023/live/ad89ec00-4ef4-11f1-85df-7fe19d922bf1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2396/live/6fc191c0-4b11-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a50d/live/ae39ea00-4f13-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29f6/live/44c3ee70-64dc-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d52/live/663bce20-653a-11f1-8930-2fc51b460c39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9661/live/71a87ad0-4f9e-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0cc3/live/b0fd2ec0-52ef-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9f5/live/7e781950-5903-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2868/live/03fcc7a0-4a46-11f1-987f-67d7398c79db.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e73/live/59d5f0d0-5378-11f1-ba02-4b5b8fc65c30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7af/live/12ef8c60-4b28-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc1b/live/7e4190f0-3aaf-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe89/live/ddafb630-64e3-11f1-a518-0d9b8b5d7f8d.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c340qyp6yggt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340qyp6yggt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[M%C3%A9xico]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ee3/live/19d6fc10-6410-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b55/live/5013fed0-5066-11f1-b5fd-657572a40ad0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9732/live/de722290-6053-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a27/live/f6c76fb0-4976-11f1-b9d6-9f6a897bd1ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc85/live/1ef139d0-59ee-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 5 more

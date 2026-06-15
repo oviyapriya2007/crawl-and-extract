@@ -1,0 +1,115 @@
+URL        : https://www.bbc.com/somali/topics/ckdxnddgn5wt
+TITLE      : Xuquuqda Dumarka - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (440 words, 80 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Xuquuqda Dumarka
+Ayaan Xirsi Cali: Sheekada haweenay 'muran badan' ka taagan yahay oo Soomaaliya ka carartay, kadibna Yurub ilaa Maraykanka
+5 Juunyo 2026
+Aroosad Hindi ah ayaa geeriyootay. Eedeymo is khilaafsan oo dil iyo isdilid ah ayaa kiciyay buuq weyn oo warbaahinta ah
+22 Maajo 2026
+Ninkii haweeneydan dilay hilibkeedana xayawaanka siiyay oo lasoo xiray
+11 Maajo 2026
+Maxkamad: Dhunkashada gacanta haweeney aadan fasax ka haysan waa tacaddi galmo
+3 Abriil 2026
+Maxaa ka dhacay gudaha hotelka ciyaartoyda xulka qaranka Iran ee Australia tagay
+12 Maarso 2026
+Nin maxkamad u saaran saaxiibtiis oo uu uga soo tagay buur dusheed kadibna dhimatay
+18 Febraayo 2026
+BBC-da oo daaha ka rogtay shabakado rag ah oo si qarsoodi ah u duuba haween ismoog
+11 Febraayo 2026
+Samiira Amoore: Dhaqtaradda rajada u ah haweenka iyo gabdhaha la dhibban Gudniinka Fircooniga
+6 Febraayo 2026
+Dhibaatada keenta dhicinta ee haween badani aysan ku baraarugsanayn
+13 Disembar 2025
+Iran oo xirxirtay qabanqaabiyeyaasha tartanka orodka oo ay ka qeyb galeen haween aan xijaabneyn
+7 Disembar 2025
+Ramla Cali: 'Markii aan Soomaaliya ka baxay waa lay hilmaamay'
+5 Disembar 2025
+5:07
+Cod,
+Dhegeyso: Maxay Soomaaliya ugu soo bateen dilalka gabdhaha yaryar?
+, Muddada 5,07
+26 Nofembar 2025
+Min Malaa'ik ilaa bahal: "Waan ku faraxnay in la xiray ninkii duruufaha nooga faa'iideystay ee BBC-du kashiftay"
+26 Oktoobar 2025
+Haweenka maamulka Waqooyi-Bari iyo saluuga ay ka qabaan saamiga uga soo aaday barlamaanka
+18 Agoosto 2025
+Hooyo iibisey gabadheeda oo Lix jir ah oo xabsi daa'im lagu xukumay
+30 Maajo 2025
+Sonja Nientiet: Haweynaydii reer Jarmal oo 7 sanno kadib afduubkeedii muuqaal cusub kasoo muuqatay
+27 Maarso 2025
+Labada qalanjo ee basaasiinta u ahaa Ruushka ee ay BBC-du dabagalka ku samaysay
+26 Maarso 2025
+Maxaan ka ognahay marwada hoggaamiyaha Suuriya ee hadal-haynta dhalisay?
+8 Febraayo 2025
+Haweeynay ku guulaysatay kiis kufsi ah oo ay ku soo eedeysay Conor McGregor iyo waxa lagu xukumay
+23 Nofembar 2024
+Rukia Jamal: Sida aan ugu dhago beelay uurkii aan qaaday
+30 Oktoobar 2024
+Dowladda Hindiya oo kasoo horjeesatay in dembi laga dhigo "kufsiga ka dhex dhaca lammaanaha is qaba"
+4 Oktoobar 2024
+Maxaa lagu heystaa fannaanka caanka ah ee Diddy oo gurigiisa laga helay caagag badan oo saliidda carruurta ah?
+25 Sebtembar 2024
+Xaawo Jookar: Gabadhii ugu horreysey ee Cadaado bajaaj ku wadday iyo caqabadihii ay kala kulantay
+13 Sebtembar 2024
+Gabar todobo jir ah oo la kufsaday kadibna jirkeeda la googooyay
+19 Agoosto 2024
+Bog
+1
+of
+3
+1
+2
+3
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b91/live/aed317d0-b246-11f0-ba75-093eca1ac29b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.ckdxnddgn5wt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ackdxnddgn5wt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Xuquuqda%2520Dumarka]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bdfd/live/09c2b410-3d6d-11f0-bace-e1270fc31f5e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc34/live/d525a4f0-2ead-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e3e/live/812a3700-a950-11ef-8ab9-9192db313061.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8371/live/36e29220-5e44-11ef-8c32-f3c2bc7494c6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7619/live/71608dd0-7b09-11ef-b282-4535eb84fe4b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9aa7/live/1bcdbaa0-7c2f-11f0-83cc-c5da98c419b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/deba/live/7bac0ea0-533d-11f1-bbfe-9d39384b3a85.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d5e4/live/20cecba0-0016-11f1-9e04-5db2d8d50a62.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9bf8/live/222cea00-0b0b-11f0-88b7-5556e7b55c5e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bf87/live/05550840-0cc7-11f1-b5e2-dd58fc65f0f6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9024/live/725bb490-d755-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5506/live/5edc5670-96da-11ef-ba4d-5b04a90bcb33.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3665/live/80b3b270-e5e0-11ef-bfc2-c17b0d559062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c117/live/54e300b0-d1ee-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc84/live/85bb86a0-1d73-11f1-a77a-39b849d4606b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5606/live/1c055970-0a41-11f0-94d4-6f954f5dcfa3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc77/live/73e6d6c0-ca83-11f0-a892-01d657345866.jpg.webp
+  ... and 5 more

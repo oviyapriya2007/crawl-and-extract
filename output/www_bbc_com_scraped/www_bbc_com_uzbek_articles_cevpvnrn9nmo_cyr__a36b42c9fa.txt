@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/uzbek/articles/cevpvnrn9nmo/cyr
+TITLE      : Putin Zelenskiy bilan uchrashadimi? - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:49:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (45 words, 25 lines)
+MEDIA      : 2 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Putin Zelenskiy bilan uchrashadimi?
+Мултимедиа ўйнаш бу қурилмада дастакланмайди
+Видео тагсўзи,
+Putin Zelenskiy bilan uchrashadimi?
+Putin Zelenskiy bilan uchrashadimi?
+Published
+5 июн 2026
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.articles.cevpvnrn9nmo.cyr.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acevpvnrn9nmo]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Putin%2520Zelenskiy%2520bilan%2520uchrashadimi%3F]&amp;x11=[2026-06-05T13%3A22%3A06.423Z]&amp;x12=[2026-06-05T13%3A22%3A06.423Z]&amp;x13=[Volodymyr%2BZelensky~Russia%E2%80%93Ukraine%2Bwar~Russia~Vladimir%2BPutin~Ukraine]&amp;x14=[1808a59a-896b-4112-89c1-b713b991a1d1~23d96e97-b777-413a-a8c5-85a2eda98613~39267b85-1784-4f4b-80ed-f8cb4a35f337~7fd6ee44-38a3-4fe3-a40f-7b4f8f72c67f~ee8750ed-a7fb-453f-bfca-2aa8b3fb064c]&amp;x17=[Volodymyr%2BZelensky~Russia%E2%80%93Ukraine%2Bwar~Russia~Vladimir%2BPutin~Ukraine]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

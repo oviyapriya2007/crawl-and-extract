@@ -1,0 +1,124 @@
+URL        : https://www.bbc.com/portuguese/topics/cnq68qw6d4jt
+TITLE      : História - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (509 words, 89 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+História
+De Pelé à 'Mão de Deus': a história do Azteca, o único estádio a sediar três Copas do Mundo
+Há 1 hora
+O economista que acreditava que trabalharíamos apenas 15h por semana — e por que sua previsão não deu certo
+9 junho 2026
+Quem foi Catulo da Paixão Cearense, o violeiro que traduziu o popular para a elite
+5 junho 2026
+Corpus Christi é feriado? Entenda origem da data e como funciona no Brasil
+2 junho 2026
+Monges de Pinheirinho: como movimento messiânico no Rio Grande do Sul acabou em massacre esquecido
+2 junho 2026
+Qual a origem do feriado de Corpus Christi e como a data é celebrada no Brasil?
+1 junho 2026
+15:08
+Áudio,
+Em áudio | 'Os Lusíadas': a obra que 'fundou' a língua portuguesa há 450 anos
+, Duration 15,08
+1 junho 2026
+'Achava que minha família tinha resistido a Hitler, até descobrir que meu bisavô era nazista'
+30 maio 2026
+Por que o T. rex tinha braços 'ridiculamente pequenos'?
+30 maio 2026
+O acidente que levou farmacêutico a inventar os palitos de fósforo
+29 maio 2026
+O irmão de 1º líder da Ku Klux Klan que foi um dos últimos traficantes de escravizados para o Brasil
+28 maio 2026
+Por que o dono da Ford criou a escala de trabalho 5x2 há 100 anos — e como isso impactou o mundo
+28 maio 2026
+A piloto de combate com 'nervos de aço' que salvou a vida de 148 passageiros
+24 maio 2026
+Em busca do soldado Tom: a solução do mistério do prisioneiro de guerra soviético da 2ª Guerra Mundial
+23 maio 2026
+'Panamá não é um país inventado pelos EUA para construir um canal'
+23 maio 2026
+A primeira vitória de João Cândido contra a Marinha na Justiça, 115 anos após a Revolta da Chibata
+21 maio 2026
+Governo Trump indicia Raúl Castro: a derrubada de aviões pela qual EUA acusam ex-presidente de Cuba 30 anos depois
+20 maio 2026
+Por que um veterano das Guerras Napoleônicas tem sido invocado para compreender a Guerra do Irã
+18 maio 2026
+Remover 'quistos alienígenas': o que foi a política nacionalizadora de Getúlio Vargas
+17 maio 2026
+O que foi a Revolução Cultural e como ela moldou a história da China há 60 anos?
+17 maio 2026
+O que é a Armadilha de Tucídides, conceito que Xi Jinping usa para definir relação entre EUA e China
+16 maio 2026
+Suíça vai divulgar arquivos secretos sobre Mengele, o 'Anjo da Morte' nazista que morreu no Brasil
+16 maio 2026
+Por que a Torre de Pisa — e outras construções pelo mundo — inclinam mas não caem?
+13 maio 2026
+O dia em que Guimarães Rosa escapou da morte porque saiu para comprar cigarro
+13 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35b2/live/e11dcd20-5d8b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2fce/live/8a44c820-5dc5-11f1-ae8d-59e8183471b2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec12/live/57652bb0-4acb-11f0-bf97-355d713cb260.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10d0/live/9140ca70-59d3-11f1-a86d-8bf9558fa476.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a24/live/8cef05c0-4f0d-11f1-bbd7-4dd9e7da3820.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/203a/live/052444b0-48a6-11f1-90e6-350a323e11ac.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cnq68qw6d4jt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acnq68qw6d4jt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Hist%C3%B3ria]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0456/live/9f64c560-37f6-11f1-a445-59df4d41808f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67d4/live/4f96cc10-43cf-11f1-bf3e-3d07e81b01ce.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9b1/live/6b23fcc0-5912-11f1-af23-bb32e1c95452.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23f0/live/6fbaea60-4f98-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b7e4/live/4c6a9ab0-c591-11f0-9e84-fdb789616838.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d91a/live/50e75760-5045-11f1-acce-79302838e29f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3479/live/2466dee0-49f6-11f1-a9e7-0f8f590f205b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b874/live/0b7dddf0-5385-11f1-b17f-2b9f9e9ed95d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ed4/live/12b28fc0-4fd0-11f1-8bad-4389c2128e5b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56be/live/ae738000-63ed-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6805/live/1e2b8d50-5081-11f1-b637-39d6d94b351f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fc0/live/e9eab6c0-4a62-11f1-a4c0-1961880a461f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/962c/live/e89fe2a0-5e6b-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 5 more

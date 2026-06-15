@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/c1gdqg25q6zt
+TITLE      : Itoobiya - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (407 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Itoobiya
+Isbahaysiga Eritrea iyo Masar – iyo saameynta uu ku yeelan karo Geeska Afrika
+10 Juunyo 2026
+Eedaysane maxkamad dhexdeeda ku dilay garsoorahii xukumay iyo sidii ay wax u dhaceen
+6 Juunyo 2026
+Doorashada Itoobiya: TPLF oo dalabaad cusub dirtay
+4 Juunyo 2026
+"Helitaanka Badda Cas": Cutub cusub oo ku saabsan khilaafka Masar iyo Itoobiya
+3 Juunyo 2026
+Itoobiya: Masuuliyiin doorasho oo la sheegay in ay waraaqaha codeynta ku tagri-faleen oo baaritaan lagu wado
+2 Juunyo 2026
+Itoobiya oo galeysa doorasho uusan qof walba codeyn karin
+31 Maajo 2026
+Maxaa laga filayaa doorashooyinka qaranka Itoobiya?
+28 Maajo 2026
+Itoobiya: "Masar waxay carqaladaynaysaa dadaalkeenna ku aaddan helitaanka marin baddeed"
+22 Maajo 2026
+Ninkii haweeneydan dilay hilibkeedana xayawaanka siiyay oo lasoo xiray
+11 Maajo 2026
+Haweeney Abaal-marinta Filimka Afrika usoo xiratay dhar ka sameysan 500 oo xabbo oo rooti
+11 Maajo 2026
+Badriya Aadan: Waxaan Alle ka baryay hal cunug balse shan ayuu halmar i siiyay
+8 Maajo 2026
+Golihii hore u burburay ee Tigray oo dib isugu yimid, kuna dhawaaqay madaxweyne
+6 Maajo 2026
+Maxaa ka jira in Itoobiya iyo Imaaraatka Carabta ay duqeeyeen Suudaan?
+5 Maajo 2026
+Nin xubintiisa taranka gebi ahaanba ay xaaskiisu ka jartay ayaa dib loogu tolay.
+1 Maajo 2026
+Maxay dadka deegaanka Tigray ka yiraahdeen go'aankii TPLF ee ahaa in la soo celiyo "golaha gobolka"
+21 Abriil 2026
+Maxaa ku dhacay taliyaha sirdoonka Itoobiya, Ridwaan Xuseen?
+21 Abriil 2026
+TPLF oo go'aansatay in dib loo soo celiyo "Golaha gobolka Tigray" ee Lix sano ka hor la doortay
+20 Abriil 2026
+Malaayiin qof oo dhegeysanaya heesta cusub ee xiddigga Itoobiya taasoo uu ku durayo dowladda
+18 Abriil 2026
+Abiy Axmed: 'Geeska Afrika nabad lagu wada joogi maayo hadii aan Itoobiya bad helin'
+16 Abriil 2026
+Dhakhtar Itoobiyaan ah ayaa kaga badbaaday kansar kaddib markii walaalkiis uu ugu deeqay kilidiisa
+14 Abriil 2026
+Sidee uga takhalusi karnaa xanuunka beer-subagga ee ay dad badan u dhimanayaan?
+25 Maarso 2026
+Ajandaha cadowtinnimada ee Itoobiya waxaa ku jira gacmo shisheeye – Eritrea
+21 Maarso 2026
+Isla xafladda qalin-jebinta ayaa lagu siiyay saddex abaal-marin iyo shaqo
+20 Maarso 2026
+Haweeney mataano ay dhashay webiga ku tuurtay oo xukun lagu riday
+18 Maarso 2026
+Bog
+1
+of
+39
+1
+2
+3
+4
+5
+6
+7
+39
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b0b/live/73af0a50-60e3-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0042/live/46846740-6328-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8eb/live/3e972c90-5f16-11f1-b047-217c8e47e828.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1463/live/0cbd66e0-3c9c-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c24/live/589358f0-5a6e-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50ae/live/ee6288d0-4d0b-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b24/live/bdf2e3a0-6009-11f1-88e1-8920f3bb90a6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3248/live/dc1a9910-44eb-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b05b/live/9aa26bd0-3d5b-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0bc/live/007a5780-5ce5-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1583/live/19729650-55a9-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/051c/live/c1777050-efd8-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/24de/live/ba4d78e0-487c-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6079/live/74d1cc00-3b1e-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0fc/live/3b3a5bf0-238c-11f1-9336-9f1d049f3214.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fa92/live/716a5830-216e-11f1-acd4-19401d702267.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/31c2/live/8b4f0790-39a7-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f953/live/f649c900-486a-11f1-ba51-89e146a2916a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7b1/live/d5cec930-1301-11f1-bf20-f10c8e9eb926.jpg.webp
+  ... and 5 more

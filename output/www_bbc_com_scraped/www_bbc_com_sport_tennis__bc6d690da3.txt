@@ -1,0 +1,146 @@
+URL        : https://www.bbc.com/sport/tennis
+TITLE      : Queen's Tennis 2026 - Scores, Results &amp; Latest News - BBC Sport
+SCRAPED    : 2026-06-11T15:46:06
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (476 words, 111 lines)
+MEDIA      : 59 images
+────────────────────────────────────────────────────────────
+
+Tennis
+Williams' Queen's campaign in doubt after Mboko injury
+Serena Williams' doubles campaign at Queen's is in doubt after Victoria Mboko suffers a knee injury in her singles match against Karolina Pliskova.
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted3 days ago
+Tennis news
+Five reasons why this French Open was a classic - pick your favourite moment
+Why a series of shocks, dramas and fairytale runs made this year's French Open a instant classic.
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted3 days ago
+- AttributionBBC Radio 5 Live
+- Available for 26 days
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+More tennis news and analysis
+GB's Patten and partner Heliovaara beaten in French Open doubles final
+Great Britain's Henry Patten and Finnish partner Harri Heliovaara lose to Marcel Granollers and Horacio Zeballos in the French Open men's doubles final.
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted3 June
+Tennis video
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted15 April
+In-depth stories & features
+Will Sabalenka and Osaka open door for women's night sessions?
+It may only have lasted 87 minutes, but Aryna Sabalenka's match against Naomi Osaka brought an X-factor to a very rare French Open women's night-session match.
+- Attribution
+- Posted1 June
+- Attribution
+- Posted29 May
+- Attribution
+- Posted27 May
+- Attribution
+- Posted25 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted19 May
+- Attribution
+- Posted1 February
+Never miss a moment
+Viewing this on mobile? Get the BBC Sport app to receive notifications and follow your team with My Sport
+More tennis video
+- Attribution
+- Posted5 February
+- Attribution
+- Posted28 January
+- Attribution
+- Posted28 January
+- Attribution
+- Posted21 January
+- Attribution
+- Posted14 January
+Highlights and analysis from Wimbledon
+- Attribution
+- Posted4 November 2025
+- Attribution
+- Posted3 September 2025
+- Attribution
+- Posted10 July 2025
+- Attribution
+- Posted26 June 2025
+Elsewhere on the BBC
+Add to your watchlist on iPlayer and subscribe on Sounds
+Commentator Ian Dennis shares what tournament life is really like
+Rick Edwards and comedian Lloyd Griffith get ready for six weeks in the US together
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/26dd/live/e6799470-6443-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6032/live/6f0c8390-fc36-11f0-a422-4ba8a094a8fa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e61c/live/ec3154a0-b955-11f0-aa13-0b0479f6f42a.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ebc8/live/d8077f00-64ee-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fb4/live/7b27c970-6412-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5d44/live/fcace680-6410-11f1-9216-c3eba4acaf31.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/41f5/live/d1ae8590-61b0-11f1-bd2b-bf85d34aede9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0478/live/e7055b70-625b-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4815/live/c5f0a9d0-618e-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/aaa8/live/c5346590-fc3f-11f0-a422-4ba8a094a8fa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2937/live/3cbd8200-63e1-11f1-a3a0-bfd230095adb.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b393/live/c4492b50-6302-11f1-bf6e-993155c552d2.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f02/live/4e6a3ba0-55e6-11f1-9d25-db25c0e2fcc3.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d469/live/fcad6250-6108-11f1-9134-bfd933b9750c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bfeb/live/b8982280-642d-11f1-b8f6-610bb0606470.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d436/live/87ecdc20-62ac-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2d0d/live/e13db290-603b-11f1-ba56-b5d51ea42878.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  ... and 39 more

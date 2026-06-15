@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/yoruba/topics/cyx5k5r3g5nt
+TITLE      : Eto Iselu - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (571 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Yorùbá
+Fò kọjá sí nnkan tí ó wà nínú rẹ̀
+Ìròyìn
+Wò
+Gbọ́
+Àwọn abala
+Ìròyìn
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Idibo Naijiria 2027
+Eré ìdárayá
+Èyí to gbajúmọ̀ jù
+Eto Iselu
+1:06
+Orin,
+Kò ṣe é má gbọ̀ ọ́
+, Duration 1,06
+10 Òkùdu 2026
+Ìdàrúdàpọ̀ gba ọ̀pọ̀ ìlú ní Osun, èèyàn kan ku, ọ̀pọ̀ farapa bí APC àti Accord ṣe gbéná wojú ara wọn
+10 Òkùdu 2026
+Àwọn ẹgbẹ́ òṣèlú jànkàn tó lè má kópa nínú ètò ìdìbò ọdún 2027
+6 Òkùdu 2026
+Ṣé lóòótọ́ ni ọmọbìnrin akẹ́kọ̀ọ́ kan ti kú sígbèkùn ajínigbé nínú àwọn tí wọ́n jí gbé l'Ogbomoso? Àlàyé rèé
+6 Òkùdu 2026
+3:52
+Fídíò,
+Eku ò ké bí eku mọ́ ní Ekiti, 'èmi ló kàn' láti dá nǹkan padà bọ̀ sípò – Oluwadare Abejide, Olùdíje ADC fún ìbò gómìnà
+, Duration 3,52
+5 Òkùdu 2026
+Yinka Alaseyori ṣàlàyé ara rẹ̀ lórí fídíò tó ṣe nípa àwọn akẹ́kọ̀ọ́ àtàwọn olùkọ́ tí wọ́n jí gbé l'Ogbomoso
+3 Òkùdu 2026
+Mo kọ N500m tí wọ́n fi lọ̀ mi láti dènà Ajimobi nígbà tó fẹ́ di gómìnà, àmọ́ ó padà gbàgbé mi- Taiwo Otegbeye
+3 Òkùdu 2026
+Èyí làwọn olóṣèlú tó fẹ́ dupò ààrẹ ní 2027 tórúkọ wọn gbilẹ̀ jù
+2 Òkùdu 2026
+Seyi Makinde ni yóò ṣojú wa nínú ètò ìdìbò Ààrẹ ọdún 2027 – Ẹgbẹ́ òṣèlú APM
+30 Èbibi 2026
+Wo kókó ohun mọ́kànlá tí Tinubu fi ránṣẹ́ sọ́mọ Náíjíríà lórí ààbò àti ọrọ̀ ajé láti sàmì ọdún kẹta rẹ̀ nípò ààrẹ
+29 Èbibi 2026
+Ta ló wọlé ìbò abẹ́nú ẹgbẹ́ òṣèlú Accord láti dupò Gómìnà l'Oyo láàrin Oriyomi àti Gudugudu? Ohun tí a mọ̀ rèé
+27 Èbibi 2026
+Olóòtú Ìjọba Senegal Sonko di adarí ilé aṣòfin lẹ́yìn tí Ààrẹ Faye yọ ọ́ nípò
+26 Èbibi 2026
+Ìrọ́ ni pé PDP dara pọ̀ mọ́ APM l‘Oyo, ẹgbẹ́ wa tóbi ju ká dara pọ̀ mọ́ ẹgbẹ́ òṣèlú kankan lọ, àwa lá borí ìbò ààrẹ - Gbolarumi
+26 Èbibi 2026
+Ìgbésẹ̀ tó dáa ni ikọ̀ Ìrù Ẹkùn ti Sunday Igboho dá sílẹ̀, àmọ́ ìbọn kò gbọdọ̀ di tọ́rọ́ fọ́n kálé láàrin ilú - Onímọ̀ ààbò
+25 Èbibi 2026
+Tinubu wọlé ìbò abẹ́nú APC láti díje fún ipò ààrẹ lẹ́ẹ̀kejì, iye ìbò tó rí rèé
+24 Èbibi 2026
+Ẹ wo àwọn olùdíje tó wọlé àtàwọn tó lulẹ̀ nínú ìbò abẹ́nú APC sípò Gómìnà láwọn ìpínlẹ̀
+22 Èbibi 2026
+'Rògbòdìyàn ìdìbò 1983 kó wàhálà tó pọ̀ bá ẹbí mi nítorí bàbá mi díje, ṣùgbọ́n ìfẹ́ àráàlú ló mú mifẹ́ di gómìnà Ekiti'
+22 Èbibi 2026
+Ohun tó ṣẹlẹ̀ rèé níbi ìdìbò abẹ́nú APC sípò Gómìnà l'Oyo
+21 Èbibi 2026
+Kí ni ká ti pe èyí? Àṣòfin tẹ́lẹ̀, 'Radical' fi èpè bọnu níwájú ààfin Olubadan lẹ́yín tó pàdánù tíkẹ́ẹ̀tì
+21 Èbibi 2026
+Àwọn aṣojú-ṣòfin tó wà níjọba wọlé ìbò abẹ́nú APC ní ìpínlẹ̀ Oyo, àwọn alátakò fọnmú pé Tinubu ń ṣàtìlẹ́yìn fún wọn
+16 Èbibi 2026
+Lẹ́yìn ò rẹyìn, Mahmoud Sadis Buba, tó mi orí ayélujára tìtì yọwọ́ nínú ètò ìdìbò 2027, ṣàlàyé ìdí abájọ
+16 Èbibi 2026
+Làásìgbò bẹ́ sílẹ̀ lẹ́gbẹ́ òṣèlú APC Oyo, wọ́n ba ilé ẹgbẹ́, dúkìá àwọn olùdíje sípò gómìnà jẹ́
+15 Èbibi 2026
+Gómìnà Seyi Makinde kéde pé òun yóò dupò ààrẹ Naijiria ni 2027
+14 Èbibi 2026
+Àwọn ọmọ Nàìjíríà máa fi ojú àwọn olóṣèlú dánrin níbi ètò ìdìbò tó ń bọ̀ - Seyi Makinde
+14 Èbibi 2026
+Page
+1
+nínú
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Tókàn
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4d95/live/0065afc0-503c-11f1-948b-c3db1a508f68.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a8f6/live/1d4c5940-5f19-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb7a/live/b4fabcd0-554d-11f1-bdf3-a1cfc8f36fb3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89ac/live/b44ff890-4f94-11f1-ae5f-a305ea7a8cfb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/03e2/live/017e3e90-59a6-11f1-b088-1bced8e5ea68.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f2c/live/214e9970-55ca-11f1-adcb-c17fd6ea17a6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.topics.cyx5k5r3g5nt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acyx5k5r3g5nt]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Eto%2520Iselu]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c80/live/f10f1d90-5b35-11f1-9a6c-c14292377fff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6fcb/live/b99f4e50-64a6-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2568/live/7f81d010-5922-11f1-8da3-3d26e0ea35c3.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b08/live/7a282550-58f1-11f1-afe0-d7f70885c2dd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe27/live/3a19cb70-6e0b-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02bd/live/d3ba4370-5791-11f1-85d6-97cd1565aacc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2730/live/afc667e0-4f8b-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8857/live/73251e60-54f1-11f1-8285-a5e1daabf896.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed88/live/fdd99ab0-55ee-11f1-8c9d-3b2d3d323501.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69db/live/aa676ec0-5143-11f1-8a79-a1e2421260e1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  ... and 5 more

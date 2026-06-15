@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/future-planet/solutions
+TITLE      : BBC Earth | Climate Solutions
+SCRAPED    : 2026-06-11T15:29:57
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : medium (359 words, 1 lines)
+MEDIA      : 12 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Climate SolutionsThe astronomers living in a Bond villain lairDaniel Craig's James Bond battled a malign villain here. But Chile's futuristic Residencia is actually home to astronomers.See moreGreen TechRoute change for 10 new electric buses Double-decker buses are set to operate on a different route from what was announced last year.Council invests £3.4m in electric bus expansionThe funding will upgrade infrastructure to support up to 77 new zero-emission buses.The most innovative new cars unveiled at Beijing Auto Show 2026At the world's biggest auto show, China reveals what the future of driving would look like.What it's like to drive Route 66 in an EVAs Route 66 turns 100, a growing charger network is making the Mother Road drivable by EV. But does the classic American road trip still feel the same without petrol?Future planet'The deep sea will come to me': The diver photographing creatures of the deepThis trafficked pangolin was destined for a grisly end. Now he's back in the wildNo males exist in this fish species. How has it survived for 100,000 years?The real story of the Amazon's 'lost city'The environmental cost when rockets go wrongSustainability on a ShoestringThe benefits of cleaning with vinegarKatarina Zimmer put vinegar to the test as a cleaning product and discovered a wide range of benefits, for people and the planet.See moreWatchWhat snow can teach us about street designSnowfall is helping urban planners design safer and more pleasant streets in the US.Climate solutionsWho should pick up the bill for climate damage?Talking about who is responsible for climate destruction is a fraught topic, how do we work out what is fair?Climate solutionsIceland's high-tech farm turning algae into foodA facility near the Icelandic capital, Reykjavik, is using innovative farming technology to grow algae.Climate solutionsThe scientists drilling into an active Icelandic volcanoScientists are preparing to drill into the rock of an Icelandic volcano to learn more about how volcanoes behave.Climate solutionsHow fixing how we farm might stop the next pandemicLand use for food and agriculture around the world is putting pressure on climate and biodiversity.Climate solutionsHow electric vehicles could improve our mental healthNoise and air pollution are major threats and EVs can therefore offer a promising solution.Climate solutions
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jrksz8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jhk026.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jcjlmd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jcbcgg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr1fc8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kxsvbf.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k4yb42.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ngf2bt.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2201/live/db6a2230-5e70-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8317/live/3ea6b3e0-5dcc-11f1-ad28-eda8e494639c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0l6171p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhs7xd.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

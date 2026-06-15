@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0kjgpgq/watch
+TITLE      : How a performance lab is putting musicians to the test
+SCRAPED    : 2026-06-11T15:12:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (84 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+How a performance lab is putting musicians to the test
+A performance simulator facility has been developed to allow musicians to practice performance in real-world conditions, even with reactive virtual audiences and audition panels. The Royal College of Music in London uses the lab to train and refine skills of musicians in stage presence, communication, and stress management. Presenter Spencer Kelly visits the lab to see how it's putting musicians to the test.
+This video is from BBC Click, the BBC’s flagship technology programme.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kgk0qv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jyd4ps.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jx1czv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l0xsj2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k8v6l3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k619mg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l5271w.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k13qxy.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k5m2ys.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jt2b5b.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k4gg21.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jzmxd9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jyp6kp.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

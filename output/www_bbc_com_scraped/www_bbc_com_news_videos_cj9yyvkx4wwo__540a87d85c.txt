@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/cj9yyvkx4wwo
+TITLE      : Clair Obscur sweeps The Game Awards with nine wins
+SCRAPED    : 2026-06-11T14:54:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (85 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Clair Obscur sweeps The Game Awards with nine wins
+Clair Obscur: Expedition 33 has been named game of the year in a record-breaking haul at this year's Game Awards.
+The French-developed role-playing game (RPG) cleaned up in nine of the 10 categories it was up for, with further wins in best narrative, best music and best performance.
+It's creator Guillaume Broche said:
+"I think that's what I find really beautiful is that people really reacted strongly to all the passion we put into this game.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1b2/live/144e19a0-925a-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1313/live/3d2cdd80-9d8f-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/79af/live/3184ddd0-1530-11f0-8a1e-3ff815141b98.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cb88/live/b1de52f0-89ec-11f0-9cf6-cbf3e73ce2b9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9526/live/b47e32a0-24a1-11f1-9573-9907bc8f835c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/82d6/live/42958d40-9258-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0465/live/ae6e80b0-f106-11ef-8c03-7dfdbeeb2526.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/57af/live/b4222300-a096-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/86a9/live/697923c0-c716-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b3bb/live/70751da0-ed77-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/294f/live/e6249600-e2da-11ef-a319-fb4e7360c4ec.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/61c7/live/42720b20-2811-11ef-80aa-699d54c46324.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5f2e/live/f33e7350-2aa6-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ade1/live/bb4364a0-294e-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ec39/live/39bfc6e0-0fcc-11f0-ba12-8d27eb561761.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/112e/live/80305120-dd5a-11ef-bc01-8f2c83dad217.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c893/live/b8cfaed0-e59d-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d6f1/live/3ba39a40-3541-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6329/live/73cfc5e0-5a98-11ef-997c-711b7066309d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2938/live/c164cdc0-d1ff-11f0-9fb5-5f3a3703a365.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

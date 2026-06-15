@@ -1,0 +1,115 @@
+URL        : https://www.bbc.com/vietnamese/topics/cz74k4z574gt
+TITLE      : Chính trị Việt Nam - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (566 words, 80 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Chính trị Việt Nam
+Siêu dự án sông Hồng: Nghi vấn lặp lại sai lầm Thủ Thiêm
+9 giờ trước
+Sách Chuyện với Thanh bị thu hồi và những ồn ào chưa dứt
+10 tháng 6 năm 2026
+Ảnh vệ tinh cho thấy 'cấu trúc khả nghi' tại đảo san hô đang tranh chấp ở Biển Đông
+10 tháng 6 năm 2026
+Cựu ủy viên dự khuyết Trung ương Đảng Võ Chí Công bị bắt
+7 tháng 6 năm 2026
+Vì sao sách 'Chuyện với Thanh' về ông Hồ Chí Minh gây 'lời ong ve'?
+6 tháng 6 năm 2026
+Những dấu hỏi trong quyết tâm thí điểm chủ nghĩa xã hội của ông Tô Lâm
+5 tháng 6 năm 2026
+Ông Tô Lâm chỉ đạo xây xã phường xã hội chủ nghĩa: Giống và khác gì mô hình Mác-Lênin?
+3 tháng 6 năm 2026
+Chủ nghĩa xã hội có gì ưu việt mà ông Tô Lâm quyết xây dựng?
+2 tháng 6 năm 2026
+Ông Tô Lâm thăm Philippines: Biển Đông, nâng cao quan hệ và gì nữa?
+2 tháng 6 năm 2026
+Ông Tô Lâm trả lời độc quyền Reuters: Quan hệ tốt đẹp với Trung Quốc hỗ trợ hòa bình khu vực
+1 tháng 6 năm 2026
+Dự án Sông Hồng: Người dân mất nhà đất cho một cuộc đại phẫu thần tốc ở thủ đô
+1 tháng 6 năm 2026
+Ba cuộc khủng hoảng định hình thế giới: Thông điệp và sáu đề xuất từ ông Tô Lâm
+30 tháng 5 năm 2026
+Ông Tô Lâm phát biểu tại Shangri-La: Đâu sẽ là điểm nhấn đáng chú ý?
+29 tháng 5 năm 2026
+Thông tấn xã Campuchia khẳng định cảnh sát nước này bắt nghi phạm vụ thanh toán băng đảng Úc ở TP HCM
+28 tháng 5 năm 2026
+Ông Tô Lâm thăm Thái Lan: từ đối địch thành 'đối tác bình đẳng'
+28 tháng 5 năm 2026
+Cựu Bộ trưởng Nguyễn Thị Kim Tiến lãnh 6 năm tù
+27 tháng 5 năm 2026
+Sáu ngày đi ba nước: Đợt công du dày đặc của ông Tô Lâm
+27 tháng 5 năm 2026
+6:53
+Video,
+Vì sao ông Tô Lâm thăm Trung Quốc sau khi nắm hai chức vụ cao nhất?
+, Thời lượng 6,53
+27 tháng 5 năm 2026
+Bảo Ngọc Ashley nói 'thà chết còn hơn sống chung với diệt chủng' sau khi được Israel trả tự do
+22 tháng 5 năm 2026
+'Xã, phường xã hội chủ nghĩa': Những điều cần được giải mã
+22 tháng 5 năm 2026
+Bà Jennifer Wicks McNamara trở thành nữ đại sứ Mỹ đầu tiên tại Việt Nam
+19 tháng 5 năm 2026
+Báo Campuchia nói thay đổi lãnh đạo ở Việt Nam mang lại lợi thế chiến lược cho Phnom Penh
+12 tháng 5 năm 2026
+Một tháng của chính phủ Lê Minh Hưng: khởi động nhanh, liệu có duy trì được sức bền?
+7 tháng 5 năm 2026
+Luật sư phải tố giác thân chủ: rủi ro đạo đức, pháp lý và trở thành 'tay trong' của công an
+2 tháng 5 năm 2026
+Page
+1
+của
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9a8/live/657688c0-5367-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/158f/live/12585920-5fe7-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd09/live/9f75b000-5e2f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b69/live/fff977a0-55a5-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd4e/live/e7424d40-5be0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8b/live/a80cfbc0-598d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6886/live/1e0711d0-59f7-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/24f4/live/4e7a1000-5a4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c3c0/live/5420af90-49e6-11f1-9921-0be54b6c608a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/209b/live/0d3ac640-4489-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d68/live/8b6912a0-6190-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff5c/live/dcb27b60-5d99-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a8e/live/4463d8f0-59ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/44d5/live/3eb22150-59b5-11f1-8ac0-d5b819ddbb8d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b76b/live/ea7d67b0-4dc1-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1abb/live/814606f0-5e54-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b84/live/851a5bf0-597c-11f1-888b-65d78857abbf.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cz74k4z574gt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acz74k4z574gt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ch%C3%ADnh%2520tr%E1%BB%8B%2520Vi%E1%BB%87t%2520Nam]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ccd/live/9b58c0b0-64b1-11f1-8546-8f19e4fe30f4.png.webp
+  ... and 5 more

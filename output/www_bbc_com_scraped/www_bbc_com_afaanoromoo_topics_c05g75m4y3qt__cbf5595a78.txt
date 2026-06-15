@@ -1,0 +1,110 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c05g75m4y3qt
+TITLE      : Libaanos - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (312 words, 75 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Libaanos
+Israa'el fi Iraan wal-haleelunsaanii Iraan wal-tajjii mariirratti cimtee akka baatu taasisaa?
+9 Waxabajjii 2026
+Waldhabdeen Tiraampiifi Neetanyaahuu marii Iraan danqaa?
+4 Waxabajjii 2026
+Dirooniiwwan xixiqqoo Hezbollaa waraana Israa'el qoraa jiran
+29 Caamsaa 2026
+Israa'el haleellaa Hezboollaa irratti taasiftu cimsitee itti fufti- Neetanyahuu
+26 Caamsaa 2026
+Dirooniiwwan Hezboollaa humna ittisaa Israa'eliif qormaata ta'aa jiran
+18 Caamsaa 2026
+Biyyoota Arabaa kamfaatu Israa'el waliin michummaa gaarii qaba?
+17 Caamsaa 2026
+Loltuun Israa'el siidaa Durboo Maaramiitti tamboo afaan kaa'e dheekkamsa kaase
+7 Caamsaa 2026
+Shuulaa Koheen: Basaastuu Israa'el waggootaaf gola icciitii Libaanos onsaa turte
+1 Caamsaa 2026
+Tiraamp imala jila marii Iraan waliiniif gara Paakistaanitti taasisuuf turan haqe
+Ijoo
+24 Ebla 2026
+Loltuun Israa'el Libaanositti siidaa Yesuus Kiristoos burruusaan mancaase adabame
+22 Ebla 2026
+Iraaniifi Hezboollaa: 'Lubbuu lamaan qaama tokkoo'
+19 Ebla 2026
+Hiree fi yaaddoo: Waliigalteen dhukaasa dhaabuu lamaan akkamiin marii US fi Iraan fayyadu?
+18 Ebla 2026
+Israa'eliifi Libaanos waggaa 30 booda yeroo jalqabaaf fuulaa fuulatti wal arguun mariyatan
+15 Ebla 2026
+Dhimmoota shan marii US fi Iraan irratti qormaata ta'uu danda'an
+11 Ebla 2026
+Tiraamp ejjennoon Iraan Ulaa Hormuuz irratti agarsiisaa jirtu 'waan irratti waliigalle miti' jedhe
+10 Ebla 2026
+Haleellaa US fi Israa'el Iraan irratti banan ilaalchisee hanga ammaa kan beeknu
+28 Guraandhala 2026
+Muddamni US-Iraan hammaannan US hojjattoonni emabsiishee Beeruut jiran akka bahan ajajje
+24 Guraandhala 2026
+Israa'el qondaala olaanaa Hezboollaa Beeruut keessatti ajjeefte
+24 Sadaasa 2025
+Israa'el haleellaa irra deddeebiin Hospitaala Gaazaa irratti raawwatteef gaafatamuu qabdi- UN
+27 Hagayya 2025
+'Ani hidhannoo hiikkannaan Libaanos ni diigamti'- Hezbollaa
+17 Hagayya 2025
+Hezbollaan meeshaa waraanaa akka hin hiikkanne beeksise
+7 Hagayya 2025
+Waa'ee Misaa'ela balistikii Iraan daqiiqaa torba keessatti Israa'el ga'a jedhamu beektuu?
+3 Adooleessa 2025
+Page
+1
+Keessaa
+4
+1
+2
+3
+4
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22b7/live/5056d0c0-72d6-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a455/live/0c2a6b00-c8f3-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c4e/live/c622c880-82c2-11f0-ab3e-bd52082cd0ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/688f/live/f6ec14a0-5ff1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebdf/live/c889b160-6395-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.c05g75m4y3qt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac05g75m4y3qt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Libaanos]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d385/live/20d8eb10-5879-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf52/live/fd4ff070-3501-11f1-b057-1d9fee7490d8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f843/live/db340270-4513-11f1-9049-89b04e832704.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/747b/live/83e47940-4a00-11f1-a9e7-0f8f590f205b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22cd/live/4305a3c0-40d9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90dd/live/a9950e00-3a62-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb74/live/ad515bf0-347e-11f1-bbf7-7db5bb17fba6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0b6/live/e660c070-5761-11f0-9ba9-9f966e2be36f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/538f/live/25317530-5075-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0daf/live/d8cbe970-3899-11f1-a836-373ce269a87a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c63/live/e5a53b30-5a84-11f1-b721-e3714617440a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/06df/live/4075e0f0-3b22-11f1-bdd4-fdf1a2a9ebde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b930/live/57c415a0-149f-11f1-b048-c9424b2cf5fd.jpg.webp
+  ... and 4 more

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/cj9gjdm10k2o
+TITLE      : Bajanni mootummaa federaalaa Itoophiyaa bara 2019 birrii tiril. 2.3 akka ta'u dhiyaate - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (221 words, 9 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+Bajanni mootummaa federaalaa Itoophiyaa bara 2019 birrii tiril. 2.3 akka ta'u dhiyaate
+Bajanni mootummaa federaalaa Itoophiyaa bara 2019 birrii tiriliyeena 2.3 ol akka ta'u Manni Maree Ministeerotaa raggaasise.
+Manni Maree Ministeerotaa wal-gahii idilee har'a, taa'een bajanni mootummaa federaalaa bara dhufuu birii tiriliyeena 2.3 ol akka ta'u kan murteesse wixinee bajata mootummaa federaalaa kan bara 2019 irratti erga mariyatee booda ta'uu beeksise.
+Manni marichaa yaa'ii idilee 56ffaa taa'e kanaan wixinee bajataa dhiyaaterratti bal'inaan mariyachuufi galtee itti dabaluun murtee kun Mana Maree Bakka Bu'oota Uummataatti akka ergamu sagalee guutuun raggaasisuus ibse.
+Bajanni manni marichaa ragaasise 2,339,268,126,738 (tiriliyeena sadi, biliyeena dhibba sadiifi soddomii sagal, miliyeena dhibba lamaafi jaatamii saddeet, kuma dhibba tokkoofi digdamii jahaafi dhibba torbaafi soddomii saddeet) yoo ta'u, baasiwwan idilee, baasiiwwan kaappitaalaa, deeggarsa mootummoota naannoleefi milkaa'ina misoomawwan garaa garaaf kan ooludha jedhame.
+Mootummaan federaalaa Itoophiyaa bajata bara 2018 birrii tiriliyeena 1.93 ramaduun isaa ni yaadatama.
+Waajjirri Ministeera Muummee fuula miidiyaa hawaasaa isaarratti akka beeksisetti, bajjanni mootummaa federaalaa kan bara 2019 kun hojiirra oolmaa bajata bara 2018 irratti hundaa'uni.
+"Jijjiirama diinagdeefi hawaasummaa gara fuulduraatti ta'u" akkasmas "galmawwan mootummoonni kaa'atan galmaan gahuuf dandeettii faayinaansii mootummaa akkasumas waajjiraaleen hojii raawwachiiftuu ergamaafi itti gaafatamummaa itti kenname wajjin wal-bira qabamee baasiin barbaachisu erga gamaggamamee booda kan dhiyaatedha."
+Itoophiyaan rifoormii maayikiroo ikonomii hojiirra erga oolchitee as diinagdeen biyyattii daqaawwan diinagdee keessaa bahaa jiraachuufi bu'uuraaleen diingadee jabaataa dhufuutu ibsame.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2161/live/6293d840-63db-11f1-add6-53e983221998.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e03c/live/080d8ad0-07e0-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4617/live/f902aa40-f522-11f0-ba9e-6162a5db7583.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.cj9gjdm10k2o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acj9gjdm10k2o]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Bajanni%2520mootummaa%2520federaalaa%2520Itoophiyaa%2520bara%25202019%2520birrii%2520tiril.%25202.3%2520akka%2520ta&#x27;u%2520dhiyaate]&amp;x11=[2026-06-09T09%3A20%3A53.544Z]&amp;x12=[2026-06-09T09%3A20%3A53.544Z]&amp;x13=[Economics~Ethiopia~Abiy%2BAhmed]&amp;x14=[ca170ae3-99c1-48db-9b67-2866f85e7342~e986aff5-6b26-4638-b468-371d1d9617b4~ede45f61-42d0-402c-95fe-d0acfef3e654]&amp;x17=[Economics~Ethiopia~Abiy%2BAhmed]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp

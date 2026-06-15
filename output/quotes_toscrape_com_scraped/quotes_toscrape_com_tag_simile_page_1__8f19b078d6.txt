@@ -1,0 +1,19 @@
+URL        : https://quotes.toscrape.com/tag/simile/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (45 words, 10 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Viewing tag: simile
+“A day without sunshine is like, you know, night.”
+by Steve Martin
+(about)
+“Life is like riding a bicycle. To keep your balance, you must keep moving.”
+by Albert Einstein
+(about)
+“He's like a drug for you, Bella.”
+by Stephenie Meyer
+(about)

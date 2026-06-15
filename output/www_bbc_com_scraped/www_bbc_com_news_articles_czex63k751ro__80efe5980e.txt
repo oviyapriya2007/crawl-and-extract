@@ -1,0 +1,46 @@
+URL        : https://www.bbc.com/news/articles/czex63k751ro
+TITLE      : Drunk Ryanair passenger jailed for 'vile' abuse on Bristol flight
+SCRAPED    : 2026-06-11T13:51:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (496 words, 21 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Drunken plane passenger jailed for 'vile' abuse
+A drunk plane passenger who became so abusive the pilot was forced to abort a landing has been jailed for 10 months.
+Stephen Blofield, 61, was so intoxicated on a Ryanair flight from Krakow to Bristol Airport on 11 November he caused both holidaymakers and crew to fear for their safety.
+Bristol Crown Court heard Blofield had started drinking at the airport to calm his nerves before a flight and had continued on the plane, subjecting staff and passengers to "vile verbal aggression".
+Prosecuting barrister Ian Fenny told the court of one account from the principal police officer in the case, who described Blofield's abuse as "effectively the worst he had to endure" over a 20-year career.
+Blofield, of Goshawk Road, Haverfordwest, West Wales, abused Polish staff on board the flight and forced the pilot to abort his first landing after refusing to sit down and fasten his seatbelt.
+After the plane's eventual landing, police boarded to arrest Blofield and found him "drunk, aggressive and confrontational", Fenny said.
+He narrowly missed striking a neighbouring passenger while being handcuffed and was "so alarming and potentially dangerous" that he had to be removed from the plane using an ambulift, which is normally reserved for disabled passengers.
+At a previous hearing, Blofield pleaded guilty to being drunk on an aircraft, using threatening or abusive language to cabin crew, failing to comply with the pilot's instructions and an offence under the Public Order Act of using threatening abusive words or behaviour likely to cause harassment, alarm or distress.
+Sam Louwers, mitigating, explained the defendant had lost his medication for back pain, depression and anxiety ahead of the flight to Poland and turned to alcohol for the trip home.
+"Ultimately, Mr Blofield was a man who has come from a difficult background and eventually found himself in Poland due to tracing of family roots," he said.
+Louwers described Blofield's decision to settle his nerves with alcohol as "incredibly foolish", adding he had "no recollection" of the incident.
+"Mr Blofield is distressed by his behaviour, he's distressed as to what he has witnessed in these videos," he said.
+The court heard Blofield had a lengthy criminal record.
+Jailing him, Judge Euan Ambrose said: "This is a case where only a custodial sentence can be justified.
+"It is so serious that no other form of sentence would be appropriate."
+'Zero tolerance policy'
+Ryanair spokesperson Jade Kirwan said the airline welcomed the conviction.
+She said: "This demonstrates just one of the many consequences – including travel bans and offload fines [when passengers are removed] – that passengers who disrupt flights will face as part of Ryanair's zero tolerance policy.
+"We hope this conviction will further deter disruptive behaviour on flights so that both passengers and crew can travel in a comfortable and stress-free environment."
+Follow BBC Bristol on Facebook, X and Instagram. Send your story ideas to us on email or via WhatsApp on 0800 313 4630.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/33ce/live/fc1bf740-64b7-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/56fd/live/8b276090-64c3-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/03f0/live/da8ae5c0-327e-11f1-9fac-89e41bab67f2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2aa2/live/42cd1e10-3274-11f1-a1dc-4b5910268ba2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af40/live/608cfde0-655e-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0d57/live/af9c5370-64fc-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5d2c/live/681c7e40-5a74-11f1-8954-638c887fc9b3.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

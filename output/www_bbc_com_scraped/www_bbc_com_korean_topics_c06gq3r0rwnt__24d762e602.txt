@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/korean/topics/c06gq3r0rwnt
+TITLE      : 김정은 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (304 words, 81 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+코리아
+내용 보기
+뉴스
+비디오
+라디오
+다운로드
+섹션
+뉴스
+국내
+북한
+세계
+건강·과학
+문화
+국내
+북한
+세계
+건강·과학
+문화
+김정은
+시진핑 방북, 국제사회는 어떻게 봤을까?
+2026년 6월 10일
+시진핑 방북이 북한 '핵 보유국 지위' 주장에 미치는 영향
+2026년 6월 9일
+우정 혹은 영향력 강화? … 시진핑, 북한 방문 이유는?
+2026년 6월 8일
+북한은 왜 시진핑 방북 하루 전 '핵보유국' 지위를 강조했나
+2026년 6월 7일
+평양 가는 시진핑…중국은 무엇을 노리고 북한은 무엇을 원하나
+2026년 6월 6일
+북한 김정은, 왜 엄마를 공개하지 않을까…'제주에 뿌리 둔 재일교포 2세'
+2026년 6월 1일
+'결국 4대 세습 위한 밑그림?'… '통일' 지우고 '영토' 선 그은 북한 개헌
+2026년 5월 8일
+러 파병 북한군 사망자 2300여명 추정…위성사진으로 전사자 규모 파악
+2026년 4월 29일
+북한 '공주님' 김주애의 패션에 담긴 정치적 함의
+2026년 4월 3일
+북한 미사일 10여 발 동시 발사…긴급 안보회의 개최
+2026년 3월 14일
+김주애 저격총 조준 사진·김여정 직책 공개…북한 '김정은 일가' 동시 부각
+2026년 2월 28일
+북한 9차 당대회 7일 만에 종료…주목할 점은?
+2026년 2월 26일
+김정은, 9차 당대회서 만장일치로 총비서 재추대...애시당초 '반대표'는 불가능하다?
+2026년 2월 23일
+'북한 국경을 지키던 내가 마약을 밀수했다'... 북한 보위지도원의 증언
+2026년 2월 13일
+국정원 '김주애, 후계 내정 단계…역할 강화돼'
+2026년 2월 12일
+'이제 '탈북민' 아니고 '북향민'입니다'...통일부, 반대 여론에도 왜 강행할까
+2026년 1월 23일
+이란의 반정부 시위, 북한은 어떻게 보고 있을까
+2026년 1월 15일
+북한, '남측 무인기 침투' 주장...한반도 긴장 고조
+2026년 1월 11일
+미군에 체포된 베네수엘라 대통령을 바라보는 김정은의 속내
+2026년 1월 5일
+트럼프, 마두로 축출 정당했나… 베네수엘라 군사 개입 '국제법 논란'
+2026년 1월 5일
+한국의 핵추진 잠수함 건조, 북러 밀착 가속화시킨다?
+2025년 11월 7일
+북한 '김씨 3대' 외교 원로...김영남 전 국가수반 97세로 사망
+2025년 11월 4일
+APEC '경주선언' 채택... 1박2일 일정 마무리
+2025년 11월 1일
+트럼프 한국 오기 직전 미사일 발사 공개한 북한…어떤 메시지 담겨 있나?
+2025년 10월 29일
+Page
+1
+/
+15
+1
+2
+3
+4
+5
+6
+7
+15
+다음
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d63/live/04791410-6493-11f1-9b73-836cb1c926b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/920a/live/9f650030-f83f-11f0-9ff2-f92b3769dcc3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8475/live/60c89220-63af-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9da4/live/0f9530b0-2d82-11f1-bfd2-6bbf6f94fb1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d58b/live/fd2d9250-f1cc-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/efdb/live/489783f0-07cf-11f1-85fe-fb2991e2203e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cedf/live/9002ace0-1f82-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1225/live/2f907400-08a8-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22be/live/30a40760-bbbb-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09f1/live/536bc370-b6e6-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0515/live/fe3e5af0-b935-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4cb3/live/c31944c0-632c-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78d1/live/0a13e1d0-e986-11f0-9d55-758d47cc7ae3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e2a3/live/57b8bed0-4ab4-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/559f/live/27078310-43a3-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c93/live/586d0d60-147f-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1029/live/02581aa0-6137-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c43/live/6f8471a0-108d-11f1-9120-a910fc22c6ac.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.topics.c06gq3r0rwnt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac06gq3r0rwnt]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%EA%B9%80%EC%A0%95%EC%9D%80]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc03/live/4301c950-b496-11f0-b2a1-6f537f66f9aa.jpg.webp
+  ... and 5 more

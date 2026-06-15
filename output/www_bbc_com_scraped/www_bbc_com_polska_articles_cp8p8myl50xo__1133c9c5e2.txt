@@ -1,0 +1,60 @@
+URL        : https://www.bbc.com/polska/articles/cp8p8myl50xo
+TITLE      : Badanie: miliony osób z rakiem piersi mogą uniknąć chemioterapii - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (492 words, 31 lines)
+MEDIA      : 15 images
+────────────────────────────────────────────────────────────
+
+Nowe badanie: miliony osób z rakiem piersi mogą uniknąć chemioterapii
+- Autor, Alicia Curry
+- Data publikacji
+- Czas czytania: 3 min
+Najnowsze wyniki badań sugerują, że miliony osób chorujących na raka piersi mogą uniknąć chemioterapii bez pogorszenia wyników leczenia.
+Naukowcy opracowali test DNA, który pozwala odróżnić osoby mogące skorzystać z tej terapii od tych, którym nie przyniesie ona korzyści.
+Międzynarodowe badanie wykazało, że ponad dwie trzecie uczestników może uniknąć skutków ubocznych chemioterapii i być leczonych wyłącznie terapią hormonalną.
+Chemioterapia może powodować m.in. zmęczenie, nudności, utratę włosów, osłabienie układu odpornościowego oraz problemy z płodnością.
+W badaniu prowadzonym przez University College London wzięło udział ponad 4 tysiące osób powyżej 40. roku życia.
+Uczestnicy, u których niedawno zdiagnozowano raka, pochodzili z Wielkiej Brytanii, Norwegii, Szwecji, Australii, Nowej Zelandii i Tajlandii.
+Naukowcy wykorzystali test genetyczny Prosigna, który analizuje aktywność 50 genów związanych ze wzrostem raka piersi i pozwala ocenić ryzyko nawrotu choroby.
+Osoby z niskim wynikiem — stanowiące około dwóch trzecich grupy — nie otrzymały chemioterapii.
+Po pięciu latach wskaźnik przeżycia w tej grupie wyniósł 93,7%, w porównaniu z 94,9% wśród osób leczonych chemioterapią.
+Podstawową metodą leczenia raka piersi jest zazwyczaj operacyjne usunięcie guza. Chemioterapia często stosowana jest później, aby zmniejszyć ryzyko nawrotu. Zaleca się ją również osobom z wczesnym stadium choroby, która rozprzestrzeniła się do okolicznych węzłów chłonnych.
+University College London mówi, że lekarze od dawna mają wątpliwości, czy w przypadku najczęstszego typu raka piersi chemioterapia przynosi znaczące korzyści.
+Uczelnia szacuje, że dzięki nowemu testowi ponad 5 tysięcy pacjentów rocznie w systemie NHS mogłoby jej uniknąć.
+Karen Bonham z Cardiff, uczestnicząca w badaniu, powiedziała, że wyniki przynoszą „ogromną ulgę".
+64-latka uniknęła chemioterapii dzięki testowi Prosigna i przez osiem lat była leczona radioterapią oraz terapią hormonalną.
+„Diagnoza i leczenie raka to ogromny wstrząs,'' powiedziała.
+„To świat pełen niepewności. Priorytety się zmieniają — po prostu chcesz przeżyć.''
+Wyniki badania zostaną zaprezentowane podczas dorocznego spotkania American Society of Clinical Oncology w Chicago — największej na świecie konferencji onkologicznej.
+Profesor David Miles, specjalista w dziedzinie nowotworów, powiedział, że wyniki badania „mogą zmienić praktykę leczenia".
+„Możemy teraz z dużą pewnością wskazać osoby, które nie odniosą żadnej korzyści z chemioterapii,'' powiedział w rozmowie z BBC.
+Dodał, że test pozwoli lekarzom „precyzyjnie określić dużą grupę osób, które nie potrzebują tego obciążającego leczenia".
+„Wcześniej podawaliśmy chemioterapię 100 osobom, by pomóc 10, wiedząc, że 90 jej nie potrzebuje.''
+Tanya Hutson, u której zdiagnozowano raka piersi w 2022 r. i która przeszła chemioterapię, powiedziała, że nowy test jest czymś „absolutnie niezwykłym".
+„To pokazuje, co się dzieje, gdy inwestuje się w badania,'' powiedziała, dodając, że chemioterapia była dla niej „bardzo ciężkim doświadczeniem".
+„Dla osób, które nie potrzebują tego leczenia, a mimo to je otrzymują — to znaczący przełom.''
+University College London mówi, że nie wiadomo jeszcze, czy wyniki dotyczą również osób poniżej 40. roku życia. Na odpowiedź trzeba będzie poczekać jeszcze kilka lat.
+Ten tekst został napisany i sprawdzony przez dziennikarzy BBC. Przy tłumaczeniu zostały użyte narzędzia AI, jako część projektu pilotażowego.
+Edycja: Julita Waleskiewicz
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ce39/live/69c45e90-5bf8-11f1-8562-ff394aaf13b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.cp8p8myl50xo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acp8p8myl50xo]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Badanie%3A%2520miliony%2520os%C3%B3b%2520z%2520rakiem%2520piersi%2520mog%C4%85%2520unikn%C4%85%C4%87%2520chemioterapii]&amp;x11=[2026-06-06T08%3A13%3A22.693Z]&amp;x12=[2026-06-06T08%3A13%3A22.693Z]&amp;x13=[Science~Cancer~Health~Medical%2Bresearch]&amp;x14=[0f469e6a-d4a6-46f2-b727-2bd039cb6b53~583f320b-e25a-433c-ad39-b637a4f27866~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2~eb277d57-53fc-4859-b210-778a1941dd7d]&amp;x17=[Science~Cancer~Health~Medical%2Bresearch]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e9df/live/b5aaecd0-02b5-11f1-83b0-21555a6f44a1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/abd5/live/a882e8c0-d974-11ef-a5c8-1da73bd59591.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/79c5/live/475185e0-a668-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3c87/live/4b521ae0-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp

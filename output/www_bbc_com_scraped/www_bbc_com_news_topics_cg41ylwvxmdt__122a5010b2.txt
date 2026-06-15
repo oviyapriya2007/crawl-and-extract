@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cg41ylwvxmdt
+TITLE      : Refugees and asylum seekers - BBC News
+SCRAPED    : 2026-06-11T13:51:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (253 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Refugees and asylum seekers1 hr agoPope Leo heads to Canary Islands to highlight perilous journeys of migrantsDuring his visit, the Pope will appeal for a humane approach and respectful welcome for migrants seeking a better life. 1 hr ago17 hrs agoWhat the data does and doesn't tell us about asylum seekers in Northern IrelandBelfast police say a refugee charged with the attempted murder of a man on Monday initially entered the country from the Republic of Ireland.17 hrs ago2 days agoAsylum minister admits failings over Crowborough Alex Norris told the Home Affairs Committee he "deeply regretted" how the situation played out.2 days ago4 days agoArrest after fire at former hotel in asylum rowThe Sutton Bridge Hotel was damaged in a fire on Thursday.4 days ago5 days agoReform council pulls funding for refugee eventsLocally-funded events will still go ahead after the council withdraws government allocated cash.5 days ago6 days agoUK asylum system is on 'the brink', cross-party MPs' report warnsIt said it was "unacceptable" the Home Office could not keep track of all whose asylum claims had failed.6 days ago7 days agoTrack UK's latest migration numbers - net migration, visas, asylum and small boatsUse our interactive tracker to explore the latest migration statistics for the UK7 days ago7 days ago'No rules broken over asylum hotel', says councilA planning investigation into the Fownes Hotel in Worcester has concluded.7 days ago3 Jun 2026Mob caused chaos outside migrant hotel, court toldThree men are accused of violent disorder after protests at the Bell Hotel in Epping.3 Jun 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b600/live/89f55bb0-b7d9-11f0-abe6-7701fd351490.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6505/live/bf932a30-618a-11f1-ac09-0de563e16e87.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e50d/live/e3ff19b0-6081-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c85/live/b1e61f40-b3d1-11ef-a0f2-fd81ae5962f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a1e4/live/c92aaf00-64d7-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0df7/live/2e648ce0-651b-11f1-b280-8babe0ebcc6b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5429/live/2e645d10-5ffd-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a530/live/da608860-cb5a-11f0-a892-01d657345866.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bfc2/live/e1818230-5ea2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

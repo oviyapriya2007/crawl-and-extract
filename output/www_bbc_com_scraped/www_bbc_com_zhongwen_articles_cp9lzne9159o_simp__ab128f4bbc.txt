@@ -1,0 +1,63 @@
+URL        : https://www.bbc.com/zhongwen/articles/cp9lzne9159o/simp
+TITLE      : 台积电财务长黄仁昭BBC专访：经营成本上升，晶片不排除加价 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (46 words, 31 lines)
+MEDIA      : 18 images
+────────────────────────────────────────────────────────────
+
+台积电财务长黄仁昭BBC专访：经营成本上升，晶片不排除加价
+- Author, 苏兰嘉娜·特瓦里（Suranjana Tewari）
+- Role, 亚洲商业事务记者
+- Reporting from, 台湾新竹
+- Published
+- 阅读时间: 2 分钟
+全球最大晶片制造商台积电（TSMC）告诉BBC，通胀正推高经营成本，该公司不排除加价。
+台积电生产由英伟达（Nvidia，辉达）、AMD和苹果（Apple）等公司设计的最先进晶片，因此任何价格上调，都可能波及人工智能基础设施的成本，并可能随着时间推移影响消费者购买电子设备的价格。
+不过，该公司财务长黄仁昭表示，台积电不会突然涨价“四、五倍”。他说：“我们反映的是我们的价值。”他并提到公司的“领先的技术”和“卓越的生产”。
+在一场独家、范围广泛的访问中，黄仁昭也否认人工智能热潮是一场泡沫，并否认台积电的全球扩张是出于地缘政治压力。
+全球晶片业和台积电正处于不断升级的美中贸易紧张局势中心，华盛顿正施压要求主要晶片制造商在美国扩大生产，以保障关键供应链。
+台湾是美国盟友，也是北京声称拥有主权的自治岛屿，它是全球大部分最先进晶片的生产地。这些微小的处理器用于智能手机、笔记本电脑和人工智能数据中心。
+中国国家主席习近平近日与美国总统特朗普（Donald Trump）举行峰会时警告，若台湾问题处理不当，可能令两个超级大国的关系推向“十分危险的境地”。
+BBC记者前往位于台北市以北的新竹科学园区，采访台积电年度股东会，并与黄仁昭进行了罕有的专访。新竹科学园区聚集了大量晶圆制造厂。
+台积电正分别在美国、德国和日本扩大制造业务，同时也在台湾本地扩产。不过，黄仁昭反驳外界有关这是因应华盛顿或北京压力的说法。
+他说：“我们到台湾以外建立产能，是基于客户需求。客户希望我们到那里去。这不是政府要求的。”
+然而，在全球最先进晶片将于哪里制造的问题上，黄仁昭说得很清楚：最尖端的生产仍会留在台湾。
+他说，若要把整个制造生态系统迁往美国，需要“五年或十年，甚至更久”。这一时间表，直接挑战了美国产业政策的雄心。美国一直推动台积电承诺向其亚利桑那州业务投资1650亿美元。
+人工智能热潮还是泡沫？
+虽然黄仁昭没有明确承诺会加价，但他说：“通胀确实令我们的成本上升。”
+早些时候，台积电董事长暨总裁魏哲家在股东会上告诉股东，他“想”加价，正如竞争对手已经做的那样。
+随着人工智能晶片需求加速增长，台积电股价在过去一年大幅上升。黄仁昭形容，公司正承受压力，要努力追上需求。
+他说：“我们正在尽一切可能，在所有可以做的地方，以所有可以用的方法去做。”
+“客户要求我们大幅成长，但我们能做的，就是尽可能快速成长。到目前为止，我们仍在努力。”
+股市方面同样面临压力，全球投资者正思考，人工智能基础设施的巨额开支浪潮是否能够持续。
+本周较早时，亚洲科技股大跌。此前，美国科技股在上周五也出现类似抛售，市场对估值过高的忧虑日益升温。
+在此之前，全球晶片股和人工智能相关股票曾经历一段异常强劲的升势。
+不过，黄仁昭坚称，人工智能热潮并不是即将破裂的泡沫。
+他说：“我们对这一人工智能大趋势有非常坚定的信念。我们与客户，以及客户的客户交谈……他们主要是超大规模云端服务供应商。”
+“这些公司财务实力非常雄厚，拥有大量财务资源，因此我们相信，他们有能力继续投资。”
+楚墨尔（Jaltson Akkanath Chummar）补充报道
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.cp9lzne9159o.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acp9lzne9159o]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%E5%8F%B0%E7%A7%AF%E7%94%B5%E8%B4%A2%E5%8A%A1%E9%95%BF%E9%BB%84%E4%BB%81%E6%98%ADBBC%E4%B8%93%E8%AE%BF%EF%BC%9A%E7%BB%8F%E8%90%A5%E6%88%90%E6%9C%AC%E4%B8%8A%E5%8D%87%EF%BC%8C%E6%99%B6%E7%89%87%E4%B8%8D%E6%8E%92%E9%99%A4%E5%8A%A0%E4%BB%B7]&amp;x11=[2026-06-09T23%3A02%3A48.903Z]&amp;x12=[2026-06-09T23%3A05%3A02.300Z]&amp;x13=[Business~China%E2%80%93US%2Brelations~Business~Artificial%2Bintelligence~Taiwan~International%2Bbusiness~Companies~Semiconductors]&amp;x14=[2f2db234-3c2d-40a4-b4ac-eea661faadd0~382a3aa6-52f2-485d-9d10-e9e9888c48a0~5ec974ed-97fb-4f67-9c77-71435fbab025~6a57de69-8b35-4777-9a42-621da0e39310~7a48b6e0-9074-4303-ae82-011003058e16~9d1952ac-0438-4071-9cec-f128703c0b1d~9f52c5bc-73a7-47c8-a6b5-e70eafbf6716~f7bf39da-286c-4e37-8ee0-a01395f09ac2]&amp;x17=[Business~China%E2%80%93US%2Brelations~Business~Artificial%2Bintelligence~Taiwan~International%2Bbusiness~Companies~Semiconductors]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f425/live/4c950c40-7754-11f0-8071-1788c7e8ae0e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fe4c/live/bcc92dd0-fa89-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9949/live/85746ea0-9cd6-11f0-8245-f3f629744491.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/F618/production/_133600036_kaohsiung_semiconductor_industry_index1920_v2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0e60/live/2d8f5a40-5830-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6CAD/production/_127512872_globalwafers_dorishsu_a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5115/live/db707b90-6496-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5db9/live/8f499a10-63b2-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee27/live/699f8ef0-60ce-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ecf6/live/32bc89e0-64ae-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c6a0/live/9c2c4e70-5ffd-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3a80/live/357b5b10-5e74-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8ceb/live/88f9c290-3490-11f0-96c3-cf669419a2b0.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/39be/live/4f55e520-63d1-11f1-b240-7566c0bcc8f7.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

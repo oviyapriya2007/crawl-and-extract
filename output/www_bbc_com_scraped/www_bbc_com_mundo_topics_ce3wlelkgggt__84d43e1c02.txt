@@ -1,0 +1,86 @@
+URL        : https://www.bbc.com/mundo/topics/ce3wlelkgggt
+TITLE      : Podcasts - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (257 words, 63 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Página actual,
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Página actual,
+Podcasts
+Podcasts
+12:28
+Audio,
+ESCUCHA | Cómo se enamoraron una influencer de derecha y un exguerrillero de las FARC | Podcast "Improbable", Episodio 1
+, Duración 12,28
+28 noviembre 2025
+17:36
+Audio,
+ESCUCHA | Nací en un campamento guerrillero y mis padres me entregaron en adopción | Podcast "Improbable", Episodio 2
+, Duración 17,36
+1 diciembre 2025
+16:33
+Audio,
+ESCUCHA | Por qué dejé la ciudad y me fui a la selva como guerrillero de las FARC | Podcast "Improbable", Episodio 3
+, Duración 16,33
+1 diciembre 2025
+15:54
+Audio,
+ESCUCHA | Cómo dos jóvenes separados por un abismo ideológico acaban enamorándose | Podcast "Improbable", Episodio 4
+, Duración 15,54
+2 diciembre 2025
+16:29
+Audio,
+ESCUCHA | Cómo un operativo militar acabó con la vida de mi padre, uno de los comandantes más temidos de las FARC | Podcast "Improbable", Episodio 5
+, Duración 16,29
+4 diciembre 2025
+12:50
+Audio,
+ESCUCHA | Cómo Catalina se afianza como influencer de derecha en Colombia | Podcast "Improbable", Episodio 6
+, Duración 12,50
+5 diciembre 2025
+13:56
+Audio,
+ESCUCHA | "¿Maté a un cura en otra vida?": la reacción de mi madre cuando se enteró | Podcast "Improbable", Episodio 7
+, Duración 13,56
+9 diciembre 2025
+16:56
+Audio,
+ESCUCHA | Cómo el amor nos permitió superar las barreras ideológicas | Podcast "Improbable", Episodio 8
+, Duración 16,56
+9 diciembre 2025
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/568d/live/e79809c0-d61a-11f0-8c06-f5d460985095.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2652/live/325a86e0-d61b-11f0-8c06-f5d460985095.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.ce3wlelkgggt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ace3wlelkgggt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Podcasts]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dce8/live/62b10ef0-d61a-11f0-8c06-f5d460985095.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b28f/live/693afd20-d61b-11f0-8c06-f5d460985095.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c046/live/9788c770-d61b-11f0-8c06-f5d460985095.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c9e/live/bcd959a0-d61a-11f0-8c06-f5d460985095.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/64a3/live/9666d220-d61a-11f0-8c06-f5d460985095.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e77/live/08faf190-d61b-11f0-a892-01d657345866.png.webp

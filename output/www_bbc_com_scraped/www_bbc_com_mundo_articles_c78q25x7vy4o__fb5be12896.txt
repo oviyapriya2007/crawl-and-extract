@@ -1,0 +1,82 @@
+URL        : https://www.bbc.com/mundo/articles/c78q25x7vy4o
+TITLE      : Por qué Venezuela llegó a tener uranio altamente enriquecido y cómo fue la reciente operación secreta para entregárselo a EE.UU. - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1622 words, 49 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+Por qué Venezuela llegó a tener uranio altamente enriquecido y cómo fue la reciente operación secreta para entregárselo a EE.UU.
+- Autor, Ángel Bermúdez*
+- Título del autor, BBC News Mundo
+- Fecha de publicación
+- Tiempo de lectura: 8 min
+Ocurrió una noche a finales de abril pasado.
+Un convoy militar venezolano recorrió con la mayor discreción posible los 160 kilómetros que separan la sede del Instituto Venezolano de Investigaciones Científicas (IVIC), ubicada a las afueras de Caracas, hasta el puerto de la localidad de Puerto Cabello, en el estado Carabobo.
+Las razones de la nocturnidad y la discreción solamente se conocerían muchos días después: los militares escoltaban un vehículo que transportaba un contenedor en cuyo interior había unos 13 kilogramos de uranio altamente enriquecido, con el objetivo de que fuera trasladado hasta Estados Unidos.
+La operación de extracción contó con la participación de los gobiernos de Venezuela, Estados Unidos y Reino Unido, así como del Organismo Internacional de Energía Atómica (OIEA) que -según revelaron luego- trabajaron durante años para garantizar que se realizara de forma segura.
+En una declaración divulgada el 8 de mayo, el OIEA explicó que se trataba de "una misión conjunta cuidadosamente planificada, llevada a cabo bajo estrictas medidas de seguridad, ya que este tipo de material nuclear puede representar un riesgo de proliferación o una amenaza para la seguridad si cae en manos equivocadas".
+Se considera como uranio altamente enriquecido (HEU, por sus siglas en inglés), a aquel que ha sido enriquecido por encima del 20%.
+Según explicó Jack Crawford, investigador del grupo sobre Proliferación y Política Nuclear del Instituto Real de Servicios Unidos (RUSI, por sus siglas en inglés), este tipo de uranio es usado en reactores nucleares en todo el mundo con fines pacíficos como la investigación o la propulsión de submarinos nucleares, pero también puede emplearse para producir material fisible o, incluso, para bombas.
+"Los 13 kg de uranio altamente enriquecido que fueron retirados [de Venezuela] son, teóricamente, suficientes para ser refinados posteriormente y dar lugar a un arma nuclear pequeña, si bien contenían solo poco más del 20% de uranio-235, y el HEU se considera generalmente de grado armamentístico a partir del 90%, explicó Crawford a BBC Verify.
+"Su retirada constituye el esfuerzo internacional más reciente para eliminar de manera proactiva la posibilidad de que uranio altamente enriquecido destinado a usos pacíficos pueda ser adquirido por actores no estatales o gobiernos que busquen desarrollar armas nucleares", agregó.
+Durante años, los vínculos del gobierno de Venezuela con Irán, Rusia, Cuba y Corea del Norte han sido motivo de preocupación para el gobierno de EE.UU. y, según le dijeron expertos a BBC Verify, también para el OIEA.
+Pero ¿cómo llegó Venezuela a tener uranio altamente enriquecido y por qué se lo entregó a EE.UU.?
+Átomos para la paz
+Los 13 kilogramos de HEU que tenía Venezuela habían sido usados como combustible para el RV-1, el primer reactor nuclear que hubo en América Latina.
+Este reactor experimental fue instalado a inicios de la década de 1960 en el Instituto Venezolano de Investigación Científica (IVIC), en el contexto del programa Átomos para la paz, iniciado por el gobierno del presidente estadounidense Dwight Einsenhower en la década de 1950.
+El 8 de diciembre de 1953, ante la Asamblea General de la ONU, Eisenhower habló sobre la amenaza que representaba la tecnología nuclear usada con fines bélicos, que desde hacía varios años ya no era monopolio de Estados Unidos, y de los riesgos de proliferación a medida que más países aprendían a producir bombas atómicas.
+Entonces, afirmó que había que ir más allá de buscar la reducción de esta amenaza y sugirió poner esta tecnología al servicio de la humanidad.
+"No es suficiente con quitarle esta arma a los soldados. Hay que colocarla en manos de quienes sepan despojarla de su revestimiento militar y adaptarla a las artes de la paz", dijo.
+Entonces, propuso la creación de una agencia de energía atómica, bajo el paraguas de la ONU, que se encargara de diseñar las formas para que el material nuclear "sirviera a los propósitos pacíficos de la humanidad" y se pudiera aplicar la energía atómica para responder a diversas necesidades en áreas como la medicina o la agricultura.
+La idea era que las potencias capaces de producir material nuclear se lo proporcionaran a la agencia de la ONU, que lo mantendría seguro y lo pondría en manos de investigadores que indagarían sobre los usos pacíficos de esa energía.
+Ese discurso de Eisenhower sembró la semilla para la creación del OIEA, pero también dio pie a la iniciativa Átomos para la paz, a través de la cual Estados Unidos ofrecería formación y tecnología a países en desarrollo para ayudarles en el uso pacífico de la energía atómica.
+Menos de un año después de ese discurso ante la ONU, Estados Unidos reformó la Ley de Energía Atómica para permitir la exportación de tecnología y materiales nucleares a otros países, siempre y cuando estos se comprometieran a no usarlos para el desarrollo de armamento.
+En marzo de 1955, el gobierno de Eisenhower fue un paso más allá y autorizó a la Comisión de Energía Atómica estadounidense a proveer a estados del "mundo libre" con cantidades limitadas de material fisible, así como también asistencia para la construcción de reactores nucleares.
+Un año más tarde, el gobierno de Venezuela adquirió de la empresa estadounidense General Electric el reactor RV-1, con una capacidad de 3 megavatios, el cual, finalmente, fue inaugurado el 22 de noviembre de 1960.
+El RV-1 operó como un reactor de investigación hasta el año 1991, cuando fue cerrado parcialmente.
+De acuerdo con las autoridades venezolanas, el cierre definitivo se produjo en 1997, cuando fue extraído parte del combustible con el que operaba y el resto permaneció en custodia, bajo condiciones de seguridad, hasta ahora.
+Posteriormente, el reactor fue reconvertido en una instalación para la esterilización de instrumentos médicos y otros materiales con rayos gamma.
+Durante los años en los que estuvo operativo, el RV-1 utilizó combustible nuclear procedente de EE.UU. y Reino Unido, según el OIEA
+De la captura de Maduro a la extracción del uranio
+El gobierno británico, que también participó en la operación, le dijo a BBC Verify que las autoridades venezolanas habían solicitado el retiro del resto del combustible nuclear en 2017 y que Reino Unido se incorporó a la planificación al año siguiente, a petición del OIEA.
+Pero fue la captura el pasado 3 de enero del entonces presidente de Venezuela, Nicolás Maduro, lo que al parecer jugo un papel determinante en que finalmente se realizara la extracción del uranio.
+En un comunicado publicado el 7 de mayo por el ministro de Exteriores de Venezuela, Yván Gil, se indica que la operación militar estadounidense para capturar a Maduro "incrementó objetivamente el nivel de riesgo y confirmó la urgencia" de ejecutar la operación para retirar el uranio, que Venezuela venía solicitando desde hace tiempo.
+De acuerdo con el texto, la operación militar estadounidense afectó las inmediaciones de la sede del IVIC, llegando hasta apenas unos 50 metros de distancia del antiguo reactor.
+Así, a inicios de abril se puso en marcha esta operación secreta en la que participaron las autoridades venezolanas, la Administración Nacional de Seguridad Nuclear de EE.UU. (NNSA, por sus siglas en inglés), el OIEA y el gobierno de Reino Unido.
+De acuerdo con el comunicado de las autoridades venezolanas, el OIEA fue responsable de supervisar las salvaguardias, ejecutar la verificación técnica correspondiente, acompañar institucionalmente el proceso y proporcionar capacitación al personal venezolano.
+Las autoridades británicas fueron responsables del traslado del uranio enriquecido desde Venezuela hasta la planta de energía nuclear de Savannah River, en Aiken (Carolina del Sur, EE.UU.), cuyas instalaciones se usan en la actualidad para procesar materiales nucleares.
+Nuclear Transport Solutions, una división de la Autoridad de Desmantelamiento Nuclear de Reino Unido, proporcionó el buque de carga Pacific Egret, en el que fue transportado el uranio fuera de Venezuela, de acuerdo con las autoridades estadounidenses.
+Esta embarcación dejó de transmitir su ubicación satelital el 11 de abril, cuando se encontraba en Charleston (Carolina del Sur). Una semana más tarde, se encontraba atracada en Puerto Cabello, según logró constatar BBC Verify a través de imágenes satelitales de alta resolución.
+Imágenes tomadas el 4 de mayo muestran al Pacific Egret -seguido de lo que parece ser un barco escolta- durante su regreso a EE.UU., país en el que ya se encontraba para el 8 de mayo, según se constata en imágenes del puerto de Charleston tomadas en esa fecha.
+"Fue un esfuerzo meticulosamente coordinado, con estrictas medidas de seguridad vigentes en todo momento", declaró la Oficina de Regulación Nuclear de Reino Unido.
+En un comunicado, el Departamento de Estado de EE.UU. también informó sobre la exitosa conclusión de esta operación y destacó que hasta inicios de mayo la NNSA había "retirado o confirmado la eliminación de más de 7.340 kilogramos de material nuclear apto para armas".
+De acuerdo con la OIEA, aunque la mayor parte de los reactores nucleares de investigación que se construyeron en las décadas de 1960 y 1970 requerían uranio altamente enriquecido para poder realizar sus experimentos, en la actualidad estas investigaciones pueden hacerse con uranio poco enriquecido (LEU, por sus siglas en inglés), en el cual la concentración de uranio-235 se ubica por debajo del 20%.
+Esa institución afirma que alrededor del mundo, más de un centenar de reactores de investigación y de instalaciones de producción de isótopos médicos han sido adaptados para poder usar uranio poco enriquecido en lugar de uranio altamente enriquecido o han sido cerradas.
+Esto, a su vez, ha permitido la recuperación de unos 7.000 kilos de uranio altamente enriquecido, a los que ahora se ha sumado el procedente de Venezuela.
+*Con información de BBC Verify.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/790d/live/50c3ed80-5ec2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b683/live/3dccc660-5ec3-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/243d/live/8c88e540-5046-11f0-8c47-237c2e4015f5.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2010/live/c1f712d0-5ec1-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ce6a/live/9d1077f0-5ec0-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.c78q25x7vy4o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac78q25x7vy4o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Por%2520qu%C3%A9%2520Venezuela%2520lleg%C3%B3%2520a%2520tener%2520uranio%2520altamente%2520enriquecido%2520y%2520c%C3%B3mo%2520fue%2520la%2520reciente%2520operaci%C3%B3n%2520secreta%2520para%2520entreg%C3%A1rselo%2520a%2520EE.UU.]&amp;x11=[2026-06-03T11%3A18%3A05.162Z]&amp;x12=[2026-06-03T11%3A18%3A05.162Z]&amp;x13=[Science~United%2BKingdom~United%2BStates~Nuclear%2Bpower~Venezuela~Latin%2BAmerica~International%2BAtomic%2BEnergy%2BAgency]&amp;x14=[0f469e6a-d4a6-46f2-b727-2bd039cb6b53~2e91364c-5c77-4660-b76e-d76202785e64~82857f8e-8134-462a-bb32-b7b14f4eab75~c191b8f2-d9db-49eb-9194-8980e1bf3661~caa1642e-2b53-4005-b590-d109a61f6234~e0d04166-b92f-468e-9e68-d5f9330e6ae7~fbfc215e-4559-4a0b-a189-fbc889bb7533]&amp;x17=[Science~United%2BKingdom~United%2BStates~Nuclear%2Bpower~Venezuela~Latin%2BAmerica~International%2BAtomic%2BEnergy%2BAgency]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b07e/live/af904da0-541d-11f0-a2ff-17a82c2e8bc4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a979/live/9c6b56f0-5ec3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp

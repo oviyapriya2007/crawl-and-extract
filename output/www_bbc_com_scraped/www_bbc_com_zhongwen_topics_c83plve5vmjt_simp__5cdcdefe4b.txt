@@ -1,0 +1,125 @@
+URL        : https://www.bbc.com/zhongwen/topics/c83plve5vmjt/simp
+TITLE      : 国际 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (107 words, 90 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+目前页面,
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+目前页面,
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+伊朗与美国难以维持停火的四大原因
+2 小时前
+美加墨世界杯规模空前，却因政治因素而代价高昂
+3 小时前
+《火影忍者》：美国总统特朗普使用动漫角色引发日本舆论反弹
+4 小时前
+一部描绘潮汕华侨的中国电影《给阿嬷的情书》为何大卖
+9 小时前
+传说中的“亚洲蹲”，竟对我们的健康至关重要？
+2026年6月10日
+法德战斗机计划告吹，盟友在防务前景上出现分歧
+2026年6月10日
+分析：特朗普与内塔尼亚胡想重塑中东，但可能导致长久危机
+2026年6月10日
+在股市升空的SpaceX，可能是马斯克迄今最大的一次豪赌
+2026年6月10日
+美国军方称已袭击伊朗 回应直升机在霍尔木兹海峡遭击落
+2026年6月9日
+习近平结束访朝：不提“无核化” 重打“贸易牌” 对半岛意味着什么
+2026年6月9日
+5:11
+视频,
+韩国选举“缺票”抗议延烧 票站职员重组事发经过
+, 节目全长 5,11
+2026年6月8日
+4:08
+视频,
+情谊还是筹码？习近平出访朝鲜，能否在俄朝关系中重夺主导地位？
+, 节目全长 4,08
+2026年6月8日
+习近平抵达平壤 时隔七年中国领导人再度访朝
+2026年6月8日
+友谊还是博弈：为什么习近平要访问朝鲜？
+2026年6月8日
+“幼态脸”、“精灵耳”与“天鹅颈” 台湾人为何开始到上海“跨境医美”?
+2026年6月8日
+“鲜血凝成的友谊”：中国与朝鲜爱恨交织的关系
+2026年6月7日
+圣彼得堡论坛最后一天当地遭乌克兰无人机袭击 130国数千宾客参会
+2026年6月7日
+美伊在波斯湾地区互相打击，停火协议再受考验
+2026年6月7日
+世界杯：伊朗称多名代表团成员遭美国拒发签证
+2026年6月7日
+“这届世界杯不是为我们办的”：多国球迷抱怨申请美国签证阻力重重
+2026年6月7日
+习近平时隔近七年访问朝鲜，将与金正恩会面
+2026年6月5日
+FIFA世界杯2026：赛程、分组、开赛时间与场馆一览
+2026年6月5日
+中国禁止访台新西兰议员入境 我们都知道甚么
+2026年6月5日
+印太新局？日本与菲律宾最新军事经济结盟为何引发中国抗议
+2026年6月5日
+Page
+1
+的
+40
+1
+2
+3
+4
+5
+6
+7
+40
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/672a/live/34dc1b50-6189-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee27/live/699f8ef0-60ce-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d562/live/29d9b210-63b1-11f1-8b8f-67adfbd220e6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de59/live/4501e9e0-614f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e12b/live/6d54f040-6096-11f1-aec2-d1b9519839ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5920/live/b04ea7c0-64e1-11f1-bac9-d90357f227c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc9c/live/ef188f80-640e-11f1-b639-cdbeabf73caa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0db/live/0fbe0d50-6036-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e60/live/2d8f5a40-5830-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5115/live/db707b90-6496-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/721f/live/9bcb41a0-633d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d9b/live/262a2000-6550-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7227/live/3f8dbf70-6325-11f1-b1db-af71d47507d6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.c83plve5vmjt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac83plve5vmjt]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E5%9B%BD%E9%99%85]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e263/live/d21c2b60-63e8-11f1-bb83-f9b0320ac35b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b309/live/8431d0d0-6429-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9d1/live/8f6dc980-6326-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa1a/live/e71a27a0-60c9-11f1-9097-edbd0b377c29.jpg.webp
+  ... and 5 more

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/articles/c7vy38gz6d2o
+TITLE      : IT firm Kainos to create almost 350 jobs in £20 deal
+SCRAPED    : 2026-06-11T15:47:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (371 words, 17 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+IT firm Kainos to create almost 350 jobs
+Northern Ireland's largest software firm Kainos has announced 341 new jobs over the next three years to meet rising customer demand for artificial intelligence (AI).
+The roles represent a £19.8m investment, with 309 of the jobs based in Belfast and 32 in Londonderry.
+The average salary will be £58,000.
+The new roles cover a range of areas from software engineering to consulting, to AI and data science. The firm's total headcount now stands at 3,500 people.
+Kainos chief executive Brendan Mooney said the investment was "another example of large organisations looking to build their workforce in the cities of Derry and Belfast".
+"When it comes to AI our views are very clear, it helps our people do more and do it more quickly which is a great result for our customers," he said.
+"AI for us is an enabling technology rather than a replacement technology."
+Mooney has played down fears that AI software will lead to job losses, voicing scepticism that large organisations would be able to build and roll out their own AI software solutions at scale.
+Kainos' revenues for AI and data-related projects increased 11% over the last year to almost £46m and accounted for about 20% of revenue in its digital services division.
+It comes as Kainos' recent annual results reported sales up 17% to £431m and pre-tax profit up 2% to £67m.
+Economy Minister Caoimhe Archibald said it was "a strong vote of confidence in our growing tech sector and the highly skilled people who work here".
+She said AI could help drive new high-value job creation across the economy.
+Kieran Donoghue, chief executive of Invest NI, said his organisation would contribute £1.5m towards the new jobs.
+"It's a significant announcement because it's an example of a company headquartered in Northern Ireland, operating globally – reinvesting in its business in Northern Ireland when the company had choices about where it could invest," he said.
+"This shows that AI can actually create jobs.
+"We all accept it will displace some roles, but in our experience in Invest NI, what our clients are doing is embracing the technology and upskilling people within the business to work on higher added value functions."
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/430f/live/22d4ffd0-64c7-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/37f1/live/13b4d980-6495-11f1-9b73-836cb1c926b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f33e/live/bbfdc0a0-64ba-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b803/live/057c2ec0-64ec-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a2b/live/cb031580-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/57409e20-64ca-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8c0e/live/ed553160-64ce-11f1-b6a3-ad1d6981e942.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

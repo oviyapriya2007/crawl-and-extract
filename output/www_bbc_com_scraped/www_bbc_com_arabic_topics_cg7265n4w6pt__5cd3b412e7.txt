@@ -1,0 +1,123 @@
+URL        : https://www.bbc.com/arabic/topics/cg7265n4w6pt
+TITLE      : علوم - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (383 words, 88 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+عربي
+إذهب الى المحتوى
+رئيسية
+شاهد
+استمع
+أقسام
+رئيسية
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+علوم
+العلاج النفسي لكبار السن، هل فات الأوان؟
+10 يونيو/ حزيران 2026
+سبع حيل بسيطة تساعدك على تناول طعام صحي
+9 يونيو/ حزيران 2026
+ما الذي قد يعنيه إنجاز علمي جديد في علاج تساقط الشعر لنساء مثلي؟
+8 يونيو/ حزيران 2026
+6:07
+فيديو,
+داخل دماغ لاعب كرة القدم
+, المدة 6,07
+7 يونيو/ حزيران 2026
+بلا ذكور منذ 100 ألف عام: السمكة التي أربكت نظرية التطوّر
+6 يونيو/ حزيران 2026
+أول لقاح على مستوى العالم يصمم بالذكاء الاصطناعي
+6 يونيو/ حزيران 2026
+هل سيتمكن البشر يوماً ما من إنجاب أطفال في الفضاء؟
+5 يونيو/ حزيران 2026
+الذكاء الاصطناعي يكشف أسرار مؤامرات ورسائل حب ووصفات طبية غامضة من العصور الوسطى
+4 يونيو/ حزيران 2026
+أحلام اليقظة: أشخاص يدمنون العيش في عالم الخيال، فماذا نعرف عن هذه الظاهرة؟
+3 يونيو/ حزيران 2026
+هل تعاني من ألم "تجمّد الدماغ"؟ صداع تناول المثلجات يكشف الكثير عن أسرار صحتك
+31 مايو/ أيار 2026
+دراسة: ملايين المصابات بسرطان الثدي يمكنهن تجنب العلاج الكيميائي بأمان
+30 مايو/ أيار 2026
+هل اكتشف الأطباء نوعاً جديداً من السكري؟
+29 مايو/ أيار 2026
+ضربة حظ: كيف غيّر صيدلي بريطاني مغمور طريقة إشعال النار؟
+29 مايو/ أيار 2026
+يمكننا الآن تتبع هلع الحيوانات من الفضاء، ما أهمية ذلك؟
+28 مايو/ أيار 2026
+لماذا تعيش النساء عمراً أطول من الرجال؟
+27 مايو/ أيار 2026
+كيف تنقذ شخصاً مصاباً بالإجهاد الحراري أو ضربة الشمس؟
+25 مايو/ أيار 2026
+نصائح لحماية عقلك من مخاطر المستقبل والتفكير بذكاء أكبر في القرن الـ 21
+23 مايو/ أيار 2026
+أطعمة ومشروبات تساعدك على تحسين النوم وتجنب الأرق
+23 مايو/ أيار 2026
+خمس دقائق من التمارين يومياً قد تساعد ملايين الأشخاص على العيش لفترة أطول
+23 مايو/ أيار 2026
+علماء يتحدون قوانين الفيزياء لمحاكاة عظام بشرية بالذكاء الاصطناعي وزراعة مفاصل أكثر استدامة
+21 مايو/ أيار 2026
+2:51
+فيديو,
+اتهامات لسيارات بالتجسس على سائقيها، ما الذي يحدث؟
+, المدة 2,51
+21 مايو/ أيار 2026
+كيف يعزز المضغ من نشاط الدماغ
+18 مايو/ أيار 2026
+خمس تقنيات تنفّس قد تساعدك على تقليل التوتر في دقائق
+17 مايو/ أيار 2026
+سيارتك تتجسس عليك، وهذه البداية فقط
+16 مايو/ أيار 2026
+صفحة
+1
+من
+40
+1
+2
+3
+4
+5
+6
+7
+40
+التالي
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d7d/live/a2abdda0-5a72-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2d3/live/7e0bda20-5a9c-11f1-9626-f75d5d5577d2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a44/live/9db98780-64c6-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a4e/live/c552ef50-5d11-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/70be/live/1195feb0-5840-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0590/live/92342bc0-5e60-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfd1/live/8909cad0-55e8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eecf/live/b0aa7260-632b-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c25/live/28065b00-5281-11f1-95cb-599f90c1b0b2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7586/live/9d361fd0-5ea9-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe17/live/a3996890-4b8c-11f0-8efc-193ffd471116.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8452/live/b30d8f20-5dda-11f1-a574-05510226f57f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cc2/live/1887d2f0-60f3-11f1-a1a9-f9b22d7f0b50.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.cg7265n4w6pt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg7265n4w6pt]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%B9%D9%84%D9%88%D9%85]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8fd/live/5e6c7880-59d1-11f1-a86d-8bf9558fa476.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e0d/live/ff1ebc90-5538-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b044/live/c37f7f40-56b8-11f1-a8ac-b93df832a6b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f850/live/b59f0aa0-4f90-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce39/live/69c45e90-5bf8-11f1-8562-ff394aaf13b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7eb1/live/1dd34a10-63db-11f1-8e1d-bbbb1017d210.png.webp
+  ... and 5 more

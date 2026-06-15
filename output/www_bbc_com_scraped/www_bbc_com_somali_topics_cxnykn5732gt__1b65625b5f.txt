@@ -1,0 +1,119 @@
+URL        : https://www.bbc.com/somali/topics/cxnykn5732gt
+TITLE      : Haween - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (403 words, 84 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+Bogga hadda,
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Bogga hadda,
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Haween
+Haweenku maka ka naxariis badan yihiin ragga?
+7 Juunyo 2026
+Afar jeer ayaan isku dayay inaan rag shukaansado, dhammaantood waxay ahaayeen khaa'imiin
+7 Juunyo 2026
+Ayaan Xirsi Cali: Sheekada haweenay 'muran badan' ka taagan yahay oo Soomaaliya ka carartay, kadibna Yurub ilaa Maraykanka
+5 Juunyo 2026
+Maxay dumarku uga nolol dheer yihiin ragga?
+26 Maajo 2026
+Aroosad Hindi ah ayaa geeriyootay. Eedeymo is khilaafsan oo dil iyo isdilid ah ayaa kiciyay buuq weyn oo warbaahinta ah
+22 Maajo 2026
+Sheekada cajiibka ah ee haweeneydan: 'Waxaan leeyahay labo xubin taran'
+22 Maajo 2026
+Sheekada gabdho uu kufsaday Sheekh Qur'aan saarayey
+21 Maajo 2026
+Georgia Meloni: Kabalyeeri (adeegto maqaayad) ilaa Ra'iisul wasaaraha Talyaaniga
+21 Maajo 2026
+Geerida qaraha lagu daray sunta jiirka oo wareerisay baarayaasha Hindiya
+14 Maajo 2026
+Ninkii haweeneydan dilay hilibkeedana xayawaanka siiyay oo lasoo xiray
+11 Maajo 2026
+Farxiya Cilmi: Boqoradda badda ee ku guulaysatay abaalmarinada caalamiga ah
+6 Maajo 2026
+5 cunto oo ay tahay inay ka fogaadaan dumarka ku jira caado go'a si ay isaga ilaaliyaan baruurta caloosha
+1 Maajo 2026
+Nin xubintiisa taranka gebi ahaanba ay xaaskiisu ka jartay ayaa dib loogu tolay.
+1 Maajo 2026
+Haweeneey uur u qaaday laba nin isku mar
+22 Abriil 2026
+Maxkamad: Dhunkashada gacanta haweeney aadan fasax ka haysan waa tacaddi galmo
+3 Abriil 2026
+Dhaqaatiir muuqaal ka duubay haween dhalaya kadibna baahiyay oo shaqada kaga cayriyay
+28 Maarso 2026
+Isla xafladda qalin-jebinta ayaa lagu siiyay saddex abaal-marin iyo shaqo
+20 Maarso 2026
+'Dhiiggiisa oo HIV leh ayuu igu duray markii aan diiday in uu i guursado'
+18 Maarso 2026
+Toddobadan su'aalood weligaa gabar ha weydiin
+15 Maarso 2026
+War ka soo kordhay gabdhaha kubada cagta ee Iiran ee ku sugan Australia iyo saddex kale oo baddeley go'aankoodii hore
+15 Maarso 2026
+Hibo Nuura: Gabadha u istaagtay waxbarista haweenka ganacsatada ah ee aan aqoon qorista iyo akhriska
+8 Maarso 2026
+Soo saarihihii taxanaha 'Tehran' oo maydkeeda laga helay qol hotel ku yaalla Giriigga
+17 Febraayo 2026
+Maxay haweenka uurka leh u cunaan waxyaabo aan cunno ahayn?
+16 Febraayo 2026
+Ninkan oo 78 jir ah wuxuu soo guursaday 23 xaas
+15 Febraayo 2026
+Bog
+1
+of
+13
+1
+2
+3
+4
+5
+6
+7
+13
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9be8/live/3dc6fca0-1ede-11f1-aadd-f59949c448dc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d7d/live/817f6d40-6053-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b41f/live/fe6fbb60-627f-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5774/live/7a8ba0a0-4fb2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3cb/live/1420c7e0-0765-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ee2/live/0b9507a0-5402-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cxnykn5732gt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acxnykn5732gt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Haween]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c383/live/6cb17790-3e58-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/25c0/live/374c30d0-546b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/deba/live/7bac0ea0-533d-11f1-bbfe-9d39384b3a85.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc34/live/d525a4f0-2ead-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3248/live/dc1a9910-44eb-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4bc2/live/586ccd60-0b0a-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c3b/live/5855a1f0-226e-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/464e/live/b630b1a0-627b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfd1/live/8909cad0-55e8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0fc/live/3b3a5bf0-238c-11f1-9336-9f1d049f3214.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/713c/live/c7868af0-4f99-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fe7/live/1715b530-4961-11f1-b55d-0f258dce1735.jpg.webp
+  ... and 5 more

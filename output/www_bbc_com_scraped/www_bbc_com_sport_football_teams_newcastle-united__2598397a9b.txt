@@ -1,0 +1,58 @@
+URL        : https://www.bbc.com/sport/football/teams/newcastle-united
+TITLE      : Newcastle United FC - Transfer news, results, fixtures, video and audio
+SCRAPED    : 2026-06-11T15:15:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (426 words, 23 lines)
+MEDIA      : 23 images
+────────────────────────────────────────────────────────────
+
+'I don't know the limit for him' - goalkeeping coach on Jaouenpublished at 08:37 BST
+Ciaran Kelly
+Football reporter
+Ewen Jaouen was always an avid follower of the Bundesliga from afar, but the Frenchman's future appeared to lie elsewhere.
+"With your characteristics, you could be a goalkeeper in England one day," he was once told.
+Those words from goalkeeping coach Christophe Lollichon proved rather prophetic.
+Jaouen has since undergone a medical before completing a move to Newcastle United.
+Such is his potential, the club are prepared to pay about £18.5m for a goalkeeper who has never played top-flight football before.
+It is an almighty step up from Stade de Reims in Ligue 2, and he will clearly need time to adapt, but Jaouen's promise is undoubted.
+Few know that better than Lollichon.
+Chelsea's former head of goalkeeping has worked closely with, among others, Petr Cech, Thibaut Courtois and Edouard Mendy over the years.
+He also coached Jaouen during a loan spell at USL Dunkerque in 2024-25.
+"Ewen is only 20 so, if the context is positive, I don't know the limit for him," he told BBC Sport.
+It is high praise, but there was a reason why Jaouen was monitored by clubs across Europe last season.
+Not since Mendy has a goalkeeper kept as many clean sheets in a single league campaign (15) for Stade de Reims.
+Jaouen still requires a lot of work, but the France Under-21s international appears to have all the raw attributes to develop further.
+He is 6ft 6in tall, proactive in his box, decent with his feet, can produce a big save and has a lot of room for improvement in key areas.
+No wonder Jaouen feels he is a "modern 'keeper".
+Lollichon, who remains in touch with Jaouen's camp, even likens his profile to when he first saw Courtois at the age of 17.
+Rather than throwing him straight in, though, which would be "a little bit dangerous", Lollichon suggests Newcastle will look to protect the "giant" at first.
+"I think the objective of Newcastle is for him to observe the new level in his first season," he said.
+"Ewen was a number one in Ligue 2 last season, but the Premier League is the top. The intensity, the quality of the players, is a big change but Ewen has this ability to observe and adapt very quickly.
+"He's very professional. He's not a guy who speaks all the time - he's very discreet. What I'm saying is a little bit old-fashioned, but he needs to feel love around him."
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/42ff/live/eade50e0-64c1-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9448/live/42118ff0-64ed-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr4tnj.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/67ab/live/31c44860-64c8-11f1-be64-d7903260be26.png.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d1ec/live/f9834c30-5fef-11f1-b682-cf91850925ea.png.webp
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/football/fulham.18d9a9610c.svg
+  https://ichef.bbci.co.uk/ace/standard/228/cpsprodpb/34d5/live/a43ba510-df52-11f0-aae2-2191c0e48a3b.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/240b/live/5fc61230-649f-11f1-9c89-85486d952f7c.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8cc9/live/32474b10-6307-11f1-bf6e-993155c552d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/62d9/live/cc4dcb50-64b3-11f1-a758-750f2ac1a6ce.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr4f4l.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d21b/live/251c6680-64c1-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bcae/live/659290f0-63e9-11f1-bb83-f9b0320ac35b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr2c17.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/256f/live/6aefefb0-66f7-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b2e8/live/c33e9360-6034-11f1-9792-c579e9d62a5f.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b287/live/b32f2e00-9d55-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqt4q5.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/17c9/live/a2468250-64c9-11f1-be64-d7903260be26.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b720/live/88e521d0-601a-11f1-95e8-2f6b295436fc.jpg.webp
+  ... and 3 more

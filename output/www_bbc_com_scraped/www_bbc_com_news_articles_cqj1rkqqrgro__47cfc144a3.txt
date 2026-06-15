@@ -1,0 +1,63 @@
+URL        : https://www.bbc.com/news/articles/cqj1rkqqrgro
+TITLE      : Illegal mini-marts to shut for up to 12 months under law change prompted by BBC
+SCRAPED    : 2026-06-11T14:59:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (962 words, 36 lines)
+MEDIA      : 9 images, 2 iframes
+────────────────────────────────────────────────────────────
+
+Illegal mini-marts to shut for up to 12 months under law change prompted by BBC
+Illegal mini-marts, barbers and vape shops could be shut for up to a year under new powers announced by the government, following lengthy investigative reporting by BBC News into organised crime on British high streets.
+We have exposed drug gangs, child sexual exploitation, money laundering and immigration crime linked to shops selling illegal cigarettes, vapes and drugs.
+As the law stands in England and Wales, authorities can only close a shop for three months, with an option to extend closure to six months using anti-social behaviour legislation. The government's planned change will double the potential closure time.
+Making the announcement, Home Secretary Shabana Mahmood praised the BBC's reporting, saying that people felt high streets were being taken over by "organised crime [and] immigration criminality". The government was "not prepared to tolerate it", she said.
+This type of criminality "makes people lose faith, not just in their local area but in democracy, in what our country is, and we can't let that happen", she added.
+The Home Office says the extended closures will give investigators more time to gather evidence, pursue prosecutions and identify business owners, while preventing rogue operators from simply reopening and resuming illegal activity.
+The news has been welcomed by Trading Standards officers, who have repeatedly told us they lack the necessary powers to tackle the problem.
+"Closure orders are a key enforcement tool... for tackling 'dodgy shops'" says John Herriman, chief executive of the Chartered Trading Standards Institute (CTSI).
+There is "almost universal support" from his profession for the new measures, he adds.
+Other Trading Standards officers told us it would become less financially viable for unscrupulous business owners to simply sit out closure orders, and it would force landlords to pay more attention to who they are renting to.
+'Open criminality'
+For nine months, we have repeatedly asked the home secretary for an interview to discuss what we had found.
+Last week, we were invited to join Mahmood on police raids of mini-marts on Soho Road in the Handsworth area of Birmingham - a high street bordering her own constituency.
+At one shop, police and Trading Standards officers found illegal cigarettes and snuff (finely ground tobacco). A shopworker was arrested after a makeshift weapon - a plank with a nail - was found under the counter.
+The shopworker, who said he was a student from Afghanistan, admitted that he thought selling illegal cigarettes was wrong.
+When asked why he was selling them, he replied: "Perhaps you should ask the manager, he's the owner." However, the owner was not about, he said.
+Soho Road has recently been the focus of Operation Fearless, a West Midlands Police initiative to tackle street-level crime.
+"In all the areas I've worked in… it's by far the worst here," one of the officers involved, PC Victoria Gaunt, told us.
+She said police had found shops selling prescription drugs, cocaine, heroin and cannabis. "You name it, you can probably buy it," she told us, and added that she would not feel safe in the area if she was not wearing her uniform and stab vest.
+She also said she had seen "people walking around with machetes, chasing people" and witnessed "a huge increase in prostitution and exploitation of girls".
+A BBC undercover reporter also visited about a dozen businesses on Soho Road and found counterfeit packs of cigarettes on sale for as little as £3. The average cost of a genuine pack is between £16.50 and £19.50.
+Shopworkers also told the reporter there was open drug dealing on the street.
+The home secretary told us she understood public feeling and said she and her family were also frustrated at seeing "people who are getting away with breaking our laws, getting away with open criminality".
+'Broken system'
+Over the course of 14 months, BBC News has exposed the shocking reality of organised crime taking over high streets in England and Wales.
+We joined the National Crime Agency (NCA) last year as it raided barbers, mini-marts and vape shops, after reports they were being used for money laundering and illegal working.
+In the following months, we were shown shops with secret underground tunnels supplying sacks of illegal cigarettes, we exposed asylum seekers buying and selling shops for cash, and exposed a Kurdish organised-crime gang operating the length of Great Britain.
+In March this year, we revealed how a senior council worker had repeatedly shared with local authorities reports of children as young as 11 being sexually abused in mini-marts.
+Most recently, we went undercover to report how cocaine, cannabis, laughing gas and prescription pills were being offered on a West Midlands street described as "lawless" by an anonymous law enforcement source.
+The home secretary said late last year that the BBC's evidence, gathered up until then, proved "the system was broken" and announced an "urgent" investigation led by the NCA, Immigration Enforcement, HMRC and police forces from across England and Wales.
+Last month, the government announced a new £30m High Street organised crime unit which it said would deliver new police and Trading Standards officers, tax raids and a crackdown on illegal working.
+Asked if the government's intervention was too little, too late, Mahmood told the BBC she believed the latest measures represented a "game-changing national crackdown".
+The Home Oﬃce says the new extended closure orders should become law by the end of this year, after it lays secondary legislation. The new powers will then come into force in early 2027.
+The government says it will be briefing authorities in Northern Ireland and Scotland of the changes to closure orders in England and Wales, as they have different enforcement legislation in place for shutting shops.
+Additional reporting: Steve Fildes and Phill Edwards
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/496f/live/76ea9f50-63ee-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9361/live/73d44220-63ef-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e967/live/415286a0-6335-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9956/live/8650d5a0-64ec-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a1cc/live/145139a0-641e-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c90b/live/02ed1280-64b7-11f1-bedc-d9888df33c20.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c3e4/live/52f4f750-63f1-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a43b/live/79bb9a20-603f-11f1-89a3-d1f559421220.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html
+  https://flo.uri.sh/visualisation/29305717/embed?auto=1

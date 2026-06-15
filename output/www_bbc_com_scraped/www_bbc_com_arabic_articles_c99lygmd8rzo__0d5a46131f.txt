@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/arabic/articles/c99lygmd8rzo
+TITLE      : حلول روبوتية تؤدي مهام متعددة في عالم الضيافة وصيانة السيارات - BBC News عربي
+SCRAPED    : 2026-06-11T15:33:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (113 words, 10 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+حلول روبوتية تؤدي مهام متعددة في عالم الضيافة وصيانة السيارات
+حلول روبوتية تؤدي مهام متعددة في عالم الضيافة وصيانة السيارات
+Published
+كشفت شركة Richtech Robotics عن حلول روبوتية تستهدف أتمتة المهام المتكررة داخل قطاعات الضيافة والصناعة، بهدف تمكين الشركات من رفع كفاءتها التشغيلية.
+تعتمد الشركة على نموذج تشغيلي يجمع بين البشر والروبوتات كما توظف الشركة تقنيات متقدمة بالتعاون مع NVIDIA من بينها دمج منصة Jetson Thor في روبوت DEX لتعزيز قدرته على فهم البيئة الصناعية واتخاذ قرارات فورية .
+فكيف تعمل هذه الروبوتات داخل بيئات العمل المختلفة؟
+يعرض البرنامج كل أحد 17.30 بتوقيت غرينتش.
+يمكنكم زيارة صفحة البرنامج على فيسبوك: facebook.com/BBC4Tech
+حساب البرنامج على تويتر هو: @BBC4Tech
+شاهدوا التقارير السابقة من 4تك هنا
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.articles.c99lygmd8rzo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac99lygmd8rzo]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%AD%D9%84%D9%88%D9%84%2520%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D9%8A%D8%A9%2520%D8%AA%D8%A4%D8%AF%D9%8A%2520%D9%85%D9%87%D8%A7%D9%85%2520%D9%85%D8%AA%D8%B9%D8%AF%D8%AF%D8%A9%2520%D9%81%D9%8A%2520%D8%B9%D8%A7%D9%84%D9%85%2520%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9%2520%D9%88%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%2520%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA]&amp;x11=[2026-05-05T10%3A49%3A10.307Z]&amp;x12=[2026-05-05T10%3A49%3A10.307Z]&amp;x13=[Industrial%2Brobot~Robotics~Technology]&amp;x14=[116b35e3-42cb-4577-96ff-b6a9fc63dbcd~2eeb1132-92e7-48ec-b054-df9f79d2f683~31684f19-84d6-41f6-b033-7ae08098572a]&amp;x17=[Industrial%2Brobot~Robotics~Technology]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e46/live/a60b2aa0-64f9-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/193b/live/49288570-64fa-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f125/live/9a779030-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f96/live/2fe897d0-64fa-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

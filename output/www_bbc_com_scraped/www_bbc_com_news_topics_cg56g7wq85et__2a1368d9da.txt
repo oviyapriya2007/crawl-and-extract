@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cg56g7wq85et
+TITLE      : Inflation - BBC News
+SCRAPED    : 2026-06-11T13:51:06
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (283 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Inflation8 hrs agoTrump says he 'loves the inflation' as US prices rise at fastest rate in three yearsConsumers are increasingly feeling the strain of the US-Israel war in Iran. 8 hrs ago15 hrs agoTrump: 'I love the inflation'The president also revealed that the US is 'taking out' millions of barrels of oil from Iran, saying Tehran didn't know 'until right now'.15 hrs ago1 day agoUK pint prices up 36% since last World Cup – here's whyUK pint prices are up 36% since the last World Cup. We look at why beer now costs so much more.1 day ago24 May 2026'Six eggs used to be £1' - why everyday essentials cost so much more nowSix supermarket brand eggs cost £1 in 2022. How much are they now, why have they gone up, and is anyone profiteering?24 May 202622 May 2026Morrisons planning to close 100 stores in next few monthsIt said difficulties had been exacerbated by "significant cost increases resulting from government policy choices". 22 May 202621 May 2026Walmart warns US shoppers are cutting spending as higher petrol prices biteThe retail giant said it expects customers to cut back in the coming months due to higher pump prices.21 May 202620 May 2026Are supermarkets profiting from higher food prices?Food prices in the UK have risen, but are supermarkets profiting from higher food prices? Ben Chu reports.20 May 202620 May 2026Inflation falls to 2.8% but is expected to rise from hereEnergy prices were lower due to the government's energy bill support package and lower wholesale prices before the Iran war.20 May 202620 May 2026Will UK interest rates go up?The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.20 May 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8d53/live/48f3d3e0-5472-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/954a/live/3f94a910-64ed-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e77e/live/521557a0-63ef-11f1-97a1-1f201aaa0cb9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ec4b/live/4db8b530-5391-11f1-a6d5-ff84d685a95b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/633e/live/c1987f90-55e3-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5fba/live/32abefd0-64f5-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3503/live/326576d0-5524-11f1-87e7-8195a3fea8aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3fc0/live/abe5bee0-55b8-11f1-b056-a558b41349e8.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

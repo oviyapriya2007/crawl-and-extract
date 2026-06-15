@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/portuguese/topics/cp0eq871vnxt
+TITLE      : Envelhecimento - BBC News Brasil
+SCRAPED    : 2026-06-11T15:43:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (444 words, 85 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Envelhecimento
+Por que mulheres vivem mais do que os homens?
+7 junho 2026
+Por que nos tornamos amigos melhores quando envelhecemos
+19 abril 2026
+A nadadora de 95 anos que colecionou dezenas de recordes — e continua competindo
+6 abril 2026
+O atleta de 82 anos que é objeto de estudo por ter idade metabólica de uma pessoa de 20 anos
+27 março 2026
+'Passei de me sentir sozinha 24 horas por dia a nunca mais estar só': as mulheres que escolheram viver com outras mulheres ao envelhecer
+11 março 2026
+O que você deve comer em cada fase da vida
+8 março 2026
+Os benefícios surpreendentes de se ficar de pé em uma perna só
+18 janeiro 2026
+Cinco mudanças de estilo de vida para ajudá-lo a viver mais e melhor
+8 janeiro 2026
+Como microssessões de exercício podem ajudar a viver mais
+13 dezembro 2025
+A surpreendente ligação entre os cabelos grisalhos e o câncer
+19 novembro 2025
+2:49
+Vídeo,
+Como estigma sobre a morte impacta no preço das casas no Japão
+, Duration 2,49
+17 novembro 2025
+O estigma das mortes solitárias e dos imóveis 'assombrados' no Japão
+17 novembro 2025
+A mulher que se tornou a pessoa mais velha a completar o Ironman, uma das competições mais difíceis do mundo
+5 novembro 2025
+O pequeno mamífero que pode guardar o segredo genético para a vida longa
+25 outubro 2025
+Suplementos de colágeno funcionam? E é melhor tomar, injetar ou passar na pele?
+8 outubro 2025
+'Invistam na bolsa de valores': a polêmica iniciativa do governo alemão voltada para crianças e adolescentes
+30 setembro 2025
+O segredo do Japão para a vida longa: por que há tantas mulheres centenárias no país
+25 setembro 2025
+O teste simples para saber a idade dos seus pulmões
+13 setembro 2025
+O maratonista 'mais velho do mundo', que correu sua primeira prova aos 89 e morreu atropelado aos 114 anos
+16 julho 2025
+Como é a 'dieta da Mente', que promete melhorar a saúde cognitiva
+12 julho 2025
+O que médico que investigou DNA dos 'superidosos' descobriu sobre o 'segredo da longevidade'
+7 julho 2025
+O que a velocidade do andar revela sobre nossa saúde física e mental
+23 junho 2025
+Como cuidar de plantas ajuda a viver mais e melhor
+19 maio 2025
+O teste da pegada: quais suas chances de viver até os 100 anos?
+10 maio 2025
+Página
+1
+de
+4
+1
+2
+3
+4
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfd1/live/8909cad0-55e8-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cp0eq871vnxt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acp0eq871vnxt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Envelhecimento]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a92b/live/51073410-b8ea-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d05d/live/d0314920-1348-11f1-9f20-795c0d2a8d6b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c890/live/2d6eea70-29f7-11f0-8f57-b7237f6a66e6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7056/live/5e1a7fd0-9861-11f0-b567-dbb771c68d85.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e03c/live/243ba880-9e05-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d1e/live/08e615b0-0cb0-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1e4/live/bb740ed0-a4fa-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/311a/live/18f8ac90-30cb-11f0-96c3-cf669419a2b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1be/live/4fdc17b0-9331-11f0-95b6-f751ff87aca7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6431/live/66c460c0-d40b-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd4d/live/e824efe0-c3e4-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/807a/live/bb015ba0-58a2-11f0-bce0-953293c47b25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/41cf/live/74e59500-617b-11f0-b5c5-012c5796682d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e80/live/86319d40-f5f0-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd11/live/2042c6b0-bcbe-11ef-a0f2-fd81ae5962f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5c1/live/188c5b70-8f2c-11f0-b24c-f71726edbd65.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0350/live/05c12660-5b24-11f0-b5c5-012c5796682d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9356/live/b80a4fc0-2dda-11f1-934f-036468834728.jpg.webp
+  ... and 5 more

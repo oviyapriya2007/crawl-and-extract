@@ -1,0 +1,133 @@
+URL        : https://www.bbc.com/portuguese/topics/cdr56rdy40rt
+TITLE      : Mudanças climáticas - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (513 words, 98 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Mudanças climáticas
+'As manhãs e as noites não existem mais': como é viver em um dos lugares mais quentes e úmidos do planeta
+7 junho 2026
+O alerta de especialistas em calor sobre proibição de garrafas de água nos jogos da Copa: 'Risco de incidentes de saúde'
+4 junho 2026
+2:50
+Vídeo,
+Um 'super El Niño' está chegando?
+, Duration 2,50
+2 junho 2026
+O risco de um super El Niño aumentou?
+19 maio 2026
+5:39
+Áudio,
+Em áudio | Por que alguns ursos polares estão 'mais gordos e saudáveis' apesar do derretimento do gelo marinho?
+, Duration 5,39
+18 maio 2026
+Cientistas alertam para calor na Copa do Mundo e dizem que Fifa coloca jogadores em risco
+16 maio 2026
+9:58
+Áudio,
+Em áudio | Não foi sempre azul: como a cor do céu mudou 'dramaticamente' no planeta Terra
+, Duration 9,58
+11 maio 2026
+Como Holanda se tornou terceiro maior exportador de alimentos do mundo apesar do território pequeno
+10 maio 2026
+A origem do megatsunami no Alasca que acaba de ser registrado como o 2º maior da história
+7 maio 2026
+As mudanças climáticas vão nos encolher?
+2 maio 2026
+O paradoxo da Noruega, país que ganha bilhões com aumento do petróleo mas o consome cada vez menos
+1 maio 2026
+A gaúcha que mudou de país após trauma com enchente histórica
+28 abril 2026
+O 'Super El Niño' está chegando?
+21 abril 2026
+Clima da Terra está 'mais instável' do que nunca e El Niño pode levar a novos recordes de temperatura, adverte agência da ONU
+23 março 2026
+Deputado que tenta barrar uso de satélite em fiscalização ambiental recebeu doações de fazendeiro punido pelo Ibama
+23 março 2026
+As espetaculares imagens que mostram criaturas e corais únicos no Caribe
+18 março 2026
+Novo cigarro? As cidades que estão proibindo propagandas ligadas a combustíveis fósseis
+7 março 2026
+Chuvas voltam a atingir Juiz de Fora; número de mortos passa de 60 em Minas Gerais
+27 fevereiro 2026
+Alertas do governo já colocavam Juiz de Fora no mapa de tragédia climática — por que não deu tempo de evitar dezenas de mortes?
+27 fevereiro 2026
+'Vi pessoas presas dentro de casa pedindo por socorro': os relatos de moradores das cidades arrasadas pela chuva em Minas Gerais
+27 fevereiro 2026
+Por que o Uruguai lidera o boom de carros elétricos na América Latina
+21 fevereiro 2026
+Não foi sempre azul: como a cor do céu mudou 'dramaticamente' no planeta Terra
+19 fevereiro 2026
+A controversa aposta da China para 'fabricar' chuva - e por que muitos ainda duvidam dos resultados
+17 fevereiro 2026
+14:25
+Áudio,
+Em áudio | O cientista que trocou a USP pela Amazônia para criar fazendas de gado que ajudam a reduzir desmatamento
+, Duration 14,25
+16 fevereiro 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4dc1/live/efbe9ca0-537d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e40/live/a02398e0-39b4-11f1-8897-e7b75af1cf66.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/772a/live/c243c3c0-1284-11f1-8c67-57f0ddb6f757.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a50d/live/57945240-125e-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a98d/live/230a6320-536d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f09/live/590df6c0-432e-11f1-81d9-750a5d1cf4c4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aab8/live/5db64fd0-2487-11f1-a673-e3b236a15253.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8ef/live/c24ee990-11cf-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0334/live/8821bf30-528f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9541/live/9add7f00-24af-11f1-b9ce-1bcfaaf103e3.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8bdf/live/1adbe040-4d17-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d374/live/b286ba40-5d8a-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46f5/live/f136fcc0-4b22-11f1-be9e-ad2f8d891a76.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3dd3/live/58190510-4d16-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fee8/live/ee6ccf60-604e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc4f/live/0a30be80-0cfa-11f1-a5ba-235333f36ff5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3642/live/5902acb0-487f-11f1-b133-d51692f10715.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9460/live/710c9780-0b17-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/350f/live/df2c2c10-1cad-11f1-801d-ed3cff6bf876.jpg.webp
+  ... and 5 more

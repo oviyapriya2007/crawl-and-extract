@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/future/tags/keeping-tabs
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:54:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (338 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Keeping Tabs27 May 2026Are you stuck in the dating app burnout cycle?Download, burnout, delete, repeat. Science says dating app users follow a predictable and dangerous pattern. These are the signs you're falling for it – and how to escape.27 May 202621 May 2026Google updates policies to fight AI manipulationA BBC investigation revealed a simple way to get AI chatbots to spit out misinformation. Google and other AI companies are now trying to fix the problem.21 May 202613 May 2026The spy in your driveway: How cars sell your dataFrom your weight and facial expressions to your destination, cars collect a startling amount of data about you. Some of it may even raise your insurance costs.13 May 20266 May 2026How to stop AI from turning your brain to mushGPS ruined our sense of direction. Search engines weaken our memory. AI, scientists warn, could do the same to everything from creativity to critical thinking.6 May 202629 Apr 2026Why AI companies want you to be afraid of themThey built it. They're scared of it. They're selling it anyway.29 Apr 202622 Apr 2026Here's how you should treat your charging cablesCharging cables are the most overlooked technology in your life, until they break and you're stuck with a dying phone. Here's how to take better care of them.22 Apr 202615 Apr 2026This monkey selfie will protect you from AI slopWhat happens when something that isn't human makes art? The answer lies with this image, and it could influence what ends up on your screen and in your headphones forever.15 Apr 20268 Apr 2026Your phone's blue light isn't ruining your sleepFor a decade, we've been told our screens are wrecking our sleep. The real culprit is far bigger than the glow from your phone.8 Apr 202625 Mar 2026I tried to prove I'm not AI. It didn't go wellI asked experts if I'm real. Bad news. Even my aunt wasn't sure if I was a deepfake. AI is so convincing that a sitting prime minister struggled to prove he's alive. You might be next.25 Mar 202612
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnk5ds.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm547y.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njhxdw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nc2v3x.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nft0n2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n8k8mz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ndd5q7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nh5hny.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkx9w7.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

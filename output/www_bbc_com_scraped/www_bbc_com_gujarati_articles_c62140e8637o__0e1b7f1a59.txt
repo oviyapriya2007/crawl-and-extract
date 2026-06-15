@@ -1,0 +1,33 @@
+URL        : https://www.bbc.com/gujarati/articles/c62140e8637o
+TITLE      : Monsoon 2026 : ગુજરાત સુધી પહોંચવામાં હજુ મોડું થશે ચોમાસું, કેમ ધીમી પડી ચોમાસાની ઝડપ? - BBC News ગુજરાતી
+SCRAPED    : 2026-06-11T15:50:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (164 words, 12 lines)
+MEDIA      : 7 images
+────────────────────────────────────────────────────────────
+
+Monsoon 2026 : ગુજરાત તરફ આગળ વધતું ચોમાસું નબળું પડ્યું, હવામાન વિભાગે આ આગાહી કરી
+ગુજરાતમાં અત્યારે બફારા સાથે ગરમીની લહેર જોવા મળી રહી છે. સાથે જ કેટલાક જિલ્લાઓમાં વાદળછાયું વાતાવરણ છે અને કેટલાક જિલ્લાઓમાં તડકો પણ છે.
+ભારતમાં ગત 4 જૂને ચોમાસાનું આગમન થયું ત્યારથી ગરમીથી ત્રસ્ત ગુજરાતમાં ચોમાસાના આગમનની રાહ જોવાઈ રહી છે.
+ત્યારે છેલ્લા 24 કલાકમાં ઉત્તર ગુજરાતના કેટલાક ભાગોમાં તાપમાન સામાન્ય કરતાં પણ વધુ જોવા મળ્યું હતું.
+અગાઉના દિવસની સરખામણીમાં ગુજરાતનું મહત્તમ તાપમાન 1 ડિગ્રી વધીને, અમદાવાદમાં સૌથી વધુ મહત્તમ તાપમાન 42.2 ડિગ્રી સેલ્સિયસ નોંધાયું હતું. જે અગાઉ દિવસે 41. 9 ડિગ્રી સેલ્સિયસ રહ્યું હતું.
+ત્યારે ચોમાસાની વાત કરીએ તો હાલ ચોમાસાનો ઉત્તરીય છેડો મહારાષ્ટ્ર સુધી પહોંચ્યો છે.
+તે ઉપરાંત હવામાન વિભાગે પોતાના તાજેતરના બુલેટિનમાં 11 જૂનના દિવસે એક વેસ્ટર્ન ડિસ્ટર્બન્સની પણ આગાહી કરી છે.
+ત્યારે હાલ ચોમાસાની શું સ્થિતિ છે, તેના આગળ વધવા માટેની પરિસ્થિતિઓ વિશે હવામાન વિભાગે શું આગાહી કરી જાણીએ આ અહેવાલમાં.
+જુઓ આ વીડિયોમાં
+વીડિયો: દીપક ચુડાસમા
+ઍડિટ : અવધ જાની
+બીબીસી માટે કલેક્ટિવ ન્યૂઝરૂમનું પ્રકાશન
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=50&amp;p=gujarati.articles.c62140e8637o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac62140e8637o]&amp;x2=[responsive]&amp;x3=[news-gujarati]&amp;x4=[gu]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Monsoon%25202026%2520%3A%2520%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4%2520%E0%AA%B8%E0%AB%81%E0%AA%A7%E0%AB%80%2520%E0%AA%AA%E0%AA%B9%E0%AB%8B%E0%AA%82%E0%AA%9A%E0%AA%B5%E0%AA%BE%E0%AA%AE%E0%AA%BE%E0%AA%82%2520%E0%AA%B9%E0%AA%9C%E0%AB%81%2520%E0%AA%AE%E0%AB%8B%E0%AA%A1%E0%AB%81%E0%AA%82%2520%E0%AA%A5%E0%AA%B6%E0%AB%87%2520%E0%AA%9A%E0%AB%8B%E0%AA%AE%E0%AA%BE%E0%AA%B8%E0%AB%81%E0%AA%82%2C%2520%E0%AA%95%E0%AB%87%E0%AA%AE%2520%E0%AA%A7%E0%AB%80%E0%AA%AE%E0%AB%80%2520%E0%AA%AA%E0%AA%A1%E0%AB%80%2520%E0%AA%9A%E0%AB%8B%E0%AA%AE%E0%AA%BE%E0%AA%B8%E0%AA%BE%E0%AA%A8%E0%AB%80%2520%E0%AA%9D%E0%AA%A1%E0%AA%AA%3F]&amp;x11=[2026-06-10T09%3A10%3A34.469Z]&amp;x12=[2026-06-10T09%3A10%3A34.469Z]&amp;x13=[Gujarat~Severe%2Bweather~Climate%2Bchange]&amp;x14=[4317a084-9a75-42ad-bf1c-2f13ed498cc1~9b16a6c2-7c16-42b7-bff7-6549579622e8~e6369e45-f838-49cc-b5ac-857ed182e549]&amp;x17=[Gujarat~Severe%2Bweather~Climate%2Bchange]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5320/live/8fb02980-6572-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5227/live/1a31ed00-6573-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c90/live/b5700d60-6573-11f1-8e1d-bbbb1017d210.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9010/live/1c3a3590-6572-11f1-b034-6181319b209d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/536c/live/8af56800-64ab-11f1-b1db-af71d47507d6.jpg.webp

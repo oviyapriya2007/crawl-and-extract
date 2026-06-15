@@ -1,0 +1,115 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c2dwqdynwwrt
+TITLE      : Siyaasa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (343 words, 80 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Fuula kan ammaa,
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Fuula kan ammaa,
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Siyaasa
+'Duraanis araara labsaan ture, hamman lubbuun jiruttis araarattin amana'- Yaayyaa Bashir
+10 Waxabajjii 2026
+Haleellaan shororkaa finxaaleyyii keessaa fi alaan Itoophiyaatti yaalame fashalaa'eera- Min. Nagaa
+6 Waxabajjii 2026
+Vilaadmiir Puutin waliin fuulaa fuulatti wal argee mari'achuun barbaada- Zeleniskii
+5 Waxabajjii 2026
+Loltoonni mootummaa fi hidhattoonni Somaaliyaa, Moqadishoo keessatti walitti dhukaasan
+4 Waxabajjii 2026
+Hogganaan Kooriyaa Kaabaa Kiim Joong Uun waa'ee haadhasaa maaliif dhoksa?
+4 Waxabajjii 2026
+Dhimma filannoorratti atakaaroo keessa kan jirtu Somaaliyaatti, masaraa mootummaa dhiyootti dhukaasni dhaga'ame
+3 Waxabajjii 2026
+WBO uggura geejjibaa filannoo gufachiisuuf labsuu hime kaase jedhe
+3 Waxabajjii 2026
+Filannoo marsaa 7ffaa Itoophiyaa kaleessa gaggeefame akkamiin xumurame?
+2 Waxabajjii 2026
+Boordiin Filannoo sagaleen kennuun hamma halkan sa'atii 6tti itti fufa jedhe
+Waa'ee Filannoo Biyyaalessaa Itoophiyaa qabxiilee ijoo shan
+1 Waxabajjii 2026
+'Akka lammii tokkotti yoo ta'e malee fedhii dhuunfaa hinqabu' - Aadde Adaanech
+26 Caamsaa 2026
+Waraanamoo araara? Wantota afur mootummaafi TPLF gidduutti uumamuu malan
+25 Caamsaa 2026
+Itoophiyaan ulaa galaanaa akka hin arganneef Masiriin marsitee qoccolaa jirti- Ministira Dhimma Alaa
+22 Caamsaa 2026
+'Maatiikootti ergan ajjefame itti himamuu wayya' - Lammiilee Itoophiyaa Sa'udiitti du'a eeggataa jiran
+22 Caamsaa 2026
+Gareen 'warreen fonqolcha mootummaan aangoo qabatan baasnee Maqalee galla' jedhu eenyu?
+19 Caamsaa 2026
+Iraan karoora nagaa haaraa karaa Paakistaan Ameerikaaf dhiheessite
+Taayiwaan akeekkachiisa Tiraamp booda, biyya walabaa fi of dandeesse ta'uun akka itti fuftu ibsite
+Mariin Biyyaalessaa kan gaggeeffamaa jiruuf yeroo aangoo gaggeessaa biyyaa 'daangessuufi'- MM Abiy
+16 Caamsaa 2026
+Haleellaa hidhattootaan Matakkal keessatti raawwateen namoonni 30 ajjeefaman
+15 Caamsaa 2026
+Barri aangoo pirezidantii Somaaliyaa dhumuu hordofee muddama biyyattiitti dhalataa jiru
+15 Caamsaa 2026
+Ameerikaan qoqqobbii waraanaa Itoophiyaarra keessee turte kaafte
+13 Caamsaa 2026
+Ameerikaan qoqqobbii Ertiraarraa kaasuun gaaffii inni kaasu
+13 Caamsaa 2026
+Hogganaan Pireesii Bulchiinsa Yeroo Tigiraay hidhamuu BBC'n mirkaneesse
+12 Caamsaa 2026
+Haleellaan Israa'el namoota 39 galaafate jette Libaanos
+Page
+1
+Keessaa
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed5b/live/edefa830-5fe2-11f1-a292-23ac7fbac375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4d9f/live/42e6b7e0-4c4f-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec6b/live/10310f90-5081-11f1-b637-39d6d94b351f.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/515d/live/10ab6090-503d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f861/live/c20ab5a0-5d73-11f1-860b-7bba4d9031fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ceb1/live/680ab120-52b7-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2dc1/live/85a32200-5d00-11f1-9dbd-c1cee1747804.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e5c/live/88425790-5f69-11f1-94f2-15925644642f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b28/live/06172180-6052-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fceb/live/fb6fc970-55a8-11f1-9f36-1dfd3d7f0f3a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e8f/live/a663bd50-5031-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a55/live/f82e8600-5e4c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c8e/live/c066a6d0-5f19-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/930f/live/affe8ff0-64b5-11f1-bedc-d9888df33c20.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76ae/live/aac9c8b0-51b4-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.c2dwqdynwwrt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac2dwqdynwwrt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Siyaasa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2842/live/1a87c2f0-55c1-11f1-b682-cf91850925ea.jpg.webp
+  ... and 5 more

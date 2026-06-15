@@ -1,0 +1,110 @@
+URL        : https://www.bbc.com/polska/topics/ckgq1489yj1t
+TITLE      : Rozrywka - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (343 words, 75 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Rozrywka
+Idris Elba: 'Nie próbujcie robić z Jamesa Bonda postaci 'woke''
+3 godziny temu
+Ariana Grande i Ethan Slater rozstali się po trzech latach
+9 czerwca 2026
+Plotki i spekulacje: fani próbują przewidzieć datę ślubu Taylor Swift
+8 czerwca 2026
+'Toy Story 5': Taylor Swift nagrywa do filmu piosenkę inspirowaną kowbojką Jessie
+5 czerwca 2026
+Od Spielberga po 'Toy Story': 10 najlepszych filmów do zobaczenia w czerwcu
+2 czerwca 2026
+Mężczyzna skazany na 15 lat więzienia za plan ataku na koncert Taylor Swift w Wiedniu
+29 maja 2026
+Zespół Harry'ego Stylesa 'aktywnie pracuje' nad zmianami sceny po skargach fanów
+22 maja 2026
+Szef Eurowizji: 'Uważnie monitorujemy głosowanie'
+15 maja 2026
+Kolejny rok, kolejna kontrowersja związana z Eurowizją – ale lojalność fanów nie słabnie
+11 maja 2026
+David Attenborough mówi, że został 'zasypany' życzeniami z okazji setnych urodzin
+8 maja 2026
+Hiszpańska supergwiazda Rosalía sięgnęła nieba podczas swojego koncertu w Londynie
+7 maja 2026
+Najbardziej komentowane stylizacje tegorocznej Met Gali
+5 maja 2026
+Met Gala 2026: Jak oglądać, ceny biletów i temat tegorocznej edycji
+4 maja 2026
+'Nie śpimy': jak wygląda prowadzenie całodobowej strony fanowskiej poświęconej celebrytom
+1 maja 2026
+Koncert Kanye Westa w Chorzowie odwołany 'z przyczyn formalno-prawnych'
+17 kwietnia 2026
+Madonna ogłasza kontynuację albumu Confessions On A Dancefloor
+16 kwietnia 2026
+Britney Spears trafia na odwyk po aresztowaniu za jazdę pod wpływem
+13 kwietnia 2026
+Kontrowersyjny raper Kanye West z zakazem wjazdu do Wielkiej Brytanii
+8 kwietnia 2026
+'Nauczyłam się koreańskiego, żeby rozumieć K‑pop'
+7 kwietnia 2026
+Nowy teledysk Taylor Swift składa hołd Elizabeth Taylor
+4 kwietnia 2026
+Konkurs Piosenki Eurowizji ogłasza pierwszą w historii azjatycką edycję
+1 kwietnia 2026
+Céline Dion ogłasza powrót na scenę: 'Jestem na to gotowa'
+31 marca 2026
+Raye z mocnym akcentem na nowym albumie This Music May Contain Hope
+29 marca 2026
+Wszystko, co wiemy o nowym zwiastunie Harry'ego Pottera
+26 marca 2026
+Strona
+1
+z
+5
+1
+2
+3
+4
+5
+Następna
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d5a/live/8a6e3910-61aa-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d17/live/68da7800-2cca-11f1-9585-1177e44a7ea1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bcd4/live/39d8fe60-2846-11f1-ac61-c943803d2ed3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc5c/live/b948c050-5ad6-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/45da/live/271e4090-32a6-11f1-b4da-a3b95db80b81.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/daae/live/b07244d0-370c-11f1-b35c-83d779cf62f0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9348/live/18a84a40-3a46-11f1-b0ac-b54021fa6ada.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/707e/live/afa33700-5442-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87b1/live/ff84c340-28f7-11f1-a95f-75471ca6e71e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a39/live/fb8e5d90-6354-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/18fa/live/4152bd40-4d06-11f1-84d8-b39122c17b5e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f618/live/d296aec0-447c-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e50/live/1e54ed00-3fc7-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7056/live/79871190-63ed-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6fdb/live/feace500-5e59-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a599/live/b9f91f20-431d-11f1-89cc-ff708b4a3776.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e714/live/ba78dd10-4ebb-11f1-ab8c-f3e46050b8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c2ce/live/fc8d5f70-5da0-11f1-b199-9da46582c1b0.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.ckgq1489yj1t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ackgq1489yj1t]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Rozrywka]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c435/live/63c69cf0-38db-11f1-be66-05092c7a229b.jpg.webp
+  ... and 5 more

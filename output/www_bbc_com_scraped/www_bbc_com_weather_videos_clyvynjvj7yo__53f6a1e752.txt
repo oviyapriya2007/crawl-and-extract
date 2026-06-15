@@ -1,0 +1,36 @@
+URL        : https://www.bbc.com/weather/videos/clyvynjvj7yo
+TITLE      : Will it be sunny and warm this weekend? - BBC Weather
+SCRAPED    : 2026-06-11T15:04:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (54 words, 6 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+Weather for the week ahead
+How warm is it going to get, and is there a heatwave on the way? Chris Fawkes has the details.
+Weather for the week ahead
+How warm is it going to get, and is there a heatwave on the way? Chris Fawkes has the details.
+- Section
+- Published
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/121DA/production/_118920247_p09lfh5d.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/975a/live/a44fa880-cd01-11ef-87df-d575b9a434a4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/77c9/live/069c20e0-64f0-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/156E0/production/_124067778_p0bzqvvv.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7A55/production/_122271313_p0bbsdl0.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/B051/production/_117773154_p09cc5y1.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c755/live/fe3b72b0-6925-11ef-b970-9f202720b57a.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/86CC/production/_115080543_p08wgx62.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7571/production/_124156003_p0c13q96.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67b2/live/ab6b18f0-6944-11ef-8c32-f3c2bc7494c6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/495d/live/5445fad0-6ab2-11ef-b43e-6916dcba5cbf.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2B69/production/_132931111_p0hjp09y.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3dcb/live/aaeb1ab0-c853-11ef-87df-d575b9a434a4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/144D5/production/_122075138_p0b9ppzk.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/183B/production/_113830260_p08mwynp.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ba46/live/28cae9a0-4d94-11ef-b2d2-cdb23d5d7c5b.jpg

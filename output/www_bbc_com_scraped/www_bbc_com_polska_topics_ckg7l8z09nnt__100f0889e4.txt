@@ -1,0 +1,92 @@
+URL        : https://www.bbc.com/polska/topics/ckg7l8z09nnt
+TITLE      : Badania medyczne - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (285 words, 57 lines)
+MEDIA      : 21 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Badania medyczne
+'Pierwsze na świecie' szczepienie zaprojektowane przez sztuczną inteligencję
+8 czerwca 2026
+Nowe badanie: miliony osób z rakiem piersi mogą uniknąć chemioterapii
+6 czerwca 2026
+Co wiemy o wpływie menopauzy na zdrowie psychiczne?
+23 marca 2026
+Dlaczego autyzm u dziewczynek jest diagnozowany później niż u chłopców
+15 marca 2026
+Jedna szczepionka może uchronić nas przed kaszlem, przeziębieniem i grypą – twierdzą naukowcy
+20 lutego 2026
+Jak rozpoznać raka jelita grubego - i dlaczego choruje na niego coraz więcej młodych osób?
+19 lutego 2026
+Co dzieje się z naszym mózgiem, gdy umieramy?
+10 stycznia 2026
+Witaminy i morsowanie: czy naprawdę da się wzmocnić układ odpornościowy?
+9 stycznia 2026
+Terapia genowa cofa nieuleczalną białaczkę. 'Naprawdę myślałam, że umrę'
+10 grudnia 2025
+Okres dojrzewania trwa aż do trzydziestki – nowe badanie pokazuje cztery kluczowe etapy dla mózgu
+27 listopada 2025
+Dlaczego ludzie decydują się na zastrzyki z nasienia ryb?
+25 listopada 2025
+Legalny handel częściami ciała w USA budzi obawy o nadużycia
+27 października 2025
+Spersonalizowane szczepionki mogą pomóc zatrzymać raka piersi w ciągu dekady
+11 października 2025
+Nagroda Nobla za odkrycie dlaczego układ odpornościowy nie niszczy organizmu
+6 października 2025
+Jak bezpieczne są słuchawki bezprzewodowe?
+2 października 2025
+Sztuczna inteligencja może prognozować zdrowie - podobnie jak pogodę
+19 września 2025
+Sztuczna inteligencja projektuje antybiotyki na rzeżączkę i superbakterie MRSA
+15 sierpnia 2025
+Anglia zwycięża w Euro: Dlaczego powinniśmy rozmawiać o miesiączce, piersiach i kontuzjach w kobiecym sporcie
+27 lipca 2025
+Zakończono badania skuteczności dwóch popularnych leków na odchudzanie
+8 lipca 2025
+Rozpoczęto prace nad stworzeniem od podstaw sztucznego ludzkiego DNA
+27 czerwca 2025
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc37/live/addd00a0-0bee-11f1-abd8-edec2ed37a57.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/65ae/live/c20e07e0-d435-11f0-8642-e5058b210012.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/371d/live/8aab6680-3300-11ef-a044-9d4367d5b599.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79c5/live/475185e0-a668-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c65/live/073dc5a0-e583-11ef-a319-fb4e7360c4ec.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8700/live/6c2b5460-0e44-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5399/live/5dceca40-6066-11f1-89f7-47e36b8faab0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a8b/live/e72b74a0-78f9-11f0-9c8b-7558ba906e15.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/37fe/live/28df7850-6b13-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/32d1/live/2a9c9440-523e-11f0-a2ff-17a82c2e8bc4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd79/live/0ddf5600-9e09-11f0-bc74-c938242ac6b1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9084/live/f951ace0-2f1a-11f0-ab5d-c5134b2cbca6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e13e/live/946c4170-c973-11f0-a3b5-9d87f9d0b765.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e090/live/5e5cf420-84e6-11f0-b391-6936825093bd.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.ckg7l8z09nnt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ackg7l8z09nnt]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Badania%2520medyczne]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce39/live/69c45e90-5bf8-11f1-8562-ff394aaf13b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f38/live/a90a0530-196a-11f1-a1cd-a71e69f1cf89.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d888/live/30ce59e0-c77b-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a45b/live/1bfc0c80-2205-11f1-901a-f7fb21330210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d22/live/4ce477f0-a29a-11f0-b5fb-09dc1426da0e.jpg.webp
+  ... and 1 more

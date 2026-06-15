@@ -1,0 +1,26 @@
+URL        : https://www.bbc.com/somali/articles/cy52ex63l6zo
+TITLE      : Mandheera: Faahfaahin kasoo baxaysa dhacdo naxdin leh oo lagu laayay dad rayid ah - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (195 words, 7 lines)
+MEDIA      : 5 images
+────────────────────────────────────────────────────────────
+
+Mandheera: Faahfaahin kasoo baxaysa dhacdo naxdin leh oo lagu laayay dad rayid ah
+Fal naxdin leh ayaa ka dhacay deegaan hoostaga magaalada Mandheera ee gobolka Waqooyi Bari kenya, kadib markii meleeshiyaad hubeysan ay wadada u galeen dad rayid ah oo saarnaa gaari isla markaana ay halkaa ku dileen lix qof oo ay ku jireen haweeney xaamilo ahayd iyo nin waayeel ahaa.
+Dadkaan oo isku qoys ahaa ayaa la sheegay in ay u socdeen meel madal qur'aan aqris ah oo sanad walba la qabto.
+Marka laga yimaada lixda qof ee geeriyootay waxaa dhaawac soo gaaray ilaa toddobo qof oo kale, kuwaas oo qaar dhaawacoodu yahay halis, iyadoo kuwa qaba dhaawacyada daran loo qaaday magaalada Nairobi, halkaasi oo hadda lagu daweynayo.
+Dhowr qof oo weerarka ka badbaaday ayaa la sheegay in ay daaqadaha gaariga ka baxeen, waxaana dadkaas ka mid ah darawalkii baabuurka waday.
+Ilaa iyo hadda lama oga sababta arrintaan ka dambeysay laakiin xildhibaan Xuseen Waytaan, oo ka mid ah xildhibaannada baarlamaanka Kenya lagana soo doorto bariga Mandheera, ayaa BBC-da u sheegay in ay fahamsan yihiin dadka ka dambeeya hase-yeeshee wuxuu ka gaabsaday in uu faahfaahiyo.
+Haddaba halkaan ka dhageyso waraysi uu kaga hadalay dhacdadaas-naxdinta leh:
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7645/live/f21d8510-4cf7-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/402e/live/c7886f90-e023-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/12EF2/production/_116545577_5b3286c4-f703-411f-ba5d-522abae3fd0d.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.cy52ex63l6zo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acy52ex63l6zo]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Mandheera%3A%2520Faahfaahin%2520kasoo%2520baxaysa%2520dhacdo%2520naxdin%2520leh%2520oo%2520lagu%2520laayay%2520dad%2520rayid%2520ah]&amp;x11=[2026-05-11T10%3A50%3A51.578Z]&amp;x12=[2026-05-11T10%3A50%3A51.578Z]&amp;x13=[Kenya]&amp;x14=[7d7c35fa-f724-4b36-90a0-21f71d99857d]&amp;x17=[Kenya]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

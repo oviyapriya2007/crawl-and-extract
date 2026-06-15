@@ -1,0 +1,100 @@
+URL        : https://www.bbc.com/mundo/articles/cwy20r7r7g9o
+TITLE      : Diabetes tipo 5, la nueva y desconocida categoría de la enfermedad que divide a científicos y médicos - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1520 words, 65 lines)
+MEDIA      : 21 images
+────────────────────────────────────────────────────────────
+
+Diabetes tipo 5, la nueva y desconocida categoría de la enfermedad que divide a científicos y médicos
+- Autor, Isabel Shaw
+- Título del autor, Global Health, BBC
+- Fecha de publicación
+- Tiempo de lectura: 8 min
+Cuando los médicos inyectaron insulina por primera vez a Noella Mukumbi, creyeron que le estaban salvando la vida. Pero la mujer de 30 años de la República Democrática del Congo dice que el tratamiento la hizo sentir como si se estuviera muriendo.
+A Noella, una peluquera madre de dos hijos, le diagnosticaron diabetes tipo 1 en 2023, pero algo no estaba bien.
+Cuenta que tras comenzar con las inyecciones diarias estándar de insulina, se mareaba y perdía el equilibrio. Un día se desmayó.
+"Estaba arreglando la ropa de los niños y luego mi esposo me encontró en el suelo gritando", le cuenta al Servicio Mundial de la BBC.
+Tres años después, los especialistas le dijeron que era probable que tuviera diabetes tipo 5.
+La diabetes, que afecta a más de 830 millones de personas en todo el mundo, se produce cuando el cuerpo no puede regular adecuadamente el azúcar en sangre mediante la insulina, lo que significa que los niveles pueden llegar a ser peligrosamente altos.
+El tipo 5 es una forma de la enfermedad que se cree que se produce después de largos períodos de mala nutrición, especialmente en la infancia y la adolescencia.
+La Federación Internacional de Diabetes (FID), que representa a 251 asociaciones nacionales de diabetes, la reconoció formalmente el año pasado.
+Sin embargo, la Organización Mundial de la Salud (OMS) no reconoce esta afección, ya que considera que todavía no hay pruebas suficientes que confirmen que se trata de una forma separada de la enfermedad.
+Algunos científicos creen que el tipo 5 podría afectar a hasta 25 millones de pacientes con diabetes, y advierten que confundirlo con otras formas es perjudicial.
+La doctora Meredith Hawkins, directora del Instituto Mundial de Diabetes de la Facultad de Medicina Albert Einstein, cree que la clasificación errónea es un "problema muy generalizado" que provoca muertes por un tratamiento inadecuado con insulina.
+"Muchos de estos jóvenes con los que nos hemos encontrado con frecuencia ya no se despertaron por la mañana", señala.
+"Constantemente agotados"
+La diabetes tipo 1 es una enfermedad autoinmunitaria en la que el cuerpo deja de producir insulina, mientras que la diabetes tipo 2 está relacionada con la resistencia a la insulina.
+Sin embargo, los científicos sugieren que el tipo 5 puede estar relacionado con la desnutrición crónica, que afecta el desarrollo del páncreas, el órgano que produce insulina.
+Es posible que estos pacientes sigan produciendo insulina, pero no la suficiente, y pueden ser inusualmente sensibles a ella.
+Por esa razón, los tratamientos estándar no siempre funcionan y, en algunos casos, pueden ser perjudiciales.
+Incluso una dosis minúscula de insulina puede provocar hipoglucemia (cuando el nivel de azúcar en sangre desciende peligrosamente), lo que puede resultar mortal.
+Al igual que las demás formas, la de tipo 5 puede provocar complicaciones graves, como ceguera, insuficiencia renal, daños en los nervios y heridas de cicatrización lenta que pueden requerir la amputación.
+Dado que suele afectar a personas jóvenes con un peso muy inferior al normal y niveles muy altos de azúcar en sangre, es fácil confundirla con la diabetes tipo 1. Los síntomas también pueden ser muy similares.
+Noella, que actualmente vive en Uganda, dice que esa fue su experiencia. Desde que tiene memoria fue delgada y, poco después del nacimiento de su segundo hijo, comenzó a sentirse mal.
+"Mi boca siempre estaba seca. Bebía mucha agua e incluso por la noche me despertaba dos o tres veces", dice.
+También perdió peso rápidamente, pasando de 58 kg a 49 kg, y se sentía constantemente agotada, dos síntomas comunes del tipo 1.
+"Diabetes magra"
+La diabetes tipo 5 afecta especialmente a pacientes en partes de Asia y África subsahariana, donde la malnutrición infantil sigue siendo generalizada.
+Sin embargo, los estudios sugieren que la diabetes también está aumentando entre las personas con bajo peso en otros países.
+Un estudio de 2023 publicado en Diabetes Care, basado en datos de más de 2,6 millones de adultos de Estados Unidos, reveló que las tasas de la llamada "diabetes magra" entre las personas no obesas estaban aumentando.
+Sophia Sharer, de Londres, cree que cumple con este criterio. Tenía 23 años cuando los análisis de sangre de rutina mostraron inesperadamente niveles de azúcar en sangre del rango de los diabéticos.
+La periodista, que ahora tiene 26 años, señala que tuvo un peso muy inferior al normal durante gran parte de su infancia y adolescencia, y que en un momento dado pasó tiempo en el hospital.
+Cuando empezó a subir de peso a los 19 años, comenzó a sentirse mal.
+"Me daba mucha hambre y temblaba muy rápido, y sentía que me iba a desmayar".
+Después de que las pruebas descartaran la diabetes tipo 1 y las formas genéticas más raras de la enfermedad, los médicos finalmente la internaron en una clínica de diabetes tipo 2 "por falta de otra alternativa", dice.
+Un científico que participó en la identificación del tipo 5 le dijo a Sophia que probablemente compartía algunas de las características de la enfermedad.
+Pero como actualmente no existe una prueba diagnóstica formal reconocida en Reino Unido, su estado sigue sin confirmarse.
+Nuevo reconocimiento
+Esta falta de una prueba diagnóstica definitiva explica en parte cómo se reconoce la enfermedad a nivel internacional.
+La OMS la reconoció como "diabetes relacionada con la desnutrición" en 1985, antes de retirarla de las clasificaciones oficiales 12 años después, cuando los médicos no pudieron ponerse de acuerdo sobre si era diferente del tipo 2.
+Posteriormente, la enfermedad desapareció en gran medida de los libros de texto médicos y las guías clínicas convencionales.
+Luego, en abril de 2025, la Federación Internacional de Diabetes reconoció formalmente la enfermedad. Un estudio realizado por más de 50 científicos publicado en Lancet el año pasado contribuyó a su reconocimiento.
+La OMS dijo que las revisiones de su sistema de clasificación en 1999 y 2006 "no encontraron evidencia científica suficiente para justificar la inclusión de esta categoría como una categoría separada".
+Sin embargo, reconoce que su clasificación actual "no tiene en cuenta las características clínicas de todos los casos de diabetes", y que el tipo 5 podría volver a introducirse en sus directrices en el futuro, "siempre que haya pruebas de buena calidad" para incluirlo como categoría diferenciada.
+Los partidarios afirman que el reconocimiento de la FID por sí solo ya ayuda a los pacientes a recibir un tratamiento más adecuado.
+"Por primera vez, pronto habrá un capítulo en la endocrinología de DeGroot", celebra la doctora Meredith Hawkins, en referencia a uno de los principales libros de texto de medicina que utilizan los médicos de todo el mundo.
+"Me siento fuerte de nuevo"
+Varios organismos internacionales importantes, como la OMS y la Asociación Estadounidense de Diabetes, además de otros científicos, se preguntan si el tipo 5 existe realmente como una afección independiente.
+Un experto en diabetes de India cree que lo que se etiqueta como tipo 5 puede ser simplemente una forma de diabetes tipo 2 en personas con bajo peso, o una variante del tipo 1, en lugar de una enfermedad distinta.
+"Si es de tipo 5, dime cómo se diagnostica", reta el doctor V Mohan, presidente del Centro de Especialidades en Diabetes del doctor Mohan en Chennai. "Muéstrame un marcador".
+Sin ninguna prueba diagnóstica, los médicos buscan patrones como la desnutrición infantil, el bajo peso corporal y las respuestas inusualmente fuertes a la insulina.
+La FID ha establecido ahora un grupo de trabajo para desarrollar criterios diagnósticos formales y directrices de tratamiento.
+Las primeras investigaciones sugieren que algunos pacientes pueden responder a una mejor nutrición y a una administración cuidadosa de los medicamentos.
+Sin embargo, la financiación sigue siendo un gran desafío, en un contexto de recortes cada vez mayores en los presupuestos sanitarios mundiales y de ayuda exterior, incluso por parte de los principales donantes, como EE.UU. y Reino Unido.
+Y algunos investigadores temen que la afección pueda volverse más común en las regiones afectadas por la guerra, la hambruna y la inseguridad alimentaria.
+"Parece que estamos al borde de una crisis alimentaria mundial muy grave", afirma Hawkins. "Esto significará muy malas noticias para la próxima generación".
+Desde que recibió su diagnóstico revisado, los médicos redujeron la insulina de Noella y comenzaron a administrarle metformina, un comprimido que se usa con frecuencia para tratar la diabetes tipo 2.
+Dice que su salud ha mejorado drásticamente: su visión se ha aclarado y ha recuperado peso.
+"Me sentía muy débil", dice. "Pero ahora me siento mucho más fuerte".
+Este artículo fue escrito originalmente en inglés y usamos una herramienta de inteligencia artificial para traducirlo. Un periodista de la BBC revisó el texto antes de su publicación. Más información sobre cómo usamos IA.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/30e0/live/27b6d410-612a-11f1-8626-2999b75ce973.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a693/live/8c5901e0-c224-11f0-b731-4316b81aae88.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.cwy20r7r7g9o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acwy20r7r7g9o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Diabetes%2520tipo%25205%2C%2520la%2520nueva%2520y%2520desconocida%2520categor%C3%ADa%2520de%2520la%2520enfermedad%2520que%2520divide%2520a%2520cient%C3%ADficos%2520y%2520m%C3%A9dicos]&amp;x11=[2026-06-05T09%3A38%3A02.605Z]&amp;x12=[2026-06-05T09%3A38%3A02.605Z]&amp;x13=[Diabetes~Diet%2B%26%2Bnutrition~Health~World%2BHealth%2BOrganization%2B(WHO)]&amp;x14=[acc2ab56-b335-4666-ba18-87eed47a3bd5~b5a68823-bb0c-4229-b142-d6d5e09e113f~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2~e7f068e4-c41a-448c-9efc-769ef0ee1803]&amp;x17=[Diabetes~Diet%2B%26%2Bnutrition~Health~World%2BHealth%2BOrganization%2B(WHO)]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5A3E/production/_113020132_whatsubject.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/25dd/live/cbabf300-5f42-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d927/live/5fec6810-5a9d-11f1-9626-f75d5d5577d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4443/live/8cdf1a90-5f50-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2379/live/8e48f4e0-5a9c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b2d3/live/7e0bda20-5a9c-11f1-9626-f75d5d5577d2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  ... and 1 more

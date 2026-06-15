@@ -1,0 +1,48 @@
+URL        : https://www.bbc.com/culture/style
+TITLE      : BBC Culture | Style
+SCRAPED    : 2026-06-11T15:29:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (69 words, 10 lines)
+MEDIA      : 25 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Style
+WATCH
+The growing use of smart technology could make cheating in exams harder to detect, the head of England's exams regulator has warned.
+6 days agoExplore More
+Getting the perfect bra fit
+Woman covertly filmed for 'humiliating' social media content - then told to pay
+How did Heidi Klum become a living Met Gala sculpture?
+Met Gala sees Beyoncé's return and a star-studded red carpet
+More Style
+...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5143/live/9472cb30-541a-11f1-9a06-e9b999966857.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l09krf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f1a4/live/e0ba4220-5ec4-11f1-b588-45cc931ea6f1.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bd7f/live/61a32cb0-5f67-11f1-8dad-8347ac6f73d8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nnxrkj.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f714/live/6ee61750-48cb-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lk0kgz.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f067/live/d10f6f90-527f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/851b/live/b3d6e150-6045-11f1-8640-4d9d14baae43.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c0e6/live/c52880b0-5b60-11f1-b988-6f2916478bf9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0c0y.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5aae/live/935c28c0-5a75-11f1-8954-638c887fc9b3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a392/live/93374260-5374-11f1-b319-63ed6ac90e5f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f197/live/0eb93380-54dd-11f1-8a44-d3e9da00a02a.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/75b2/live/caf70d50-543e-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/09c5/live/9c196e00-4828-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0l4jvy3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1629/live/76829280-54f7-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kqzyn2.jpg.webp
+  ... and 5 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

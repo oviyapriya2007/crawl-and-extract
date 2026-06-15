@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/news/articles/c0q2qzw8p7yo
+TITLE      : European Cargo airline goes bust with loss of 178 jobs
+SCRAPED    : 2026-06-11T13:52:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (292 words, 16 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Jobs lost as freight firm enters administration
+An air freight company has entered administration leading to the loss of 178 jobs.
+European Cargo Limited launched six years ago and is known for converting former passenger aircraft into freight planes, which it later used to transport PPE from Malaysia to the UK during the Covid-19 pandemic.
+The company is headquartered at Bournemouth but began running flights from Teesside Airport in March.
+It entered administration on Wednesday and blamed its closure on "reduced flying activity" and rising fuel prices.
+A spokesperson for the company said: "The company has ceased trading and, regrettably, redundancies are being made.
+"Affected employees are being contacted as a priority and the joint administrators are focused on supporting them through this process, while also engaging with customers, suppliers, creditors and other key stakeholders."
+Multimillion-pound losses
+European Cargo's last published financial accounts showed it made a pre-tax loss of $26m (£19.4m) in the year ending 31 December 2024, on top of a $30.6m (£22.8m) loss in the previous year.
+Its 2024 accounts also showed it had net liabilities of $41.8m (£31.1m).
+News of the administration comes three months after European Cargo announced it would create a new base at Teesside Airport Business Park.
+The deal saw five flights leave the airport each week carrying a total 375 tonnes of freight.
+At the time, the airport's managing director Phil Forster described the deal as "transformational" and "firmly positioning the airport as a strategic location for aviation, freight and future investment".
+A spokesperson for Teesside International Airport said none of its employees would be affected by the collapse.
+"We remain committed to supporting the aviation freight sector and are in active talks with other global operators."
+Bournemouth Airport has been contacted for comment.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/03a3/live/eed6f090-64e8-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af40/live/608cfde0-655e-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0ee8/live/b7a90650-64d7-11f1-aa53-952ce05f4e6c.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e9c6/live/68b1d6a0-64cb-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9797/live/2f61fd80-602a-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ed7c/live/3e56e6a0-64a5-11f1-b1db-af71d47507d6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

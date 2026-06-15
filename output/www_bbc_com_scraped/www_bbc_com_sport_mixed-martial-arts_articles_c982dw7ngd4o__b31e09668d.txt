@@ -1,0 +1,55 @@
+URL        : https://www.bbc.com/sport/mixed-martial-arts/articles/c982dw7ngd4o
+TITLE      : UFC White House: Dana White denies Sean Strickland banned from White House event - BBC Sport
+SCRAPED    : 2026-06-11T15:15:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (289 words, 20 lines)
+MEDIA      : 36 images
+────────────────────────────────────────────────────────────
+
+UFC denies Strickland banned from White House fight
+- Published
+Middleweight champion Sean Strickland has not been banned from attending Sunday's UFC Freedom 250 event at the White House, says the organisation's chief Dana White.
+The event is set to take place on the White House's South Lawn on President Donald Trump's 80th birthday, as part of the celebrations marking 250 years of American independence.
+Last week Strickland claimed the promotion had barred him from the event because of comments he has made about Trump, Israel and the Epstein Files.
+Speaking on Tuesday, White dismissed Strickland's claims but said attendance would be restricted because "there are only 4,300 tickets".
+"Of course Sean Strickland isn't banned [from the event]," said White, who then joked: "Sean Strickland is banned from humanity. We don't want him near any human beings anywhere."
+UFC White House event challenged by lawsuit
+- Published2 days ago
+Trump says Eiffel Tower-like UFC structure may stay
+- Published6 days ago
+Strickland is a polarising figure in the sport and has made homophobic and racist remarks as well as derogatory comments about women.
+"He shows up at Power Slap and starts fights," added White. "He made it very clear he didn't want to be part of this event, and now he's banned apparently – nobody is banned.
+"Nobody's music is banned, no media members have been banned. The list goes on and on. Nobody's banned. Nothing's banned."
+Strickland responded on social media, writing on X that he "got a call from from the UFC saying, 'I wasn't cleared by the White House'" following his title win over Khamzat Chimaev in May.
+Related topics
+- Published17 May
+- Published28 April 2024
+More MMA from the BBC
+- Published3 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/753b/live/3b5f3230-64ec-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/046d/live/18b15a90-51b6-11f1-869e-e72a01b799ec.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/1509/live/239312e0-5b05-11ef-8f0f-0577398c3339.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  ... and 16 more

@@ -1,0 +1,55 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/c2k2082pl1eo
+TITLE      : Gujiitti ogeessi fayyaa namni inni wallaanu du'uutti gaabbuun of ajjeesee? - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:04
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (360 words, 22 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+Gujiitti ogeessi fayyaa namni inni wallaanu du'uutti gaabbuun of ajjeesee?
+Akeekkachiisa: Qabiyyeen oduu kanaa miira keessan jeequu mala.
+Taateen gaddisiisaan kuni kan mudate Godina Gujiitti kan argamu hospitaala Adoolaa Woyyuu keessatti.
+Kibxata halkan Roobiitti bari'u ogeessa fayyaa hospitaalichaa kan ta'e dargaggoon ganna 30 Kaasahuun Askaalee abbaa dabaree halkanii ture.
+Ogeessa qoricha qaama hadoochuu (anesthesia) kan ta'e ogeessi kuni guyyaa dabareesaa kana miiltoowwan hojii isaa waliin ta'uun namoota yaalaaf gara hospitaalichaa dhufan tajaajilaa ture.
+Akka Hoji Gaggeessaa Olaanaan Hospitaala Adoolaa Woyyuu Obbo Mohaammad Nuuroo BBCtti himanitti, guyyaa sana namoota yaalaaf hospitaalicha turaniifi gareen ogeessota fayyaa dargaggoo kana dabalatee tajaajilaa turan keessaa namni tokko lubbuun darbe.
+Taateen kuni tajaajila yaalaa keessatti waan mudachuu danda'u ta'ulleen ogeessa fayyaa kanaaf garuu waan salphaatti amanee bira darbu hin taanef.
+"Halkan inniifi ogeessonni fayyaa isa waliin turan namoota tajaajilaa turanii halkan naannoo sa'aatii saddeetii yoo ta'u, gara kutaa ciisichaa hirribaaf deeman.
+''Ogeessonni yaala qoricha hadoochituu kuni ammoo bakki hirriibaa isaanii adda waan ta'eef innis gara kutaasaa deeme."
+Oduufi xiinxala kallattiin bilbila keessan irratti argachuuf ammuma
+Asiin seenaa
+End of podcast promotion
+"Ogeessonni kaan gara hirriibaa deeme jedhaniituma dhiisan. Ogeessi tokko yeroo mana fincaanii fayyadamuuf gara sana deemu kufee bakka ciisutti arge" jedhan.
+Ogeessi fayyaa kuni bakka kufee jiru kanatti lilmoo fi qorichi qaama namaa hadoochu kana inni ofwaraanuu hin oolle jedhamee shakkame argamuus himan.
+Ta'ii kanaan duratti du'a nama wal'aansa argataa turetti hedduu akka gaddeefi keessasaa akka jeeqe miiltoowwan hojii isaatti himaa turuus eeran.
+Qorichi qaama namaa hadoochu kuni hammeentaa olaanaan yoo fudhatame nama ajjeessuu akka danda'uufi qorannoo dabalataatiif reeffi ogeessa kanaa gara Finfinneetti ergamuus eeran.
+"Qaamni seeraa dhufee yeroo reeffa isaa kaasu qorichi kuni lilmoo waliin jalaa argame.
+''Tari gadda nama inni wallaanaa ture kana guyyaas dubbataa waan tureef duuti isaa kanaan walqabachuu danda'a kan jedhu shakkiidha.
+''Qabatamaan adda baasuuf ammoo qorannoorra jira" jedhan.
+Ogeessi fayyaa kuni namni inni gareesaa waliin yaalaa ture erga lubbuun darbee sa'aatii lama yeroo hin guunne keessatti ofiisaas du'ee reeffi argame.
+"Guyyaa sana nama du'e kanaan alatti namoota biroos yaalaa tureera. Sababa kanaan of ajjeese kan jedhu hanga ammaa shakkiidha malee wantisaa guutuutti ifa miti.
+''Namni du'uutti gaddee haasa'aa ture. Isumarraayi shakkiin tarkaanfii ofirratti fudhate kan jedhu" jedhan Obbo Mohaammad.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.c2k2082pl1eo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac2k2082pl1eo]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Gujiitti%2520ogeessi%2520fayyaa%2520namni%2520inni%2520wallaanu%2520du&#x27;uutti%2520gaabbuun%2520of%2520ajjeesee%3F]&amp;x11=[2026-05-08T04%3A25%3A10.703Z]&amp;x12=[2026-05-08T04%3A25%3A10.703Z]&amp;x13=[Mental%2Bhealth~Health~Law%2Band%2Border~Ethiopia]&amp;x14=[814465c5-404b-4c88-889f-45907ba1f402~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2~d94f45db-bb47-4e7b-b1a2-5bc3e6afd0aa~e986aff5-6b26-4638-b468-371d1d9617b4]&amp;x17=[Mental%2Bhealth~Health~Law%2Band%2Border~Ethiopia]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7d4b/live/ebac8ae0-ffe2-11ef-bba9-47257b15578e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3876/live/d2c19d90-4a96-11f1-aed5-e1ecde50fe6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1356F/production/_124251297_b90eb31b-b864-4978-9de3-27af3a58a3ee.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/583b/live/83ff0f80-4505-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp

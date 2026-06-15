@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/future/tags/technology
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:32:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (258 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Technology5 hrs agoSocial media on trial: Four important cases to watchSocial media firms face thousands of lawsuits, the BBC looks at four which could be significant.5 hrs ago2 days agoCould humanoid robots be heading for the battlefield?Armed forces are experimenting with humanoid robots, but battlefield deployment is some way off.2 days ago4 days agoThe gamers taking on the industry to stop it switching off gamesStop Killing Games is challenging the idea publishers can shut down a game without making sure it's still playable.4 days ago6 days agoThe game-changing tech transforming the World CupTech Now visits FIFA HQ in Zurich to find out how AI-powered balls and smart tracking are transforming football.6 days ago6 days ago'World-first' vaccine designed by artificial intelligenceCambridge scientists say they have, for the first time, tested a vaccine designed by AI.6 days ago6 days agoThe ancient trick making food waste useful and tastyInstead of throwing away byproducts of food processing, fermentation is making them valuable.6 days ago6 days agoSingle 20-somethings using AI to make first move on dating apps - Hinge bossJackie Jantos says loneliness and lack of confidence were challenges for young adults looking for relationships.6 days ago3 Jun 2026Do you find yourself aimlessly scrolling? You're not aloneA Virgin Media O2 report suggests an average of 36% of time spent on phones is without a clear purpose.3 Jun 20263 Jun 2026Microsoft says new quantum chip 1,000 times more reliable than predecessorThe tech giant predicts it will have a quantum computer that can solve commercially useful problems by the end of the decade.3 Jun 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/823e/live/9bf6bfd0-5e9a-11f1-95ff-f5086c3b3d40.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/514b/live/1dd0c530-60be-11f1-bca0-e975c953fcd1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f7dc/live/e50392d0-5ffc-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d364/live/1376fe00-6033-11f1-9792-c579e9d62a5f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5d78/live/f2f74de0-5387-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2b7a/live/181beb80-5f63-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6e61/live/8661ed20-5297-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5399/live/5dceca40-6066-11f1-89f7-47e36b8faab0.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

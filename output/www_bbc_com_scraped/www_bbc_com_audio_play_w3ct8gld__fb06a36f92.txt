@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/audio/play/w3ct8gld
+TITLE      : BBC Audio | Business Daily | SpaceX IPO: Preparing for the biggest liftoff yet?
+SCRAPED    : 2026-06-11T15:31:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (162 words, 11 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Business Daily
+Business Daily
+SpaceX IPO: Preparing for the biggest liftoff yet?
+11 June 2026
+21 minutes
+Available for over a year
+It’s not just about rockets. This week, Michelle, Rahul and Will explore one of the most anticipated stock market debuts in history: the SpaceX IPO. With a potential $1.75 trillion valuation and intense global investor interest, it’s widely tipped as one of the biggest market launches ever. But can the company live up to the hype — or is this Elon Musk’s biggest gamble yet? Plus: what does SpaceX actually do, and why does it matter to investors?
+This is the latest episode of our weekly Power Players show, hosted by Rahul Tandon and Will Bain in the UK, and North America Business Correspondent Michelle Fleury in New York.
+Producer: Rebecca Smyllie
+You can email the team: businessdaily@bbc.co.uk
+(Picture: Tesla and SpaceX's CEO Elon Musk reacts during an event in London, UK in 2023. Credit: Kirsty Wigglesworth/Pool via REUTERS/File Photo)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr21xn.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

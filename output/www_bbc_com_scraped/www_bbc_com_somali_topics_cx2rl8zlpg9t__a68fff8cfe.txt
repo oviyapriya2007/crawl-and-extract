@@ -1,0 +1,183 @@
+URL        : https://www.bbc.com/somali/topics/cx2rl8zlpg9t
+TITLE      : Audio - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (502 words, 148 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Bogga hadda,
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Raadiye
+Bogga hadda,
+Maqal
+Audio
+Maxaa ku qasbay guddoomiyaha Gedo inuu ka goosto dowladda federaalka?
+14 Maajo 2026
+5:13
+Cod,
+Mandheera: Faahfaahin kasoo baxaysa dhacdo naxdin leh oo lagu laayay dad rayid ah
+, Muddada 5,13
+11 Maajo 2026
+3:40
+Cod,
+Waddada isku xirta Nairobi iyo Gaarisa oo rabshado u xiran maalintii labaad
+, Muddada 3,40
+29 Abriil 2026
+2:56
+Cod,
+Soomaali ku sugan caasimadda Iiraan oo ka warramaya xaqiiqda taalla gudaha dalkaas
+, Muddada 2,56
+16 Abriil 2026
+10:46
+Cod,
+Maxay tahay sababta Shilinka Soomaaliga looga diiday meelaha qaar
+, Muddada 10,46
+14 Abriil 2026
+4:58
+Cod,
+Qaabkee ayey ciidankii Lafta Gareen dib ugu laabteen Baydhabo
+, Muddada 4,58
+13 Abriil 2026
+14:13
+Cod,
+Doorasho xalaal ah ma ka dhici doontaa Jabuuti, aragtida mucaaradka iyo muxaafadka
+, Muddada 14,13
+9 Abriil 2026
+5:06
+Cod,
+Dhegeyso: Siciid Saalax oo ka hadlaya shaqsiyadda Buuni iyo Qoraa Dr Cali Jimcaale
+, Muddada 5,06
+3 Abriil 2026
+3:57
+Cod,
+Dhegeyso: Soomaalida Kenya oo ka walaacsan amni-darro laga soo sheegay xaafadda Islii
+, Muddada 3,57
+2 Abriil 2026
+4:55
+Cod,
+Sidee ayuu dagaalka Bariga Dhexe u saameeyay dabaal-degga Ciidda?
+, Muddada 4,55
+20 Maarso 2026
+4:06
+Cod,
+Dhegeyso: Jawaabta ay xildhibaanada Puntland ka bixiyeen xarigga la taliyaha Deni oo Muqdisho lagu xiray
+, Muddada 4,06
+4 Maarso 2026
+4:35
+Cod,
+Dhegeyso: Tirada dadka u dhimanaya abaarta ka jirta Soomaaliya oo sii kordheysa
+, Muddada 4,35
+27 Febraayo 2026
+5:00
+Cod,
+Dhegeyso: Subac-Soonka Salaad Cali Jeelle iyo xertiisa ay sannad kasta isugu yimaadaan
+, Muddada 5,00
+26 Febraayo 2026
+5:40
+Cod,
+Dhegeyso: Maxay dawladda Soomaaliya ka tiri eedeynta mucaaradka ee wadahadalladii lagu kala booday
+, Muddada 5,40
+24 Febraayo 2026
+4:08
+Cod,
+Dhegeyso: Muxuu Soomaaliya uga dhigan yahay xilka cusub ee ay ka qabatay Midowga Afrika
+, Muddada 4,08
+12 Febraayo 2026
+7:13
+Cod,
+Dhegeyso: Rabshadihii maanta ka dhacay gudaha baarlamaanka Federaalka
+, Muddada 7,13
+2 Febraayo 2026
+7:43
+Cod,
+Dhegeyso: Muqdisho oo ka cabanaysa mootooyinka dadka lagu dhaco iyo booliska oo ka hadlay
+, Muddada 7,43
+22 Jannaayo 2026
+5:29
+Cod,
+Dhegeyso: Garab ka tirsan ONLF iyo ururro kale oo isbahaysi ku dhawaaqay
+, Muddada 5,29
+21 Jannaayo 2026
+5:08
+Cod,
+Soomaalida Minnesota talaabo noocee ah ayey ka qaadi doonaan qabqabashada ICE
+, Muddada 5,08
+15 Jannaayo 2026
+4:42
+Cod,
+Maxay iska kaashan karaan Somaliland iyo Israa'iil?
+, Muddada 4,42
+13 Jannaayo 2026
+4:35
+Cod,
+Dhegeyso: Mudaaharaadkii ka dhacay Muqdisho ee looga soo horjeeday aqoonsiga Somaliland
+, Muddada 4,35
+30 Disembar 2025
+4:50
+Cod,
+Dhegeyso: Madasha Samata bixinta oo ka hadashay shirka ka furmaya Kismaayo
+, Muddada 4,50
+18 Disembar 2025
+4:53
+Cod,
+Dhegeyso: Maxaa ka soo kordhay xaaladda caafimaad ee Abwaan Xirsi-Dhuux
+, Muddada 4,53
+15 Disembar 2025
+6:57
+Cod,
+Dhegeyso: Muxuu Garyaqaan ka yiri eedeymaha afduubka ah ee Mareykanku u jeediyay?
+, Muddada 6,57
+15 Disembar 2025
+Bog
+1
+of
+7
+1
+2
+3
+4
+5
+6
+7
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/07e0/live/c28ab740-2f61-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fa7/live/26f9e6a0-07db-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da1d/live/5e4f0d70-178e-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1849/live/92298660-395e-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/231a/live/ef774a30-12e1-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6931/live/0aa14ba0-4f8a-11f1-9047-c9775177a8ab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e935/live/36c9ab50-e586-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fadf/live/10d7c610-d9c0-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f27/live/130f25c0-f038-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0872/live/f5cba330-003b-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2161/live/abbe6d80-f691-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f6ef/live/90764f10-3814-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba26/live/66f4fe30-240e-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a918/live/a144cd80-f75f-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90ee/live/111877e0-43d4-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6d5/live/9592ed00-dbd0-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23a5/live/8860fc20-d96f-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/682e/live/bd11fb20-f1cc-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c9cf/live/988a9170-341d-11f1-8606-05fe34b06e1b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.cx2rl8zlpg9t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acx2rl8zlpg9t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Audio]
+  ... and 5 more

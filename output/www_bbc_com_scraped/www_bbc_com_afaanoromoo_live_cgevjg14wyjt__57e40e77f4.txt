@@ -1,0 +1,37 @@
+URL        : https://www.bbc.com/afaanoromoo/live/cgevjg14wyjt
+TITLE      : Iraan buufatawwan waraanaa US biyyoota Galoo Galaanaa keessa jiran haleelte - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:19:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (117 words, 9 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+Tiraamp har'a Iraaniin cimsinee haleella jedhe
+Doonaald Tiraamp Roobii har'aa ''cimsinee'' Iraan haleella jedhe. Ameerikaa fi Iraan halkan kaleessaa wal haleelaa bulaniiru.
+''Kaleessa cimsinee isaan [Iraan] haleella. Har'as cimsinee kan isaan haleellu taha'' jedhe Waajjira Isaa Ovaal keessaa ibsa miidiyaaleef kenneen.
+Akkasumas Iraan ariitiidhaan ''Waliigalticha mallatteessuu qabdi'' jechuun dubbate.
+Iraan xiyyaara waraanaa Ameerikaa haleeltee erga kuffiiftee Ameerikaan Iraan haleeluu Tiraamp ibseera.
+Humni Eegumsa Warraaqsaa Islaamaa Iraan IRGC buufataalee waraanaa Baha Gidduugaleessaa jiran haleeluu ibse.
+Waliigalticha irratti mari'achuu fi mallatteessuuf yeroo dheeraa fudhataniiru. Amma garuu gatii isaa kaffalu jedhe Tiraamp.
+Ministeerri Dhimma Alaa Iraan Esmaayil Baqayii Ameerikaan adeemsa dippilomaasii waan faallessu ibsa baasaa jiru jechuun himate.
+Waliigaltee dhukaasa dhaabuu cabsaniiru jechuunis himate. Tiraamp ammoo Iraan waraanaan ''mo'amteetti'' jedhe.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/bcb37434-665c-4559-97a2-95c3d68dbfca.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/e933e189-7734-4a4d-a78a-e169e9aa8931.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4432/live/e85e2260-6484-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/42b5f959-6818-4bc4-966f-a285a22b45af.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/8d5e175c-aa90-4586-a858-37ac49d05272.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=live_coverage.cgevjg14wyjt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acgevjg14wyjt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[live-coverage]&amp;x8=[simorgh-nojs]&amp;x9=[Iraan%2520buufatawwan%2520waraanaa%2520US%2520biyyoota%2520Galoo%2520Galaanaa%2520keessa%2520jiran%2520haleelte]&amp;x11=[2026-06-10T04%3A22%3A00.000Z]&amp;x12=[2026-06-10T17%3A01%3A27.000Z]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/771c6212-595e-45d4-a2c5-ce27f3faad85.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/b4b8fdc7-ac55-4a60-a6a4-9ffeb0cbccaf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/0181db95-2cd5-4d95-b949-b63033dc7569.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/31481003-6e1f-4fa5-97db-f8a4ec9e0f6f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/ad8c9ccb-c3e7-4de1-854f-52a268ad18c9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/5d2873ec-ca11-4a91-8427-8a4951387319.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/14011f75-554e-4663-b4a6-b4176b887185.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/10/7bc40306-59d3-45b8-95ab-3db155998aa2.jpg.webp

@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/polska/articles/c98j118n7nqo
+TITLE      : Czy pogoda w Wielkiej Brytanii naprawdę jest aż tak deszczowa i mglista? - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (414 words, 15 lines)
+MEDIA      : 15 images
+────────────────────────────────────────────────────────────
+
+Czy pogoda w Wielkiej Brytanii naprawdę jest aż tak deszczowa i mglista?
+Zdecydowanie nie. Nazywam się Tomasz Schafernaker, jestem meteorologiem i prezenterem pogody w BBC. Od ponad 20 lat opowiadam brytyjskim widzom o kapryśnej, ale fascynującej pogodzie tego kraju.
+BBC News Polska to nowy serwis, w którym od czasu do czasu będę dzielił się z polską publicznością tematami, które są mi bliskie - od pięknej, letniej pogody w Londynie, przez sztukę, po wszystko, co mnie inspiruje. Z wielką przyjemnością będę przygotowywał sprawozdania po polsku, co będzie dla mnie nowością, gdyż do tej pory nie miałem okazji wypowiadać się w serwisie BBC w moim ojczystym języku.
+Urodziłem się w Gdańsku w 1979 r., ale wczesne dzieciństwo spędziłem w Londynie.
+Dorastałem mówiąc zarówno po polsku jak i po angielsku, i zawsze miałem bliski kontakt z kulturą polską dzięki czemu dziś jestem dwujęzyczny.
+Pamiętam szkołę w Fulham oraz sobotnią szkółkę im. Mikołaja Reja w Chiswick. Już wtedy fascynowały mnie nie tylko huragany i burze, ale także geografia, geologia i całe środowisko naturalne - a zwłaszcza rekiny.
+Pod koniec lat 80-tych wróciłem do Polski.
+Przeskok z brytyjskiej szkoły do polskiego systemu był sporym przeżyciem, ale szybko odnalazłem się w nowej rzeczywistości. Chodziłem do szkoły podstawowej, a potem do pierwszej klasy liceum w gdańskiej „Topolówce” we Wrzeszczu. Już wtedy było dla mnie jasne, że meteorologia to moja pasja i w wieku 15 lat zdecydowałem, że jest to moja przyszłość. Miałem też naturalny talent do plastyki, sztuki i wystąpień szkolnych, więc nie jest to przypadek, że w końcu znalazłem się w telewizji.
+W latach 90-tych wróciłem do Wielkiej Brytanii.
+Ukończyłem A-levels (brytyjski odpowiednik matury) w Portsmouth, a w 2000 r. ukończyłem studia Meteorologiczne w Reading. Podczas studiów miałem też okazję spędzić trochę czasu na University of Miami w dziale meteorologii i oceanografii na Key Biscayne w Stanach Zjednoczonych.
+Od tamtej pory minęło wiele lat, w trakcie których przeszedłem dodatkowe szkolenia w brytyjskiej służbie meteorologicznej Met Office, w tym staż w bazie sił powietrznych RAF Lyneham, gdzie pracowałem jako dyżurny synoptyk. Obecnie pracuję w BBC Weather Centre, ale zajmuję się też sztuką i innymi projektami, które mnie fascynują.
+W Polsce bywam regularnie.
+Ostatnio miałem ogromną przyjemność odwiedzić Instytut Meteorologii i Gospodarki Wodnej (IMGW) w Legionowie, gdzie zobaczyłem stację meteorologiczną oraz radar. Wystąpiłem również w programie "Pytanie na śniadanie", gdzie po raz pierwszy miałem okazję zaprezentować pogodę w języku polskim, co było dla mnie bardzo ciekawym doświadczeniem.
+Zapraszam na naszą nową stronę internetową oraz do śledzenia nas w mediach społecznościowych.
+Do zobaczenia!
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ccf5/live/3f0a1b80-4c5a-11f0-ae71-69df9e8fb45a.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.c98j118n7nqo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac98j118n7nqo]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Czy%2520pogoda%2520w%2520Wielkiej%2520Brytanii%2520naprawd%C4%99%2520jest%2520a%C5%BC%2520tak%2520deszczowa%2520i%2520mglista%3F]&amp;x11=[2025-06-20T13%3A53%3A42.476Z]&amp;x12=[2025-06-20T13%3A53%3A42.476Z]&amp;x13=[Weather~BBC~United%2BKingdom~Poland]&amp;x14=[221d1d26-bd66-4a76-bc9e-5001c0a68753~25844b6e-80b0-4de9-8ea0-7a35e7d4086f~2e91364c-5c77-4660-b76e-d76202785e64~c0deef5a-45d4-459d-80f0-6f1d5c23a28d]&amp;x17=[Weather~BBC~United%2BKingdom~Poland]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bb2e/live/2dae9870-4c5a-11f0-ae71-69df9e8fb45a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2548/live/ecb52130-4c55-11f0-ae71-69df9e8fb45a.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/512xn/p0lkxntg.jpg.webp

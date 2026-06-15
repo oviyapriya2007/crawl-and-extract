@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/vietnamese/topics/cqywjwxv8dkt
+TITLE      : Phụ nữ - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (556 words, 81 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Phụ nữ
+Không được đi học và bị ép kết hôn: cô gái 19 tuổi chạy trốn bằng taxi
+26 tháng 5 năm 2026
+'Cảm giác như khỏa thân đi ngoài đường vậy': Khiêu dâm deepfake ở Đại học Hong Kong
+21 tháng 5 năm 2026
+Ukraine là trung tâm mang thai hộ toàn cầu - nhưng có thể sớm thay đổi
+8 tháng 5 năm 2026
+Việt Nam vào top những nước an toàn nhất cho nữ khách độc hành
+29 tháng 3 năm 2026
+'Tôi không nhớ gì cả' - Nạn nhân vụ Epstein nói bị đánh thuốc mê và cưỡng hiếp
+27 tháng 3 năm 2026
+Cách bóng đá giúp các bé gái chống lại nạn tảo hôn
+22 tháng 2 năm 2026
+Eileen Gu - nàng 'công chúa tuyết' gây tranh cãi
+21 tháng 2 năm 2026
+Tôi la lên khi đang ngủ: phụ nữ thuộc cộng đồng Alawite ở Syria kể về bắt cóc và cưỡng bức
+18 tháng 2 năm 2026
+Chính trường Việt Nam: Tại sao phụ nữ hoàn toàn lép vế?
+12 tháng 2 năm 2026
+Sanae Takaichi: 'Người đàn bà thép' liệu có vực dậy nền kinh tế Nhật Bản?
+10 tháng 2 năm 2026
+8:36
+Video,
+Greenland: Những đứa trẻ bị giành khỏi bàn tay cha mẹ
+, Thời lượng 8,36
+16 tháng 12 năm 2025
+Tại sao ngày càng có nhiều phụ nữ Mỹ sẵn sàng dọn ra nước ngoài sống?
+15 tháng 12 năm 2025
+'Tất cả người di cư đều phải trả tiền cho kẻ buôn người... nhưng phụ nữ trả bằng tình dục'
+7 tháng 12 năm 2025
+Bóng tối và hào quang: 'mỹ nhân' thực phẩm chức năng bị cơ quan chức năng sờ gáy
+30 tháng 11 năm 2025
+Tuổi 60 vẫn muốn hành nghề - cuộc tranh luận về mại dâm ở Scotland
+26 tháng 11 năm 2025
+Quyền lực và áp lực - thăng trầm của các nữ lãnh đạo trên chính trường Việt Nam
+14 tháng 11 năm 2025
+'Người đàn bà Thép', nữ thủ tướng đầu tiên của Nhật Bản là ai?
+5 tháng 10 năm 2025
+Liệu Nhật Bản sẽ có nữ thủ tướng đầu tiên?
+3 tháng 10 năm 2025
+'Bomb Lady' Dương Nguyệt Ánh: Từ thuyền nhân đến 'nữ hoàng' Lầu Năm Góc
+26 tháng 9 năm 2025
+'Vợ tôi qua đời khi sinh con sau khi ông Trump cắt viện trợ cho phòng khám'
+16 tháng 9 năm 2025
+Deepfake dối lừa: Đánh cắp danh tính phụ nữ Ấn Độ để tạo nội dung khiêu dâm
+28 tháng 7 năm 2025
+'Anh ta biến mất không một lời từ biệt': Những người phụ nữ bị lính gìn giữ hòa bình Liên Hợp Quốc làm cho có bầu rồi bỏ rơi
+16 tháng 7 năm 2025
+Trung Quốc trấn áp tác giả nữ viết truyện khiêu dâm đồng giới nam
+2 tháng 7 năm 2025
+'Tôi bị ngứa và đau rát' – căn bệnh âm hộ thường bị chẩn đoán sai
+16 tháng 6 năm 2025
+Page
+1
+của
+9
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d7c5/live/f9496640-52a3-11f1-9ab8-af14435162fc.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5494/live/92fb4ff0-cb6e-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d10a/live/fec88e30-8fe3-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dac9/live/436ad8f0-da75-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e5a/live/22e83890-c056-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1155/live/37193570-530b-11f0-8753-c5d333c91c9a.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cqywjwxv8dkt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acqywjwxv8dkt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ph%E1%BB%A5%2520n%E1%BB%AF]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad35/live/b77c9800-d1bf-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9273/live/2b114fb0-a009-11f0-b741-177e3e2c2fc7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b669/live/a8238da0-67b1-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01a0/live/3d3b4030-9a80-11f0-928c-71dbb8619e94.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b7b/live/c6d17db0-0dac-11f1-9fe5-57999fe11004.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4076/live/1038d3b0-05c2-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/64af/live/3726e8f0-3c81-11f0-9eae-23a860cd52a1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a12/live/24e79d40-49c1-11f0-bbaa-4bc03e0665b7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f2aa/live/de206590-28db-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5ac/live/864d4c40-a125-11f0-909f-795e864c8891.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e2e/live/8c6e4d30-cf8e-11f0-aa60-9b31093c6070.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/347a/live/fd6644f0-c950-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cee8/live/77184260-cf2a-11f0-8c06-f5d460985095.jpg.webp
+  ... and 5 more

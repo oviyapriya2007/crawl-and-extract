@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/videos/cvgz0w85pd8o
+TITLE      : Watch: What are the Enhanced Games - or the 'Olympics on steroids'?
+SCRAPED    : 2026-06-11T15:46:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (104 words, 6 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+What are the Enhanced Games - or the 'Olympics on steroids'?
+The inaugural Enhanced Games will feature dozens of elite athletes using performance-enhancing drugs to try and break world records in track, weightlifting and swimming.
+Some $25m (£18.6m) in prize money is up for grabs - with world records in certain events paying a $1m (£740,000) bonus.
+The drugs they use must be legal, and approved by the Federal Drug Administration.
+But substances like testosterone and human growth hormone - banned by the World Anti Doping Agency - are not only celebrated here, they're encouraged and for sale.
+Shaimaa Khalil reports from Las Vegas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3776/live/14a6e330-5877-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/129b/live/5fa94d50-5868-11f1-be4e-d7a885f34348.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6cda/live/652459e0-59e5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/70c9/live/7d6478c0-5f8d-11f1-8859-9bdac757aab4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ddc1/live/41057640-5e8e-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e16d/live/3808a770-58a7-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/69ef/live/c758b530-5ee4-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/adaa/live/b115f350-5944-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d50/live/5a8ec2d0-5905-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e537/live/296e1af0-586c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9256/live/991df9f0-5e71-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f3d7/live/3e53d550-5960-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b76c/live/1a4bd440-5957-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f81a/live/16edcba0-635c-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/828e/live/c12a2290-5b63-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/954a/live/3f94a910-64ed-11f1-a1ac-711fb29896f6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

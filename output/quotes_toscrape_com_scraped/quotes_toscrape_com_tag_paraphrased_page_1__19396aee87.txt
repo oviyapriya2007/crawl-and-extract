@@ -1,0 +1,40 @@
+URL        : https://quotes.toscrape.com/tag/paraphrased/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (66 words, 31 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+paraphrased
+“I have not failed. I've just found 10,000 ways that won't work.”
+by
+Thomas A. Edison
+(about)
+Tags:
+edison
+failure
+inspirational
+paraphrased
+“Not all of us can do great things. But we can do small things with great love.”
+by
+Mother Teresa
+(about)
+Tags:
+misattributed-to-mother-teresa
+paraphrased
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

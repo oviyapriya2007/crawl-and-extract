@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/gujarati/podcasts/w13xtw3r
+TITLE      : દુનિયાના અંતિમ છેડે જીવન કેટલું મુશ્કેલ? - દુનિયા જહાન - Gujarati - BBC News ગુજરાતી
+SCRAPED    : 2026-06-11T15:49:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (50 words, 23 lines)
+MEDIA      : 3 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+ગુજરાતી
+કન્ટેન્ટ પર જાવ
+સમાચાર
+વીડિયો
+વર્તમાન પેજ,
+ઑડિયો
+વિભાગો
+સમાચાર
+ગુજરાત
+ભારત
+વિદેશ
+હવામાન સમાચાર
+સ્પોર્ટ્સ
+મૅગેઝિન
+લોકપ્રિય
+વર્તમાન પેજ,
+પૉડકાસ્ટ
+દુનિયા જહાન
+,
+દુનિયાના અંતિમ છેડે જીવન કેટલું મુશ્કેલ?
+29 મે 2026
+દુનિયાની એ જગ્યા જ્યાં જીવન જરૂરિયાતની વસ્તુ મેળવવી પણ કોઈ યુદ્ધ જીતવા જેવું છે
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/256x256/p0l96t8n.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=50&amp;p=gujarati.bbc_gujarati_radio.podcasts.programmes.w13xtw3r.page&amp;x1=[urn%3Abbc%3Apips%3Aw13xtw3r]&amp;x2=[responsive]&amp;x3=[news-gujarati]&amp;x4=[gu]&amp;x7=[player-episode]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%AA%A6%E0%AB%81%E0%AA%A8%E0%AA%BF%E0%AA%AF%E0%AA%BE%2520%E0%AA%9C%E0%AA%B9%E0%AA%BE%E0%AA%A8%2520-%2520BBC%2520News%2520%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4%E0%AB%80]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

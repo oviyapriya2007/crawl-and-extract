@@ -1,0 +1,79 @@
+URL        : https://www.bbc.com/korean/articles/cq6pz619z00o
+TITLE      : 과학자들, ‘FIFA 월드컵 폭염 안전 조치 불충분’ 경고 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (687 words, 44 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+과학자들, 'FIFA 월드컵 폭염 안전 조치 불충분' 경고
+- 기자, 케이티 고널
+- 기자, BBC 스포츠 특파원
+- 게재 시간
+- 읽는 시간: 4 분
+세계적인 과학자들이 국제축구연맹(FIFA)에 2026년 남자 월드컵을 앞두고 현재 마련된 폭염 안전 조치가 "불충분하다"며 선수들의 건강을 위협할 수 있다고 경고했다.
+보건, 기후 및 스포츠 경기력 분야의 국제 전문가들은 공개 서한을 통해 FIFA의 현재 지침은 최신 과학을 반영하지 못하고 있으며 "정당화하기 어려운" 수준이라고 지적했다.
+이어 FIFA 측에 경기 중 휴식 시간 확대 및 극한 기온 상황 시 경기를 연기하거나 중단하는 명확한 지침 마련 등 더 철저한 보호 조치가 필요하다고 촉구했다.
+올여름 미국·캐나다·멕시코에서 열릴 이번 월드컵에서는 폭염이 주요 문제일 것으로 예상된다. 전문가들은 이번 월드컵 경기장 중 16곳 중 14곳의 온도가 위험 수준을 넘어설 수 있다고 경고한다.
+미국 남부와 멕시코 북부 일부 지역의 경우, 이 시기 평균 낮 최고 기온이 30℃ 초중반에 이르며 폭염 시에는 40℃까지 치솟기도 한다.
+기온뿐만 아니라 습도, 풍속, 일조량 등을 고려할 때 이번 월드컵 개최 도시 경기장에서 직접 뛰는 선수들이 극심한 온열 스트레스에 노출될 위험이 가장 크다.
+이에 대해 FIFA는 "선수, 심판, 팬, 자원봉사자 및 스태프의 건강과 안전을 위해 최선을 다하고 있다"면서 대회 준비 과정에서 기후 관련 위협 요소도 평가한다고 밝혔다.
+현재 마련된 조치는?
+앞서 FIFA는 "선수 복지 향상에 대한 약속"의 일환으로, 이번 월드컵에서는 날씨와 관계없이 모든 경기 전·후반 각각 3분간의 의무적인 '쿨링 브레이크(냉각 휴식 시간)'를 시행한다고 밝힌 바 있다.
+또한 모든 야외 경기장에는 코치진과 교체 선수들을 위한 냉난방 조절 벤치가 마련될 예정이다.
+FIFA는 스포츠계에서 가장 널리 사용되는 온열 스트레스 측정 지표인 '습구흑구온도(WBGT)'를 활용하고 있다. WBGT는 열과 습도를 종합해 신체가 느끼는 온열 스트레스 지수를 측정한다.
+일반적으로 WBGT 기준 약 28°C가 엘리트 선수에게 온열 스트레스를 유발할 수 있는 임계점으로 여겨진다.
+FIFA 응급 처치 매뉴얼에 따르면, WBGT 32°C에 근접하거나 그 이상일 경우 경기 주최 측은 "온열 관련 질병 발생 예방에 필요한 조치"에 나서야 한다.
+아울러 FIFA는 "기온 상승이 예보될 경우" 경기장 관중을 위한 조치도 마련해두었다고 설명했다. 관중들은 개봉되지 않은 생수병을 반입할 수 있으며, 경기장에는 그늘막·분무 시설·냉방 버스가 설치되고 식수 공급량도 확대하는 등 추가적인 대책이 마련될 계획이다.
+과학자들이 촉구하는 바는?
+이번 서한에는 영국과 미국, 캐나다, 호주, 유럽 출신 저명한 과학자들을 포함해 전문가 20명이 서명했다.
+- 이들이 FIFA에 시급하게 촉구한 바는 다음과 같다:
+- WBGT 28°C 이상 시 경기 연기 혹은 중단
+- 쿨링 브레이크 최소 6분으로 확대
+- 선수들을 위한 냉각 시설 개선
+- 최신 과학 연구를 기반으로 관련 지침의 정기적 업데이트
+또한 FIFA가 전세계 축구 선수들의 권익 보호 단체인 'FIFPro'가 제안한 기준을 채택해야 한다고 강조했다.
+'선수들의 건강을 가볍게 여기는 듯'
+기후 싱크탱크 '뉴 웨더 인스티튜트'의 앤드류 심스 소장은 BBC 스포츠와의 인터뷰에서 "선수들의 안전은 매우 중요한 사안"이라면서 "체온이 너무 높아지면 순식간에 위험한 상황이 발생할 수 있다"고 설명했다.
+"FIFA가 선수들의 건강과 안전을 가볍게 여기는 것 같아 우려됩니다."
+한편 서한에 서명한 전문가 중 하나인 코네티컷 대학교의 더글러스 카사 교수는 "전반전과 후반전 사이 주어지는 수분 보충 휴식 시간은 3분보다 훨씬 더 길어야 한다. 최소 5분, 가능하다면 6분이어야 한다"며 FIFA의 현행 지침은 전혀 이상적이지 않다고 지적했다.
+"이번 공개서한을 계기로 FIFA가 월드컵 전 폭염 대응 지침을 개선하기를 바랍니다."
+올해 월드컵이 우려되는 이유
+2026년 월드컵에서는 극한 날씨가 변수로 작용할 것으로 예상된다.
+경기가 열릴 미국, 캐나다, 멕시코는 폭염과 뇌우는 물론 산불로 인한 대기 오염까지 여름철 기상이변이 종종 발생한다.
+기후변화 연구기관인 '세계기상특성(WWA)'의 새로운 분석에 따르면, 올해 월드컵은 같은 북미 대륙에서 개최된 1994년 월드컵에 비해 선수와 팬들이 극심한 폭염과 습도에 노출될 위험이 훨씬 컸다.
+분석 결과, 전체 경기의 약 4분의 1이 WBGT 26°C 이상의 조건에서 치러질 것으로 전망되며 약 5경기는 무려 WBGT 28°C(건조한 상태에서는 일반적으로 약 38°C, 습도가 높은 상태에서는 약 30°C에 해당)를 넘어선 환경에서 진행될 수도 있다. 이는 'FIFpro'가 안전하게 경기를 치를 수 없는 온도로 간주하는 수준이다.
+WWA는 기후변화로 인해 1994년 이후 극한 날씨 위험이 거의 2배 증가했다고 지적했다.
+FIFA의 입장은?
+FIFA는 해당 서한이나 서명한 과학자들의 주장에 대한 직접적인 논평을 거부했으나, 대회 기간 실시간으로 적용하는 '단계별 온열 완화 모델'을 운영하겠다고강조했다.
+FIFA 대변인은 대회 내내 개최 도시 전역에 전담 기상 지원팀을 배치하고 WBGT와 체감 온도를 꾸준히 모니터링해 의사 결정을 내리겠다고 설명했다.
+또한 킥오프 시간을 조정하고 가장 더운 시간대는 피하며 고온에서 열릴 경기는 가능한 한 실내 경기장에서 진행하는 등 경기 일정 또한 기후 조건을 고려해 설계했다고 했다.
+아울러 지역별 온열 위험 평가를 바탕으로 이동은 최소화하고 휴식일을 최대한 확보할 수 있도록 경기 일정을 구성했다고 덧붙였다.
+FIFA는 실시간으로 상황을 모니터링하고 필요에 따라 비상 조치를 적용하는 한편, 개최국 당국 및 의료 전문가와 협력해 "안전하고 회복탄력적인" 대회를 만들어나가겠다고 밝혔다.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/11f5/live/7dd81970-573a-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2e92/live/027a03d0-5f71-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b074/live/ec68f4d0-3900-11f0-96c3-cf669419a2b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/05af/live/aaabdc10-5678-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bcc0/live/616a5060-5298-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/12D3/production/_130491840_37c0cbaf-e607-4065-bdc6-44caed1a2ddd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f8ff/live/6fe94b70-4eea-11f1-8fc8-f57632d3f064.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a21e/live/dd65ed60-5297-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d4f9/live/27258ee0-5fdd-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/a932/live/582c10f0-5b45-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8a70/live/2403c780-5971-11f1-8898-d9c0304099c7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0193/live/117a7180-5fc1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e696/live/6c460b30-651e-11f1-ac28-17d6b833da1d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/842b/live/d224de60-5e8c-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e7c8/live/bfcf35f0-5e62-11f1-89a3-d1f559421220.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.articles.cq6pz619z00o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acq6pz619z00o]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%EA%B3%BC%ED%95%99%EC%9E%90%EB%93%A4%2C%2520%E2%80%98FIFA%2520%EC%9B%94%EB%93%9C%EC%BB%B5%2520%ED%8F%AD%EC%97%BC%2520%EC%95%88%EC%A0%84%2520%EC%A1%B0%EC%B9%98%2520%EB%B6%88%EC%B6%A9%EB%B6%84%E2%80%99%2520%EA%B2%BD%EA%B3%A0]&amp;x11=[2026-05-24T01%3A48%3A02.397Z]&amp;x12=[2026-05-24T01%3A48%3A02.397Z]&amp;x13=[Sport~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~ba6e1118-f874-054e-b159-b797c16e9250~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Sport~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3879/live/fff73af0-f2cf-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7455/live/ec186c30-653d-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/449d/live/7b24ebc0-4530-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/86f6/live/201a33b0-58e1-11f1-8b8c-6d33e1d5abb6.png.webp
+  ... and 5 more

@@ -1,0 +1,118 @@
+URL        : https://www.bbc.com/sport/athletics
+TITLE      : Athletics - Latest News &amp; Highlights - BBC Sport
+SCRAPED    : 2026-06-11T15:45:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (335 words, 83 lines)
+MEDIA      : 49 images
+────────────────────────────────────────────────────────────
+
+Athletics
+'Not on my bingo chart' - Tharp smashes 110m hurdles record
+Ja'Kobe Tharp breaks the 110m hurdles world record during heats at the American college championships on Wednesday.
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted12 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+Athletics news
+Hurdler Minshull wants to turn bronze into gold
+After winning a bronze medal at the World Relays, 400m hurdler Jake Minshull is chasing more success at the European Championships.
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted2 June
+- Attribution
+- Posted31 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted23 May
+Athletics video
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted26 April
+More athletics news
+Record 50m freestyle time at controversial Enhanced Games
+Greek swimmer Kristian Gkolomeev beats a world record in the pool at the controversial Enhanced Games in Las Vegas.
+- Posted25 May
+- Attribution
+- Posted21 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted7 May
+- Attribution
+- Posted12 May
+- Attribution
+- Posted7 May
+- Attribution
+- Posted30 April
+More athletics video
+- Attribution
+- Posted20 March
+- AttributionBBC Sport
+- Posted21 March
+- AttributionBBC Sport
+- Posted21 March
+- Attribution
+- Posted21 March
+Features and analysis
+How special Sawe broke iconic sub-two-hour barrier
+Kenya's Sabastian Sawe on becoming the first person to break the two-hour barrier for the marathon.
+- Attribution
+- Posted27 April
+- Attribution
+- Posted26 April
+- Attribution
+- Posted21 April
+- Attribution
+- Posted22 March
+- Attribution
+- Posted28 March
+- Attribution
+- Posted23 February
+- Attribution
+- Posted3 March
+Elsewhere on the BBC
+Add to your watchlist on iPlayer and subscribe on Sounds
+Commentator Ian Dennis shares what tournament life is really like
+Rick Edwards and comedian Lloyd Griffith get ready for six weeks in the US together
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f3ea/live/2e5c8d00-59eb-11f1-b956-f5c74e0d8137.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4128/live/733a1820-6567-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2b60/live/d376bc30-6291-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/914e/live/c21ba570-4420-11f1-ac78-2112837ce2aa.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1ddc/live/8c91e740-2a92-11f1-88af-dbfe759b0548.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7b4d/live/3947bb40-5482-11f1-9e5e-41ceb78553de.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fb4/live/7b27c970-6412-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4ed2/live/cb2d0f40-56a0-11f1-82a8-f7509e7dd289.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0227/live/4c60f750-628d-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n82f2r.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/76d5/live/c9110540-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e19e/live/99cdeb50-644b-11f1-b85d-d958efe4702d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6615/live/9780a3d0-262d-11f1-b297-95b0a0a8331e.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8ebb/live/9fae2e50-6062-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae15/live/3faeb800-5129-11f1-a5d4-1388da3b9f7b.jpg
+  ... and 29 more

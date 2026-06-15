@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/future-planet/natural-wonders
+TITLE      : BBC Earth | Natural Wonders
+SCRAPED    : 2026-06-11T15:25:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (305 words, 1 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Natural WondersChasing the rare 'lunar rainbow' at Victoria FallsA "moonbow" is one of nature's rarest sights – and Victoria Falls is one of the few places on Earth where travellers might catch it.Green GetawaysThe Swiss ski resort reinventing winterAs warming winters threaten the future of snow, Laax has launched some of Switzerland's most ambitious sustainability projects, from on-demand gondolas to CO2-neutral lifts.The remote village drawing stargazers from around the worldIn the Moon-like landscape of Hanle, the jet-black skies reveal otherworldly starry skies that lure travellers from far and wide. But can locals preserve the natural darkness?The US neighbourhood where cars are bannedIn Tempe, Arizona, Culdesac is reimagining US cities for people, not cars – and inviting travellers to explore its plazas, paseos and Mediterranean-inspired design.A day in Europe's most relaxed capital cityIn Oslo's Vulkan district, sustainability, style and everyday ease come together in a way that's making the Norwegian capital feel like Europe's most liveable city break.WatchBaby Pachyrhinosaurus struggles to survive in the wildernessFor a baby Pachyrhinosaurus, staying close to the herd is the only way to make it through the wilderness alive.Natural wondersBreathtaking solar eclipse over glacier in PatagoniaLiam Man, a photographer from the UK, captures rare images of a solar eclipse over the remote Glacier Leones.Natural wondersThese wildlife photos won funniest of 2025The Nikon Comedy Wildlife Awards crowned the funniest animal photos of the year 2025.Natural wondersWatch a Utahraptor pack leader fatally distract a GastoniaA Utahraptor distracts a member of a Gastonia herd, allowing another raptor to flip a Gastonia over and kill it.Natural wondersInjured Lusotitan fends off an aggressive TorvosaurusThe predators of an injured Lusotitan are aware of his weakness and waiting for the right moment to strike.Natural wondersWatch an incredible Lusotitan dinosaur mating ritualIn the prehistoric world, first impressions mattered, and sometimes a few moves could make all the difference.Natural wonders
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/raw/p0nlc5z0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0lx72xy.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lzs4tr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ljr9f5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ndglmh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n1j5gd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mmy9fc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mdddf8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mc65ws.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m9tw0d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mnp7pn.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,46 @@
+URL        : https://www.bbc.com/hindi/live/cg537lgmlz0t
+TITLE      : राज्यसभा चुनाव: मीनाक्षी नटराजन की याचिका पर शुक्रवार को सुप्रीम कोर्ट में होगी सुनवाई - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:05:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (285 words, 11 lines)
+MEDIA      : 21 images
+────────────────────────────────────────────────────────────
+
+राज्यसभा चुनाव: मीनाक्षी नटराजन की याचिका पर शुक्रवार को सुप्रीम कोर्ट में होगी सुनवाई
+कांग्रेस नेता मीनाक्षी नटराजन ने राज्यसभा चुनाव के लिए नामांकन रद्द किए जाने के रिटर्निंग ऑफ़िसर के फ़ैसले के ख़िलाफ़ सुप्रीम कोर्ट में याचिका दायर की है. सुप्रीम कोर्ट इस पर सुनवाई के लिए राज़ी हो गया है.
+इस मामले की सुनवाई शुक्रवार, 12 जून को होगी.
+लाइव लॉ के मुताबिक, जस्टिस प्रशांत कुमार शर्मा और जस्टिस अतुल एस चंदुरकर की बेंच ने वरिष्ठ अधिवक्ता अभिषेक मनु सिंघवी की मौखिक दलील पर याचिका को तुरंत सुनवाई के लिए लिस्ट किया है.
+हालांकि अभिषेतक मनु सिंघवी का ज़ोर था कि सुप्रीम कोर्ट आज यानी गुरुवार को ही इस मामले की सुनवाई करे क्योंकि यह पर्चा वापसी का अंतिम दिन है.
+वहीं, रिटर्निंग अफसर की ओर से वरिष्ठ वकील मुकुल रोहतगी ने इसका विरोध किया.
+जस्टिस मिश्रा ने मीनाक्षी नटराजन के वकील सिंघवी की दलील पर कहा, "चुनाव से जुड़े मामलों में अदालतें बीच में हस्तक्षेप नहीं करतीं. इस पर सिंहवी ने कहा कि अगर कोई गंभीर या स्पष्ट गलती हो, तो अदालतें हस्तक्षेप कर सकती हैं."
+हालांकि बाद में सर्वोच्च अदालत इस याचिका को कल लिस्ट करने के लिए सहमत हो गया.
+दरअसल, मध्य प्रदेश में राज्यसभा की तीन सीटों के लिए 18 जून को चुनाव होने वाला है. एक सीट के लिए कांग्रेस की ओर से मीनाक्षी नटराजन ने नामांकन भरा, जिसे रिटर्निंग अफ़सर ने रद्द कर दिया.
+बीजेपी ने एक शिकायत में आरोप लगाया था कि मीनाक्षी नटराजन ने अपने नामांकन के साथ दाखिल फॉर्म 26 में न्यायालय में कथित तौर पर लंबित एक मामले की जानकारी नहीं दी.
+कांग्रेस ने इस आरोप को ग़लत बताया और रिटर्निंग ऑफ़िसर के फ़ैसले को क़ानून के ख़िलाफ़ दिया गया फ़ैसला कहा है.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/b2ec3d60-ad37-4dac-b260-ca58f8f416ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/0cc1e53a-5392-40e5-9073-7b17359c1fc6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/face0aed-289c-453f-b39c-fb920053023a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/834daf43-e108-49fd-a197-8388cec585db.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/0d20/live/cb416ee0-6307-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14a1/live/2116c1e0-6302-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/a14e511c-65e9-45f2-b504-a362dd976b56.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/b1e89eca-6595-4d49-9ded-ed6f57d81338.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/0f8ed29b-aaca-4a52-8a9a-6ba9793ee566.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f7d7/live/23529ea0-64a3-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/eaaafdf4-59cd-48af-9f04-e5f8542ee369.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/7e6e/live/1c9f31d0-6265-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=live_coverage.cg537lgmlz0t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg537lgmlz0t]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[live-coverage]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AD%E0%A4%BE%2520%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%BE%E0%A4%B5%3A%2520%E0%A4%AE%E0%A5%80%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%80%2520%E0%A4%A8%E0%A4%9F%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%A8%2520%E0%A4%95%E0%A5%80%2520%E0%A4%AF%E0%A4%BE%E0%A4%9A%E0%A4%BF%E0%A4%95%E0%A4%BE%2520%E0%A4%AA%E0%A4%B0%2520%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%B0%2520%E0%A4%95%E0%A5%8B%2520%E0%A4%B8%E0%A5%81%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%2520%E0%A4%95%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%2520%E0%A4%AE%E0%A5%87%E0%A4%82%2520%E0%A4%B9%E0%A5%8B%E0%A4%97%E0%A5%80%2520%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%B5%E0%A4%BE%E0%A4%88]&amp;x11=[2026-06-11T00%3A47%3A00.000Z]&amp;x12=[2026-06-11T09%3A09%3A59.000Z]
+  https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4d3b/live/d206df10-652f-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/fb97/live/2fbada20-63d3-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9864/live/654cc220-6559-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/be53d1a9-ddd3-48d3-8836-24255d08387a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/5a9a1977-6855-41a5-a425-832040d032fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/35c6/live/0745cad0-64a2-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/95f00cae-19f9-48db-82c8-cbaa47c7e369.jpg.webp
+  ... and 1 more

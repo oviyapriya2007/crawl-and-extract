@@ -1,0 +1,122 @@
+URL        : https://www.bbc.com/uzbek/topics/c5qvpvpv5d9t/cyr
+TITLE      : Сув - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:49:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (347 words, 87 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Сув
+0:59
+Видео,
+Nega Qirg‘iziston suv uchun tovon puli so‘ramoqda?
+, Давомийлиги 0,59
+5 июн 2026
+1:59
+Видео,
+Tojikiston: Suvga boy mamlakatda suvsizlik muammosi
+, Давомийлиги 1,59
+28 май 2026
+1:29
+Видео,
+Ёзда костюм кийманг!
+, Давомийлиги 1,29
+27 май 2026
+Ўзбекистон ва минтақа емаган сомсасига пул тўлайдими?
+29 апрел 2026
+Сув ортиқ иқлим муаммоси эмас, Марказий Осиё учун хавфсизлик масаласи
+3 апрел 2026
+Сунъий интеллект сувимизни қандай ичиб қўймоқда?
+19 феврал 2026
+Ўзбекистон ҳам кейинги йил сув тақчиллигига ҳозирдан тайёрланиши керакми?
+12 декабр 2025
+Эрон чўкмоқда: Сув ичсинми ё ёдгорликларни асрасин?
+8 октябр 2025
+Тожикистонда музликлар камаймоқда: Ўзбекистон учун хавф нимада?
+18 август 2025
+Ўзбекистон: Чорвоқ ҳаммага имконли ҳордиқ маскани бўлиб қоладими?
+16 июл 2025
+Ўзбекистон ва дунё: "Марказий Осиё кучлироқ қизиб бораяпти"
+11 июн 2025
+Сирдарё ва Амударё суви ўзаро тақсимланди, Афғонистон йўқ. Ўзбекистон: 9 баллгача зилзила бўлиши мумкин бўлган ҳудудлар аниқланди, Тошкент қайта қуришга муҳтожми?
+29 апрел 2025
+Сув — Ўзбекистон учун оғриқли мавзу
+22 ноябр 2024
+Минтақага сув тақчиллиги таҳдид солмоқда – Ўзбекистон қандай омон қолади?
+18 ноябр 2024
+Бойсундаги газ кони воқеаси: Ҳукумат сукутда, одамлар эса маҳаллий журналистларга заҳарли газ ҳануз чиқаётгани ҳақида гапирган
+6 сентябр 2024
+Tolibon Qo'shtepa kanalining yarmi qazildi deydi
+30 июл 2024
+Ўзбекистон ва дунё: Ҳаводан сув олиш мумкин – қишлоқ йигитлари буни қандай уддалашди?
+23 июл 2024
+Толибон қураётган канал Ўзбекистонга таъсир этишни бошладими?
+10 июл 2024
+Diqqat, BBC: Толибон Қўштепа каналини нима мақсадда қуряпти?
+1 июл 2024
+Янгиликлар. Ўзбекистон: 'Ҳисорак'да нима бўлганди? Янги тафсилотлар жавоб топиш ўрнига, саволларни пайдо қилмоқда…
+11 июн 2024
+Улкан оқим Қўрғонга қараб бораяпти, Тоқаев тошқин ҳудудларини бориб кўрди, Афғонистон ва Покистонда 100 дан ортиқ инсон ҳалок бўлди
+17 апрел 2024
+Янгиликлар: Толибон Қўштепа канали қурилишини вақтинча тўхтатдими?
+6 феврал 2024
+Янгиликлар: Ўзбекистон дарё сувига пул тўлаётгани маълум бўлди - минтақа сув тақчиллигини қандай ҳал қилмоқчи?
+2 феврал 2024
+Толибон қураётган канал Ўзбекистонни оғир аҳволга соладими?
+5 декабр 2023
+саҳифа
+1
+...нинг
+5
+1
+2
+3
+4
+5
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8462/live/fb4f66e0-59df-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/092d/live/8ce05ad0-46d4-11f0-a3bb-3f62a138271c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b2a/live/0caab930-6256-11f0-b903-f515e3045d80.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8107/production/_133513033_89104344-8920-4fc7-a94d-3ea951fdff56.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6ed/live/d1e46b10-60de-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/AE59/production/_132533644_photo_2024-02-02_12-17-21.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1dba/live/0af7f530-2502-11f0-b324-e10b0a7b708d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8C5A/production/_133503953_50551cc0-12c6-4018-884f-494d8b9452be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4712/live/e7d41c70-43b7-11f1-b55d-0f258dce1735.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.topics.c5qvpvpv5d9t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac5qvpvpv5d9t]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D0%A1%D1%83%D0%B2]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/E32C/production/_133465185_ekskavator.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/AA6A/production/_133162634_flood-gettyimages-2147762509.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a2f2/live/6fb2bc40-729a-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2287/live/6bc2da20-4608-11f0-9f6b-99d21236e5a5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/F1BA/production/_131928816_c13e6e90-76c2-4a0a-acb6-5035c502ccbf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/405f/live/51564f50-a365-11ef-a4fe-a3e9a6c5d640.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1622B/production/_133476609_10dad75d-2171-4d66-9287-95f0310b473c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/B7B2/production/_133562074_d715ef63-22a0-4030-aec4-10735438d55a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/15968/production/_132042488_koprik.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/B0AB/production/_133372254_fc371ff1-6bdc-47ff-808b-545e2fb895c8.jpg.webp
+  ... and 5 more

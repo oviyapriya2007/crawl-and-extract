@@ -1,0 +1,32 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/c202rle0qqxo
+TITLE      : Waa'ee 'Kubbaa AI' Waancaa Addunyaaf qophaa'ee kana beektuu? - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (105 words, 9 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+Waa'ee 'Kubbaa AI' Waancaa Addunyaaf qophaa'ee kana beektuu?
+Waa'ee 'Kubbaa AI' Waancaa Addunyaaf qophaa'ee kana beektuu?
+Maxxanfame
+Waancaa Addunyaa bara 2026 biyyoonni sadi- Kanaadaa, Meeksikoo fi US qopheessan waan hedduun kan duraarra adda.
+Waxabajjii 11 hanga Adoolessa 19tti biyyoonni 48 ni morkatu.
+Dorgommii waggaa afur dura Qataar qopheessiterratti biyyoota 32tu hirmaatan, kan ammaa kanarratti biyyoonni 16 dabalamaniiru jechuudha.
+Waancaa Addunyaa kanarratti kubbaan ittiin taphatamus adda.
+Kubbaan kun teeknooloojii ammayyaa fi hubannoo nam-tolchee (AI)dhaan kan dabaalamedha.
+Hojii mureessaan (daanyaan) hojjetu garii waan tumsuuf, kubbaa taphaan alaa (offside) gara gooliitti geeddaramee fi dogoggoroonni kaan yoo mudatan osoo falmisiisaa hin ta'in murtee akka argatu ni gargaara jedhamee abdatama.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.c202rle0qqxo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac202rle0qqxo]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Waa&#x27;ee%2520&#x27;Kubbaa%2520AI&#x27;%2520Waancaa%2520Addunyaaf%2520qophaa&#x27;ee%2520kana%2520beektuu%3F]&amp;x11=[2026-06-02T13%3A56%3A52.345Z]&amp;x12=[2026-06-02T13%3A56%3A52.345Z]&amp;x13=[Sport~Premier%2BLeague~Football~FIFA%2BWorld%2BCup]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~5cd4682a-7643-f445-8b1f-bcbaf450bc89~ba6e1118-f874-054e-b159-b797c16e9250~de6a07ff-47ff-4551-9b71-7494a71aceac]&amp;x17=[Sport~Premier%2BLeague~Football~FIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d60f/live/839ae810-5e83-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8fbc/live/388a4b10-4dfc-11f0-8c47-237c2e4015f5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3674/live/81f68240-52cf-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cbb7/live/0c621f70-f6eb-11f0-b385-5f48925de19a.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1f93/live/526a70d0-a984-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7e9/live/1732d390-4dbd-11f0-8c47-237c2e4015f5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7256/live/594c3200-5526-11f1-87e7-8195a3fea8aa.jpg.webp

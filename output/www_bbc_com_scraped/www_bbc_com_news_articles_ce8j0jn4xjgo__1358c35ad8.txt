@@ -1,0 +1,54 @@
+URL        : https://www.bbc.com/news/articles/ce8j0jn4xjgo
+TITLE      : Boko Haram captives: Hundreds freed from Nigerian militants' mountain hideout
+SCRAPED    : 2026-06-11T15:51:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (626 words, 28 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Hundreds of captives freed from Boko Haram mountain hideout
+At least 360 people kidnapped by Boko Haram jihadists from a mainly Muslim community in Nigeria's north-eastern Borno state in March have been freed from a remote mountain hideout.
+The circumstances of how they were freed are disputed. The army says it had launched an unprecedented intelligence-led operation that had been weeks in the planning and taken the Islamist militants by surprise.
+But a local group, the Borno South Youth Initiative, says it mediated the unconditional release, putting the number of those freed at 416.
+Mass abductions by armed groups for ransom have become a common tactic in Nigeria in recent years - and though it is illegal to pay ransoms, it does happen.
+Boko Haram infamously kidnapped more than 200 schoolgirls from the village of Chibok in 2014 - around 90 of whom remain missing.
+At the time the group forced its captives into sexual slavery, domestic servitude or used them as suicide bombers.
+But a range of groups across Nigeria now use kidnapping to raise funds, focusing on soft targets such as schools, churches, mosques and remote villages.
+Analysts say ransom payments by desperate families, intermediaries or, in some cases, state authorities have fuelled the abductions.
+Military spokesperson Lt-Col Haruna M Sani described the assault on Boko Haram's Mandara mountain hideout, "under cover of darkness", as one of the military's "most significant hostage rescue operations" in the north-east.
+"Faced with the speed, precision, and overwhelming combat power of the advancing troops, several insurgents abandoned their positions and fled into surrounding mountainous terrain, while others surrendered," he said in a statement.
+The authorities say the hostages are receiving medical care.
+"Sadly, two infants died due to exhaustion from prolonged captivity and harsh terrain," Daniel Bwala, a special adviser to President Bola Tinubu, posted on X.
+He said the government, which has been coming under fierce criticism for the widespread insecurity across Nigeria, commended the troops.
+The captives are from around Ngoshe, a mainly Muslim community near the border with Cameroon.
+In early March, the area came under attack from Boko Haram fighters reportedly as people were breaking their Ramadan fast.
+Samaila Kaigama, president of the Borno South Youth Alliance (Bosaya), told journalists that his group had been advocating for their release and had been in contact with the militants.
+In a video posted on Facebook he hit out at "government boys" who he said were "claiming glory for our efforts".
+On Sunday morning, the military released videos and photos of the freed captives as they sat under trees overnight.
+Several news outlets also had a video of a local government official telling them that the authorities were doing their utmost to secure the area so that they could go home to their farms.
+He also explained that it was thought some of those captured were believed to have escaped into Cameroon and efforts were being made for their safe return.
+Boko Haram began its military campaign to impose Islamic rule in northern Nigeria in 2009. It no longer controls the huge swathes of territory it once did, but it, and other splinter groups, remains active and dangerous.
+Earlier this year, a small contingent of US soldiers deployed to Nigeria to train the West African nation's armed forces and help them with intelligence in their battle against growing security threats.
+These are complex, overlapping and include the Islamist insurgency, kidnapping gangs, clashes over land and separatist unrest.
+Last month, Nigeria and the US said they had killed a senior Islamic State (IS) leader in a joint-operation.
+You may also be interested in:
+Go to BBCAfrica.com for more news from the African continent.
+Follow us on Twitter @BBCAfrica, on Facebook at BBC Africa or on Instagram at bbcafrica
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a19/live/7c722dc0-089d-11ef-b9d8-4f52aebe147d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b1ca/live/c564de30-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d49f/live/4d102e40-64aa-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1648/live/52e9e4d0-6272-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f48d/live/11b64750-657a-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4780/live/7e53fff0-640e-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2ae6/live/f8a59190-197e-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2390/live/7cb1e7d0-6502-11f1-96e1-83394d865b23.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

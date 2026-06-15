@@ -1,0 +1,186 @@
+URL        : https://www.bbc.com/korean/topics/cnwng7v0e54t
+TITLE      : 비디오 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (435 words, 151 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+코리아
+내용 보기
+뉴스
+현재 페이지,
+비디오
+라디오
+다운로드
+섹션
+뉴스
+국내
+북한
+세계
+건강·과학
+문화
+현재 페이지,
+비디오
+비디오
+3:56
+비디오,
+'선관위 비상 상황 매뉴얼 없었다'
+, 방송 길이 3,56
+2026년 6월 6일
+2:05
+비디오,
+'투표용지 부족 사태'에 분노한 시민들
+, 방송 길이 2,05
+2026년 6월 4일
+1:52
+비디오,
+6.3 지방선거: 출구조사 결과 본 시민들의 반응은?
+, 방송 길이 1,52
+2026년 6월 4일
+6:06
+비디오,
+'유치원 패러디 영상, 웃으며 볼 수 없었어요' 전현직 교사들이 말하는 유치원의 현실
+, 방송 길이 6,06
+2026년 5월 23일
+4:08
+비디오,
+6·3 선거 최대 격전지 부산 북구갑…유권자들의 선택은
+, 방송 길이 4,08
+2026년 5월 22일
+5:47
+비디오,
+울면서 만든 음악이 사람들을 살리는 음악이 되기까지
+, 방송 길이 5,47
+2026년 5월 12일
+4:50
+비디오,
+BBC 탐사보도: 성소수자로 가장해 망명 신청 조작하는 브로커들
+, 방송 길이 4,50
+2026년 4월 17일
+2:46
+비디오,
+캄보디아 스캠 범죄 단지, '가짜 경찰서'까지 차렸다
+, 방송 길이 2,46
+2026년 4월 7일
+3:28
+비디오,
+트럼프, 이란 전쟁 대국민 연설 평가는
+, 방송 길이 3,28
+2026년 4월 2일
+0:20
+비디오,
+반세기 만에 달 향하는 인류…'아르테미스 2호' 발사 순간 감격한 기자
+, 방송 길이 0,20
+2026년 4월 2일
+3:44
+비디오,
+이란 전쟁 한 달…이란인들은 나라의 미래에 대해 어떻게 생각할까
+, 방송 길이 3,44
+2026년 3월 27일
+0:59
+비디오,
+'경찰차 타고 참석,' BTS 광화문 공연장 바로 옆에서 열린 결혼식
+, 방송 길이 0,59
+2026년 3월 21일
+1:40
+비디오,
+BTS 공연 앞둔 광화문 시민들의 반응
+, 방송 길이 1,40
+2026년 3월 20일
+2:02
+비디오,
+17살 최가온 '최고의 스노보더로 남고 싶다'
+, 방송 길이 2,02
+2026년 3월 19일
+28:33
+비디오,
+BBC가 추적한 23년 전 한국인 유학생 살인사건의 진실
+, 방송 길이 28,33
+2026년 2월 26일
+6:51
+비디오,
+생존자가 말하는 '이별 통보 후 교제폭력과 스토킹'
+, 방송 길이 6,51
+2026년 2월 20일
+4:59
+비디오,
+사찰음식 1호 명장 선재 스님이 알려주는 발우공양
+, 방송 길이 4,59
+2026년 2월 2일
+7:24
+비디오,
+'이란은 지금 5·18입니다'...재한 이란인들이 말하는 반정부 시위
+, 방송 길이 7,24
+2026년 1월 30일
+15:08
+비디오,
+어린이 암 환자로 수백만 달러 갈취, '모금 사기' 조직을 쫒다
+, 방송 길이 15,08
+2026년 1월 26일
+1:52
+비디오,
+BBC 검증: 미국 미네소타 연방 요원 총격 사건 현장영상 분석
+, 방송 길이 1,52
+2026년 1월 26일
+3:25
+비디오,
+어떻게 K뷰티는 유행을 넘어 글로벌 산업을 지배하게 됐나
+, 방송 길이 3,25
+2026년 1월 9일
+2:39
+비디오,
+한국 최초로 미 여자 프로야구에 진출한 두 여성
+, 방송 길이 2,39
+2026년 1월 5일
+3:32
+비디오,
+베네수엘라를 '운영'하겠다는 트럼프, 무슨 뜻일까?
+, 방송 길이 3,32
+2026년 1월 5일
+21:27
+비디오,
+12·29 참사 1 주기: 여전히 공항을 떠나지 못하는 사람들
+, 방송 길이 21,27
+2025년 12월 29일
+Page
+1
+/
+30
+1
+2
+3
+4
+5
+6
+7
+30
+다음
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16d9/live/5d3c6270-2517-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d6e0/live/8083c550-2e65-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c41/live/29190f00-fdc8-11f0-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90c6/live/23889a40-0e55-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e314/live/5bfa1720-3a4f-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a798/live/e5f035a0-5f60-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8040/live/2bd99720-29d1-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b56d/live/05c91030-fa86-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a532/live/af79bce0-000a-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ce8/live/f4e41a80-e47d-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/207a/live/ab5a6a80-12eb-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6937/live/62c11c50-3263-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7756/live/fbf752c0-614a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.topics.cnwng7v0e54t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acnwng7v0e54t]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%EB%B9%84%EB%94%94%EC%98%A4]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bcfe/live/56034ba0-236d-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f7b/live/ad126b60-4dde-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc74/live/a5e3eb50-2405-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7212/live/e5b88490-ed35-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0193/live/117a7180-5fc1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05af/live/aaabdc10-5678-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 5 more

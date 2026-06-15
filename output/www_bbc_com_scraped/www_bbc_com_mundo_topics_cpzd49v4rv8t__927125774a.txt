@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/cpzd49v4rv8t
+TITLE      : Negocios - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (590 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Negocios
+"Me encanta la inflación": Trump asegura que no le preocupa el alza de precios del 4,2% en EE.UU., la cifra más alta en 3 años
+10 junio 2026
+Cómo Nvidia desafía a Apple e Intel al anunciar un chip de IA para computadores personales
+1 junio 2026
+Donald y Doris Fisher, la pareja que no pudo encontrar un talle de jeans y terminó creando el gigante de la moda Gap
+30 mayo 2026
+Las paradisíacas playas para turistas en el Caribe a las que los locales no pueden acceder
+27 mayo 2026
+Por qué ha causado tanta polémica la presentación del primer auto eléctrico de Ferrari
+26 mayo 2026
+Cómo la familia Andic construyó el imperio de la moda Mango y qué poder tiene Jonathan, el heredero acusado de la muerte de su padre
+23 mayo 2026
+El director ejecutivo de un banco pide disculpas tras describir a sus trabajadores como "capital humano de menor valor"
+22 mayo 2026
+Gaesa, el imperio empresarial de la élite secreta de Cuba que maneja miles de millones de dólares
+22 mayo 2026
+La preocupación de los propietarios de hoteles en EE.UU. ante la poca cantidad de reservas antes del inicio del Mundial 2026
+18 mayo 2026
+Miles de kilómetros de datos: tu auto te está espiando y esto es solo el principio
+18 mayo 2026
+Por qué la automotriz japonesa Honda sufrió sus primeras pérdidas en 70 años
+14 mayo 2026
+Por qué el Canal de Panamá es uno de los grandes beneficiados por la crisis en el estrecho de Ormuz (y el dinero que está ganando la nación centroamericana con ello)
+14 mayo 2026
+Cómo una quemadura de sol inspiró a una profesora de química a desarrollar una nueva manera de almacenar energía
+13 mayo 2026
+Las empresas y los sectores que están ganando miles de millones de dólares con la guerra en Irán
+12 mayo 2026
+Por qué la adopción de un niño en Uruguay se volvió un asunto político en Italia y es investigada en los dos países
+5 mayo 2026
+Por qué las grandes compañías de IA quieren que les tengamos miedo
+4 mayo 2026
+"Pagar impuestos es nuestro deber": la familia que controla el imperio Samsung en Corea del Sur paga una cifra récord de US$8.000 millones en impuestos a la herencia
+4 mayo 2026
+Los dramas familiares que se esconden detrás de Samsung, el imperio tecnológico que comenzó como una tienda de comidas
+2 mayo 2026
+La guerra en Irán pone en riesgo miles de millones de comidas alrededor del mundo, advierte uno de los mayores productores de fertilizantes
+1 mayo 2026
+Anta, la innovadora compañía china de ropa deportiva que desafía a Nike y Adidas
+1 mayo 2026
+El precio del petróleo alcanza su máximo desde 2022 ante una posible nueva acción de EE.UU. en la guerra de Irán
+30 abril 2026
+Por qué Emiratos Árabes Unidos abandona el poderoso cartel petrolero de la OPEP
+28 abril 2026
+La adolescente que creó un exitoso negocio luego de que drogaran a una amiga con una bebida en un bar
+26 abril 2026
+Lufthansa cancela 20.000 vuelos previstos para los próximos meses ante el alza de los precios del combustible
+22 abril 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/698d/live/4612b3b0-4fe2-11f1-b25f-11d991ea08a3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5af/live/b3c68b40-4efa-11f1-85df-7fe19d922bf1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36dc/live/df9236d0-44ef-11f1-9cfb-6b89a04a51af.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f33/live/5048ed30-5948-11f1-af8d-3f91c4027c92.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1bbd/live/729d0bb0-64e1-11f1-bac9-d90357f227c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b715/live/c193e9c0-441e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd91/live/33fe7860-560b-11f1-a198-53e60cb35f25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ad8/live/3a258860-28a1-11f1-ad4b-057060695e9a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f095/live/e9ca4ae0-442a-11f1-84a0-55946b952877.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2eda/live/cf003220-432a-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cc6/live/dc499430-52d4-11f1-a650-a94a8fc7de38.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82bc/live/570c4ee0-55fc-11f1-9773-43c89bcb1e91.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cpzd49v4rv8t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acpzd49v4rv8t]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Negocios]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd19/live/7becaec0-5d7d-11f1-9ce5-234247f246fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a92/live/644676f0-4763-11f1-a897-39829ff0bf25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e298/live/63872c10-3e43-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bcb5/live/241d2e40-47de-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8681/live/8dd2e850-3c91-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3105/live/c084f230-4f8c-11f1-9047-c9775177a8ab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba7d/live/d3af3a50-4271-11f1-b15b-85aa1b6efd13.jpg.webp
+  ... and 5 more

@@ -1,0 +1,156 @@
+URL        : https://www.bbc.com/sport/rugby-union
+TITLE      : Rugby Union - latest news today, results &amp; video - BBC Sport
+SCRAPED    : 2026-06-11T15:45:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (598 words, 121 lines)
+MEDIA      : 57 images
+────────────────────────────────────────────────────────────
+
+Rugby Union
+Northampton v Leicester – 'Epic' derby showdown in race for Prem glory
+Soon-to-depart Northampton full-back George Furbank says Friday's Prem semi-final against Leicester is an "epic" showdown between East Midlands rivals.
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted2 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted18 hours ago
+- Attribution
+- Posted1 day ago
+More rugby union news
+Rugby Union Weekly. Prem play-offs: DOR special. Audio, 52 minutes
+Chris chats to the four men leading their clubs in this weekend’s Prem play-offs.
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- Attribution
+- Posted23 hours ago
+- Attribution
+- Posted22 hours ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted23 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted19 hours ago
+More rugby union stories
+Uncapped duo Hiddleston & Stephen in Scotland squad
+Uncapped hookers Gregor Hiddleston and Seb Stephen are named in Scotland's 36-man squad for their summer matches against Argentina, South Africa and Fiji.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- Attribution
+- Posted1 day ago
+Rugby union video
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted31 May
+- Attribution
+- Posted17 May
+Lions coach Yapp wants elite for NZ tour - but that doesn't mean all England
+British and Irish Lions women's head coach Jo Yapp says she will pick the best possible side for the team's inaugural tour of New Zealand next summer. It could mean the team being heavily weighted towards world champions England.
+- Attribution
+- Posted1 day ago
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+Never miss a moment
+Viewing this on mobile? Get the BBC Sport app to receive notifications and follow your team with My Sport
+More to explore
+After coaching merry-go-round have Leicester finally found long-term boss?
+He's their 10th head coach in just over a decade. After a successful first season, have Leicester Tigers finally found a long-term boss in Geoff Parling?
+- Attribution
+- Posted7 days ago
+- Attribution
+- Posted23 May
+- Attribution
+- Posted21 May
+- Attribution
+- Posted18 May
+- Attribution
+- Posted18 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted19 May
+Ben Youngs Investigates: How Safe Is Rugby?
+England's most-capped men's player re-examines the game that has defined his life.
+Podcasts
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC World Service
+- Available for over a year
+Rugby Union Weekly. Women’s Six Nations: Red Roses continue ‘systematic dominance’ Audio, 28 minutes
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+More rugby union video
+- Attribution
+- Posted17 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted9 May
+- Attribution
+- Posted9 May
+- Attribution
+- Posted9 May
+Elsewhere on the BBC
+Add to your watchlist on iPlayer and subscribe on Sounds
+Commentator Ian Dennis shares what tournament life is really like
+Rick Edwards and comedian Lloyd Griffith get ready for six weeks in the US together
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/603d/live/a6eafcc0-64cc-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b6d1/live/fdcdcd50-64b4-11f1-a758-750f2ac1a6ce.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/be30/live/079f5570-6342-11f1-81a3-11c500fa26e7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8402/live/9c05e510-64bb-11f1-8f51-b550443b533b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/684d/live/fe7f5640-522d-11f1-91d1-e9b4fe7a0a86.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e1ba/live/f94b1280-61ce-11f1-afd7-51f766d91768.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d098/live/361eac40-63e0-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a41b/live/96fbffb0-63d4-11f1-a6a8-4b59cc8cbf54.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ee79/live/904d8400-5cf8-11f1-b214-e766cd2606c4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fb4/live/7b27c970-6412-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3544/live/40cc2770-6418-11f1-b8c4-d17e7970dcab.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9e0c/live/6b0845a0-640e-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkkmlm.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2f67/live/7b9acd60-4be6-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwzcxx.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bfe6/live/2c6282b0-6036-11f1-9792-c579e9d62a5f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a2e2/live/75ad7150-4bb9-11f1-bd52-e755d604ece4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/066a/live/182ab460-61db-11f1-a211-b739dafd566d.jpg
+  ... and 37 more

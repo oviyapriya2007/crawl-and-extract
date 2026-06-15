@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/in-history?page=3
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:52:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (360 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+In History26 Jan 2026The '70s sex scandal that led to a dramatic trialFor years, UK politician Jeremy Thorpe's affair was a secret – but when his former lover Norman Scott blurted out the truth, an astounding story emerged.26 Jan 202619 Jan 2026How a weather rocket almost sparked a nuclear warA Norwegian rocket launched on 25 January 1995 in order to study the Northern Lights, was mistaken by Russia for an incoming nuclear missile on a direct course to Moscow.19 Jan 202612 Jan 2026A rare interview with the elusive Agatha ChristieHer murder mysteries have captivated audiences for more than a century, but, 50 years after her death, she remains an enigma. A BBC profile from 1955 reveals some of her secrets.12 Jan 20267 Jan 2026Aldrich Ames: The US's most damaging double agentThe CIA officer, who has died, aged 84, sold secrets to the Soviet Union, leading to the deaths of at least 10 Western agents. In 1994, the BBC spoke to one of the spies he betrayed.7 Jan 20265 Jan 2026How the 1973 oil crisis made Nixon rethink timeWhen an oil embargo rocked the US, the president's radical solution was to make citizens start their working days an hour earlier – even in the darkness of midwinter5 Jan 202629 Dec 2025How fascist Lord Haw-Haw was tried for treasonWith his mocking English accent, the mysterious radio host broadcast to the UK from a German station, spreading rumours and exaggeration in the early days of World War Two.29 Dec 202515 Dec 2025The heist to reclaim the ancient Stone of DestinyIn a daring raid 75 years ago, four university students stole back an early symbol of the Scottish kings. It had been taken by an English monarch more than six centuries before.15 Dec 20258 Dec 2025The murder of gorilla researcher Dian FosseyThe pioneering primatologist destroyed the myth of gorillas as savage brutes before being killed by human hands, 40 years ago this month.8 Dec 20251 Dec 2025The long, strange success of the Grateful DeadThe band performed their first concert on 4 December 1965. In 1981, their leader Jerry Garcia talked to the BBC about how they became superstars but "never sold out".1 Dec 202512345...11
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mqg2fl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mvfqcp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l685z5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mlv6hq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mt1vhx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mwtcpy.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mmyt7c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mk6pfq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mrqq2n.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

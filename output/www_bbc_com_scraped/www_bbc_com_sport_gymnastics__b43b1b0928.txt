@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/sport/gymnastics
+TITLE      : Gymnastics - Latest News &amp; Updates - BBC Sport
+SCRAPED    : 2026-06-11T15:46:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (149 words, 6 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+McClenaghan to compete at European Championshipspublished at 15:34 BST 8 June
+Olympic gold medallist Rhys McClenaghan has been named on a six-strong men's artistic gymnastics team to represent Ireland at August's European Championships in Croatia.
+McClenaghan, who won his first gold medal since recovering from a shoulder injury at March's World Cup event, is joined by fellow medallists from Antalya: Belfast's Eamon Montgomery who picked up a silver on the floor exercise and James Hickey who came home with bronze behind McClenaghan on the pommel horse.
+Also named is Newtownabbey's Chester Enriquez who was a gold medallist at last year's European Youth Olympics Festival.
+Adam Steele and Daniel Fox are also included for the competition that runs from 19-23 August in Arena Zagreb, Croatia.
+On the four-strong junior team, Matthew Hickey - younger brother of James - is joined by Craigavon's Finlay Hazelton, plus Robert Ward and Evan Kinsella.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6efe/live/47f13b10-268a-11f1-82d0-fd391f4a7261.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6766/live/90e28690-552d-11f1-9e1e-29cb974f260a.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/dade/live/3dc3ad00-60e4-11f1-82ca-1380a42b6773.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/66c7/live/bca1fff0-6346-11f1-81a3-11c500fa26e7.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0669/live/7824a970-1951-11f1-b402-73299da4d55f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fb0/live/ecf75640-1306-11f1-bf20-f10c8e9eb926.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b0ca/live/c3347740-594f-11f1-b0e4-d3483d9489f5.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5ad2/live/12012c10-4a28-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8912/live/88d55410-2566-11f1-9d0d-2fe1896181a6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cd42/live/02a9e5a0-1e03-11f1-abaa-852583acb905.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/26ae/live/4941f890-1fe8-11f1-801d-ed3cff6bf876.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a8f6/live/6f6fdea0-542d-11f1-bd9c-8db586c51fbd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0a01/live/2c4fc550-06a2-11f1-8d5d-7d6caf00f484.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/50ca/live/00f3c480-2482-11f1-a673-e3b236a15253.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/af82/live/2db2a3c0-60c2-11f1-8eb8-b52d96f4bfea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2b39/live/05e553c0-5207-11f1-a37f-e37f69ce2c65.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9406/live/34f1df80-52de-11f1-a650-a94a8fc7de38.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4670/live/b9387b70-5048-11f1-a712-bdb9a88fa140.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/28a7/live/a7700cb0-29af-11f1-bd05-4d2c4ed50be6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2ec7/live/ae479be0-626a-11f1-9ff1-d70e7badaa49.jpg
+  ... and 2 more

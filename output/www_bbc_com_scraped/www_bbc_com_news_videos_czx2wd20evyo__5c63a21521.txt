@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/czx2wd20evyo
+TITLE      : Emmanuel Macron interrupts speaker to ask for silence
+SCRAPED    : 2026-06-11T15:51:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (96 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'Total lack of respect': Macron interrupts speaker to ask for silence
+French President Emmanuel Macron interrupted a speaker on stage at the Africa Forward summit in Nairobi to ask the audience to remain quiet.
+"There is a total lack of respect," Macron told attendees, before urging those holding side discussions to continue them outside or in bilateral meeting rooms.
+The French leader is in Kenya for the Africa Forward summit, which has brought together more than 30 African leaders, business executives and young entrepreneurs as France seeks to strengthen economic and political ties across the continent.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e06f/live/67365f80-dcea-11f0-aae2-2191c0e48a3b.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1883/live/08dcb430-995f-11f0-858a-a904eacbef23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8402/live/70e38a20-f249-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/70c9/live/7d6478c0-5f8d-11f1-8859-9bdac757aab4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/65e8/live/5319f670-b0f2-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5017/live/8440cf40-bec5-11f0-ae46-bd64331f0fd4.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2c6b/live/c4212690-b0ed-11f0-b2a1-6f537f66f9aa.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a44a/live/d55ba170-ab79-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c7a1/live/7103b4e0-635e-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e646/live/d8cfc340-a51b-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b5a9/live/e4100610-518d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a505/live/79eacee0-5085-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f064/live/deb32b40-5091-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd07/live/be063e00-5618-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b89a/live/fd0d5d70-4fc1-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/45f0/live/041e3160-a5fa-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b7bd/live/0e216ca0-4450-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5109/live/a8fb8940-f239-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c02d/live/adb92850-5555-11f1-b682-cf91850925ea.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

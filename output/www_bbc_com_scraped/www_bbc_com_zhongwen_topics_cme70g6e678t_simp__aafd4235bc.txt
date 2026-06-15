@@ -1,0 +1,123 @@
+URL        : https://www.bbc.com/zhongwen/topics/cme70g6e678t/simp
+TITLE      : 欧洲 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (97 words, 88 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+欧洲
+法德战斗机计划告吹，盟友在防务前景上出现分歧
+2026年6月10日
+分析：普京在乌克兰问题上依然毫不妥协，但俄罗斯民众对战争的看法是否正在改变？
+2026年6月3日
+法航与空中巴士被裁定须为2009年空难过失杀人负责
+2026年5月22日
+“房间里的大象”——欧洲各国谋求团结，但特朗普“阴霾不散”
+2026年5月5日
+如果没有美国，北约还靠得住吗？
+2026年4月28日
+欧尔班时代结束了：彼得·马扎尔在匈牙利选举中取得压倒性胜利
+2026年4月13日
+法籍华裔毒贩囚禁20年后被执行死刑 巴黎“震惊”
+2026年4月5日
+无论身在何方，总有一碗汤给你温暖
+2026年3月24日
+欧洲盟友对派兵态度谨慎，特朗普的伊朗危机尚无快速解决方案
+2026年3月17日
+对华逆差超千亿美元，默茨首次访华能否反转中德“零和”竞争？
+2026年2月24日
+英国双重国籍者的护照规则即将改变：他们将如何受影响？
+2026年2月18日
+特朗普的新世界秩序已成现实，欧洲正快速适应
+2026年2月18日
+箭毒蛙毒素是什么？英指控俄国用该毒剂杀害反对派领袖纳瓦尔尼
+2026年2月16日
+英国称俄罗斯以“箭毒蛙毒素”杀害反对派领袖纳瓦尔尼
+2026年2月15日
+观察：在达沃斯与特朗普同处一室的感受
+2026年1月22日
+分析：特朗普威胁格陵兰，北约与欧盟面临诸多痛苦问题
+2026年1月7日
+4:27
+视频,
+瑞士滑雪圣地酒吧元旦大火：至少40人丧生 百余人受伤
+, 节目全长 4,27
+2026年1月2日
+瑞士酒吧火灾已致约40人死亡 目前已知重要信息汇总
+2026年1月2日
+2:31
+视频,
+2026来啦！全球用烟火和笑容迎接新一年
+, 节目全长 2,31
+2026年1月1日
+观察：特朗普的新安全战略显示美国外交政策的重大转变
+2025年12月16日
+携带致癌基因的捐赠者，其精子被用于孕育近200名子女
+2025年12月14日
+不满以色列继续参加“欧洲歌唱大赛” 爱尔兰等国宣布抵制
+2025年12月5日
+普京：乌克兰必须撤出顿巴斯地区，否则将武力夺取
+2025年12月5日
+特朗普称美国结束俄乌战争计划并非“最终方案”
+2025年11月23日
+Page
+1
+的
+18
+1
+2
+3
+4
+5
+6
+7
+18
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebd1/live/183b2a00-3efb-11f1-95e9-c9f2031e3375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/626d/live/e90fdc30-d758-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf4e/live/25148fe0-e6e1-11f0-a8dc-93c15fe68710.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.cme70g6e678t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acme70g6e678t]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E6%AC%A7%E6%B4%B2]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc9c/live/ef188f80-640e-11f1-b639-cdbeabf73caa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c2c/live/d88eef10-e719-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/437c/live/46687b70-36e1-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ccd/live/05b6af50-0c0e-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f1f/live/983a71a0-eb0b-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1acb/live/90979cd0-0a2c-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86ce/live/570fdf80-112b-11f1-bbd9-735610de702e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a4d7/live/628cade0-30fa-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bece/live/aaf94360-c81b-11f0-bdd1-af2cff3bf70d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a07/live/cf567a30-47e5-11f1-90a4-8bc868c5f3bc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/906d/live/ff8d66c0-d4ed-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a620/live/0831d1b0-f737-11f0-a859-c98db77d2dfd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a79/live/ddbe4530-5e8d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4cab/live/065c3500-d0f0-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f521/live/30b2ab10-214d-11f1-8771-8f3ba04352de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a2b9/live/8dd378e0-0ade-11f1-b7e1-afb6d0884c18.jpg.webp
+  ... and 5 more

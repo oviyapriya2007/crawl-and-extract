@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/articles/crkvdgv06pmo
+TITLE      : Norwich professor honoured with Caribbean literature prize
+SCRAPED    : 2026-06-11T15:18:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (386 words, 19 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Author honoured with Caribbean literature prize
+An author from Guyana said she was "honoured" to win the highest prize in Caribbean literature for her memoir which explores losing her mother to dementia.
+Tessa McWatt, a professor in creative writing at the University of East Anglia in Norwich, was awarded the OCM Bocas Prize for Caribbean Literature in a ceremony held in Port of Spain, the capital of Trinidad and Tobago.
+The prize is widely regarded as the leading international award for Caribbean writing.
+She said the recognition was a "real joy, as it feels like a win for my mother, who is the central figure in the book and my heart's inspiration".
+The memoir reflects on her mother's experience with dementia and examines collective grief following the environmental destruction caused by global pandemic, war and climate change.
+"The journey is the grief of my mother with dementia and us losing her and her having to move out of her home," she said, speaking to BBC Look East presenter Susie Fowler-Watt.
+"In the background is climate grief and I lost a friend in that period and another friend was diagnosed with stage four cancer, so it's all of that grief at once.
+"I was looking at a way to embrace it."
+'The award was for my mother'
+The story - The Snag: A Mother, A Forest, and Wild Grief - spans a period of two months.
+"A snag is a dead or dying tree in the forest and although it might look like its lost it's importance, it is the most important tree in the forest.
+"You shouldn't take a snag out of the woods it should be allowed to decay there.
+"It became a metaphor for my mum and richness of the elderly and the richness of watching someone go through dementia. I was learning some amazing things from her."
+Receiving the award in Trinidad was pertinent for McWatt, whose mother went there every year.
+"It felt like going home and to give that honour to her there, it was really lovely. It was an award for her," she explained.
+"My advice to other writers is always the same — write your truth, don't stop."
+Do you have a story suggestion for Norfolk? Contact us below.
+Follow Norfolk news on BBC Sounds, Facebook, Instagram and X.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/845f/live/bda62cd0-6433-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/23d2/live/a2fdc300-2781-11f1-b6c4-11a8e903bb84.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9890/live/3e6b5810-63ec-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1251/live/7a790340-602a-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5348/live/80618100-63ff-11f1-b1db-af71d47507d6.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/29a5/live/869b1b90-641c-11f1-9216-c3eba4acaf31.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

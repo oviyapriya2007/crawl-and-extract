@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cewrldp676lt
+TITLE      : Mike Ashley - BBC News
+SCRAPED    : 2026-06-11T15:17:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (247 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Mike Ashley11 hrs agoMike Ashley's Frasers offers £1.73bn to buy all of Hugo BossThe retail group already owns just over a quarter of the German fashion brand but wants to buy the rest of it.11 hrs ago1 day agoMajor shopping centre put up for saleMike Ashley's Frasers Group has not commented on rumours it wants to buy Gateshead's Metrocentre.1 day ago27 Aug 2025How Coventry City has ended 25-year stadium sagaA deal was announced on Saturday ahead of the club's 7-1 win at their new home - the Coventry Building Society Arena.27 Aug 20258 Jan 2025'Back on track' after festive trading, says HornbyThe model train firm says it has seen an increase in sales over the festive period.8 Jan 202530 Sep 2024Mike Ashley's Frasers Group makes offer for MulberryThe takeover approach values the luxury handbag maker at £83m amid concerns about its future.30 Sep 20243 Jul 2024Shopping centre sold to owners 'committed' to retailFrasers Group says the purchase of the complex demonstrates its commitment to physical retail.3 Jul 202413 Apr 2024Sports Direct's football kit deal injunction failsThe sports supplier wants to stop an exclusive deal between Newcastle United and JD Sports.13 Apr 202422 Mar 2024Mike Ashley takes NUFC to regulators in kit rowDamages and an injunction are being sought, and the club has until 28 March to respond.22 Mar 202430 Oct 2023Shein buys Missguided brand from Mike Ashley firmThe Chinese firm says it will grow the online fashion brand after buying it from the Sports Direct-owner.30 Oct 20231234
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/28ce/live/17afd570-7f2d-11ef-a77f-e94d3eab2be3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62e1/live/77b44730-640a-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a3d/live/8e087880-6568-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/B50A/production/_131564364_missguided_getty.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8a6c/live/15f5dc50-e7c2-11ee-91ae-1d1cffdad757.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7b71/live/66764640-f8f4-11ee-a0fa-41f1a85fef2e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5e89/live/e34e80d0-8276-11f0-9816-2d21cdb3c36a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/83f9/live/0e4a8440-3931-11ef-afa6-55d9ac2f99ba.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0ccc/live/f3da2f90-cdb2-11ef-b943-e7b3b644fcbf.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

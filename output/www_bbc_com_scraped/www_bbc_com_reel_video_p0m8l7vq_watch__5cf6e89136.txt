@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/reel/video/p0m8l7vq/watch
+TITLE      : How early filmmakers invented the internet’s funniest trend
+SCRAPED    : 2026-06-11T14:55:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (66 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+How early filmmakers invented the internet’s funniest trend
+When filmmaking first emerged, the films were under one minute and captured the randomness of everyday life: babies eating, cats fighting, people falling. Today, people are still fascinated by the same randomness, just with videos on the internet.
+We asked a film historian to explain why this kind of comedy is still relevant today.
+Produced by Susan Pinchiaroli
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kk78j9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jvqxnl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kx8c6j.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h9f5zx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hv3888.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw101s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kgfcvc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lgl26v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gsqhp0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hjc6rr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ksktxt.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/live/c70y4pppp4wt?post=asset:2ff63b72-2334-471f-b704-f3a37158ef9c
+TITLE      : Belfast knife attack latest: Northern Ireland secretary warns of 'sense of fear' among ethnic minorities - follow live - BBC News
+SCRAPED    : 2026-06-11T15:36:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (98 words, 7 lines)
+MEDIA      : 32 images
+────────────────────────────────────────────────────────────
+
+Government to 'intensify' crackdown on illegal migrants in NIpublished at 11:03 BSTpublished at 15:33
+Enda McClafferty
+BBC News NI political editor
+The government is set to "intensify" its crackdown on illegal migrants living in Northern Ireland.
+According to a government source, the Home Office is ramping up immigration enforcement efforts to "track down, detain, arrest and remove" illegal migrants.
+This will see a "surge in intelligence-led operations" carried out by Immigration Enforcement officers and Border Force personnel along Common Travel Area routes.
+The Home Office claims that nearly 1,000 illegal migrants have been removed over the past year.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr4px6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a79f/live/79ccd560-6567-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/128/cpsprodpb//vivo/live/images/2015/12/22/125fc308-334e-46e6-b61f-d52127a1ba5f.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/f5f893cb-7d7a-4dae-a089-4bae1f402bb7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr494n.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/b7b07d6d-2cf3-4c88-a94b-75f238bed699.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr86dt.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/ab0dd59c-a2ea-4b2f-a9fd-092b9e7e5411.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/285b/live/48058280-64a8-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/3ea9ee78-5f22-45db-880d-94865ff7ed3a.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr5dxz.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/b109ef6b-bb56-48f5-a88e-f701de849168.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/128/cpsprodpb//vivo/live/images/2023/5/17/4766da29-f5bf-437e-a134-2f90c61f4325.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr718f.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/52b7b7ac-4ebe-4128-ba37-b75f165aef1f.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/af42/live/67de6cb0-655d-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5ac6/live/452eec60-6578-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8307/live/1a9d05c0-64c1-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/1eb0279c-1a5c-47a7-9aec-d617a8a5e475.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/29ac/live/bc101f80-645f-11f1-8546-8f19e4fe30f4.jpg
+  ... and 12 more

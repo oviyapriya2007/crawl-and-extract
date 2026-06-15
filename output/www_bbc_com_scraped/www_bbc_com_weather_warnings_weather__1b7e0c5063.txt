@@ -1,0 +1,20 @@
+URL        : https://www.bbc.com/weather/warnings/weather
+TITLE      : Weather warnings - BBC Weather
+SCRAPED    : 2026-06-11T15:04:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (108 words, 11 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+UK Weather Warnings
+Issued by the Met Office, external
+Warnings are issued for rain, thunderstorms, wind, snow, lightning, ice, extreme heat and fog. These warnings are given a colour depending on a combination of both the impact of the weather may have and the likelihood of those impacts occurring.
+Weather warnings key
+Yellow - Possible
+Potential of bad weather situations causing disruption to travel and activities
+Amber - Likely
+Increased potential of bad weather situations causing disruption to travel, risk to life and property
+Red - Expected
+Dangerous weather is expected, take action to keep yourself and others safe
+No weather warnings are in force for the UK

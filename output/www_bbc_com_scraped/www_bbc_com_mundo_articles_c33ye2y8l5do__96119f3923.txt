@@ -1,0 +1,55 @@
+URL        : https://www.bbc.com/mundo/articles/c33ye2y8l5do
+TITLE      : "Es un descubrimiento realmente único": el inesperado hallazgo de un cementerio de ballenas de hace 5 millones de años en el Índico - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (464 words, 24 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+"Es un descubrimiento realmente único": el inesperado hallazgo de un cementerio de ballenas de hace 5 millones de años en el Índico
+- Autor, Dan Sales
+- Título del autor, BBC News
+- Fecha de publicación
+- Tiempo de lectura: 3 min
+Se ha descubierto un enorme cementerio de ballenas de unos 1.200 km de extensión en el sureste del océano Índico.
+El yacimiento, situado a 7 km de profundidad, se localizó en la zona de fractura Diamantina, una formación del lecho marino compuesta por dorsales y fosas.
+Sin embargo, es la antigüedad de los restos —algunos con 5,3 millones de años— lo que ha despertado un gran entusiasmo en la comunidad científica.
+En esta necrópolis submarina, descubierta por un equipo de investigadores de China, Italia y Nueva Zelanda, abundan organismos y especies que "podrían ser nuevas para la ciencia", según la revista Nature.
+"Descubrir una necrópolis de esta magnitud fue algo totalmente inesperado", declaró Xiaotong Peng, uno de los autores del estudio y miembro de la Academia China de Ciencias.
+Afirmó que "la extensión de la zona, la profundidad y la antigüedad de los restos superan con creces todo lo que habíamos imaginado".
+Un hallazgo "único"
+En 32 inmersiones en el lugar, los exploradores recolectaron muestras de 485 puntos con fósiles de ballenas y zonas de caída de ballenas activas, hallando un auténtico tesoro de restos, incluido el esqueleto de una ballena extinta.
+Entre los cráneos fosilizados hallados en el yacimiento se identificó el de un zifio (Pterocetus benguelae) de 5,3 millones de años de antigüedad.
+El mayor hallazgo fue el cadáver de una ballena minke antártica de 5 metros de longitud.
+También se descubrió una nueva especie, bautizada por el equipo como Pterocetus diamantinae en honor al lugar del hallazgo.
+Medusas, gusanos y crustáceos forman parte de la comunidad de criaturas que se alimentan de la enorme cantidad de cadáveres acumulados.
+"El hallazgo de este vasto cementerio de fósiles por parte de Peng y sus colegas es un descubrimiento realmente único", escribió Stephen J. Godfrey, del Museo Marítimo Calvert, en la revista Nature.
+Agregó que "aunque el acceso al lugar es limitado, es probable que albergue muchos otros hallazgos fascinantes y, sin duda, inspirará nuevas inmersiones con sumergibles en entornos similares".
+"El artículo de Peng y sus colegas me recordó al tráiler de la primera entrega de una saga cinematográfica épica. Espero que lleguen muchas más de estas grandes producciones", sentenció.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+También puedes seguirnos en YouTube, Instagram, TikTok, X, Facebook y en nuestro nuevo canal de WhatsApp.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.c33ye2y8l5do.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac33ye2y8l5do]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%22Es%2520un%2520descubrimiento%2520realmente%2520%C3%BAnico%22%3A%2520el%2520inesperado%2520hallazgo%2520de%2520un%2520cementerio%2520de%2520ballenas%2520de%2520hace%25205%2520millones%2520de%2520a%C3%B1os%2520en%2520el%2520%C3%8Dndico]&amp;x11=[2026-06-11T00%3A48%3A39.544Z]&amp;x12=[2026-06-11T00%3A48%3A39.544Z]&amp;x13=[Science~Nature~Animal~Indian%2BOcean]&amp;x14=[0f469e6a-d4a6-46f2-b727-2bd039cb6b53~12e69b92-a7ba-4463-84e0-be107b9805d0~14745d1f-885d-4b9f-b28a-24540e7beb15~902d7413-280b-4a26-9602-3b11bbfc3e11]&amp;x17=[Science~Nature~Animal~Indian%2BOcean]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b8a5/live/b8266a80-6515-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9e53/live/c6998610-4418-11f1-9fe7-21f79f0ffc75.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/62f9/live/86ce3d30-19a4-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bd33/live/ad2863e0-6515-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3963/live/a7c4ec50-2f5d-11f0-b26b-ab62c890638b.png.webp

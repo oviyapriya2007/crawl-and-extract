@@ -1,0 +1,52 @@
+URL        : https://www.bbc.com/audio/brand/p002vsxs
+TITLE      : BBC Audio | Business Daily
+SCRAPED    : 2026-06-11T15:17:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (165 words, 23 lines)
+MEDIA      : 12 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Business Daily
+The daily drama of money and work from the BBC.
+Episodes (2093 available)
+It’s not just about rockets: what SpaceX does and why its IPO matters
+21 mins
+We meet the founder of one of Southeast Asia’s fastest-growing fintech companies
+17 mins
+Why World Cup final tickets hit $11,000 and where Fifa stands to earn $9 billion
+18 mins
+We try to ascertain who is behind it and what the country's government is doing to help
+17 mins
+Harshil Mathur on building Razorpay into one of India’s biggest payments companies
+17 mins
+As dynamic pricing expands, so does the backlash
+17 mins
+Many graduates struggle to find a job that uses their skills
+18 mins
+Influencers can help promote businesses like restaurants, but can also be disruptive
+17 mins
+We meet the pharmacist who founded a business in response to a family medical emergency
+17 mins
+Betting on future events is on the rise, but regulators are starting to crack down
+17 mins
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq4hgr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr21xn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqzhxw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nphx3f.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnqr2c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnjj8q.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnlll4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvwj7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npwh6h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqmvtb.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0d7m6zz.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

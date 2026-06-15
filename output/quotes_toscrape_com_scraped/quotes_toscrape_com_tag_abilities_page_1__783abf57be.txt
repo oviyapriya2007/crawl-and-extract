@@ -1,0 +1,31 @@
+URL        : https://quotes.toscrape.com/tag/abilities/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (43 words, 22 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+abilities
+“It is our choices, Harry, that show what we truly are, far more than our abilities.”
+by
+J.K. Rowling
+(about)
+Tags:
+abilities
+choices
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

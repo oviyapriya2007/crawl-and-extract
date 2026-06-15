@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/reel/topic/tech-now
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:32:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (242 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Tech Now6 days agoThe game-changing tech transforming the World CupTech Now visits FIFA HQ in Zurich to find out how AI-powered balls and smart tracking are transforming football.6 days ago29 May 2026The space tech solving the world's signal problemNew satellite networks promise phone signal anywhere, transforming how we stay connected globally.29 May 202622 May 2026Can a fashion fix help smart glasses finally take off?Smart glasses have had a slow uptake. Tech Now explores if stylish new designs could change that.22 May 202615 May 2026The boldest new cars unveiled at Beijing Auto Show 2026At the world's biggest auto show, China reveals what the future of driving would look like.15 May 20268 May 2026Instagram turns off privacy tech. What happens to your DMs?Tech Now reports on a huge U-turn for big tech as Instagram stops end-to-end encryption.8 May 20261 May 2026The new at‑home tech helping stroke survivors in recoveryTech Now examines the latest technology helping stroke survivors regain hand and arm movement.1 May 202624 Apr 2026Norway's 'silent' cruise around the OslofjordTech Now climbs aboard an electric boat to find out how Norway is boosting green tourism.24 Apr 202617 Apr 2026Inside the Nordic base key to Europe's orbital space raceTech Now witnesses a rocket launch at Esrange Space Centre, a key player in Europe's unfolding space race.17 Apr 202610 Apr 2026On the hunt for fatbergs beneath our streetsTech Now investigates how AI is exposing the hidden world of fatberg formation in Britain's sewers.10 Apr 202612345...7
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ncmyvk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xk7n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2bmcb.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xck0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7sbcl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njx5yg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhs7xd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6xht8.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/reel/video/p0m1p4ly/watch
+TITLE      : Japan's photo tomb that contained a historic legacy
+SCRAPED    : 2026-06-11T14:50:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (158 words, 6 lines)
+MEDIA      : 31 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Japan's photo tomb that contained a historic legacy
+In 1883, pioneering photographer Ukai Gyokusen buried several hundred of his glass negatives in a Tokyo cemetery - an act he considered as preservation.
+He died four years later, buried next to his photographs and with two tombstones detailing his life and career. With him went almost any evidence and recognition for his work.
+But long before then, in 1861, it was Ukai who opened what is now thought to have been the first professional Japanese photo studio - "Eishindō" (which can be translated as 'Hall of True Images').
+Only recently is his life and work re-emerging from the ground to claim its rightful place in Japanese photographic history. Ukai's photographs, or what remain of them, are now considered to be ahead of their time.
+We speak to two photo historians about Ukai's career as well as looking at some exciting new discoveries made during the making of this episode.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kvv60r.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kmk0yq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ldtbcx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kqd5lv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lrrwdy.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0khbwlk.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  ... and 11 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

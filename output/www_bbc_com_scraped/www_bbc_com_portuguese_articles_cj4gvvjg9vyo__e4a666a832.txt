@@ -1,0 +1,102 @@
+URL        : https://www.bbc.com/portuguese/articles/cj4gvvjg9vyo
+TITLE      : Copa do Mundo 2026: substituições em 10 segundos e outras novas regras do torneio deste ano - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1515 words, 67 lines)
+MEDIA      : 33 images
+────────────────────────────────────────────────────────────
+
+Substituições em 10 segundos e cartão vermelho por cobrir a boca em discussão: as novas regras da Copa do Mundo de 2026
+- Author, Redação
+- Role, BBC News Mundo
+- Published
+- Tempo de leitura: 7 min
+Um jogador que cobre a boca durante uma discussão com um adversário, um tiro de meta que parece não ter fim ou uma substituição que também se torna interminável. A Fifa quer deixar tudo isso no passado.
+De olho na Copa do Mundo, que será disputada no Canadá, México e Estados Unidos, a entidade quer melhorar o comportamento de alguns jogadores dentro de campo.
+No fim de fevereiro, a International Football Association Board (IFAB) se reuniu e aprovou um conjunto de regras que busca "otimizar o ritmo das partidas e diminuir a perda de tempo", segundo a própria organização.
+A seguir, listamos algumas dessas novas normas que tentam não só eliminar algumas das táticas para a famosa "cera" em campo, mas também acabar com práticas que tiram o brilho do futebol.
+E há quem acredite que essas mudanças podem revolucionar a Copa do Mundo de 2026.
+1. Laterais e escanteios com limite de 5 segundos
+- Contagem regressiva no arremesso lateral: se o jogador responsável pela cobrança atrasar de forma intencional o arremesso lateral, o árbitro fará um sinal indicando que, a partir daquele momento, começará uma contagem de cinco segundos. Caso a cobrança não seja realizada dentro desse tempo, a posse de bola será dada ao time adversário.
+- Contagem regressiva no tiro de meta: seguindo a mesma lógica, se o goleiro, um jogador ou a equipe atrasar de forma intencional a cobrança do tiro de meta, o árbitro sinalizará o início de uma contagem de cinco segundos. Se o lance não for realizado dentro do tempo, será marcado escanteio para o time adversário.
+A regra também vale para tentativas claras de ganhar tempo durante o jogo. A ideia é, em parte, evitar que os goleiros fiquem segurando a bola por muito tempo.
+2. Substituições em 10 segundos
+Limite de tempo para realizar substituições: os jogadores substituídos terão 10 segundos para deixar o campo e deverão sair pelo ponto mais próximo do gramado.
+A contagem do tempo começa no momento em que o quarto árbitro levanta a placa de substituição ou quando o árbitro principal autorizar a troca.
+"Se o jogador não deixar o campo dentro desse limite de tempo, ele deverá sair de qualquer forma, mas o seu substituto não poderá entrar até que o jogo seja interrompido pela primeira vez após um minuto (de cronômetro)", explica a IFAB.
+3. Atendimento médico e 1 minuto fora de campo
+O jogador que receber atendimento dentro de campo pelo fisioterapeuta ou médico, ou que tenha alguma lesão que cause a paralisação da partida, deverá permanecer fora de campo por 60 segundos, contados a partir da retomada do jogo.
+Após esse período de um minuto, ele poderá retornar ao campo. Algumas exceções se aplicam a essa regra.
+4. Proibição de cobrir a boca durante discussões
+Pierluigi Collina, presidente da Comissão de Árbitros da Fifa, elogiou as iniciativas para "tornar o futebol mais limpo".
+Ele explicou que jogadores que cobrirem a boca com a mão, o braço ou a camisa durante uma discussão com o adversário poderão ser punidos com cartão vermelho.
+A medida foi aprovada por unanimidade pela IFAB em abril, com o objetivo de combater "condutas discriminatórias e inadequadas".
+A decisão ocorreu após o polêmico incidente entre o atacante do Benfica Gianluca Prestianni e o brasileiro Vini Jr., do Real Madrid, durante uma partida da Liga dos Campeões em fevereiro.
+Prestianni recebeu uma suspensão de seis jogos da UEFA por conduta discriminatória.
+"Se a conversa for amigável, os jogadores podem continuar sem nenhum problema", afirmou Collina.
+"Quando a conversa é de confronto, cobrir a boca significa que, possivelmente, você está dizendo algo muito grave, e a punição é o cartão vermelho."
+5. Punições por deixar o campo em forma de protesto
+Em abril, a IFAB também informou que, "a critério do organizador da competição, o árbitro poderá punir com cartão vermelho qualquer jogador que abandonar o campo em sinal de protesto contra uma decisão da arbitragem".
+A nova regra também valerá para membros da comissão técnica que incentivarem jogadores de sua seleção a deixar o gramado.
+"Inicialmente, o time que causar a suspensão da partida será declarado perdedor."
+6. Mais uso do VAR
+Na Copa de 2026, as situações em que o sistema de vídeo-arbitragem (VAR) pode intervir na partida terão novidades.
+Em fevereiro, a IFAB destacou que, "se houver evidências claras, a partir de agora o VAR terá permissão para auxiliar o árbitro" nas seguintes situações:
+- Corrigir a aplicação "claramente incorreta" de um segundo cartão amarelo: jogadores expulsos por duas advertências poderão ter a revisão do segundo cartão amarelo aplicado.
+- Esclarecer punições aplicadas ao jogador ou time errado: quando o árbitro aplicar punição ao jogador errado em uma infração que resulte em cartão amarelo ou vermelho.
+- Corrigir escanteios marcados de forma incorreta: desde que a correção possa ser feita imediatamente e sem atrasar a retomada da partida.
+Em maio, a IFAB afirmou que o VAR também poderá intervir em escanteios e cobranças de falta antes de sua execução.
+Anteriormente, o protocolo do VAR não permitia a revisão de uma infração ocorrida antes de um escanteio, mas Pierluigi Collina solicitou à IFAB que isso fosse alterado.
+A entidade aceitou a proposta e determinou que qualquer infração cometida antes de a bola estar em jogo e que tenha impacto relevante poderá ser revisada.
+A IFAB esclareceu que o VAR poderá atuar em "infrações claras cometidas pela equipe atacante antes de a bola estar em jogo em um escanteio ou cobrança de falta, que tenham impacto direto em um gol, pênalti ou sanção disciplinar".
+"Se a infração atender aos critérios estabelecidos, o VAR recomendará uma revisão em campo (on-field review). Se, após a revisão, o árbitro confirmar que houve infração antes de a bola estar em jogo, será aplicada a punição disciplinar correspondente e o escanteio ou a cobrança de falta deverá ser repetido."
+A medida será aplicada neste Mundial e reavaliada após o término do campeonato.
+7. Fim das 'reuniões' na área técnica quando o goleiro se lesiona
+Collina afirmou que, durante a Copa do Mundo, os jogadores serão impedidos de ir à área técnica para conversar com os treinadores quando os goleiros se lesionarem.
+O chamado "tempo técnico do goleiro" se tornou um tema recorrente nos últimos anos.
+Ele é utilizado pelos treinadores para passar novas instruções à equipe ou para tentar quebrar o ritmo do adversário.
+Em novembro, o técnico do Leeds United, Daniel Farke, acusou o goleiro do Manchester City, Gianluigi Donnarumma, de simular uma lesão para "burlar o regulamento" e quebrar o ritmo da partida.
+A Fifa quer deixar para trás a imagem do goleiro sentado no gramado chamando o atendimento médico enquanto os demais jogadores correm até a área técnica para receber instruções e, assim que a conversa termina, o goleiro simplesmente se levanta e volta ao jogo.
+A IFAB chegou a estudar o tema, mas nenhuma mudança oficial nas regras foi aprovada até o momento.
+Collina convidou as ligas a realizarem uma série de testes durante a temporada 2026-27 para encontrar uma solução.
+A National Women's Soccer League (NWSL), liga profissional feminina de futebol dos Estados Unidos, apresentou sua própria medida temporária no início deste ano.
+Se uma goleira se lesionar, as jogadoras de ambas as equipes devem permanecer em suas posições ou se reunir no círculo central.
+A Fifa adotará a mesma lógica da NWSL e evitará que os jogadores se dirijam à lateral do campo.
+Collina afirmou que todas as federações precisam saber que isso não será mais permitido.
+"Tivemos um workshop com todos os técnicos das 48 seleções e explicamos que os árbitros serão proativos."
+"Eles não permitirão que os times vão até os bancos de reservas quando um goleiro estiver caído e lesionado", acrescentou.
+"O goleiro tem o direito de se lesionar, mas os jogadores não têm o direito de sair de campo para fazer uma espécie de tempo técnico com seus respectivos treinadores".
+A eficácia da medida na Copa do Mundo ainda é debatida, já que haverá uma pausa de três minutos para hidratação em cada tempo de jogo, o que já cria uma interrupção natural para os treinadores.
+Os árbitros serão responsáveis por fazer cumprir a regra, mas Collina afirmou que não haverá cartões amarelos nem punições para jogadores que tentarem se aproximar para falar com o treinador.
+"É bastante estranho que fiquem apenas o árbitro, o fisioterapeuta e o goleiro em campo", acrescentou Collina. "Não é bom que todos os outros jogadores deixem o campo."
+Collina acredita que as novas medidas ajudarão a "manter o ritmo da partida elevado e diminuir as interrupções".
+Ele espera que as mudanças também evitem que as partidas tenham muitos minutos de acréscimo, como ocorreu na Copa do Mundo de 2022, no Catar.
+O que continuará existindo com certeza serão as pausas para hidratação, devido às altas temperaturas.
+Com informações do jornalista da BBC Sport Dale Johnson.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9f9a/live/69f0d7b0-6349-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5ee3/live/19d6fc10-6410-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f930/live/8eb042e0-6347-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8745/live/b8a8f710-650c-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  ... and 13 more

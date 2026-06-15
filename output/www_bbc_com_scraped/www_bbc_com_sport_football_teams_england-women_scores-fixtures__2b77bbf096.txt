@@ -1,0 +1,23 @@
+URL        : https://www.bbc.com/sport/football/teams/england-women/scores-fixtures
+TITLE      : England - Scores &amp; Fixtures - Football - BBC Sport
+SCRAPED    : 2026-06-11T15:45:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (50 words, 6 lines)
+MEDIA      : 3 images
+────────────────────────────────────────────────────────────
+
+Tuesday 9th June
+Women's WC Qualification Europe - Group 3
+Friday 5th June
+Women's WC Qualification Europe - Group 3
+All times are UK and subject to change. BBC is not responsible for any changes.
+All times are UK and subject to change. BBC is not responsible for any changes.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/spain.0d18be31be.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/ukraine.83b5879431.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/england.59b13579db.svg

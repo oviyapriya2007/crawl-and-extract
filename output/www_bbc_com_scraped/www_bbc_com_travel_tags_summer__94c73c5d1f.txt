@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/travel/tags/summer
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:04:06
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (316 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Summer4 days agoWhy travellers are exploring Europe after darkAs temperatures soar across Europe, travellers are skipping the hottest hours and discovering that the continent's best summer experiences happen after sunset.4 days ago5 days agoFive new rules to travel smarter this summerFrom locking in flights first to paying for expertise and flexibility, here’s what to consider before booking your summer holiday this year.5 days ago30 May 2026Brain freeze reveals a lot about your healthIf you’re having ice cream headaches often, it might be worth seeing if it runs in your family and taking a second look at your non-brain-freeze headaches too.30 May 202624 May 2026Eight films and TV shows to inspire your next tripSummer is all about escaping your daily routine, and this season's releases will have you ready to pack your bags.24 May 202621 May 2026The trade-offs Americans are making this summerRising costs, fuel volatility and global uncertainty aren't stopping Americans from travelling this summer – but they are changing what feels worth the money.21 May 20269 May 2026Six families, six very different summer tripsFamily summer travel is evolving. We spoke to six families around the world to learn where they're going this year, what they're spending and how they made their plans.9 May 202630 Aug 2025What science says about staying safe in the sunFrom when exactly to use sunscreen to whether beach umbrellas really work, this is what scientific research tells us about staying safe in the Sun.30 Aug 202529 Aug 2025Where Americans are spending Labor Day WeekendSeeing Shakespeare in New York, Bright Eyes in Seattle and Roald Dahl's Enormous Crocodile in London – these five destinations are topping lists for the last holiday of summer.29 Aug 202526 Jul 2025How to holiday safely under the Mediterranean sunThe Mediterranean is synonymous with sunshine, but intensifying heatwaves are spoiling holidays and even claiming lives. Here's how you can still enjoy its stunning sights – safely.26 Jul 202512
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmskpf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lznrwz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmn0fd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqcc2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm6zwj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8nj6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ls4nkf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np136y.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lzskp4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

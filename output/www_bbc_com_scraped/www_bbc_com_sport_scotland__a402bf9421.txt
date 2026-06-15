@@ -1,0 +1,109 @@
+URL        : https://www.bbc.com/sport/scotland
+TITLE      : Scotland Sport – Latest Scottish Sports News - BBC Sport
+SCRAPED    : 2026-06-11T15:45:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (354 words, 74 lines)
+MEDIA      : 73 images
+────────────────────────────────────────────────────────────
+
+Scotland Sport
+Scotland have chip on shoulder in search of history
+Midfielder Ryan Christie vividly remembers the pain of Scotland's Euro 2024 campaign and is using it as motivation to make history in the World Cup.
+- Attribution
+- Posted2 hours ago
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted18 hours ago
+- AttributionBBC Radio Scotland
+- Available for 30 days
+- Attribution
+- Posted15 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted4 hours ago
+- Attribution
+- Posted21 hours ago
+- AttributionBBC Scotland
+- Available for 11 months
+- Attribution
+- Posted18 hours ago
+- Attribution
+- Posted20 hours ago
+- Attribution
+- Posted1 day ago
+Shorts
+Scottish rugby latest
+Scottish rugby latest
+'Two wins has to be the target' - your views after Scotland squad named
+The latest Scottish rugby news and updates
+- AttributionBBC Radio Scotland
+- AttributionWorld Cup
+Set up BBC Sport website and app to show you more Scotland this World Cup
+With Scotland at their first men's World Cup since 1998, BBC Sport is making it easier than ever to keep up with the national team's progress.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted4 days ago
+Scores & Fixtures
+- FIFA World CupplaysMexicoSouth Africa
+- FIFA World CupplaysSouth KoreaCzech Republic
+- FIFA World CupplaysCanadaBosnia-Herzegovina
+- FIFA World CupplaysUnited StatesParaguay
+- FIFA World CupplaysQatarSwitzerland
+- FIFA World CupplaysBrazilMorocco
+- FIFA World CupplaysHaitiScotland
+- FIFA World CupplaysAustraliaTurkey
+- FIFA World CupplaysGermanyCuraçao
+- FIFA World CupplaysNetherlandsJapan
+Icons of Football
+How some of Scottish football’s biggest stars made their names on and off the pitch.
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted3 June
+The latest news, views & highlights from your Premiership team
+Get daily news, stats, fans views and punditry from your Premiership club, all in one place.
+The best of BBC Sport Scotland
+- AttributionBBC Radio Scotland
+- AttributionBBC Radio Scotland
+- AttributionBBC Scotland
+- AttributionBBC Radio Scotland
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/australia.794143c75a.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/brazil.5e227b1777.svg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0npb10x.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr1f3d.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/mexico.06d335220e.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/scotland.a5032c0ad0.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/qatar.835b20d961.svg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nqf92q.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/morocco.eaddf531b0.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bfa9/live/db2fe830-5f48-11f1-ae51-c396b5163a64.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/south-korea.710587ad16.svg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0d5ff0c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3212/live/f0497960-c4e4-11f0-b288-51552c83ad58.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9606/live/0b19a7f0-636a-11f1-8546-8f19e4fe30f4.png
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/usa.d67eb055dc.svg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7839/live/a331c910-04fd-11ee-aa08-4727df20b680.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bd1d/live/280848c0-64f6-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c080/live/0a1cea90-64ed-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c4a7/live/51de5a90-641a-11f1-8e1d-bbbb1017d210.jpg
+  ... and 53 more

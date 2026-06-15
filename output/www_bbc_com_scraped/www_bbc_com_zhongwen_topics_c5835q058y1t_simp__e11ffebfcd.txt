@@ -1,0 +1,141 @@
+URL        : https://www.bbc.com/zhongwen/topics/c5835q058y1t/simp
+TITLE      : 中美关系 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (128 words, 106 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+中美关系
+中国外交：盘点北京如何分门别类称呼各种邦交国关系
+3 小时前
+台积电财务长黄仁昭BBC专访：经营成本上升，晶片不排除加价
+2026年6月9日
+习近平结束访朝：不提“无核化” 重打“贸易牌” 对半岛意味着什么
+2026年6月9日
+4:08
+视频,
+情谊还是筹码？习近平出访朝鲜，能否在俄朝关系中重夺主导地位？
+, 节目全长 4,08
+2026年6月8日
+郑丽文访美：释疑国民党立场，还是布局2028总统选战？
+2026年5月29日
+5:59
+视频,
+特朗普称不乐见“台独”，台湾民众怎么看？
+, 节目全长 5,59
+2026年5月21日
+从“定义台独”到“有所收敛”的演说：赖清德如何论述台湾主权？
+2026年5月20日
+解读“中美建设性战略稳定关系”：习近平新词反映两国关系现实境遇
+2026年5月19日
+秘密警察与政治宣传：在美国监视侨民的中国特工
+2026年5月18日
+特朗普发出警告后，台湾仍坚称本身就是主权独立的国家
+2026年5月17日
+特朗普访华落幕：美中各取所需，台湾、关税等未解之事走向何方？
+2026年5月16日
+MAGA运动中的中国批评者如何看待特朗普的北京之行
+2026年5月16日
+特朗普与习近平举行峰会数小时后，告诫台湾不要宣布独立
+2026年5月16日
+1:20:14
+视频,
+直播回放：特习会、参观天坛与中南海茶叙——二次特朗普访华行程全纪录
+, 节目全长 1,20,14
+2026年5月15日
+习近平带特朗普参观中南海 强调这种安排“极为罕见”
+2026年5月15日
+“国事访问+”退场：从接机到私人交流，特朗普访华的三个礼宾细节
+2026年5月15日
+特朗普访华获奉承与盛大欢迎，但棘手问题依然未解决
+2026年5月14日
+红毯、国宴、会谈、台湾、黄仁勋：特朗普重返北京后的几大关键时刻
+2026年5月14日
+5:58
+视频,
+特朗普访华：中美元首会谈逾2小时 结束后同游天坛
+, 节目全长 5,58
+2026年5月14日
+24:08
+视频,
+特習會：中國設宴款待特朗普一行
+, 节目全长 24,08
+2026年5月14日
+1:45:40
+视频,
+特習會：特朗普與習近平參觀天壇
+, 节目全长 1,45,40
+2026年5月14日
+1:20:14
+视频,
+特習會：特朗普與習近平在北京會晤
+, 节目全长 1,20,14
+2026年5月14日
+黄仁勋马斯克等十余位美国公司高管随特朗普访华
+2026年5月13日
+5:03
+视频,
+特朗普访华与“特习会”：站在重庆前瞻中美元首会晤
+, 节目全长 5,03
+2026年5月13日
+Page
+1
+的
+36
+1
+2
+3
+4
+5
+6
+7
+36
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68fb/live/10803dd0-507d-11f1-b637-39d6d94b351f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5961/live/e6a3af00-4f79-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb8d/live/ec220820-5431-11f1-97ae-1b4b9bb4c9eb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0073/live/e8e49210-6424-11f1-a614-bb0f90cd931c.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.c5835q058y1t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac5835q058y1t]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc98/live/91c77b60-4eb6-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68ff/live/376628f0-506f-11f1-8c42-ed39d04e1525.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b3f/live/fab5e450-513f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/93cb/live/2dacec40-504c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0nl5sfb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a96e/live/1731a100-4e98-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf0c/live/1b858c40-50d1-11f1-8186-db3f37d9f863.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6e5/live/bf0545e0-5022-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7a5/live/6d400d10-4f9d-11f1-907d-0d4a929425a2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/671d/live/60e1c5b0-5428-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e263/live/d21c2b60-63e8-11f1-bb83-f9b0320ac35b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce71/live/6052f140-5109-11f1-b332-0d15aaaa8302.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9d1/live/8f6dc980-6326-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7920/live/32314f50-5b36-11f1-9a6c-c14292377fff.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0nl2y9z.jpg.webp
+  ... and 5 more

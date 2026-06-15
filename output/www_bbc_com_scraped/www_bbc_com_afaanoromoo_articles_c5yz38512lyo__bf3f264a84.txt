@@ -1,0 +1,62 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/c5yz38512lyo
+TITLE      : Maallaqni callaa pirezidaantiin Afrikaa Kibbaa soofaa keessa dhoksan dubbii tahe - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (416 words, 29 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+Maallaqni callaa pirezidaantiin Afrikaa Kibbaa soofaa keessa dhoksan dubbii tahe
+Akkuma salphina Watergeet Ameerikaatti mudachuun Richaard Niiksan aangoo irraa fonqolche salphinni lafa qonnaa Afrikaa Kibbaatti mudate ammoo pirezidaantii biyyattii Siiril Raamaafoosaaf yaaddoo taheera.
+Siiril Raamaafoosaan aangoo irraa kaafamuu malu. Miseensonni paarlaamaa biyyattii koree dhimma isaa ilaalu hundeessuun kaafamuu moo aangoorra turuu qaba kan jedhu irratti hojjechuu jalqabaniiru.
+Dhimmi kun gara bara 2022 paarlaamaa keessatti ka'e. Ji'a darbe garuu mannui murtii olaanaa biyyattii miseensonni paarlaamaa biyyattii akka Raamaafoosaan aangoo irraa hin kaafamne danquun heera biyyattii cabsaniiru jedhee murteesse.
+Yeroo sana paartiin Raamaafoosaa ANC paarlaamaa keessaa teessoo caalmaa waan qabuuf ture.
+Garuu filannoo bara 2024 gaggeeffameen paartiin isaa teessuma caalmaa paarlaamaa keessaa hin qabu.
+Raamaafoosaan maaliin himatame?
+Dhimmi kun bara 2020 saamicha lafa qonnaa dhuunfaa Siiril Raamaafoosaa Faalaa Faalaa jedhamu bulchiinsa Limpooppootti jalqabe.
+Hattoonni mana cabsanii maallaqa callaa soofaa keessa dhokfameeru doolaa 580,000 hatan.
+Garuu kun mudachuu kan barame waggaa lama boodadha. Kunis yeroo hogganaan basaasaa biyyattii Artuur Fireezar hanni gaggeeffamuu ragaalee waliin poolisiif yeroo ergedha.
+Fireezar michuu dhiyoo pirezidaant Jaakoob Zuumaati. Hogganaan basaasaa kunis hanna gaggeeffame kana qorannoo poolisii fi abbootii taayitaa gibiraa jalaa dhoksuu isaaf himate.
+Raamaafoosaan yeroo sana hanna gaggeeffame kan jedhu kun oduu sobaafi bu'uura hin qabne jechuun haale.
+Maallaqni callaan hatame kun doolaaraan tahuun isaa seera jijjiirraa biyyattii cabseera.
+Baankiin biyyattii haala jijjiirraa maallaqa kanaa ilaalee seera cabse hin qabu, pirezidaantichi aangoo isaa fayyadamuun balleessaan hojjete hin jiru jedhe.
+Paarlaamaan garuu adeemsa aangoo irraa fonqolchuu jalqabuun dhimma kana akka qorataniif koree addatti hundeesse.
+madda maallaqicha ailaalchisee madda isaa irratti shakkiin waan jiruuf Raamaafoosaan deebii gahaa kennuuf dirqameera.
+Pirezidaantichi maal jedhe?
+Raamaafoosaan balleessaan hojjedhe tokkollee hin qabu jechuun ejjennoo isaan itti fufeera.
+Garuu maallaqichi hatamuu fi hammi isaas akka hogganaan tika biyyattii doolaara miliyoona afur jedhan osoo hin taane 580,000 tahuu hime.
+Raamaafoosaan maallaqni kun gafarsa lafa qonnaa isaarraa gurguratee achuma kaawwachuu hime.
+Adeemsi aangoorraa fonolchuu akkamiin hojjeta?
+Akkaataa seera Afrikaa Kibbaatti pirezidaantiin kan aangoo irraa kaafamu:
+- Heera mootummaa ykn seera biyyattii yoo cabse
+- Amala hamaa yoo agarsiise
+- hojii isaa hojjechuu yoo dadhabe
+Raamaafoosaan seerota jalqabaa lamaan cabseera jedhamuun himatame. Seerri paarlaamaas adeemsa seeraa kanneen hordofee gaggeeffamaa jira.
+Koreen dhimicha akka qoratu paarlaamaa keessaa filame balleesera jedhee yoo gabaasa isaa dhiyeesse paarlaamaan sagalee akka itti kennuuf dhiyaata.
+Garuu akka heera mootummaa biyyichaatti sagalee harka sadii keessaa harka lama argachuu qaba.
+Raamaafoosaa oolchuu kan danda'u sagalee harka sadii keessaa harka lama jettu tahuu mala. Raamaafoosaan aangoo irra akka ture sagalee 133 yoo argatedha. Paartiin isaa ANC ammoo paarlaamaa keessaa teessoo 159 qaba.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d89a/live/f0733fb0-4460-11f1-97e2-ede52d59c1ad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/901d/live/e542c430-60f8-11f1-aff4-a3db1dd61875.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ef3e/live/d48a0c70-60da-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.c5yz38512lyo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac5yz38512lyo]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Maallaqni%2520callaa%2520pirezidaantiin%2520Afrikaa%2520Kibbaa%2520soofaa%2520keessa%2520dhoksan%2520dubbii%2520tahe]&amp;x11=[2026-06-06T09%3A07%3A53.348Z]&amp;x12=[2026-06-06T09%3A07%3A53.348Z]&amp;x13=[Cyril%2BRamaphosa~Constitutional%2BCourt%2Bof%2BSouth%2BAfrica~South%2BAfrica~Africa]&amp;x14=[359a348f-c178-4e4f-acdd-d01494937c11~66988eb4-452e-473a-b910-95d99cc9a68e~bb7c5fdc-7063-4b21-be79-f1f63750a6bd~d2c2ba68-f9ad-4185-a6d1-7f6437256735]&amp;x17=[Cyril%2BRamaphosa~Constitutional%2BCourt%2Bof%2BSouth%2BAfrica~South%2BAfrica~Africa]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3393/live/3818ab40-4707-11f1-bd22-17beaec4bfbd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/articles/c86076qd40xo
+TITLE      : UK's Turing AI Institute bosses respond to staff anger
+SCRAPED    : 2026-06-11T15:17:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (421 words, 17 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+UK's Turing AI Institute responds to staff anger about defence focus
+The heads of the UK's national institute for artificial intelligence (AI) have acknowledged recent months have been "challenging" for staff as the charity undergoes "substantial" change.
+It comes after staff raised "serious and escalating concerns" in a whistleblowing complaint this week submitted to the Charity Commission.
+They warned that the body - which receives £100m from the government - is at risk of collapse after Technology Secretary Peter Kyle instructed it to prioritise defence, and threatened to pull its funding if it did not.
+In a letter seen by the BBC, Chair Dr Doug Gurr said the Turing Institute would "step up at a time of national need".
+He said it had already established a new senior working group comprising government officials and Turing institute staff.
+However he said defence should not be the "sole focus" and some work on healthcare and environmental issues would continue in line with the aims of both the government and private investors.
+Whistleblowers have described the management's response as "performative".
+"Just talk, no action, nothing has changed," they said, speaking to the BBC on condition of anonymity because they fear losing their jobs for speaking out.
+Dr Gurr and Chief Executive Dr Jean Innes did not respond directly to accusations by the whistleblowers about a toxic internal culture of "retaliation" and "defensiveness".
+The pair said they had not seen the letter sent from whistleblowers to the Charity Commission, which has been shared with the BBC.
+"We are committed to conducting our business with honesty, integrity and transparency and believe that a culture of openness and accountability is essential," they wrote, and linked to the Turing institute's whistleblowing guidelines.
+Founded in 2015 as the UK's leading centre of AI research, the Turing institute, which is headquartered at the British Library in London, has been rocked by internal discontent and criticism of its research activities.
+The shift to focusing on defence represents a significant pivot for the publicly funded organisation.
+Both the whistleblowers and the technology secretary have said they want new leaders at the Institute - but there was no mention of any change in the management team in the letter.
+A number of senior staff have left the organisation in recent months, and bosses said more people would either be made redundant or not have their contracts renewed as the restructure continues.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f96a/live/727c08b0-643d-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/41d3/live/348b21e0-26a8-11f0-8f57-b7237f6a66e6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6c5a/live/f1b853b0-64ea-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8351/live/77446c20-64bf-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/57409e20-64ca-11f1-8f51-b550443b533b.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0073/live/e8e49210-6424-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8ea/live/fb2be270-79c9-11f0-8827-ede848a7813c.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

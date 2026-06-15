@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/urdu/topics/cx24k3pyzdgt
+TITLE      : ایران - اسرائیل، امریکہ جنگ - BBC News اردو
+SCRAPED    : 2026-06-11T13:55:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (101 words, 4 lines)
+MEDIA      : 58 images
+────────────────────────────────────────────────────────────
+
+ایران - اسرائیل، امریکہ جنگ
+امریکہ اور اسرائیل کے حملوں کے بعد ایران کی جوابی کارروائی اور اس کے نتیجے میں مشرق وسطیٰ کی صورتحال پر بی بی سی اُردو کی کوریج
+ایران اور امریکہ کے درمیان مذاکرات مسلسل جاری، وقت آ گیا ہے کہ کسی نہ کسی طریقے سے معاہدہ کیا جائے: ٹرمپ
+امریکی صدر ڈونلڈ ٹرمپ نے ایران اور امریکہ کے درمیان مذاکرات معطل ہونے کی خبروں کی تردید کرتے ہوئے کہا ہے کہ بات چیت مسلسل جاری ہے۔ انھوں نے ایران پر زور دیا کہ وہ معاہدہ کرے اور کہا کہ یہ صورتحال مزید جاری نہیں رہ سکتی۔
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b47/live/14febc40-5a9d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e7f/live/d0ab7bb0-62e8-11f1-8c92-e58e1c78051b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/40b8/live/1289b4c0-3eea-11f1-b55d-0f258dce1735.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=95&amp;p=urdu.topics.cx24k3pyzdgt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acx24k3pyzdgt]&amp;x2=[responsive]&amp;x3=[news-urdu]&amp;x4=[ur]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%2520-%2520%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84%D8%8C%2520%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%DB%81%2520%D8%AC%D9%86%DA%AF]
+  https://ichef.bbci.co.uk/ace/standard/128/cpsprodpb/7f7a/live/a7966b10-319f-11f1-a79a-77e93010d956.jpg
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f6d/live/7dc738c0-5385-11f1-9eb0-d74687011ebb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c1a/live/14090640-3b0f-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/03d6/live/ad3825e0-518e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87e0/live/b89248a0-5272-11f1-bf41-2f8d2a686713.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5a2/live/22dc4e90-60b0-11f1-9b5a-5531746793c9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f585/live/3ac4d210-3e4c-11f1-bb02-b7764f8dd2b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ac0/live/589a4910-647a-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67c4/live/2d6e66b0-566d-11f1-b6cc-4175dfd9c219.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a87e/live/2624ebc0-585e-11f1-9a33-c313bd26e03f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba9a/live/5c99b470-5d2b-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4af/live/4c460060-5baa-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/684a/live/60683ce0-21c6-11ef-a13a-0b8c563da930.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9db7/live/47aeddf0-62ae-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/51e9/live/bcd8a300-5853-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af9d/live/f5dbd310-5eb2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 38 more

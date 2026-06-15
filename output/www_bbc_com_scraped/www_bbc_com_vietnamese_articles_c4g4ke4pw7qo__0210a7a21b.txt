@@ -1,0 +1,100 @@
+URL        : https://www.bbc.com/vietnamese/articles/c4g4ke4pw7qo
+TITLE      : Thế giới đang ứng phó với virus Hanta như thế nào? - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:56:25
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : good (1682 words, 65 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+Thế giới đang ứng phó với virus Hanta như thế nào?
+- Tác giả, Sam Hancock
+- Được đăng
+- Thời gian đọc: 8 phút
+Những hành khách cuối cùng và một số thành viên thủy thủ đoàn đã rời khỏi tàu du lịch Hà Lan, tâm điểm của đợt bùng phát virus Hanta, sau khi cập cảng Granadilla ở phía đông nam đảo Tenerife, Tây Ban Nha.
+Hàng chục hành khách từ khắp nơi trên thế giới đang trên đường trở về nhà.
+Ba người – một cặp vợ chồng người Hà Lan và một phụ nữ người Đức – đã tử vong sau khi đi trên tàu, trong đó hai người được xác nhận nhiễm virus.
+Tổ chức Y tế Thế giới (WHO) cho đến nay đã báo cáo tổng cộng chín trường hợp, bảy trường hợp được xác nhận và hai trường hợp nghi nhiễm.
+Một người Mỹ và một người Pháp đã trở về nước sau đó đã có kết quả xét nghiệm dương tính, các nhà chức trách cho hay, trong khi một người Tây Ban Nha đang bị nghi nhiễm bệnh.
+Dưới đây là cách mà các nước đang đối phó với virus:
+Vương quốc Anh
+Hai mươi công dân Anh, một công dân Đức sống tại Anh và một hành khách người Nhật Bản đã đến Bệnh viện Arrowe Park ở vùng Merseyside, tây bắc nước Anh vào tối 10/5.
+Họ sẽ ở lại bệnh viện trong 72 giờ để được kiểm tra y tế và xét nghiệm thường xuyên, trước khi được phép trở về nhà, nơi họ phải tự cách ly thêm 42 ngày nữa.
+Nhóm người này đã được đưa đến Sân bay Manchester trên một chuyến bay thuê riêng, với Cơ quan An ninh Y tế Anh (UKHSA) cho biết "các biện pháp kiểm soát nhiễm trùng nghiêm ngặt" đã được áp dụng trong suốt hành trình.
+Bộ trưởng Y tế Công cộng Sharon Hodgson cho biết không có hành khách nào có triệu chứng, nhưng họ sẽ được theo dõi chặt chẽ "như một phần của thời gian cách ly phòng ngừa".
+"Với việc không có trường hợp nhiễm bệnh hoặc triệu chứng nào trong số họ và các biện pháp giám sát và cách ly nghiêm ngặt của chúng tôi, nguy cơ đối với công chúng vẫn cực kỳ thấp," bà nói thêm.
+Tổng cộng 31 công dân Anh – bao gồm cả hành khách và thủy thủ đoàn – đã lên tàu du lịch. Một số người đã xuống tàu trước khi trường hợp nhiễm virus Hanta đầu tiên được xác nhận vào ngày 4/5.
+Mỹ
+Mười tám hành khách Mỹ đã trở về Mỹ.
+Mười sáu người trong số họ, bao gồm một người mang hai quốc tịch Anh-Mỹ, đang được kiểm tra tại Trung tâm Y tế Đại học Nebraska ở thành phố Omaha và hai người đang ở Atlanta.
+Hai hành khách, bao gồm một người có triệu chứng nhẹ và đã trở về trong khoang cách ly sinh học của máy bay thuê bao, đang được chăm sóc tại Trung tâm Điều trị Mầm bệnh Đặc biệt Mới nổi Khu vực của Đại học Emory ở Atlanta, Bộ Y tế và Dịch vụ Nhân sinh Hoa Kỳ (HHS) cho hay.
+HHS đã thông báo cho công chúng rằng nguy cơ đối với họ là "rất, rất thấp".
+Ông John Knox, thuộc HHS, nói hôm 11/5 rằng những người Mỹ trở về sẽ trải qua nhiều cuộc đánh giá sức khỏe khác nhau trong những ngày tới.
+Sau đó, họ sẽ nhận được kế hoạch chăm sóc cá nhân, nêu rõ liệu họ nên tự cách ly tại nhà hay cần ở lại một cơ sở y tế, dựa trên tình trạng sức khỏe và hoàn cảnh sống của họ.
+Một tài liệu từ Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh (CDC) khuyến cáo mọi người nên tự cách ly và được theo dõi trong 42 ngày và trong thời gian đó họ nên đo nhiệt độ mỗi ngày một lần.
+Hà Lan
+Hướng dẫn của EU tương tự như của Vương quốc Anh, trong đó công dân trở về các quốc gia thành viên được khuyến cáo "phải trải qua sàng lọc y tế với các chuyên gia chăm sóc sức khỏe được đào tạo".
+Sau đó, họ nên tự cách ly và theo dõi các triệu chứng trong sáu tuần, tìm kiếm sự trợ giúp y tế ngay lập tức "nếu xuất hiện triệu chứng", theo lời khuyên từ Trung tâm Phòng ngừa và Kiểm soát Bệnh tật châu Âu (ECDC).
+Tại Hà Lan, các công dân Hà Lan rời tàu MV Hondius hôm 10/5 đã được đưa đến thành phố Eindhoven bằng máy bay và hiện đang hoàn thành thời gian cách ly.
+Họ được xe tải trực tiếp chở đến nhà riêng, chính phủ cho biết, đồng thời nói thêm rằng những người đang cách ly sẽ được các quan chức y tế liên hệ hàng ngày "để đảm bảo rằng bất kỳ triệu chứng nào cũng được xác định và việc chăm sóc thích hợp là kịp thời".
+Mười ba công dân Hà Lan – tám hành khách và năm thành viên thủy thủ đoàn – đã ở trên tàu khi cập cảng Tenerife.
+Tây Ban Nha
+Mười bốn công dân Tây Ban Nha bay từ đảo Tenerife đến Madrid đang được cách ly bắt buộc tại một bệnh viện quân sự ở thủ đô.
+Một người đã có kết quả xét nghiệm dương tính sơ bộ trong lần xét nghiệm đầu tiên, bộ trưởng Y tế nước này cho biết hôm thứ Hai 11/5.
+"Người này vẫn đang được cách ly, không có triệu chứng và sức khỏe tổng thể tốt," Mónica García nói.
+"13 hành khách còn lại đã có kết quả xét nghiệm âm tính sơ bộ. Trong những giờ tới, chúng ta sẽ biết kết quả cuối cùng," bà García nói thêm.
+Cư dân của Tenerife và quần đảo Canary nói chung, đã bày tỏ lo ngại về việc tàu du lịch dừng chân tại đây. Nhưng các quan chức WHO khẳng định rằng nguy cơ lây lan rộng hơn là thấp "do cách thức hoạt động của virus".
+Hành khách và thủy thủ đoàn rời tàu đã được đưa đến cảng Granadilla, cách xa các khu dân cư.
+Pháp
+Nước này đã xác nhận trường hợp nhiễm virus Hanta đầu tiên sau khi một công dân Pháp có các triệu chứng khi đang trên chuyến bay thuê riêng từ Tenerife đến Paris.
+Bộ trưởng Y tế Pháp Stéphanie Rist cho biết một phụ nữ đang tự cách ly ở Paris và sức khỏe của bà đang xấu đi, với 22 trường hợp tiếp xúc đã được truy vết.
+Thủ tướng Pháp Sébastien Lecornu đã tuyên bố vào cuối tuần trước rằng tất cả năm công dân Pháp trở về từ Tây Ban Nha được "cách ly nghiêm ngặt ngay lập tức cho đến khi có thông báo mới".
+Đức
+Các nhà chức trách y tế Đức hôm 11/5 cho biết bốn người đã đến nước này trong đêm và đang được theo dõi tại một khu cách ly ở Bệnh viện Đại học Frankfurt.
+Bộ Y tế nước này cho biết cả bốn người, hiện không có triệu chứng, được chuyển về nhà ở thủ đô Berlin, các bang Baden-Württemberg, Bavaria và Schleswig-Holstein.
+Họ sẽ được "theo dõi liên tục và chặt chẽ các triệu chứng", Bộ Y tế liên bang Đức thông báo.
+Các cơ quan y tế địa phương sẽ quyết định các biện pháp cụ thể cần thực hiện.
+Canada
+Tổng cộng có sáu người Canada trên tàu, theo thông báo của nhà chức trách. Bốn người đã trở về tỉnh British Columbia vào hôm 10/5 sau khi lên chuyến bay thuê riêng từ Tenerife.
+Họ chưa có bất kỳ triệu chứng nào, nhưng sẽ tự cách ly trong ít nhất 21 ngày để phòng ngừa. Cơ quan Y tế Công cộng Canada cho biết thời gian này có thể kéo dài đến 42 ngày, do thời gian ủ bệnh của virus.
+Các triệu chứng có thể xuất hiện trong một đến tám tuần.
+Hai người Canada khác – một cặp vợ chồng – đang tự cách ly tại nhà ở Ontario. Bộ trưởng Y tế Sylvia Jones nói vào hôm 11/5 rằng cả hai đều chưa phát ra các triệu chứng.
+Thụy Sĩ
+Một người đàn ông rời tàu du lịch ở Saint Helena đã có kết quả xét nghiệm dương tính với virus hanta sau khi trở về nhà.
+Người đàn ông mang quốc tịch Thụy Sĩ này đang được chăm sóc y tế và vợ ông, người đi du lịch cùng, không có bất kỳ triệu chứng nào của virus nhưng đang tự cách ly để phòng ngừa.
+Cơ quan Y tế Công cộng Liên bang thông báo trong bản cập nhật mới nhất rằng nguy cơ đối với người dân ở Thụy Sĩ là thấp.
+Argentina
+Các cuộc điều tra đang được tiến hành để làm rõ nguồn gốc của dịch bệnh và liệu có bắt nguồn từ Argentina, nơi con tàu khởi hành hay không.
+Tổ chức Y tế Thế giới (WHO) trước đó đã cho biết hai trường hợp đầu tiên "đã đi qua Argentina, Chile và Uruguay trong một chuyến đi ngắm chim, trong đó có ghé thăm những địa điểm có loài chuột được cho là mang mầm virus này".
+Một số quan chức Argentina nói đó là giả thuyết hàng đầu của họ, nhưng chưa có gì được xác nhận.
+Chủng virus Andes, nguyên nhân gây ra đợt bùng phát này, chủ yếu được tìm thấy ở Argentina và Chile.
+Philippines
+Trong số thủy thủ đoàn của tàu MV Hondius có 38 người đến từ Philippines.
+Hiện tại chưa có trường hợp nhiễm hanta nào được ghi nhận ở nước này và các quan chức cho biết nguy cơ vẫn ở mức "cực kỳ thấp".
+Nadine Yousif tường thuật bổ sung
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/496a/live/45b37f60-64ac-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1bf1/live/7dbbff70-58ba-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/229b/live/55594ac0-4dc4-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1abb/live/814606f0-5e54-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/347a/live/fd6644f0-c950-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/88da/live/fbe36820-59a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c3c0/live/5420af90-49e6-11f1-9921-0be54b6c608a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8203/live/c42ea9f0-4dc3-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/80dc/live/f924dfb0-49ce-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7ea/live/5a9a0a20-421f-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.articles.c4g4ke4pw7qo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac4g4ke4pw7qo]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Th%E1%BA%BF%2520gi%E1%BB%9Bi%2520%C4%91ang%2520%E1%BB%A9ng%2520ph%C3%B3%2520v%E1%BB%9Bi%2520virus%2520Hanta%2520nh%C6%B0%2520th%E1%BA%BF%2520n%C3%A0o%3F]&amp;x11=[2026-05-12T05%3A39%3A49.570Z]&amp;x12=[2026-05-12T05%3A39%3A49.570Z]&amp;x13=[Europe~Hantavirus~United%2BStates~Health]&amp;x14=[0b0bfd5a-81b8-43fa-91fc-57f1fcd24487~4356d903-0aaa-4bd1-97ae-482345a1dd4c~82857f8e-8134-462a-bb32-b7b14f4eab75~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2]&amp;x17=[Europe~Hantavirus~United%2BStates~Health]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/29c7/live/e0ed31c0-6492-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ef43/live/e6fbdab0-4dc4-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/72cd/live/35ffc5c0-4d3b-11f1-87e0-250b0c741d1e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fcd2/live/254b5f90-64de-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0a8e/live/4463d8f0-59ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3ccd/live/9b58c0b0-64b1-11f1-8546-8f19e4fe30f4.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  ... and 2 more

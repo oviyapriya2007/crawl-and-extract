@@ -1,0 +1,94 @@
+URL        : https://www.bbc.com/portuguese/topics/c404v02qzzyt
+TITLE      : Esporte - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (333 words, 66 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Esporte
+Copa do Mundo 2026 – tabela completa
+Confira aqui o calendário de jogos do torneio, com resultados e classificação
+Clique aqui para ver a tabela
+Principais notícias
+De Pelé à 'Mão de Deus': a história do Azteca, o único estádio a sediar três Copas do Mundo
+Há 1 hora
+Com Anitta e Shakira, como serão as três cerimônias de abertura da Copa — e os detalhes dos jogos do maior Mundial da história
+10 junho 2026
+Substituições em 10 segundos e cartão vermelho por cobrir a boca em discussão: as novas regras da Copa do Mundo de 2026
+10 junho 2026
+Barrado nos EUA para a Copa, 'melhor árbitro da África' é recebido como herói na Somália
+10 junho 2026
+Sem seleção na Copa, chineses torcem por árbitro 'campeão de cartões vermelhos'
+10 junho 2026
+Brasil, Messi, Klose e mais: as seleções e jogadores que detêm recordes nas Copas do Mundo
+10 junho 2026
+O que a história revela sobre as seleções que já conquistaram a Copa do Mundo
+9 junho 2026
+Irã acusa EUA de suspenderem de última hora ingressos para torcedores do país na Copa do Mundo
+9 junho 2026
+Por que 'o melhor árbitro da África' foi barrado nos EUA e ficará fora da Copa do Mundo: 'Fui interrogado por 11 horas'
+9 junho 2026
+Vistos de última hora e mudança de centro de treinamento: a trajetória do Irã rumo à Copa do Mundo
+7 junho 2026
+Como a Copa do Mundo de futebol expõe a relação tensa entre seus três países-sede
+7 junho 2026
+Guia do Everest dado como morto conta como sobreviveu 6 dias sozinho na montanha: 'Quando o oxigênio acabou, eu não conseguia andar'
+6 junho 2026
+Página
+1
+de
+27
+1
+2
+3
+4
+5
+6
+7
+27
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58e3/live/7f98e990-617d-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ee3/live/19d6fc10-6410-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/179d/live/5435d1a0-6105-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/0122/live/e6201cd0-64d2-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d97c/live/67efab60-6026-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d833/live/17a247f0-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c1a4/live/0b69ad10-6575-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c404v02qzzyt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404v02qzzyt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Esporte]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c13f/live/e4085170-64b3-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c3c/live/7f657ff0-635e-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ef46/live/11506fd0-63e9-11f1-bb83-f9b0320ac35b.jpg.webp

@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/news/articles/c4g8y3nk75do
+TITLE      : Star Wars and Doctor Who fans land at Scarborough sci-fi festival
+SCRAPED    : 2026-06-11T15:17:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (213 words, 12 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Sci-fi fans bring the force to seaside town
+Characters from a galaxy far, far away have landed at a seaside resort for a sci-fi festival.
+Fans of Daleks, Stormtroopers, Time Lords and other extra-terrestrial entities from the world of film and TV, including Doctor Who and Star Wars, dropped into Scarborough Spa on Saturday for the town's 11th Sci-Fi Scarborough convention.
+Organisers said they expected up to 2,000 intergalactic enthusiasts to attend the event, which runs until 16:00 BST on Sunday.
+Founder Steve Dickinson said the festival was held "by fans for fans" and would feature appearances by comic book artists and actors including Paul McGann and Janet Fielding, as well as cosplay competitions, installations and live music.
+"There's a lot of Wookiees, Stormtroopers, Darth Vader, R2 units, Daleks, and Doctor Who's Davros," he said.
+The festival started in 2014 and has since grown with fans from across the country attending the event.
+"We work on this all year," said Dickinson.
+"It's a labour of love.
+"We just want to put on the best show for Scarborough."
+New for 2026 is an "evidence room" in which people can speak to paranormal experts and UFO investigators.
+Listen to highlights from North Yorkshire on BBC Sounds, catch up with the latest episode of Look North.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a83d/live/cd256430-3bc2-11f1-b265-67d4e128081a.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/32a9/live/5ac6fe70-6409-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fabd/live/d94518d0-3b51-11f1-8b14-37bab4d8a821.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a890/live/ff1d4200-6025-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/614e/live/fe532290-64b7-11f1-bedc-d9888df33c20.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/23a4/live/1e02e5f0-5f43-11f1-ae51-c396b5163a64.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d85c/live/1f260f10-c33e-11ed-a246-b5a47375e270.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/643b/live/74394d90-3bc3-11f1-b265-67d4e128081a.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

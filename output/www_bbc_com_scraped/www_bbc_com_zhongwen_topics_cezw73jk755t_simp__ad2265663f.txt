@@ -1,0 +1,131 @@
+URL        : https://www.bbc.com/zhongwen/topics/cezw73jk755t/simp
+TITLE      : 香港 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (109 words, 96 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+目前页面,
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+目前页面,
+香港
+台湾
+英国
+财经
+香港
+香港篮球教练体罚亲历者：“全部人都觉得不妥，但你又可以怎么样？”
+55 分钟前
+中国大陆“开户特种兵”涌入香港，资金外流之门为何收窄？
+2026年6月5日
+香港“在家分娩”父母跨国虐儿疑云：我们目前所知多少
+2026年6月4日
+中国“八九”民运37周年：在传承和记忆断层间挣扎的“六四二代”
+2026年6月4日
+日本飞驒山难幸存港人：如果再选一次，我会不去
+2026年5月29日
+黎家盈：首位香港太空人被寄望激发民族主义浪潮
+2026年5月25日
+特朗普时隔九年再度访华，中国年轻一代的“美国梦”在褪色吗？
+2026年5月14日
+7:55
+视频,
+特朗普访华焦点分析：美中希望从“习特会”赢得什么？
+, 节目全长 7,55
+2026年5月12日
+伦敦香港经贸办案：卫志梁、袁松彪为中国情报部门工作，违反英国国安法罪成
+2026年5月7日
+香港后国安法时代：当大学不再是“保护伞”，夹缝中的学生还能做什么？
+2026年5月5日
+8:51
+视频,
+香港大埔火灾幸存者重返家园告别：“我希望宏福苑居民可以一切安好”
+, 节目全长 8,51
+2026年4月28日
+“去看回我以前的家” 香港宏福苑首批回家执拾居民的追悼与道别
+2026年4月22日
+5:17
+视频,
+宏福苑居民灾后首度“回家”执拾 ：“每一位居民都不甘心”
+, 节目全长 5,17
+2026年4月21日
+香港歌手张敬轩任保安局导师并为过去言行道歉：为何引起公众两极反应
+2026年4月15日
+香港首个五年规划：北京下达KPI还是“责无旁贷”的社会主义融合？
+2026年4月15日
+宏福苑火灾首轮听证会复盘：重要证据浮出水面，幸存灾民为何开始有所期望
+2026年4月9日
+2:38
+视频,
+香港80年传统酱油工厂 都市开发中求生存
+, 节目全长 2,38
+2026年4月7日
+“香港故事”展馆重开：淡化港英历史不提“六四”，六年改造重树叙事
+2026年4月2日
+不想买还是买不起？——香港青年置业率持续下降
+2026年4月1日
+香港国安法新细则：“强制解锁”电子设备为何引起广泛关注
+2026年3月27日
+香港政府雇员袁松彪否认曾下令监视在英异见人士
+2026年3月24日
+澳门国安委法案：国安案可闭门审讯、律师须审查，学者忧未来被告“以一敌众”
+2026年3月20日
+香港宏福苑听证会：承建商坚持用非阻燃发泡胶封窗，大火前消防系统停运逾半年
+2026年3月20日
+宏福苑火灾：劳工处多次巡查未发现吸烟，棚网承建商被指大火后试图隐瞒
+2026年3月19日
+Page
+1
+的
+40
+1
+2
+3
+4
+5
+6
+7
+40
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/834d/live/de0b7b30-243f-11f1-88ea-318cfcdc9a5b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87ee/live/4c311d50-26fb-11f1-8882-999738731502.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9c1/live/321b5880-4a2e-11f1-91d3-69962f9a0625.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3d1/live/adb8a4e0-2349-11f1-aa71-85c576f31f99.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0abe/live/e3cb05c0-63c0-11f1-9ff9-5d58eb5d116f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d37f/live/b61c7650-5807-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bdee/live/8d3cbad0-4e00-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2462/live/1fe55320-4f40-11f1-b010-590460292038.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bed8/live/4904d310-5810-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f809/live/504f2720-2df8-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ecb7/live/45f609d0-3da0-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b466/live/330a1d70-21ee-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/40bd/live/1a087f50-28a7-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bae/live/1ac76100-3896-11f1-a836-373ce269a87a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2a6/live/ffbbcab0-326c-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8af/live/b1594680-38da-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0507/live/b3be40d0-3301-11f1-842e-a38cd647f96c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b2d/live/5aae9350-60ba-11f1-9b5a-5531746793c9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d5a/live/0cde9850-29b5-11f1-bd05-4d2c4ed50be6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.cezw73jk755t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acezw73jk755t]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E9%A6%99%E6%B8%AF]
+  ... and 5 more

@@ -1,0 +1,32 @@
+URL        : https://www.bbc.com/sport/football/videos/c9q2ldq4jn4o
+TITLE      : Gianni Infantino: BBC asks Fifa chief 'have you lost control?' - BBC Sport
+SCRAPED    : 2026-06-11T15:14:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (54 words, 3 lines)
+MEDIA      : 15 images
+────────────────────────────────────────────────────────────
+
+'Have you lost control?' - BBC sports editor asks Fifa chief Infantino
+BBC sports editor Dan Roan quizzes Fifa president Gianni Infantino on the eve of the World Cup, after he told journalists to "chill" and "relax" over visa and ticketing issues.
+READ MORE: US official claims banned referee had links with 'terror organisations'
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9e0c/live/6b0845a0-640e-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5893/live/494979a0-3594-11f1-9d5c-8ba507d7dbde.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e3f2/live/144e6ff0-641d-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1ddc/live/e5a77820-64d7-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0258/live/58e0e4a0-55f8-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b38b/live/23e20030-650d-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6857/live/f06b8110-6429-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e326/live/892b0c90-631c-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cea2/live/b41d2bf0-6320-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b364/live/269619c0-64b7-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ed2/live/9981af90-64d9-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fcb9/live/3af47e10-60fd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/43a4/live/8bfc4be0-6296-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9c90/live/0023c1d0-6321-11f1-8546-8f19e4fe30f4.jpg

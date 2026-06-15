@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/news/articles/ckg0zgj9vg2o
+TITLE      : Cambridge church to hold Doctor Who service and unveil Tardis
+SCRAPED    : 2026-06-11T15:17:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (267 words, 13 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Church to hold Doctor Who service and unveil Tardis
+A church is holding a Doctor Who-themed Sunday Service and officially unveiling a Tardis which it acquired.
+The replica box from the BBC science fiction series had been sitting by a farmer's field near Ipswich for some years before it was moved to a new home at the Zion Baptist Church in Cambridge.
+Reverend Jason de-Vaux, a fan of the series, said the Tardis would sit in the church's courtyard and would be officially unveiled on Sunday.
+He said the show had similar themes of regeneration seen in the Christian Bible, adding: "Jesus Christ himself was regenerated in the way he came alive again and in which way he saved mankind. Doctor Who saves mankind."
+The Tardis was offered for free if de-Vaux could renovate it.
+A transport firm - which was equally keen on the sci-fi genre - offered to transport it at no cost to the church.
+De-Vaux said the reaction to the church getting the Tardis had been "phenomenal" and had gained attention internationally.
+"I believe it's going to draw people to come to the church, not just because of their faith, which is obviously an awesome thing as we're a church, but for people to come and see something which is epic," he added.
+The event is expected to have special appearances from Daleks, Cybermen, and Weeping Angels.
+Peter Purves, who played the companion to the first Doctor, will officially unveil the box.
+Do you have a story suggestion for Cambridgeshire? Contact us below.
+Follow Cambridgeshire news on BBC Sounds, Facebook, Instagram and X.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/530b/live/0dcd77f0-34f4-11f1-955f-add91a6f90f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8c48/live/f2e17e50-64d2-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/32a9/live/5ac6fe70-6409-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/614e/live/fe532290-64b7-11f1-bedc-d9888df33c20.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/11ee/live/764aedc0-64bb-11f1-8f51-b550443b533b.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/267e/live/93c745d0-0050-11f1-a306-eb22ad67553c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4df5/live/ed3826c0-64be-11f1-8f51-b550443b533b.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

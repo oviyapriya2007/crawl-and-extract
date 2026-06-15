@@ -1,0 +1,167 @@
+URL        : https://www.bbc.com/somali/topics/c7pl4k5r9xxt
+TITLE      : Muuqaal - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (487 words, 133 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Bogga hadda,
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Bogga hadda,
+Muuqaal
+Muuqaal
+0:37
+Muuqaal,
+Ilhaan Cumar oo si qiiro leh uga hadashay dibadbaxyada ka socda Minneapolis
+, Muddada 0,37
+11 Jannaayo 2026
+1:31
+Muuqaal,
+Daawo: Waxa aad u baahan tahay in aad ka ogaato Shirka Kismaayo ka dhici doona
+, Muddada 1,31
+17 Disembar 2025
+0:47
+Muuqaal,
+Daawo: Wadaad Iiraani ah oo af Shiineys ku addimay oo baraha bulshada qabsaday
+, Muddada 0,47
+19 Nofembar 2025
+0:34
+Muuqaal,
+Daawo: Madaxweynaha Faransiiska ma xaaskiisaa dharbaaxday mise waa jaceyl uun?
+, Muddada 0,34
+27 Maajo 2025
+10:18
+Muuqaal,
+Daawo: Xaggee ku dambeeyey shirkii Puntland ay gogoshiisa dhigtay magaalada Garowe?
+, Muddada 10,18
+23 Maarso 2024
+Daawo: Heesta hadal haynta dhalisay ee Oomaar Barbar ee ku saabsan guurka Marooko iyo haweenka Soomaalida
+29 Jannaayo 2024
+2:44
+Muuqaal,
+Daawo: Sakiya Xuseen, gabadhii ugu horreysay oo Soomaali ah oo taliye hoggaan ka noqota booliiska Soomaaliya
+, Muddada 2,44
+20 Disembar 2023
+5:21
+Muuqaal,
+Sida wiilkan Soomaaliyeed u hirgeliyay adeeg mobile oo Af Soomaali iyo afaf kale lagu barto
+, Muddada 5,21
+20 Nofembar 2023
+1:42
+Muuqaal,
+Saameynta daadadkii ku soo rogmaday Gaalkacyo
+, Muddada 1,42
+7 Nofembar 2023
+Daawo: Sida ay daadadka u biyo-dhigeen magaalada Baydhabo
+6 Nofembar 2023
+2:53
+Muuqaal,
+Daawo: Weriyaha markuu warka soo tebiyo kaddib kaamirada gadaasheeda ku baroorta
+, Muddada 2,53
+31 Oktoobar 2023
+3:25
+Muuqaal,
+Wixii kala qabsaday Faarax Murtiile iyo carruurtii uu af-Soomaaliga barayey
+, Muddada 3,25
+26 Oktoobar 2023
+2:13
+Muuqaal,
+Arrinta ku saabsan Qur'aanka ee ay Xamaas u sheegeen haweeney Israa'iiliyad ah oo ay afduubteen
+, Muddada 2,13
+24 Oktoobar 2023
+1:49
+Muuqaal,
+Daawo masjidka ay Israa'iil duqeeyeen
+, Muddada 1,49
+22 Oktoobar 2023
+12:07
+Muuqaal,
+Daawo: Sida gabadhaan Soomaaliyeed uga badbaaday kansarka naasaha
+, Muddada 12,07
+19 Oktoobar 2023
+7:20
+Cod,
+Wixii kala qabsaday Caasho Geelle iyo aabaheed markii ay surwaal xiratay
+, Muddada 7,20
+19 Oktoobar 2023
+Daawo: Xal ma noqon karaa howlgal militari oo ay Israa'iil ku qaaddo Gaza?
+18 Oktoobar 2023
+0:49
+Muuqaal,
+Daawo: Baroordiiqa iyo aaska askarta Israa'iil looga dilay dagaalka
+, Muddada 0,49
+15 Oktoobar 2023
+3:36
+Muuqaal,
+Daawo: Sida ay u shaqeeyaan godadka dhulka hoostiisa ee ay Xamaas isticmaasho
+, Muddada 3,36
+14 Oktoobar 2023
+8:59
+Muuqaal,
+Daawo: Qasa waa magaalo nooce ah? weriyihii hore ee BBC-da oo aqoon u leh ayaa sharraxaya
+, Muddada 8,59
+10 Oktoobar 2023
+3:25
+Muuqaal,
+Daawo: "Waan diidnay in nala xidid siibo" dareenka dadka Gaza ee guryahooda la duqeeyay
+, Muddada 3,25
+9 Oktoobar 2023
+Daawo: Khasaare intee la ek ayaa gaaray Israa'iil iyo Xamaas?
+7 Oktoobar 2023
+15:25
+Muuqaal,
+Wareysi: Sababta guddoomiyehii 2 sano u kordhiyay dowladdiisa ku diidayo muddo kordhinta Laftagareen
+, Muddada 15,25
+6 Oktoobar 2023
+5:39
+Cod,
+Sakariye Xaaji: Markii ay gabadhiisu ku tiri 'Waan ku jeclahay'
+, Muddada 5,39
+5 Oktoobar 2023
+Bog
+1
+of
+2
+1
+2
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4912/live/9e0946a0-6daa-11ee-8139-61b1db4c8e2f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e75b/live/310ddda0-c53b-11f0-b288-51552c83ad58.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c7pl4k5r9xxt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac7pl4k5r9xxt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Muuqaal]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c57/live/0b4ebcf0-77f0-11ee-8139-61b1db4c8e2f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/574d/live/69e2b8d0-698f-11ee-909c-0f77bf1c60d8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d341/live/512219e0-6e5c-11ee-a503-4588075e3427.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d93/live/95bee3a0-6cc0-11ee-9c2a-f51231589004.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/177a/live/6f27a6d0-877f-11ee-913e-f1ed4de8fadb.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/103e/live/4834e6d0-6364-11ee-bb7a-113bf6c114bf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c711/live/fab82f20-73df-11ee-b315-7d1db3f558c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/307f/live/2c01a0d0-726d-11ee-a503-4588075e3427.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/110b/live/bb066440-70d4-11ee-b315-7d1db3f558c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/643b/live/04702bf0-eeca-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae0b/live/f9fefff0-3ab7-11f0-8947-7d6241f9fce9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/49a3/live/37d03040-698d-11ee-a305-894244efd71e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c093/live/e8972aa0-db46-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b2f/live/820142d0-698d-11ee-909c-0f77bf1c60d8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9ba/live/87ed5280-642c-11ee-9b1c-9162ae851d2f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/103e/live/72ac5a90-6cc1-11ee-9c2a-f51231589004.jpg.webp

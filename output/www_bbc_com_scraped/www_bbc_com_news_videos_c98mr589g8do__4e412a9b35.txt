@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/videos/c98mr589g8do
+TITLE      : Watch: Winner of €1m Picasso 'thought it was a scam'
+SCRAPED    : 2026-06-11T15:48:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (121 words, 6 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Winner of €1m Picasso 'thought it was a scam', organiser tells BBC
+The winner of a Pablo Picasso painting worth €1m (£870,000; $1.2m) thought he was being scammed when he heard the good news, a charity raffle organiser has told the BBC.
+Péri Cochin told Radio 4's Front Row that she had to show Ari Hodara the artwork he had won on a video call from Christie's auction house in Paris before he believed she was telling the truth.
+The raffle sold more than 120,000 tickets at €100 each to entrants around the world, raising €11m (£10m; $13m) for Alzheimer's research.
+She says Hodara is still deciding whether he will keep or sell his grand prize.
+Video edited by Ian Aikman.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/951d/live/0b246cb0-4576-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cf60/live/c99ee5b0-ad9d-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e41a/live/0c7a2cc0-4536-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dda6/live/872407f0-55f5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4516/live/d1c1d450-ada7-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/88a9/live/e0f2fa10-ae67-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/68a5/live/8a197b00-5354-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8a33/live/f493da20-3fef-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8e2d/live/a8fc6bd0-ba8f-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/15a2/live/656b91c0-f2bb-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ba9/live/21274a60-434a-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cbd2/live/aa50bb20-0905-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3989/live/32eaf550-5536-11f1-a125-a1007a98f90d.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

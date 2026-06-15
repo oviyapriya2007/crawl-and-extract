@@ -1,0 +1,49 @@
+URL        : https://www.bbc.com/news/articles/c9wezlrle75o
+TITLE      : Ministers braced for private texts and WhatsApps in Mandelson file release
+SCRAPED    : 2026-06-11T14:59:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (878 words, 30 lines)
+MEDIA      : 2 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Ministers braced for private texts and WhatsApps in Mandelson file release
+The appointment of Peter Mandelson as the UK's ambassador to Washington is like a bad news boomerang for the government.
+Over and over again the prime minister's most consequential judgement in office circles back into ministers' airspace – and today it will do with gusto.
+It will be "another one of those weeks" one senior figure said, wearily.
+The scale of what is to come will be quite something: the largest government publication ever put before the Commons, and therefore us, other than the Chilcot Inquiry into the Iraq War – and that was a 12 volume, 2.6 million word affair.
+It won't be on that scale, but it will run to over 1,000 pages. The first tranche, back in March, amounted to 147 pages.
+Printed and bound, the publication will be made up of three volumes. More than 160 of the pages are made up of Lord Mandelson's text messages and WhatsApps.
+Downing Street has said it will be released at around 14:30 on the government website, and there will be a statement in Parliament from Darren Jones, the Chief Secretary to the PM after that.
+The bundle will include a substantial explanation from the government of how much effort it took for officials to collate all the information Parliament required the government to release, describing it as thousands of hours of work from officials.
+The PM's official spokesman said that "every government department" was involved in meeting the terms of the humble address - ie the demand from Parliament to see documents related to Lord Mandelson's appointment and time as ambassador to Washington.
+The spokesman added that this was "the largest ever response" to this type of demand, which would provide "unprecedented" government transparency, and he said there will be a clear explanation of how documents were gathered and any redactions made.
+In big picture terms, the documents will offer a fascinating internal insight, at scale, into how government works: the private interactions, information flows and disagreements.
+Those with an understanding of how the embassy in Washington works describe it as being almost like a government department itself in size – and, crucially, with connections to so many aspects of the Whitehall government machine, given the importance of the UK-US relationship. This is particularly true on military and intelligence matters, much of which will likely be redacted from this document drop on national security grounds.
+But what could it tell us about arguments relating to defence spending, or the row about the Chagos Islands for instance?
+Folk in government are braced for the inevitable awkwardness of exchanges that they had assumed at the time would be forever private being catapulted into the light of day. Many of the messages are expected to reflect the reality that, at the time, Lord Mandelson was seen as one of the most influential powerbrokers in the Labour Party.
+"Excruciating", "sycophantic" and "cringeworthy" are the words being used to describe some of them. Let's see.
+The very human tone and tenor of messages – particularly on WhatsApp where text is so often a substitute for in the moment verbal conversation – is likely to stand out.
+We understand a good number of cabinet ministers were lavish in their praise of Lord Mandelson immediately after he was sacked. Could there be some comparing and contrasting to be done between those messages, if they are in this tranche, and what any of those ministers have said publicly about him since? And what about criticisms made of the prime minister?
+We are not expecting to see the vetting file compiled prior to the decision to send Lord Mandelson to Washington.
+The Guardian has reported that the former ambassador's associations with senior figures in China, Russia and Israel were among the concerns raised by the vetting agency.
+In April, Sir Olly Robbins, the former head of the Foreign Office, told MPs that he granted Lord Mandelson security clearance to take up his post as ambassador having put "mitigations" in place.
+But it is not expected that today's documents will include any record of any measures taken to mitigate any security concerns.
+The BBC understands Lord Mandelson doesn't believe there were any security concerns, wasn't asked to do anything to deal with any and there has been a muddling of key details relating to these claims.
+There were separate concerns raised in the process about potential commercial conflicts of interest arising because of clients of Lord Mandelson's now defunct consulting firm Global Counsel.
+These were dealt with by the deputy head of mission in the embassy overseeing any dealings with these companies, we are told.
+Asked about disappearing messages in Whats App chats, the prime minister's spokesman said there is a review of corporate communications channels.
+By the end of today, from Downing Street's perspective, could they be through the worst of all this?
+Yes, probably – but it won't be entirely over.
+The police investigation into Lord Mandelson continues. He has repeatedly let it be known that he believes he has not acted criminally, did not act for personal gain and is cooperating with the police.
+Sign up for our Politics Essential newsletter to keep up with the inner workings of Westminster and beyond.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4414/live/e99e17a0-5d8d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c9f/live/d67d32f0-6b8f-11f0-af20-030418be2ca5.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

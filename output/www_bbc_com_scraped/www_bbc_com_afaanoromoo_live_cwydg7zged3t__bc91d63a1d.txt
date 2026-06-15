@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/afaanoromoo/live/cwydg7zged3t
+TITLE      : Ameerikaa fi Iraan haleellaa walirratti eegalan guyyaa lammaffaaf itti fufan - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (133 words, 11 lines)
+MEDIA      : 4 images
+────────────────────────────────────────────────────────────
+
+US fi Iraan guyyaa lammaffaaf wal haleeluu itti fufan
+Biyyoonni lameen Ebla 8, 2026 dhukaasa dhaabuurratti waliigalanis ergasii darbanii darbanii wal qoccolloo fi walitti dhukaasaa turaniiru.
+Garuu guyyoota lamaan kana kallattiin haleellaa walirratti bananii jiru.
+Amma Baha Giduugaleessaa keessatti waraanni US fi Iraan deebi'eera.
+Ajaji Giddugalaa US (Centcom) kibba Iraanitti buufata waraanaa, basaasaa fi raadaarii irratti xiyyeeffachuun haleellaa haaloo ba'uu raawwachuu ibse.
+Haleellaan kun erga Pirezidant Doonaald Tiraamp ''haleellaa hamaa'' Iraan irratti raawwachuuf dhaadatee mudate.
+Tiraamp yoo Iraan waliigaltee hin mallatteessine haleellaa hamaan akka ishee eeggatu ibsee ture.
+Iraan haaloo ba'uuf qabeenya US Baha Giddugaleessaa keessaa qabdurratti haleellaa raawwatteetti.
+Akka ibsa Eegdota Warraaqsa Islaamaa biyyattiitti buufataaleen waraanaa US kanneen Bahreen, Kuweet, Jordaan keessa jiran haleelamaniiru.
+Akkasumas Ulaa Hormuuz irratti taankariiwwan boba'aa lama rukutuu ibseera.
+Kunis erga mootummaan Iraan Ulaa Hormuuz guutummaatti cufuu ibseeti.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/7f90/live/cd855620-6551-11f1-9f23-df180e53bbc9.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=live_coverage.cwydg7zged3t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acwydg7zged3t]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[live-coverage]&amp;x8=[simorgh-nojs]&amp;x9=[Ameerikaa%2520fi%2520Iraan%2520haleellaa%2520walirratti%2520eegalan%2520guyyaa%2520lammaffaaf%2520itti%2520fufan]&amp;x11=[2026-06-11T04%3A46%3A00.000Z]&amp;x12=[2026-06-11T05%3A54%3A20.000Z]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/4f30b2e1-5a6f-4776-9234-3f983abefd36.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/6/11/d3ce0f5d-6600-4c2d-88e3-da3c121b7b67.jpg.webp

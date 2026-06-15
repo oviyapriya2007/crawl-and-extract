@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0nr5cpn/watch
+TITLE      : US inflation rises to its highest in three years
+SCRAPED    : 2026-06-11T15:33:02
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (110 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+US inflation rises to its highest in three years
+The latest CPI figures show prices rose by 4.2 percent last month, their highest level in three years. This has sent US stocks lower as they digest the data. Julian Koski, Chief Investment Officer at New Age Alpha, explains market sentiment amid rising inflation.
+Elsewhere, the US and Iran have exchanged strikes, with both sides threatening further action. Investors do not appear too concerned about the latest developments, with oil prices remaining steady. Wall Street is, however, eagerly anticipating the biggest IPO in history, as SpaceX prepares to list on the Nasdaq on Friday, with reports claiming it is massively oversubscribed.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np1tq9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlxknm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njmzn7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhk5rq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl0pfx.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnc9rc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nklxyd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfb2v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnj3p0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nj93z6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkt01c.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

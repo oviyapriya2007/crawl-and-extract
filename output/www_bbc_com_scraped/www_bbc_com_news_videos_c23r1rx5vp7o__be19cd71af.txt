@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/c23r1rx5vp7o
+TITLE      : Spain train crash survivors describe 'absolutely terrifying' scene
+SCRAPED    : 2026-06-11T15:48:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (81 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Spain train crash survivors describe 'absolutely terrifying' scene
+Passengers caught up in a deadly train crash in Adamuz have described the moment a Madrid-bound train derailed and crossed over to neighbouring tracks, colliding with an oncoming train.
+Survivors told of people and their belongings being "scattered" around the carriage, and described an "absolutely terrifying" scene.
+At least 39 people were killed in the high-speed crash at 19:45 local time (18:45 GMT) on Sunday, about an hour after the train left Málaga.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3989/live/32eaf550-5536-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d16d/live/9cfa9420-591c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/340e/live/97db3510-4a0a-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/93c7/live/518747a0-244c-11f0-8c66-ebf25fc2cfef.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d0b/live/c9366980-4b96-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9db9/live/dca5b460-6386-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b689/live/322e8450-7725-11f0-8071-1788c7e8ae0e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f65/live/e04aa9a0-5aa1-11f1-9626-f75d5d5577d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac86/live/ffe40420-24d6-11f0-8f57-b7237f6a66e6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d0c2/live/32b42c90-f4fc-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f0c/live/6c3abf20-521b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d3d6/live/29f9c250-2490-11f0-8c66-ebf25fc2cfef.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/800e/live/a5f44ed0-5193-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8555/live/bba59380-5d30-11f1-89a3-d1f559421220.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

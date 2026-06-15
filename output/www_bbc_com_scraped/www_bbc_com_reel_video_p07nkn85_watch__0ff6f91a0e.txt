@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p07nkn85/watch
+TITLE      : How paper is making a comeback
+SCRAPED    : 2026-06-11T15:18:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (58 words, 3 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+How paper is making a comeback
+As the world goes digital, paper might seem increasingly obsolete – but it is anything but.
+Made On Earth – a new series by BBC Future and BBC World News – looks into the everyday items that have shaped global trade routes and left a lasting imprint in cultures around the world.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06d1m80.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06v8p6b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hdsr71.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07cvkpg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08zg8xh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06pjdbx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06473d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k7w1d4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p07cvgt2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  ... and 15 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

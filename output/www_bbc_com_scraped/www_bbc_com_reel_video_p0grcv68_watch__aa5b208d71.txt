@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/reel/video/p0grcv68/watch
+TITLE      : How to live a zero-waste life in a wasteful world
+SCRAPED    : 2026-06-11T14:51:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (77 words, 4 lines)
+MEDIA      : 29 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+How to live a zero-waste life in a wasteful world
+As the planet faces the pressing challenge of global warming, the concept of zero-waste living has gained significant traction among both businesses and individuals striving to mitigate climate change. This approach emphasises the optimisation of resources to minimise environmental impact. Katerina Bogatireva, the visionary behind New York City's pioneering zero-waste grocery store, offers valuable insights into this transformative lifestyle.
+Video by Alexander Trowbridge
+Executive Producer: Natalia Guerrero
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p09tpvdr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dwxswx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gcbn4w.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gl155w.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hxy2c1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kyzgcp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0frjj4d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  ... and 9 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

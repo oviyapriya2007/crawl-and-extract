@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/programmes/p0206znc
+TITLE      : BBC World Service - The Documentary, D-Day Dames, D-Day Dames
+SCRAPED    : 2026-06-11T15:00:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (293 words, 10 lines)
+MEDIA      : 4 images
+────────────────────────────────────────────────────────────
+
+D-Day Dames
+The American women reporters - such as Martha Gellhorn, Helen Kirkpatrick and Lee Miller - who were determined to cover World War Two
+In spring 1944 American women war correspondents gathered in London in anticipation of the D-Day invasion. Women were not allowed to report from the front line, although that did not stop Martha Gellhorn. She returned to London as her marriage to Ernest Hemingway was ending - he had met his next wife, also a war correspondent - in the Dorchester hotel in London as he waited for the invasion to take place. But it was Gellhorn, who hid on a hospital ship across the channel, who went ashore and wrote a dramatic account of it – she was subsequently disciplined by the authorities as she had no accreditation.
+Other women, such as Helen Kirkpatrick witnessed Eisenhower's return from the front as she reported from D-Day headquarters. After D-Day itself, women reporters gradually started going to Normandy, such as Lee Miller, who filed dramatic photo-journalism accounts for British Vogue from a field hospital and then found herself on the frontlines of the siege of St Malo. The women followed the troops across Europe, arriving in Paris for its liberation in August. It was a key moment in the history of women war correspondents.
+Lyse Doucet recounts their stories with archive audio, readings from their articles and letters, interviews with relatives and their biographers. She explains how the work of women war correspondents has changed since then.
+(Photo: Mary Welsh, Dixie Tighe, Kathleen Harriman, Helen Kirkpatrick, Lee Miller, and Tania Long, Credit: Lee Miller Archives)
+Last on
+Broadcasts
+- Sat 7 Jun 2014 00:36 Local timeBBC World Service Online
+- Sat 7 Jun 2014 21:36 Local timeBBC World Service Online
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://programmes.files.bbci.co.uk/programmes-frontend/images/logos/svg/bbc_world_service/service-232dde8eca.svg
+  https://ichef.bbci.co.uk/images/ic/640x360/p020h34c.jpg
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cs_ucfr=0&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=episode::unknown&x1=[urn:bbc:pips:p0206znc]&x2=[responsive]&x3=[bbc_website]&x4=[en]&x7=[episode]&x8=[reverb-3.12.0-nojs]&x11=[ws_programmes]&x12=[WORLD_SERVICE_ENGLISH]

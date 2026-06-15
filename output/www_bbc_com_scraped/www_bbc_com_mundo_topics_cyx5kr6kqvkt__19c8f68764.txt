@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/cyx5kr6kqvkt
+TITLE      : Aviación - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (587 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Aviación
+El piloto de Air Canada que voló durante 17 años sin la licencia adecuada
+9 junio 2026
+La preocupante guerra invisible del GPS que está alterando el transporte aéreo
+29 mayo 2026
+"Nervios de acero": Tammie Jo Shults, la piloto de combate que salvó la vida de 148 pasajeros
+23 mayo 2026
+Qué cargos presentó EE.UU. contra Raúl Castro por el derribo de dos avionetas en 1996
+20 mayo 2026
+El derribo de dos avionetas de Hermanos al Rescate por el que EE.UU. acusa de asesinato a Raúl Castro 30 años después
+20 mayo 2026
+"Un verdadero milagro": rescatan a 11 personas con vida después de que su avión se estrellara en el Atlántico
+15 mayo 2026
+Por qué el combustible para aviones es especialmente vulnerable a la guerra en Irán (y cómo puede afectar a nuestras vacaciones)
+5 mayo 2026
+El repentino fin de Spirit, la "revolucionaria" aerolínea que popularizó el modelo de bajo costo en EE.UU.
+4 mayo 2026
+La inusual medida de Ámsterdam de prohibir la publicidad de carne en sus calles
+4 mayo 2026
+Cómo es el mejor aeropuerto del mundo (y cuál es el secreto para que sea un paraíso para los viajeros)
+25 abril 2026
+Lufthansa cancela 20.000 vuelos previstos para los próximos meses ante el alza de los precios del combustible
+22 abril 2026
+"A Europa le queda combustible de aviación para unas 6 semanas": cómo la guerra en Irán está poniendo en riesgo el suministro de gasolina para aviones
+16 abril 2026
+Por qué cada vez más turistas evitan viajar a EE.UU.
+15 abril 2026
+España cierra su espacio aéreo a los aviones de EE.UU. que participan en la guerra de Irán
+30 marzo 2026
+"Salieron dos muchachos echando sangre. Prendí la moto y les dije: yo los saco de aquí": el carnicero que rescató a soldados heridos en el accidente de avión en Colombia
+25 marzo 2026
+Qué se sabe del accidente de un avión militar que dejó al menos 69 muertos en el sur de Colombia
+24 marzo 2026
+Al menos 69 muertos tras estrellarse un avión de la Fuerza Aérea Colombiana con 126 personas a bordo en el sur del país
+24 marzo 2026
+Por qué hay caos en los aeropuertos de EE.UU. (y la polémica decisión de Trump de enviar a los agentes migratorios de ICE)
+22 marzo 2026
+Cómo la guerra de Irán rompió el espejismo de seguridad en lugares del Golfo como Dubái y Qatar (y las millonarias pérdidas que conlleva)
+19 marzo 2026
+El conflicto en Medio Oriente causa el peor caos aéreo global desde la pandemia de Covid
+3 marzo 2026
+Las aerolíneas de Canadá y Rusia dejan de volar a Cuba por la falta de combustible y sumen en un abismo a la industria turística de la isla
+11 febrero 2026
+EE.UU. reabre el espacio aéreo de la frontera de Texas con México tras "la incursión de un dron del narco"
+11 febrero 2026
+Trump anuncia la reanudación de los vuelos comerciales entre EE.UU. y Venezuela 6 años después de que se suspendieran
+29 enero 2026
+Mueren un congresista y otras 14 personas tras estrellarse un avión en el noreste de Colombia
+29 enero 2026
+Página
+1
+de
+12
+1
+2
+3
+4
+5
+6
+7
+12
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5ed/live/72556ce0-0782-11f1-b2b9-0593a020cf50.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7627/live/6fdf46e0-27ba-11f1-a99f-3d93ae42327b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cyx5kr6kqvkt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acyx5kr6kqvkt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Aviaci%C3%B3n]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a590/live/83121030-4fb5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cdc2/live/68b9d7d0-22de-11f1-9c64-25f36d76b36f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a516/live/5f6b8700-2c34-11f1-b8c9-f5058c0aec9a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21a0/live/f7f45200-fd3a-11f0-85f9-892da4472ee9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f7d/live/eb697100-3efd-11f1-af30-35b7ea1ea972.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8f0b/live/75b71d60-5aa3-11f1-85f8-45bcbbbef007.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71a0/live/a8681300-075a-11f1-925d-919faf925e25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3558/live/891ff9e0-26e0-11f1-908d-0f187797fc2f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02d1/live/87342500-38df-11f1-873f-c76196ac5460.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86e2/live/58e14400-263b-11f1-ab49-d33bf9f59256.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/340f/live/f644c030-47cb-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/404b/live/c104abe0-486d-11f1-ba51-89e146a2916a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/07db/live/eaeb6b30-39ca-11f1-8e60-cba08815e4da.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0456/live/9f64c560-37f6-11f1-a445-59df4d41808f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cf7/live/792ac4c0-fd37-11f0-85f9-892da4472ee9.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e298/live/63872c10-3e43-11f1-bd52-e755d604ece4.jpg.webp
+  ... and 5 more

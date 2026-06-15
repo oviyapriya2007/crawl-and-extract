@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/somali/topics/c1gdqgg4gjyt
+TITLE      : Islaam - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (384 words, 85 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Islaam
+Ayaan Xirsi Cali: Sheekada haweenay 'muran badan' ka taagan yahay oo Soomaaliya ka carartay, kadibna Yurub ilaa Maraykanka
+5 Juunyo 2026
+Muxuu Ruto maanta ka yiri dugsiyada quraanka lagu barto?
+1 Juunyo 2026
+Shiicada oo si adag u dhaliishay Taliban: "Cadaadiska hanalaga joojiyo"
+30 Maajo 2026
+Dhawr arrimood oo kaa xumayn kara hilibka ciiddul adxaha
+27 Maajo 2026
+Xoolaha la qalo Udxiyada: Waa maxay nooca iyo shuruudaha, sideese ugu wanaagsan ee loo dooran karaa
+24 Maajo 2026
+Maxaan ka ognahay wadooyinkii taariikhiga ahaa ee Soomaaliya ka mid ahayd ee loo mari jiray xajka
+24 Maajo 2026
+Dil toogasho oo ka dhacay masjid ku yaalla San Diego Maraykanka
+19 Maajo 2026
+Sacuudiga oo war kasoo saaray Ciidda Carafo
+18 Maajo 2026
+Yaa dhisay Kacbada? Goorma ayaana la dhisay?
+16 Maajo 2026
+Sacuudiga oo adeegyo casri ah kusoo kordhiyay Xajka sanadkan
+5 Maajo 2026
+Sacuudiga oo soo saaray shuruuc cusub oo Xajka ah
+2 Maajo 2026
+Maxay tahay sababta adiga oo jimicsi samaynaya haddana uusan jirkaaga isu beddelin?
+15 Abriil 2026
+Xanuunka la yaabka leh ee ka dhigaya aabbeyaasha inay dareemaan sidii iyagoo uur leh
+14 Abriil 2026
+Iyadoo Islaam nacaybku sii kordhayo, Muslimiinta Australia ayaa u dabaal-degay Ciidda
+21 Maarso 2026
+Iiraan iyo dalal kale oo berri laga ciidayo
+20 Maarso 2026
+4:55
+Cod,
+Sidee ayuu dagaalka Bariga Dhexe u saameeyay dabaal-degga Ciidda?
+, Muddada 4,55
+20 Maarso 2026
+Maxaa la sameeyaa marka maalinta Jimcaha iyo Ciidda isku soo aadaan?
+20 Maarso 2026
+Toban waxyaabood oo Muslimiintu laga doonayo inay sameeyaan Ciidul-Fitriga
+19 Maarso 2026
+Muhiimadda habeenka 29-aad ee Ramadaan
+18 Maarso 2026
+Maxaad kala socotaa Sannadkii Ramadaan "28" maalmood la Soomay?
+17 Maarso 2026
+'Laylatul Qadriga waxaan u malayn jiray qof nool oo habeenkii socda oo sita kiish lacag ah'
+12 Maarso 2026
+Khaladaadka la sameeyo tobanka dambe ee Ramadaan ee aad ka fiirsan karto
+11 Maarso 2026
+Waa maxay farqiga u dhexeeya Sunniga iyo Shiicada ee asalka u ah khilaafaadka Bariga Dhexe?
+10 Maarso 2026
+Taariikhda faynuusta Ramadaanka laga soo bilaabo waqtigii Faatimiyiinta
+9 Maarso 2026
+Bog
+1
+of
+12
+1
+2
+3
+4
+5
+6
+7
+12
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d7d/live/817f6d40-6053-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c231/live/97b7afb0-1de5-11f1-80e7-01183ab8e09f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/34ca/live/6d4caa00-2268-11f1-a79a-77e93010d956.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c1gdqgg4gjyt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1gdqgg4gjyt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Islaam]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3819/live/6f2e1dd0-2421-11f1-a488-f584f77eedfe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba26/live/66f4fe30-240e-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c2b/live/ea139510-5271-11f1-bf41-2f8d2a686713.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8aa/live/c51fe580-18c2-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3234/live/805e0a80-5328-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d2bf/live/242edbb0-56eb-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7631/live/eb73ecf0-37d9-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3746/live/2188ba50-503a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4039/live/9f81f350-240b-11f1-8fe6-c5696d01f03e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd8c/live/c2caa990-23f4-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d943/live/b68fbcc0-235d-11f1-98fa-b5876dad4fdf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f24/live/ab336b10-5be8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e79/live/0ef6dce0-1b02-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d5c/live/b61daab0-2194-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c6f/live/aef2a2b0-3759-11f1-a6a0-913b15480fa1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/add3/live/e91bfa00-460d-11f1-bb43-9bd603ff2e0c.jpg.webp
+  ... and 5 more

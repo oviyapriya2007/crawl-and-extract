@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/in-history
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:28:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (349 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+In History23 hrs agoThe woman who hid on a ship to report on D-DayUS journalist Martha Gellhorn tricked officers so that she could write firsthand dispatches from Normandy in June 1944. In 1991, she told the BBC about her daring subterfuge.23 hrs ago25 May 2026The Watergate whistleblower who was ridiculedMartha Mitchell was a flamboyant Washington socialite whose husband was embroiled in the Watergate scandal. Her shocking claims of a "dirty business" were dismissed as delusional.25 May 202620 May 2026The story behind the first British person in spaceIt's 35 years since Helen Sharman boarded a space capsule heading into orbit, all thanks to a job ad that she had stumbled upon.20 May 202611 May 2026The divine visions predicting the fall of the USSRIn May 1917, three Portuguese children declared that they had seen an apparition of the Virgin Mary in a meadow. In 1992, a witness told the BBC about the "miracles".11 May 20264 May 2026Queen Elizabeth II's secret night out on VE DayVE Day on 8 May 1945 marked the end of World War Two in Europe. Forty years later, the Queen told the BBC how she slipped out of Buckingham Palace to join the joyous crowds.4 May 202627 Apr 2026The English heiress who stole art for the IRARose Dugdale rejected her privileged background and joined the IRA. In April 1974, reported the BBC, she took part in "one of the largest art heists in history".27 Apr 202620 Apr 2026The US public's frenzy over Jackie O's possessionsIn April 1996, two years after Jacqueline Kennedy Onassis's death, fans could bid on everything from her school textbook to her diamond engagement ring. The BBC was at the auction.20 Apr 202613 Apr 2026The 'bizarre' story of the world's first LSD tripDr Albert Hofmann accidentally discovered the hallucinatory effects of LSD in April 1943. In 1986, he told the BBC about a "terrifying" bicycle ride home from the laboratory.13 Apr 20266 Apr 2026The scientist who developed the polio vaccineOn 12 April 1955, Dr Jonas Salk announced that his vaccine was safe and effective – but he refused to profit from it.6 Apr 202612345...11
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhrsy9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlxq9k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nms3j4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ng33c9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvr4k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk5hgk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nb1cxv.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nf1j7w.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ncq32q.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

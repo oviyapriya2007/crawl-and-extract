@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/somali/topics/c1gdqg83x63t
+TITLE      : Teknoloji - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:07
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (442 words, 81 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Teknoloji
+Haweeneey ninkeeda oo macmal ah aas u sameysay
+30 Maajo 2026
+Shirkada sameeya baabuurta dunida oo la daaladhacaya in ay Shiinaha la tartamaan
+28 Maajo 2026
+NASA oo daaha ka qaadday talaabooyinka xiga ee ay saldhig kaga dhisayso oogada dayaxa
+27 Maajo 2026
+Haddaad jeceshahay telefoonka Apple halkan ka ogow dhammaan jawaabaha su'aalaha aad isweydiineyso
+27 Maajo 2026
+Sidee noo basaasaan gawaarida aan wadanno?
+23 Maajo 2026
+Netflix oo lagu dacwaynayo in xogta caruurta iyo macaamiisha kalaba ay basaasto
+13 Maajo 2026
+Sida qorshaha cusub ee Instgram uu fariimahaaga uga dhigi doono kuwo aan xafidnayn
+8 Maajo 2026
+Xubin hore uga tirsaneyd guddiga maamulka OpenAI oo sheegtay in Elon Musk uu u soo bandhigay inuu ugu deeqo shahwo
+7 Maajo 2026
+Shirkadda Apple oo $250 milyan oo doolar siinaysa dadkii iibsaday taleefanadeeda ee la qalday
+6 Maajo 2026
+Shaqaale sheegay in ay arkeen isticmalayaasha ookiyaalaha Meta oo galmo samaynaya iyo shirkadda oo muran ka dhexeeyo
+30 Abriil 2026
+Mala aamni karaa talooyinka caafimaad ee uu bixiyo AI?
+21 Abriil 2026
+Cabsi laga qabo in hub halis ah lagu sameeyo garaadka macmalka iyo shirkad shaqaalaysiinaysa khabiir arrimaha hubka ah
+21 Maarso 2026
+Sidee ayaad xogtaad ugu aammin kartaa taleefanka cusub ee Samsung S26?
+27 Febraayo 2026
+Maxay tahay magaalada Elon Musk ee 'iskeed isku maamusha', taas oo uu qorsheynayo in uu ka dhiso dayaxa?
+23 Febraayo 2026
+Sidee ku ogaan kartaa muuqaallada lagu sameeyo garaadka macmalka ah?
+29 Jannaayo 2026
+Meta oo si tijaabo ah lacag ugu soo rogaysa qaar ka mid ah adeegyada Facebook, Instagram iyo WhatsApp
+27 Jannaayo 2026
+Ninka ugu Taajirsan caalamka oo taariikh cusub dhigay
+16 Disembar 2025
+Masar oo samaysatay diyaarad nooca isqarxiya ah iyo hadal heyn wayn oo ka dhalatay
+5 Disembar 2025
+Barnaamijyada Moobilka (Apps) awood ma u leeyihiin inay xadaan xogtaada khaaska ah? Sidee isu ilaalin kartaa?
+4 Disembar 2025
+Dhaqan laga yaabo inaad leedahay oo oo burburin kara xiriirkaaga. Qaabkan ayaad isaga joojin kartaa
+18 Nofembar 2025
+'AI ayaa wiilkayga ku dhiirrigeliyay in uu isdilo'
+11 Nofembar 2025
+"Waxaan daawaday teleefankii la iga xaday oo ka sii dhaqaaqay London, Dubai ilaa Shiinaha uu gaaro."
+28 Oktoobar 2025
+Cabsida laga qabo garaadka macmalka (AI) ee caqliga badan oo cirka isku shareertay ayadoo lagu baaqayo in la joojiyo
+22 Oktoobar 2025
+Nin ku qasbanaaday in uu saacaddiisa qaaliga ah ku beddesho sanbuus iyo hadal heyn ka dhalatay
+22 Oktoobar 2025
+Bog
+1
+of
+7
+1
+2
+3
+4
+5
+6
+7
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d6d/live/64981a40-5515-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f84/live/6d911f00-d0c4-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/95e3/live/2dfa9ad0-496c-11f1-8ac1-2336fddb3c06.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b8a7/live/ae66b720-4de6-11f1-9cc8-93479330ab4b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97ff/live/13771cf0-fb89-11f0-a47f-d352a7d9988a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/794e/live/80431b70-d0f2-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e04/live/a0e9d8c0-494f-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9769/live/4ab29da0-1305-11f1-bf20-f10c8e9eb926.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/42cd/live/06b29cc0-215d-11f1-b539-43e5d7f861d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c73/live/3f32dc60-58ec-11f1-8409-e1d7d8df4ed8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3363/live/7ea9eb60-4ae4-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5e8/live/a2281f50-3d81-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbcd/live/93df4d00-3a6c-11f1-9368-ddaac8cf7f1d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be72/live/98fd6670-af55-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f31/live/d10f9660-5a71-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d45d/live/e0493b50-44ae-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8475/live/b43f6670-acb4-11f0-af7b-5538c4094a64.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/785c/live/e03541a0-c45b-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b59/live/b91ecc00-416d-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71bc/live/a223ea00-fcdd-11f0-a8b8-bdd2c5f9bcad.jpg.webp
+  ... and 5 more

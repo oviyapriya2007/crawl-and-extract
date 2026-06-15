@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/somali/hayadeed-37098082
+TITLE      : Nidaamka Sir dhowrka - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (573 words, 12 lines)
+MEDIA      : 15 images
+────────────────────────────────────────────────────────────
+
+Nidaamka Sir dhowrka
+BBC waxaa ka go'an ilaalinta xogtaada gaarka ah iyo tan qoyskaagaba marka aad isticmaalaysaan adeegyada BBC. Si aad u hesho adeegyada kala duwan ee BBC oo buuxa, waxaa mararka qaar loo baahan yahay in la uruuriyo wararkaaga.
+Mar walba oo aad soo gudbiso wararkaas, waxaa sharcigu na farayaa in warkaaga aan u adeegsanno si waafaqsan dhamaan sharciyada UK ee ku saabsan ilaalinta wararka gaarka ah, kuwaas oo uu ku jiro sharciga ilaalinta xogta ee soo baxay 1998.
+Boggaga internetka waxay wataan tilmaamo kugu sii xirayo boggag kale oo qayb sadexaad ah. BBC mas'uul kama aha waxa ku qoran boggaga aan BBC ahayn, isticmaalkaaga boggagaas qatarta ka iman karta mas'uul kama ihin.
+Marka aad gasho si aad uga qaybqaadato ama si aad u hesho mid ka mid ah adeegyada boggaga kale BBC sida wargaysyada, tartamada, wada sheekaysiga tooska ah iyo guddiyada fariimaha, waxaa dhici karta in aad ku waydiinno warar gaar ah oo kugu saabsan. Waxaa ku jira kara magacaaga, cinwaanka emailkaaga, cinwaankaaga boostada, telephone ama telefoonka gacanta ama taariikhda dhalashada.
+Hadii aad galiso faahfaahintaas meelaha lagaa dalbo, waxaad BBC u ogolaanaysaa iyo adeegyadeeda cidda gudbisa in ay kuu soo gudbiyaan adeegyada aad doorato.
+BBC waxay kaloo adeegsataa aqbaar kaydiyayaasha (Cookies). Cookie waa qayb yar oo kaydisa wararka ku soo saabsan xulashadaada boggaga, ogolaanaysana in boggaga ay u qaabayso si ku haboon danayntada. Waad ku hagaajin kartaa internet-kaagu in uu aqbalo dhamaan aqbaar kaydiyayaasha, si aad ugu wargaliso marka aqbaar kaydiye la samaynayo ama in aadan heli wax aqbaar kaydiye ah (Cookies).
+Si la mid ah, waxaan uruurinaa cinwaanada IP (Cinwaanka IP waa nambar si gaar ah loogu garan karo computer kasta ama qalab kale ee internet-ka loo adeegsado. Waxaan adeegsanaa barnaamijka lafaguridda si uu u eego cinwaanada IP iyo aqbaar kaydiyayaasha, iyadoo ujeedadu tahay in la horumariyo khibradaada adeegsiga. Waxaa kaloo aan u isticmaalaynaa cinwaanka IP si aan u go'aansanno in aad ka soo galayso adeegyada BBC meel gudaha ama dibedda UK ah.
+Hadii aad da' ahaan jirto 16 ama ka yar, fadlan soo hel fasaxa waalidkaa ama qofka mas'uulka kaa ah ka hor inta mar walba oo aad wararkaaga gaarka ah galinayso boggaga BBC. Adeegsadayaasha aan haysan ogolaanshaha looma ogolaan doono in ay gudbiyaan warkooda shaqsiga ah.
+Sidee BBC u adeegsan doontaa wararka ay kaa uruuriso? BBC oo kaliya waxay isticmaali doontaa aqbaarta gaarka ah sababo dhowr ah awgood oo ay ku jiraan "ujeeddo dhinaca maamulidda adeega ah" taasoo macnuhu yahay in BBC ay dhici karto in ay kula soo xiriirto arrimo ku saabsan adeeg aad ku biirtay.
+Waxaa aqbaartaada ay mar walba ahaanaysaa mid qarsoodi ah inta aan ka ahayn meelaha loo baahan yahay in aan la qarin ama sharcigu ogol yahay. Hadii aad galiso ama dirto aflagaado, wax aan haboonayn ama wax aan la ogolayn meel ka mid ah ama bbc.co.uk, BBC waxaa dhici karta in ay aqbaarta gaarka ah ee ay kaa hayso ay u adeegsato in ay joojiso dhaqamadaas oo kale.
+Ilaa intee ayay BBC kaydinaysaa wararkaaga? Waxaan haynaynaa aqbaarta kuu goonida ah oo ku jiraya system ilaa iyo inta ay lagama maarmaan u noqoto adeega ay isticmaashay. Meelaha aad wax ku biiriso bogga BBC, waxaa dhici karta sheekadaada sida guud in oo kaliya la hayo intii macquul ee loogu baahan yahay oo la xiriira sababaha markii horeba aad u soo gudbisay. Si aad u hesho aqbaar buuxda oo waqtiga la socota kuna saabsan siyaasadaha Sir dhowridda BBC, fadlan hubi bogga guud ee English-ka: http://www.bbc.co.uk/privacy
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a5cd/live/237b7360-6553-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.institutional.story.37098082.page&amp;x1=[urn%3Abbc%3Acps%3Acurie%3Aasset%3Ab3bfedd2-bd52-d24a-a240-45b25310d809]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Nidaamka%2520Sir%2520dhowrka%2520-%2520BBC%2520News%2520Somali]&amp;x11=[2016-08-16T12%3A49%3A42.000Z]&amp;x12=[2016-08-16T12%3A49%3A42.000Z]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6a5e/live/1db18200-651f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/171f/live/72434860-64e0-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c933/live/330e86a0-ecae-11f0-ae8e-9b7561ed1466.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

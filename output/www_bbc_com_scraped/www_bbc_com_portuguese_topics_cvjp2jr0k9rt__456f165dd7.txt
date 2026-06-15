@@ -1,0 +1,99 @@
+URL        : https://www.bbc.com/portuguese/topics/cvjp2jr0k9rt
+TITLE      : Economia - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (361 words, 71 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Página atual,
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Página atual,
+Economia
+Saúde
+Ciência
+Tecnologia
+Economia
+Quem está à frente nas pesquisas para presidente?
+Veja as estimativas de intenção de voto no Agregador de Pesquisas da BBC News Brasil
+Clique aqui
+Principais notícias
+'Eu amo a inflação', diz Trump, enquanto preços nos EUA sobem no ritmo mais acelerado em 3 anos
+Há 18 minutos
+O economista que acreditava que trabalharíamos apenas 15h por semana — e por que sua previsão não deu certo
+9 junho 2026
+PEC da Liberdade ou Escravidão? O que pode mudar no regime de trabalho por hora proposto por Flávio Bolsonaro para barrar fim da 6x1
+8 junho 2026
+8:42
+Áudio,
+Em áudio | Por que o governo da Índia pediu aos seus cidadãos que não comprem ouro durante um ano
+, Duration 8,42
+8 junho 2026
+O que representa para Cuba a saída das principais multinacionais hoteleiras que operavam no país
+6 junho 2026
+'Pix americano'? O que é o Zelle, sistema de pagamentos citado por Eduardo Bolsonaro para negociação entre Brasil e EUA
+4 junho 2026
+O que a SpaceX espera ao estrear na bolsa de valores — e como ela pode fazer de Elon Musk o primeiro trilionário
+4 junho 2026
+Fim da escala 6x1 sai antes da eleição? As pressões a favor e contra na reta final no Congresso
+4 junho 2026
+Quem criou o Pix? Como nasceu o sistema de pagamentos que está na mira do governo Trump
+4 junho 2026
+EUA ameaçam taxar Brasil por trabalho forçado na pecuária e governo Lula diz que pode adotar reciprocidade
+3 junho 2026
+Trump 'rompe trégua com Lula' e causa 'tempestade' no Brasil: o que disse a imprensa internacional sobre tarifas
+3 junho 2026
+O que disse a imprensa internacional sobre ameaça de novo tarifaço de Trump: 'Instrumento para impor novas tarifas ao Brasil é alternativa mais duradoura após decisão da Suprema Corte'
+3 junho 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56be/live/ae738000-63ed-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e53a/live/e26c5150-5fa8-11f1-af92-19e0296632ef.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cvjp2jr0k9rt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acvjp2jr0k9rt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Economia]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5001/live/a6369a80-5fe2-11f1-a292-23ac7fbac375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bed3/live/ed971510-5f2b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/caa9/live/a04f7e60-4a1c-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12e9/live/38d4cce0-6001-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af28/live/d1ab53a0-5f73-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b019/live/70078760-6039-11f1-9ce7-1953d6a1a733.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6be9/live/949ccea0-5f21-11f1-a8ca-4fcb3c649cfe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee02/live/018c4250-613b-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8e8/live/19c69c80-630c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1bb1/live/32112360-5f37-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fba/live/32abefd0-64f5-11f1-96e1-83394d865b23.jpg.webp

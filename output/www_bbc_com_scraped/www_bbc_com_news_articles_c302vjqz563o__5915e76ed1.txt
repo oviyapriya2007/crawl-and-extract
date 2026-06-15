@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/articles/c302vjqz563o
+TITLE      : Swatch stores close for second day in Liverpool and Manchester
+SCRAPED    : 2026-06-11T14:56:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (343 words, 14 lines)
+MEDIA      : 9 images, 3 iframes
+────────────────────────────────────────────────────────────
+
+Swatch stores close for second day after crowds
+Swatch stores in Manchester and Liverpool were shut for a second day after queues built up again, with shoppers keen to buy a new £335 pocket watch.
+They were first closed by the Swiss firm on Saturday "due to safety considerations", along with its shops in Birmingham, Sheffield, Glasgow, Cardiff and London.
+In a social media post after crowds gathered at branches worldwide, Swatch asked people "not to rush to our stores in large numbers" and said the items - which have been resold online for up to £16,000 - would "remain available for several months".
+Some have criticised the company, saying the watches should be available on its website and police resources had been unnecessarily diverted.
+In an online statement, the firm said: "To ensure the safety of both our customers and our staff in Swatch stores, we kindly ask you not to rush to our stores in large numbers to acquire this product.
+"In some countries, queues of more than 50 people cannot be accepted, and sales may need to be paused."
+One man was arrested in Cardiff on Saturday, while police were called to reports of people "making threats" outside the Liverpool store.
+The firm launched its new "Royal Pop" pocket watch collaboration with luxury watchmaker Audemars Piguet at selected stores worldwide on Saturday.
+Swatch said it had been inspired by the Pop Art movement of the 1950s and 60s, describing it as "a disruptive collaboration between two icons of Swiss watchmaking".
+The collection combines the transformational design of Audemars Piguet's Royal Oak with the famously colourful Swatch Pop brand from the 1980s.
+An event was cancelled in Dubai, while police officers were also called to launches in France and Switzerland.
+In New York, shoppers camped for a week in Times Square, with reports of some becoming unwell during the wait.
+Listen to the best of BBC Radio Merseyside on Sounds and follow BBC Merseyside on Facebook, X, and Instagram. You can also send story ideas via Whatsapp to 0808 100 2230.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9ab4/live/81654730-51fd-11f1-8cef-69c0db7c54a0.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e526/live/ad3873a0-64cc-11f1-b6a3-ad1d6981e942.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3d9f/live/e0326750-6410-11f1-9216-c3eba4acaf31.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6a3d/live/8e087880-6568-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a34e/live/58dccc80-64cb-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1fa3/live/0ddc8e90-51fd-11f1-8cef-69c0db7c54a0.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/da43/live/32545b10-6362-11f1-b1db-af71d47507d6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3d91/live/513f6180-51fd-11f1-8cef-69c0db7c54a0.jpg.webp
+
+[IFRAMES]
+  https://cm.g.doubleclick.net/partnerpixels?gdpr=0&amp;gpp=DBABLA~BVQqAAAAAgA.QA&amp;gpp_sid=7&amp;url=https%3A%2F%2Fwww.bbc.com%2Fnews%2Farticles%2Fc302vjqz563o
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html
+  about:blank

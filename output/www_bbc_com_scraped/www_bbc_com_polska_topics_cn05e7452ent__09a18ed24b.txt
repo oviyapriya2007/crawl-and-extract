@@ -1,0 +1,113 @@
+URL        : https://www.bbc.com/polska/topics/cn05e7452ent
+TITLE      : Stany Zjednoczone - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (378 words, 78 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Stany Zjednoczone
+Plotki i spekulacje: fani próbują przewidzieć datę ślubu Taylor Swift
+8 czerwca 2026
+Izrael odpowiada nalotami po irańskim ataku rakietowym na północy kraju
+8 czerwca 2026
+USA i Iran kontynuują wymianę ognia. Kuwejt informuje o ataku irańskich dronów na lotnisko
+3 czerwca 2026
+Setna rocznica urodzin Marilyn Monroe: dlaczego jej śmierć wciąż owiana jest tajemnicą
+31 maja 2026
+Asystent Matthew Perry'ego skazany na 3 lata i 5 miesięcy więzienia w związku ze śmiercią aktora
+28 maja 2026
+Enhanced Games – zawody sportowe, na których dozwolony jest doping
+25 maja 2026
+Trump chwali rozmowy z Xi, a Pekin ostrzega USA w sprawie Tajwanu
+14 maja 2026
+Epstein wykorzystywał mnie seksualnie podczas aresztu domowego, mówi pokrzywdzona
+13 maja 2026
+Polska rozważa wystąpienie o ekstradycję Ziobry z USA
+11 maja 2026
+Amerykański sędzia ujawnia rzekomy list pożegnalny Jeffreya Epsteina
+8 maja 2026
+Najbardziej komentowane stylizacje tegorocznej Met Gali
+5 maja 2026
+Met Gala 2026: Jak oglądać, ceny biletów i temat tegorocznej edycji
+4 maja 2026
+USA planują zmniejszyć liczbę żołnierzy w Niemczech o 5,000 z powodu sporu Trumpa z Merzem
+2 maja 2026
+Trump i król Karol III są dalekimi kuzynami – podają brytyjskie media
+1 maja 2026
+Byli urzędnicy USA krytykują milczenie Pentagonu w sprawie śmiertelnego ataku na szkołę w Iranie
+1 maja 2026
+Co warto wiedzieć o wizycie państwowej króla Karola III w USA
+27 kwietnia 2026
+Byłem na kolacji z Trumpem. Słyszałem głuche dudnienie wystrzałów
+27 kwietnia 2026
+Trump i jego urzędnicy byli 'prawdopodobnymi' celami domniemanego strzelca, twierdzi prokuratura
+26 kwietnia 2026
+Cole Tomas Allen: Kim jest domniemany napastnik, który strzelał podczas kolacji korespondentów Białego Domu?
+26 kwietnia 2026
+BBC ujawnia: Epstein ukrywał wykorzystywane ofiary w londyńskich mieszkaniach
+25 kwietnia 2026
+Trump: zawieszenie broni w Libanie przedłużone. 'Nie chcę się spieszyć' z rozmowami z Iranem
+24 kwietnia 2026
+Iran posiada zapasy wzbogaconego uranu — ale czy mógłby zbudować broń jądrową?
+23 kwietnia 2026
+Wokalista D4vd aresztowany w związku ze śmiercią nastolatki
+18 kwietnia 2026
+Mężczyzna oskarżony o usiłowanie zabójstwa po ataku na dom Sama Altmana z OpenAI
+14 kwietnia 2026
+Strona
+1
+z
+11
+1
+2
+3
+4
+5
+6
+7
+11
+Następna
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.cn05e7452ent.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acn05e7452ent]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Stany%2520Zjednoczone]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/15ab/live/27355d60-4f76-11f1-9bf8-a147799c023a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f5a/live/ef7255b0-6305-11f1-bf6e-993155c552d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b466/live/c3758760-3a20-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b10d/live/3ed3d3c0-4143-11f1-9277-8d7f77643af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a89e/live/66e88ca0-4d43-11f1-b2c7-71155caf7f79.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e11/live/92ee8830-416e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0d97/live/9dffd9f0-3da3-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f1c/live/e70fffc0-379b-11f1-837d-21d2841eb8ab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3dd5/live/94401ea0-4354-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9794/live/527f9bf0-45c3-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d5a/live/8a6e3910-61aa-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fbf2/live/36bdb680-4975-11f1-b9d6-9f6a897bd1ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/84e5/live/ca02cac0-3f20-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d738/live/4e7c57f0-5581-11f1-90c6-8f1050a3fec2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d88b/live/70804240-3faa-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b35/live/ed6973a0-4156-11f1-9d1f-0d69b57ee6a5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d26/live/8ada5c70-57a6-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ade/live/c74650b0-4eb4-11f1-a4e8-2309d38aa073.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a599/live/b9f91f20-431d-11f1-89cc-ff708b4a3776.jpg.webp
+  ... and 5 more

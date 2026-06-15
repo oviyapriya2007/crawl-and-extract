@@ -1,0 +1,110 @@
+URL        : https://www.bbc.com/vietnamese/topics/c2dwqwyv4j5t
+TITLE      : Tự do biểu đạt - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (546 words, 75 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Tự do biểu đạt
+Thấy gì từ việc báo Nhân Dân gỡ bài giới thiệu sách 'Chuyện với Thanh' về Hồ Chí Minh?
+5 tháng 6 năm 2026
+Mạng lưới ngầm đưa thiết bị Starlink vào Iran để lách việc cắt mạng
+3 tháng 5 năm 2026
+'Ông Tô Lâm tiếp tục siết chặt tự do báo chí Việt Nam' – RSF
+1 tháng 5 năm 2026
+Xét xử nhà điêu khắc – biện pháp kiểm duyệt cực đoan mới từ Trung Quốc
+21 tháng 4 năm 2026
+Thấy gì từ dự thảo nghị định tin giả mà Bộ Công an công bố dịp Tết?
+25 tháng 2 năm 2026
+Cuộc tranh cãi về quyền tự do ngôn luận đã lên đến đỉnh điểm ra sao?
+24 tháng 9 năm 2025
+Singapore yêu cầu Meta gỡ bài đăng của người nước ngoài về bầu cử
+27 tháng 4 năm 2025
+Hương bay ngược gió: Vì sao sách về sư Minh Tuệ bị cấm phát hành?
+27 tháng 12 năm 2024
+'Tự do ngôn luận' của tỷ phú Musk dọn đường cho ông Trump ra sao?
+23 tháng 12 năm 2024
+Vì sao 5 cựu đảng viên lãnh án tù cùng blogger Đường Văn Thái?
+12 tháng 12 năm 2024
+Vì sao ông Tô Lâm trả tự do hai tù nhân nổi tiếng trước khi sang Mỹ?
+22 tháng 9 năm 2024
+Ông Tô Lâm đi Mỹ: Gần 100 trí thức kêu gọi trả tự do cho nhà báo Huy Đức
+22 tháng 9 năm 2024
+Ông Trần Huỳnh Duy Thức, bà Hoàng Thị Minh Hồng được trả tự do trước chuyến đi Mỹ của ông Tô Lâm
+21 tháng 9 năm 2024
+Thí sinh Olympia 'không nhìn Đảng một cách tích cực' liền bị công kích là 'vô ơn' với đất nước
+3 tháng 9 năm 2024
+'Biến mỗi nóc nhà thành lá cờ': Nổi bật nhất lại là hình ảnh giả
+15 tháng 8 năm 2024
+Nhà hoạt động Nguyễn Chí Tuyến bị tuyên 5 năm tù
+15 tháng 8 năm 2024
+Ông Putin tới Việt Nam: Quốc tế nói gì khác với báo chí Việt Nam?
+20 tháng 6 năm 2024
+Kiểm duyệt ở Trung Quốc: Chú mèo hoạt hình khiến chính quyền sôi sục
+10 tháng 6 năm 2024
+Nhà báo Huy Đức bị bắt: Các tổ chức quốc tế kêu gọi trả tự do 'ngay lập tức'
+8 tháng 6 năm 2024
+Nhà báo Huy Đức bị bắt về tội 'lợi dụng tự do, dân chủ'
+7 tháng 6 năm 2024
+Nhà báo Huy Đức 'biến mất' giữa lúc có thông tin ông bị bắt
+2 tháng 6 năm 2024
+Trung Quốc vẫn truy đuổi gắt gao lãnh đạo biểu tình Thiên An Môn
+12 tháng 5 năm 2024
+Việt Nam thuộc nhóm 3 nước giam giữ nhiều người viết nhất thế giới
+3 tháng 5 năm 2024
+Vòng kim cô 'tôn chỉ, mục đích' siết chặt trên đầu báo chí Việt Nam
+18 tháng 4 năm 2024
+Page
+1
+của
+6
+1
+2
+3
+4
+5
+6
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/535f/live/aa175380-7810-11ef-b02d-c5f3b724a1ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e51/live/2456f2a0-9547-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ecef/live/f795c4e0-7827-11ef-b282-4535eb84fe4b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c7e5/live/e620fb60-254f-11ef-a13a-0b8c563da930.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0102/live/d7e3ba00-2310-11f0-9060-674316cb3a1f.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af09/live/6bc91b30-c370-11ef-a0f2-fd81ae5962f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5312/live/d2315560-3bf9-11f1-808b-d530aa7a4025.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c76/live/ab753670-6003-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c0f/live/bbc0b430-b7a5-11ef-a0f2-fd81ae5962f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e05a/live/79623e20-092b-11ef-bee9-6125e244a4cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aad6/live/a29151b0-4532-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71af/live/c2ad8050-77d3-11ef-b02d-c5f3b724a1ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33d4/live/6a8b7000-5b02-11ef-b392-d3a3a5b8b95c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3da5/live/80737980-2ee3-11ef-bdc5-41d7421c2adf.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/056c/live/daf15b10-2039-11ef-9b41-f58b08291af8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8955/live/9fcfe0e0-fc78-11ee-8369-47dc4454b972.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c14/live/20b8b580-44c8-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82ef/live/09cdc9a0-69a0-11ef-b970-9f202720b57a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82a4/live/a4130c50-270b-11ef-baa7-25d483663b8e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/66e3/live/d4c07080-c0e5-11ef-aff0-072ce821b6ab.png.webp
+  ... and 5 more

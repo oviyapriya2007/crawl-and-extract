@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/news/videos/ckgpyn2plx1o
+TITLE      : MV Hondius ship: Three passengers now evacuated off Cape Verde
+SCRAPED    : 2026-06-11T13:50:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (74 words, 5 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: Passengers evacuated from virus-hit cruise ship off Cape Verde
+Some passengers have been evacuated from the MV Hondius cruise ship, off Cape Verde.
+The MV Hondius, which departed from Argentina on 1 April, had an outbreak of rodent-spread hantavirus on board.
+Three passengers on the ship have died and several more are either ill or displaying symptoms.
+The cruise ship is expected to depart Cape Verde to the Canary Islands following the evacuation.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ce61/live/bdc7dc30-e61c-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8332/live/bb5aef10-ee18-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e3ba/live/745e6710-5ec8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a9a3/live/5c6bebe0-5613-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cabb/live/9da070d0-2dc9-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/00c9/live/8fd14900-fd1a-11f0-a8b8-bdd2c5f9bcad.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/910c/live/f8f0a900-5060-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d42/live/ec739c90-6371-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/50d6/live/db12fec0-5b81-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd58/live/2eef5a90-d098-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6e93/live/2a1acec0-aa9e-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd07/live/be063e00-5618-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d13d/live/6c13d1a0-5449-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd51/live/47127f40-5dbe-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c893/live/b8cfaed0-e59d-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/70c9/live/7d6478c0-5f8d-11f1-8859-9bdac757aab4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b5a9/live/e4100610-518d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/reel/video/p0jylq65/watch
+TITLE      : AI v The Mind: Meet the world's first artist robot
+SCRAPED    : 2026-06-11T15:48:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (76 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+AI v The Mind: Meet the world's first artist robot
+We often think of art as uniquely human, something that separates us from machines. But what happens when an algorithm takes over to create images based on data? We meet Ai-Da, the world's first artist robot to find out how AI is blurring the line between creation and automation and raising questions about the essence of art itself.
+Video by Enclave Films
+Executive Producer: Camelia Sadeghzadeh
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kl4r6n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l0xsj2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jt2b5b.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k13qxy.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k4gg21.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kjgrpp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k8v6l3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jzmxd9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jx1czv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0knzbjw.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

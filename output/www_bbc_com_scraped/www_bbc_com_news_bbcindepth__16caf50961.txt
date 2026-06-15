@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/news/bbcindepth
+TITLE      : BBC InDepth - In depth and expert analysis from BBC News
+SCRAPED    : 2026-06-11T15:28:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (510 words, 1 lines)
+MEDIA      : 20 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NewsBBC InDepthSign up to get the InDepth newsletterEmma Barnett and John Simpson bring you the most thought-provoking deep reads and analysis, every SaturdayThe furious dispute over what caused Air India flight 171 to crashThe final conclusions of the investigation have yet to be published, although more could become apparent in the coming days. 11 hrs agoBBC InDepthSpaceX's stock market blast-off could be Musk's biggest gamble yetSpaceX is preparing for a stock market debut that could transform the company, the wider market and Elon Musk's fortune.2 days agoBBC InDepthThe deeply contentious debate around what it means to be EnglishThe debate about English identity has been a perennial one but has now taken on a harder edge6 days agoBBC InDepthWhat a hair loss breakthrough could mean for women like meAs scientists edge closer to new treatments for hair loss, Victoria Derbyshire examines what such breakthroughs could mean for women.7 days agoBBC InDepthHow the High Street became a window on our political instabilityHigh Streets have declined in recent years. What does this tell us about the UK?3 days agoBBC InDepthCosmeticorexia: How girls are falling down a skincare rabbit holeFuelled by social media, the market for children's skincare is booming. Experts fear for the long-term impact on girls4 days agoBBC InDepthThe Nowak murder has lit a match under British politics. This is how we got hereThe police response to the murder of Henry Nowak has triggered a heated transatlantic debate.5 days agoBBC InDepthHow pupils with special educational needs are more likely to see their schools closeIn schools that closed between 2020 and 2025, nearly 30% of children had special educational needsHow Putin became master of the imageFrom enigmatic KGB agent to wartime ruler, this is how Putin has repeatedly reinvented his image, and himself. The £5 coffee that tells a story of global economic turmoilCoffees at some city centre outlets now cost £5. It's a story of tariffs, the climate, Gen Z cultural tastes, and savvy coffee farmers playing the market, writes Faisal IslamHow Saudi Arabia's spending spree reached the end of the lineMBS's Vison 2030 project seemed the stuff of science fiction. Now reality has bitten'The vibes are young male vibes': Why prediction markets attract a certain typePrediction markets are a fast-growing, multi-billion-dollar industry, and appeal disproportionately to young menBest of SoundsManosphere messiahs: KenyaThe rise of the global manosphere, including Kenyan influencer Andrew KibeLeaving Fossil Fuels BehindTom Heap and Helen Czerski ask whether war is accelerating the shift from fossil fuels4. England v The CultureEngland's unfulfilled 'Golden Generation', epitomised by 90s pin up, David BeckhamWhat is the future of the European Union?Has Hungary’s recent election put an end to disunity in the bloc?Best of iPlayerEmma Barnett: Fighting EndometriosisEmma Barnett exposes the devastating reality of endometriosis and its toll on women.The Mother of All ConsThe extraordinary story of a teenage girl and her charity Believe in Magic.Kidnapped by My MumAt 11 years old, Alex thought he was going on holiday. Instead, he vanished for six years.Making Life on Earth: Attenborough's Greatest AdventureThe epic story of the blockbuster series that changed David Attenborough’s life forever.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ed7c/live/3e56e6a0-64a5-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nn9jhq.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7227/live/3f8dbf70-6325-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/33c2/live/926ae700-59dd-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnthqg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m338dr.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8031/live/d3dfb0d0-efca-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8627/live/4ff5a0a0-60e9-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk2npd.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d097/live/424c95e0-60f7-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnm0f0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk55cg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njd15q.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a305/live/8088e5a0-5d9d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ngcpnj.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3f9e/live/3997c490-5b68-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5125/live/12b2c510-55ea-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9fad/live/a0a6efd0-55e6-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/36a1/live/95f7c8d0-60e4-11f1-89a3-d1f559421220.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

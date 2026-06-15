@@ -1,0 +1,185 @@
+URL        : https://www.bbc.com/portuguese/topics/c9y2j35dn2zt
+TITLE      : Vídeos - BBC News Brasil
+SCRAPED    : 2026-06-11T15:37:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (529 words, 150 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Página atual,
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Página atual,
+Vídeos
+Vídeos
+1:07
+Vídeo,
+Milagre no Everest: guia é achado vivo após 6 dias nas montanhas geladas
+, Duration 1,07
+9 junho 2026
+0:59
+Vídeo,
+Mulher é multada por mexer no celular enquanto dirigia — mas ela tem apenas uma das mãos
+, Duration 0,59
+2 junho 2026
+1:59
+Vídeo,
+'Olimpíada dos Esteroides': a competição onde o doping é permitido
+, Duration 1,59
+2 junho 2026
+2:50
+Vídeo,
+Um 'super El Niño' está chegando?
+, Duration 2,50
+2 junho 2026
+1:18
+Vídeo,
+Salles diz ser contra fim da escala 6x1 porque proposta 'vai acabar com a mão de obra'
+, Duration 1,18
+27 maio 2026
+1:53
+Vídeo,
+Como guerra leva mulheres na Ucrânia a se tornarem barriga de aluguel — e por que prática está sob 'ameaça'
+, Duration 1,53
+26 maio 2026
+11:07
+Vídeo,
+Por que países querem atrair jovens para as Forças Armadas
+, Duration 11,07
+26 maio 2026
+2:09
+Vídeo,
+Ajuda de Trump? Os bastidores da viagem de Flávio Bolsonaro aos EUA em meio à crise na campanha
+, Duration 2,09
+25 maio 2026
+15:58
+Vídeo,
+O mercado é capaz de prever o futuro?
+, Duration 15,58
+25 maio 2026
+0:25
+Vídeo,
+'Sem entrevista, esquece', diz Flávio Bolsonaro ao embarcar para os EUA
+, Duration 0,25
+25 maio 2026
+2:18
+Vídeo,
+As jovens que quase viraram freiras e hoje estão casadas: 'Nosso cupido foi Deus'
+, Duration 2,18
+25 maio 2026
+1:55
+Vídeo,
+Quem é a namorada de Epstein que o visitou 67 vezes na prisão
+, Duration 1,55
+25 maio 2026
+1:02
+Vídeo,
+'Pode não ser crime, mas é no mínimo imoral', diz Salles sobre relação entre Flávio Bolsonaro e Vorcaro
+, Duration 1,02
+22 maio 2026
+0:55
+Vídeo,
+Até que profundidade desceram os mergulhadores que morreram nas Maldivas?
+, Duration 0,55
+22 maio 2026
+1:21
+Vídeo,
+'Delinquente que usa arma pesada contra o Estado tem que ser neutralizado', diz Eduardo Paes
+, Duration 1,21
+22 maio 2026
+12:18
+Vídeo,
+Como EUA e Cuba se envolveram numa disputa histórica
+, Duration 12,18
+22 maio 2026
+1:20
+Vídeo,
+Tony Ramos: 'Não me convidem para propaganda de jogo, não aceitarei'
+, Duration 1,20
+21 maio 2026
+9:36
+Vídeo,
+Por que China e EUA estão tão obcecados por Taiwan
+, Duration 9,36
+21 maio 2026
+1:09
+Vídeo,
+'Fui processado por uma juíza', diz Antonio Fagundes após proibir entrada de atrasados no teatro
+, Duration 1,09
+21 maio 2026
+Elas iam ser freiras, hoje estão casadas: 'Deus foi nosso cupido'
+21 maio 2026
+2:26
+Vídeo,
+Ebola: estamos diante de uma nova pandemia global?
+, Duration 2,26
+21 maio 2026
+1:55
+Vídeo,
+Joanna Maranhão relata xenofobia contra filho na Alemanha: 'É muito cruel'
+, Duration 1,55
+20 maio 2026
+2:31
+Vídeo,
+A curiosa relação entre o aumento de pedidos de pizzas e ações militares dos EUA
+, Duration 2,31
+20 maio 2026
+8:27
+Vídeo,
+A primeira 'guerra civil' entre chimpanzés registrada por cientistas
+, Duration 8,27
+20 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e4b/live/70309a70-5589-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/efc0/live/8564cf50-53d2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa15/live/e8e21ee0-556f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/628f/live/2ae641b0-54ab-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a857/live/ab962cb0-5e26-11f1-8fc0-bf318edac38a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d64/live/35073510-5577-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e2a4/live/b279f5c0-53d6-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3848/live/88350730-554f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d25/live/910a68b0-5945-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c9y2j35dn2zt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac9y2j35dn2zt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[V%C3%ADdeos]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bed/live/e6ae2140-5877-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a67c/live/a95f0c20-5488-11f1-9e5e-41ceb78553de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0e6/live/eb8cdf90-564b-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd2e/live/ca762bd0-54b2-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  ... and 5 more

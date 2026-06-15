@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/c8x2e8vezeqo
+TITLE      : Jeremy Bowen: 'The Middle East is in turmoil'
+SCRAPED    : 2026-06-11T13:50:35
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (79 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Bowen: 'Middle East is in turmoil' as Iran and Israel attack each other
+The Middle East "is in turmoil" following atacks between Iran and Israel, the BBC's international editor, Jeremy Bowen, has said.
+Both countries have attacked each other's territory for the first time since the April ceasefire, prompting a call by US President Donald Trump for both countries to stop "shooting".
+Israel carried out air strikes in western and central Iran, after Iran fired missiles at northern Israel.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2be9/live/e0a08830-4cb3-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8a4e/live/d8b8c430-4fd2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bbdd/live/57504f40-4923-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0976/live/9ae859a0-445a-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a27a/live/ed588410-3f2f-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d42/live/ec739c90-6371-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/067d/live/fd045550-333c-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a36b/live/fdf2dbd0-43d6-11f1-bf3e-3d07e81b01ce.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0493/live/15e953d0-6002-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1c39/live/1f62cf10-2b85-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4611/live/a7e26b40-380d-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/59b2/live/9d32f210-3a37-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f66e/live/c056c720-357e-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8c34/live/1a05ce70-3132-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f064/live/deb32b40-5091-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e363/live/991a1670-376e-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c080/live/954392b0-4024-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/df3a/live/27ff0570-4ad5-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3ca6/live/d630e000-48af-11f1-90e6-350a323e11ac.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

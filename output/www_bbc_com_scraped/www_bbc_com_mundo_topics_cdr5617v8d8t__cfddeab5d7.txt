@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/cdr5617v8d8t
+TITLE      : Nutrición - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (493 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Nutrición
+Diabetes tipo 5, la nueva y desconocida categoría de la enfermedad que divide a científicos y médicos
+5 junio 2026
+Qué es el cortisol, qué función cumple esta hormona y por qué recomiendan bajar sus niveles
+28 mayo 2026
+Los sorprendentes beneficios que tiene masticar bien los alimentos (además de para tu digestión)
+21 mayo 2026
+3 propiedades que hacen de las sardinas un superalimento barato ideal para tu salud
+14 mayo 2026
+Lo que aprendí cuando dejé de consumir azúcar durante 6 semanas
+17 abril 2026
+5 formas sencillas de perder grasa abdominal
+15 abril 2026
+Por qué cada cultura tiene un caldo para tratar dolencias y buscar confort
+19 marzo 2026
+Cómo el fin de la patente de Ozempic en India puede cambiar la lucha global contra la obesidad (y cuáles son los riesgos)
+18 marzo 2026
+El efecto protector que tiene la fibra sobre nuestro cerebro y qué alimentos son los más recomendados
+4 marzo 2026
+Caldo de huesos, chía o kombucha: ¿funcionan realmente los alimentos "virales" para mejorar la salud de tu intestino?
+8 febrero 2026
+Cómo la pimienta negra y el aceite de oliva potencian los nutrientes de los alimentos que comemos
+29 enero 2026
+Por qué cuidar tu microbioma intestinal puede ayudarte a envejecer mejor
+16 enero 2026
+Por qué las personas que dejan de usar inyecciones para adelgazar ganan peso 4 veces más rápido que quienes abandonan la dieta
+14 enero 2026
+El mito de la fuerza de voluntad para perder peso y por qué a algunos les cuesta más adelgazar que a otros
+9 enero 2026
+Qué pasa cuando dejas las inyecciones para perder peso
+26 diciembre 2025
+Cómo tomar un jugo de naranja al día puede ayudar al corazón
+13 diciembre 2025
+Qué pasa en tu boca y tus dientes apenas consumes azúcar (y cómo minimizar el daño que provoca)
+8 diciembre 2025
+Hara hachi bu, la filosofía japonesa para comer de manera saludable solo llenándonos al 80%
+20 noviembre 2025
+Los sorprendentes usos del orujo de uva, un residuo de la industria del vino, y cómo algunos de ellos pueden beneficiar la salud
+19 noviembre 2025
+La fascinante historia del ajo (y cuáles son sus propiedades medicinales)
+12 noviembre 2025
+5 sencillos cambios en tu dieta que pueden mejorar tu salud intestinal
+10 noviembre 2025
+¿Por qué me salieron canas a los 14 años? ¿Puedo revertirlo?
+21 octubre 2025
+¿Nos ayuda el magnesio a dormir mejor?, ¿debemos tomar suplementos? y otras preguntas que genera el consumo de este mineral
+17 octubre 2025
+Colágeno: ¿se debe tomar, inyectar o aplicar en la piel? Y ¿realmente funciona?
+1 octubre 2025
+Página
+1
+de
+10
+1
+2
+3
+4
+5
+6
+7
+10
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/716b/live/26d7bd20-f078-11f0-8162-5ba718a8bc6a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/44e3/live/1fa67ec0-eb0e-11f0-992c-75363ad17690.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30e0/live/27b6d410-612a-11f1-8626-2999b75ce973.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/59bb/live/7796f120-a93f-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/93c1/live/1ad74b40-22b8-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca5a/live/bbe632d0-d042-11f0-a224-bf3cbaf1e70d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2ab4/live/fc564270-8ee2-11f0-a84b-ed021aa99e21.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79ce/live/aaf503f0-1978-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0fc9/live/28784420-f612-11f0-a4e1-69699e3199a6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1976/live/a1089670-c59c-11f0-bab3-b1480f155abd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/510d/live/da9f2d70-b671-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05cc/live/0f2269b0-4b26-11f1-8d37-918e27988f86.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cdr5617v8d8t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acdr5617v8d8t]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Nutrici%C3%B3n]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/44fb/live/e778b600-baff-11f0-aced-a77e57201b4f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a5a2/live/be92da20-02b4-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d2aa/live/397aaca0-9c6b-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2583/live/26e92bd0-dcfc-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c08d/live/501b69c0-5504-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4533/live/5b5937a0-119c-11f1-b6a5-03d43da28d6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7e35/live/9d503090-ae6a-11f0-bf6e-0db822206ec2.jpg.webp
+  ... and 5 more

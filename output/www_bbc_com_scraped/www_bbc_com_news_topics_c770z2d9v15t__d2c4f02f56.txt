@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c770z2d9v15t
+TITLE      : Immigration - BBC News
+SCRAPED    : 2026-06-11T13:51:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (244 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Immigration1 hr agoPope Leo heads to Canary Islands to highlight perilous journeys of migrantsDuring his visit, the Pope will appeal for a humane approach and respectful welcome for migrants seeking a better life. 1 hr ago4 days agoImmigration centre expansion plans progressThe Home Office wants to more than double capacity at Campsfield Immigration Removal Centre.4 days ago5 days ago'I'm taking citizenship test amid immigration fears'Cristina says the political climate gives her a sense of urgency to secure her future.5 days ago6 days agoUS Senate approves $70bn for Trump immigration agenciesThe package to fund agencies including ICE until the end of Trump's term had face Democratic opposition over immigration agents killing two US citizens.6 days ago7 days agoTrack UK's latest migration numbers - net migration, visas, asylum and small boatsUse our interactive tracker to explore the latest migration statistics for the UK7 days ago8 days agoMigrant worker rules tightened to reduce exploitation riskNew immigration laws prioritise local employment and higher skills threshold for visas.8 days ago2 Jun 2026New Jersey alleges 'unsanitary' conditions at migrant facility rocked by protestsThe state claims health violations at a centre that is a focal point for sometimes violent protests.2 Jun 202622 May 2026UK net migration needs to fall further, says Andy BurnhamLabour's candidate for Makerfield also said government immigration reforms must "get the balance right".22 May 202619 May 2026Suspected small boat crossing facilitator arrestedThe National Crime Agency says the 36-year-old man is believed to be an Iranian national.19 May 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0df7/live/2e648ce0-651b-11f1-b280-8babe0ebcc6b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5e59/live/61232a50-60f3-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ff63/live/b08950d0-3ec3-11f1-96e0-03f4d6a088a3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a530/live/da608860-cb5a-11f0-a892-01d657345866.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/25e2/live/0a23da80-602e-11f1-a33a-8765d90528ad.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0cbe/live/aa7cab70-55d8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f4f4/live/597a0240-5385-11f1-9eb0-d74687011ebb.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e87d/live/755ec730-5f64-11f1-8dad-8347ac6f73d8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ef95/live/9867c880-5ea1-11f1-9c69-5be5e9be5821.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

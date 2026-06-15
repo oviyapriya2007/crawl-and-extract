@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/hindi/articles/cvgm3q3d7mpo
+TITLE      : इंटरव्यू: जनरल नरवणे ने चीन पर पूछे गए किस सवाल पर जवाब देने से किया इनकार? - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:04:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (170 words, 10 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+इंटरव्यू: जनरल नरवणे ने चीन पर पूछे गए किस सवाल पर जवाब देने से किया इनकार?
+इंटरव्यू: जनरल नरवणे ने चीन पर पूछे गए किस सवाल पर जवाब देने से किया इनकार?
+प्रकाशित
+जनरल मनोज मुकुंद नरवणे (रिटायरमेंट) 2019 से 2022 के बीच भारत के थल सेना प्रमुख (सीओएएस) थे. उनके कार्यकाल के दौरान पूर्वी लद्दाख में चीन के साथ एक घातक सीमा विवाद हुआ.
+सेवानिवृत्ति के बाद, नरवणे ने अपनी आत्मकथा लिखी, लेकिन प्रकाशक के अनुसार वह अभी तक प्रकाशित नहीं हुई है. नरवणे ने बीबीसी से कहा कि यह मामला प्रकाशक और रक्षा मंत्रालय के बीच है.
+इस साल की शुरुआत में, भारत के विपक्षी नेता राहुल गांधी ने दावा किया कि इस किताब में सीमा विवाद को संभालने में सरकार की कमज़ोरियों का खुलासा किया गया है. हालांकि सरकार ने इस बात को नकारा है.
+बीबीसी के जुगल पुरोहित ने जनरल नरवणे से इस विषय पर बातचीत की.
+शूट: संदीप यादव और सेराज अली
+वीडियो एडिटर: सेराज अली
+बीबीसी के लिए कलेक्टिव न्यूज़रूम की ओर से प्रकाशित.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=hindi.articles.cvgm3q3d7mpo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acvgm3q3d7mpo]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%87%E0%A4%82%E0%A4%9F%E0%A4%B0%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A5%82%3A%2520%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2%2520%E0%A4%A8%E0%A4%B0%E0%A4%B5%E0%A4%A3%E0%A5%87%2520%E0%A4%A8%E0%A5%87%2520%E0%A4%9A%E0%A5%80%E0%A4%A8%2520%E0%A4%AA%E0%A4%B0%2520%E0%A4%AA%E0%A5%82%E0%A4%9B%E0%A5%87%2520%E0%A4%97%E0%A4%8F%2520%E0%A4%95%E0%A4%BF%E0%A4%B8%2520%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2%2520%E0%A4%AA%E0%A4%B0%2520%E0%A4%9C%E0%A4%B5%E0%A4%BE%E0%A4%AC%2520%E0%A4%A6%E0%A5%87%E0%A4%A8%E0%A5%87%2520%E0%A4%B8%E0%A5%87%2520%E0%A4%95%E0%A4%BF%E0%A4%AF%E0%A4%BE%2520%E0%A4%87%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%3F]&amp;x11=[2026-06-08T11%3A09%3A52.759Z]&amp;x12=[2026-06-08T11%3A09%3A52.759Z]&amp;x13=[India~China~Indian%2BArmy]&amp;x14=[5a08f030-710f-4168-acee-67294a90fc75~6892384e-1966-4c03-9ce3-f694a8f9f69e~a59fe192-44c0-48ed-879a-6c015de4692b]&amp;x17=[India~China~Indian%2BArmy]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9864/live/654cc220-6559-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35c6/live/0745cad0-64a2-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f7d7/live/23529ea0-64a3-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b02e/live/daa2a270-64d1-11f1-b7c0-7f8add30666b.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

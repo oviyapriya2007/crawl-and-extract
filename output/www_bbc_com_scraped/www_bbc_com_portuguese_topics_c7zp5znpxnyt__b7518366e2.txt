@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/portuguese/topics/c7zp5znpxnyt
+TITLE      : América Latina - BBC News Brasil
+SCRAPED    : 2026-06-11T15:43:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (540 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+América Latina
+Tren de Aragua: como facção venezuelana na mira de Trump age no Norte do Brasil
+10 junho 2026
+O que aconteceu no México, na Colômbia e na Venezuela após organizações serem classificadas como terroristas pelos EUA
+9 junho 2026
+Eleições no Peru: Roberto Sánchez ultrapassa Keiko Fujimori em disputa voto a voto para presidente
+9 junho 2026
+Como Trump tenta influenciar eleições em outros países — e por que seu apoio nem sempre tem o resultado esperado
+8 junho 2026
+A operação secreta que tirou 13 kg de urânio enriquecido da Venezuela e levou aos EUA
+7 junho 2026
+Quem são Roberto Sánchez e Keiko Fujimori, e o que poderá ser decisivo na eleição no Peru, um país 'ingovernável'
+7 junho 2026
+O que representa para Cuba a saída das principais multinacionais hoteleiras que operavam no país
+6 junho 2026
+As duas eleições que podem consolidar 'círculo de fogo' pró-Trump em torno do Brasil
+6 junho 2026
+O caso chocante de Agostina Vega, a adolescente de 14 anos assassinada e esquartejada na Argentina
+2 junho 2026
+Quem é Abelardo de la Espriella, candidato inspirado em Bukele e Milei que ficou na frente no 1º turno da eleição na Colômbia
+1 junho 2026
+Eleições na Colômbia: filósofo de esquerda e advogado fã de Bukele disputarão o 2º turno
+31 maio 2026
+A crise de energia que deixa 90% dos venezuelanos vivendo no escuro
+30 maio 2026
+Por que o medo vai definir a eleição para presidente da Colômbia deste domingo
+30 maio 2026
+O livro que deu origem a filme com Wagner Moura e conta a história que levou ao indiciamento de Raúl Castro
+27 maio 2026
+Enquanto Brasil discute fim da escala 6x1, Argentina vai na contramão do mundo com reforma que retira direitos e permite jornada de até 12 horas por dia
+27 maio 2026
+Lula autoriza ajuda humanitária para a Bolívia; entenda a crise política no país
+26 maio 2026
+Por que apoio da China à aliada Cuba é tão limitado em meio à pressão dos EUA?
+25 maio 2026
+3 exemplos de como presidente da Venezuela está desmantelando modelo econômico chavista
+24 maio 2026
+Captura, mudança de poder e colapso: o que pode acontecer em Cuba após governo Trump indiciar Raúl Castro?
+24 maio 2026
+'Dinheiro acabando': brasileiro relata angústia em La Paz com protestos que não o deixam sair da Bolívia
+23 maio 2026
+Drones e jatos militares dos EUA são observados perto de Cuba em meio ao aumento das tensões entre os dois países
+21 maio 2026
+Quem é Raúl Castro, o último grande símbolo da Revolução Cubana que está na mira dos Estados Unidos
+21 maio 2026
+Os paralelos entre o indiciamento de Raúl Castro nos EUA e o caso que levou à captura de Maduro na Venezuela
+20 maio 2026
+Governo Trump indicia Raúl Castro: a derrubada de aviões pela qual EUA acusam ex-presidente de Cuba 30 anos depois
+20 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7831/live/f67d85c0-5c4b-11f1-aa7a-8946e5cbf1e0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/320c/live/7f301820-58d6-11f1-90e2-edf2febf1e9d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87d4/live/6bff23e0-62bd-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2010/live/c1f712d0-5ec1-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/732d/live/d5b58e90-546d-11f1-97ab-4b256b476233.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3b5/live/b4ac1d40-5f35-11f1-b9e6-7bbc2b9cb9c1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e2bd/live/091008f0-52da-11f1-a650-a94a8fc7de38.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b381/live/79a64bb0-547e-11f1-9e5e-41ceb78553de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c3d/live/dc634240-553b-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f2c3/live/d48fb1a0-562d-11f1-8785-cd247fa904f8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5525/live/e19e47f0-5db0-11f1-8132-9508271dd882.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c7zp5znpxnyt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac7zp5znpxnyt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Am%C3%A9rica%2520Latina]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2513/live/e6cc93f0-5480-11f1-9e5e-41ceb78553de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e53a/live/e26c5150-5fa8-11f1-af92-19e0296632ef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b1f9/live/7488d4c0-5d4f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c81/live/81b239b0-602a-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/775f/live/bbeccc40-592b-11f1-ac5a-ebb7f5c63280.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3349/live/df591d50-57e6-11f1-ad30-bf30b95ea989.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/15a1/live/5f1dfc80-52f2-11f1-93ce-6b7334a653b8.jpg.webp
+  ... and 5 more

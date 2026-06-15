@@ -1,0 +1,47 @@
+URL        : https://www.bbc.com/mundo/articles/c0728v55yxdo
+TITLE      : David Attenborough cumple 100 años: la vida en imágenes del arriesgado documentalista que cambió la forma en que vemos nuestro planeta - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (177 words, 12 lines)
+MEDIA      : 26 images
+────────────────────────────────────────────────────────────
+
+David Attenborough cumple 100 años: la vida en imágenes del arriesgado documentalista que cambió la forma en que vemos nuestro planeta
+Información del artículo
+Autor, Redacción
+Título del autor, BBC News Mundo
+Fecha de publicación
+Tiempo de lectura: 4 min
+David Attenborough, que este viernes cumplió 100 años, es la voz serena y de confianza del mundo natural.
+Sin embargo, su carrera de 70 años revela a un comunicador que asumió riesgos reiteradamente, apostando por las nuevas tecnologías y aventurándose en lugares remotos y, a menudo, peligrosos.
+Desde el lanzamiento de la televisión en color hasta una inmersión récord en la Gran Barrera de Coral a los 89 años, ha buscado nuevas formas de mostrar el planeta y a sus habitantes.
+A través de fotos pocas veces vistas, recorremos los hitos televisivos de su carrera que contribuyeron a transformar nuestra comprensión de la vida en la Tierra.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0dde/live/696f81d0-4b23-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/26c6/live/e34b7120-4b38-11f1-9ded-4dbe6531c67e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/48c3/live/9b368d00-4b26-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9b0e/live/706e57e0-4ae2-11f1-8c8d-458160734f59.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0b18/live/22b50620-4b28-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2821/live/4da19980-4b27-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9e58/live/e9fef340-4b2c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/10e8/live/ce107680-4b23-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0bbc/live/b6005220-4b2a-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ac98/live/fab634b0-f635-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4a6b/live/7ac166f0-4b2e-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/130d/live/ea62ad30-4b23-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2bc1/live/278d4980-4b25-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  ... and 6 more

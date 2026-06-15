@@ -1,0 +1,55 @@
+URL        : https://www.bbc.com/arabic/articles/c707l8z10rno
+TITLE      : كأس العالم 2026: مواعيد مباريات كأس العالم - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : minimal (17 words)
+MEDIA      : 30 images, 2 iframes
+────────────────────────────────────────────────────────────
+
+NaN
+سيتم تحديده لاحقاً
+
+-
+
+سيتم تحديده لاحقاً
+NaN
+
+NaN
+
+-
+
+NaN
+
+(ركلات جزاء)
+(ملعب لوس أنجلوس)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/317e/live/30c04930-6344-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/1434/live/01f360d0-5e83-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/75b5/live/2bb4e0f0-5b7d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0aec/live/fc25c850-524d-11f1-a015-9931c10f2fae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/7e25/live/177164e0-5445-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/569b/live/b087d560-630e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f03a/live/614e4240-551c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fbc5/live/8ef8c5b0-4ddf-11f1-9cc8-93479330ab4b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8ef0/live/5ef79750-616d-11f1-97ad-3183a30aa1ee.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ce52/live/3482cf50-64cc-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/776c/live/323b30d0-4ef5-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/5bfb/live/7842bf40-5e9e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/69af/live/20a23c80-d789-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/63c8/live/fe017800-5f44-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/c65d/live/b93cc4b0-4c78-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/b1a0/live/6f027680-495b-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7a8d/live/0c678bb0-631d-11f1-84c6-7f964ce6792b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/1b2d/live/7fbb5860-60fe-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/63b6/live/9566ab50-5f42-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/eadb/live/736286f0-6262-11f1-89a3-d1f559421220.jpg.webp
+  ... and 10 more
+
+[IFRAMES]
+  https://cm.g.doubleclick.net/partnerpixels?gdpr=0&amp;gpp=DBABLA~BVQqAAAAAgA.QA&amp;gpp_sid=7&amp;url=https%3A%2F%2Fwww.bbc.com%2Farabic%2Farticles%2Fc707l8z10rno
+  https://831827fb0e505879f2d75e2d37962ca4.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html

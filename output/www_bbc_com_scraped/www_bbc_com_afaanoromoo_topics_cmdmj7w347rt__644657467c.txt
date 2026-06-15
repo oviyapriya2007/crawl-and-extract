@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cmdmj7w347rt
+TITLE      : Naannoo Oromiyaa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (351 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Naannoo Oromiyaa
+'Duraanis araara labsaan ture, hamman lubbuun jiruttis araarattin amana'- Yaayyaa Bashir
+10 Waxabajjii 2026
+Ajjeefamuun abbaa seeraa 'Sirna Haqaarratti haleellaa jabaa raawwatamedha'
+5 Waxabajjii 2026
+'Ajjeechaa Arsiitti tibbana mudateef mootummaafi WBOn quba walitti qaban'
+4 Waxabajjii 2026
+WBO uggura geejjibaa filannoo gufachiisuuf labsuu hime kaase jedhe
+3 Waxabajjii 2026
+Waa'ee Filannoo Biyyaalessaa Itoophiyaa qabxiilee ijoo shan
+1 Waxabajjii 2026
+Gooroosoolee Sad. 2ffaa: M/B Injinar Taakkalaa Uumaa seenaasaa jijjiiran
+29 Caamsaa 2026
+Filannoo biyyaalessaa Itoophiyaarraa maal haa eegnu?
+27 Caamsaa 2026
+Abbaan ijoollee jaha haati warraa qaama saalaa irraa muran maal jedhu?
+12 Caamsaa 2026
+Birriin dogongoraan herreega baankii nama biraa irratti galchitan siniif deebi'amoo hin deebiyu?
+30 Ebla 2026
+'Irbuun Shinnigaa' maali? Qabsoo Oromoo keessatti bakka akkamii qaba?
+15 Ebla 2026
+Maanguddoon Roobeetti 'booksiifi dhiitichoo' daboo irraa hafan amma maalirra jiru?
+14 Ebla 2026
+'Soodareen cufamuusaatiin birrii bil. 3 kasaarre' - Dinquu Dayyaasaa
+7 Ebla 2026
+Gara zoonii dinagdee damee hedduutti kan guddate Zooniin Dinagdee Addaa Gadaa erga hundaa'ee maal buuse?
+5 Ebla 2026
+ABO'n waggoota 30 oliin booda filannootti deebi'uun siyaasa biyyattiif maal akeeka?
+31 Bitooteessa 2026
+KFOn waa'ee filannoo Itoophiyaa maaliif callise?
+27 Bitooteessa 2026
+Falmattuu Sabaa: Qabsooftuu jabduu achi buuteenshee dhabamee maatiin balbala eegaa hafan
+27 Bitooteessa 2026
+Warra Oromiyaa keessatti filannoorratti hirmaanna jedhan hin tuqnu, garuu filannichi 'fakkeessuudha' - WBO
+25 Bitooteessa 2026
+Waa'ee Filannoo Itoophiyaa marsaa 7ffaa hanga ammaa waan beeknu
+25 Bitooteessa 2026
+Namoota 200 ol naannoo Somaaleetii baqatanii Moyyaalee qubatan maaltu mudate?
+20 Bitooteessa 2026
+Aanaaleen Oromiyaa ergaan akeekkachiisa balaa kennameef isaan kami?
+12 Bitooteessa 2026
+Manni Murtii Arsii Lixaa himatamaa haadhasaa 'haala suukkanneessaan ajjeese' irratti murtee laate
+10 Bitooteessa 2026
+Qonnaan bultonniifi daldaltoonni Itoophiyaa buna qaban dafanii gabaaf akka dhiyeessan gaafataman, maaliif?
+8 Bitooteessa 2026
+'Warra bosonaatu si barbaade' jechuun namichi haadha buddeenaasaa ukkaamse hidhaa cimaan adabame
+5 Bitooteessa 2026
+Haleellaa 'hidhattoota Faannoon' Abee Dongorootti lubbuun darbe - Jiraattota
+4 Bitooteessa 2026
+Page
+1
+Keessaa
+14
+1
+2
+3
+4
+5
+6
+7
+14
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9605/live/890fa420-1df6-11f1-801d-ed3cff6bf876.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2dc1/live/85a32200-5d00-11f1-9dbd-c1cee1747804.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc02/live/26fffb00-184b-11f1-b2f6-47f7730304e1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e55f/live/d2e85f10-281e-11f1-9fca-7da6a2456b50.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a8dc/live/fd561ad0-29a4-11f1-b40f-3776659ce827.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4b4/live/46b72140-384d-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0051/live/25049250-3238-11f1-8460-7d271a0c0323.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a26f/live/fc888890-1743-11f1-95f3-4f8508781bec.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97ae/live/b2e6f7e0-2390-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/993c/live/6569cad0-27b2-11f1-9089-39d9725da55d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0c3/live/38126190-37d0-11f1-af91-3517da4ddb55.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ed0/live/109747a0-29c2-11f1-952c-77491ff53aff.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cmdmj7w347rt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acmdmj7w347rt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Naannoo%2520Oromiyaa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29a0/live/2ea86f10-1c5e-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/927d/live/30e22730-2c1c-11f1-a165-7f32552c9375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4d91/live/c9ddd610-1a5f-11f1-868f-4fb5e9a9e1f8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5840/live/e334eab0-2f93-11f1-ac87-3f0e8e625f1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b0b/live/73af0a50-60e3-11f1-82ca-1380a42b6773.jpg.webp
+  ... and 5 more

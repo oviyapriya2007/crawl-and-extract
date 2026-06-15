@@ -1,0 +1,84 @@
+URL        : https://www.bbc.com/sport/cricket/teams/england
+TITLE      : England Men's Cricket Team - Latest News, Results &amp; Updates
+SCRAPED    : 2026-06-11T15:14:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (148 words, 49 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+England Men's Cricket Team
+- Attribution
+- Posted15 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted20 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ca68/live/ea745990-64c3-11f1-9c7b-f76b48a0f82c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/efb2/live/0e5c8ab0-6269-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d25b/live/d65041d0-626c-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2b8a/live/9221ce70-6401-11f1-aa5c-5fd45cb1088c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0dd4/live/5232edb0-626e-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f768/live/f3650ea0-6400-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7136/live/5bb715a0-64cb-11f1-b6a3-ad1d6981e942.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d1d0/live/065a2b10-631d-11f1-84c6-7f964ce6792b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2d05/live/f3f98040-641d-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5863/live/ea479e20-641c-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d9d5/live/6913a5e0-627f-11f1-86be-0da436fa9788.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a5f9/live/77467d40-6275-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1be7/live/a739cc20-6273-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e87b/live/4128b030-6274-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8888/live/a9769660-626b-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d30e/live/f5e5db50-627a-11f1-86be-0da436fa9788.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/58a2/live/6e953be0-626c-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/45b6/live/cb84ea50-6274-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/322e/live/84c888f0-6270-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 4 more

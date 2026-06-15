@@ -1,0 +1,73 @@
+URL        : https://www.bbc.com/portuguese/institutional-36202454
+TITLE      : Privacidade - BBC News Brasil
+SCRAPED    : 2026-06-11T15:43:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1014 words, 38 lines)
+MEDIA      : 23 images
+────────────────────────────────────────────────────────────
+
+Privacidade
+O texto a seguir explica nossa política em relação às suas informações pessoais que coletamos.
+Índice
+1. Declaração de Intenções
+De tempos em tempos, você terá que submeter informações pessoais suas (por exemplo: nome, endereço de e-mail etc) para receber ou usar serviços do site do Serviço Mundial da BBC. Entre esses serviços estão a Newsletter e competições.
+Ao digitar seus dados nos campos específicos, você habilita o Serviço Mundial da BBC a lhe oferecer o serviço requerido. A qualquer momento que você oferecer essas informações, nós as trataremos de acordo com esta política. Nossos serviços são desenhados para dar a você a informação que você quer receber. A BBC vai atuar em concordância com a legislação vigente e tem como objetivo a melhor prática na internet.
+2. Informações sobre visitantes
+Em qualquer visita a nosso site, as páginas que você vê, juntamente com arquivos chamados cookie, são copiados pelo seu computador (veja o tópico 3 para saber mais sobre isso). A maioria, senão todos os sites, faz isso, porque os cookies permitem ao publicador da página realizar tarefas úteis como descobrir se o computador (e provavelmente seu usuário) acessou o site antes. Isso é feito a partir da segunda visita por meio de uma checagem para encontrar o cookie deixado na primeira visita.
+Qualquer informação oferecida pelos cookies pode nos ajudar a oferecer a você um serviço melhor e nos auxilia na análise do perfil dos visitantes. Por exemplo: numa visita anterior você visitou, vamos dizer, as páginas de ciência. Assim, nós poderemos salientar as informações de ciência para uma segunda visita.
+3. O que é um cookie?
+Quando você acessa um site, seu computador vai automaticamente receber um cookie. Cookies são arquivos de texto que identificam seu computador para o nosso servidor. O cookie não identifica o usuário em si, mas apenas o computador usado. Muitos sites fazem isso a qualquer momento quando um usuário o visita para poder determinar o fluxo de tráfego.
+Os cookies apenas gravam as áreas do site que foram visitadas pelo computador e por quanto tempo. Os usuários têm a oportunidade de ajustar seus computadores para aceitar todos os cookies, para serem notificados da emissão de cada cookie ou para nunca receber cookies. A última dessas opções, é claro, significa que certos serviços personalizados não podem então ser enviados para este usuário.
+4. Enviando informações pessoais
+Quando você oferecer qualquer informação pessoal ao Serviço Mundial da BBC (por exemplo: reclamações e requisição de programas), nós temos obrigação legal com você com a maneira com a qual lidamos com esses dados. Nós devemos coletar essas informações de maneira justa (veja a parte de páginas específicas que permitem a você saber por que nós estamos pedindo a informação); nós temos que deixar você saber como nós vamos usá-la; e nós devemos dizer com antecedência se queremos passar a informação para terceiros. Nós vamos armazenar suas informações pessoais em nosso sistema apenas pelo tempo necessário para garantir que o serviço está correndo normalmente. Nós garantimos que todas as informações pessoais fornecidas estão sendo guardadas seguramente, de acordo com a Lei de Proteção de Informações de 1998.
+5. Acesso a suas informações pessoais
+Você tem o direito de requerer uma cópia das informações pessoais que a BBC guarda sobre você e de ter qualquer incorreção reparada. (Nós cobramos 10 libras esterlinas para cada requerimento de informação). Por favor, contate o Escritório de Proteção de Dados pelo e-mail dpa.officer@bbc.co.uk).
+6. Marketing direto e pesquisas de usuários
+Com a expansão do Serviço Mundial da BBC, haverá mais oportunidades para melhorar os serviços oferecidos a você. Nós podemos também oferecer a oportunidade de participar de pesquisas, organizadas pela BBC ou por seus agentes, que nos ajudam a rastrear o tipo de serviços que oferecemos. A BBC vai manter uma gravação das informações oferecidas por você. Por favor, note que qualquer informação que você oferecer à BBC será usada apenas dentro da BBC. Ela nunca será oferecida a terceiros sem a sua permissão, a não ser que sejamos obrigados por lei a abrir informações.
+7. Usuários com menos de 18 anos
+Se você tem menos de 18 anos, por favor, peça permissão de seus pais ou responsáveis antes de oferecer qualquer informação pessoal ao Serviço Mundial da BBC. Usuários sem esse consentimento não estão autorizados a nos enviar informações pessoais.
+8. Como confirgurar seu navegador para aceitar ou rejeitar cookies:
+Se você usa Internet Explorer 6.0 ou 7.0:
+1. Abra o navegador e, no alto da página, escolha "Ferramentas" ("tools"); 2. Clique em "Opções de Internet" ("Internet Options"); 3. Clique em Privacidade ("Privacy"); 4. Defina o nível de bloqueio de cookies que você deseja.
+Se você usa Internet Explorer 5.0 ou 5.5:
+1. Abra o navegador e, no alto da página, escolha "Ferramentas" ("tools"); 2. Clique em Opções de Internet ("Internet Options"); 3. Clique em "Segurança" ("Security")
+Se você usa Firefox 2.0:
+1. Abra o navegador e, no alto da página, escolha "Ferramentas" ("tools"); 2. Clique em "Opções"; 3. Clique em "Privacidade" ("Privacy");
+Se você usa Firefox 1.0 ou 1.5:
+1. Abra o navegador e, no alto da página, escolha "Ferramentas" ("tools"); 2. Clique em "Opções"; 3. Clique em "Privacidade" ("Privacy"); 4. Clique em cookies
+Se você usa Opera 8.0 ou 9.0:
+1. Abra o navegador e, no alto da página, escolha Ferramentas ("tools"); 2. Clique em "Preferências" ("Preferences"); 3. Clique em "Avançado" ("Advanced"); 4. Clique em cookies
+Se você usa Netscape Navigator 6.0:
+1. Abra o navegador e, no alto da página, escolha "Ferramentas" ("tools"); 2. Clique em "Opções"; 3. Clique em "Privacidade" ("Privacy"); 4. Clique em cookies
+Se você usa Chrome:
+1. Clique no ícone de ferramenta (canto superior direito da página); 2. Clique em "configurações de cookie"
+9. Como ver seu código de Cookie
+Clique em um Cookie para abri-lo. Você vai ver um código curto com números e letras. Os números são a sua identificação, que só pode ser vista pelo servidor que lhe deu o cookie.
+Para ler a versão complete e atualizada da Política de Privacidade da BBC, por favor visite o site em inglês da BBC: http://www.bbc.co.uk/privacy
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/4821/live/a5d1ecd0-64e6-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3848/live/88350730-554f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/2898/live/42465e60-5872-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/269c/live/5754b970-55c3-11f1-99e4-4d92e48ba181.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/628f/live/2ae641b0-54ab-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/7d25/live/910a68b0-5945-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a857/live/ab962cb0-5e26-11f1-8fc0-bf318edac38a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  ... and 3 more

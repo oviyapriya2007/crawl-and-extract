@@ -1,0 +1,65 @@
+URL        : https://www.bbc.com/sport/football/articles/cqx1w53y1qno
+TITLE      : Wolves: Wolves dismiss Rob Edwards after seven months in charge at Molineux - BBC Sport
+SCRAPED    : 2026-06-11T15:29:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (679 words, 30 lines)
+MEDIA      : 33 images
+────────────────────────────────────────────────────────────
+
+Wolves sack Edwards after seven months
+- Published
+Wolves have sacked head coach Rob Edwards after just seven months following their relegation from the Premier League.
+The club had previously put on a united front and insisted they were behind the 43-year-old, appointed last November.
+Cesar Peixoto, who guided Gil Vicente to sixth place in Portugal's Primeira Liga during the season just completed, has been linked with the job at Molineux.
+Edwards' assistants Harry Watling and Paul Trollope are also leaving Molineux.
+Wolves had already started planning for the Championship by signing Kieran Trippier on a free from Newcastle, with Edwards key to the deal, while Raul Jimenez returned, with his Fulham contract expiring at the end of the month.
+Technical director Matt Jackson said last month that the club's hierarchy was aligned in supporting Edwards as they looked to rebuild the squad.
+"The plan and the goal is to get promoted straight away but we understand a lot of change has to take place," Jackson said.
+"If there isn't alignment here, we're dead in the water before we start, so that discussion has been going on for months already."
+Edwards left a Championship promotion race with Middlesbrough, replacing Vitor Pereira, but won just five of his 30 games in all competitions, losing 16.
+Wolves finished bottom of the Premier League - and the former Forest Green, Watford and Luton boss called for change at the club recently.
+"We're a collective and I'll take responsibility of course but it's not an effort thing, it's the fact that we're the worst team in the league. That's the bottom line," said Edwards at a Q&A hosted by BBC Radio WM last month.
+"I'll be careful what I say because I've got to work with the boys as well for the next couple of weeks but we're not good enough.
+"That's the situation we came into. I knew coming here in November, I might be sitting here in front of a lot of very angry people because this place is in a mess. I wanted to come here, I wanted to try and help."
+Analysis: Staff stunned - a gamble Wolves need to pay off
+Staff at Molineux have been stunned by the decision which also blindsided Rob Edwards and his coaching team.
+Technical director Matt Jackson was given the job of dismissing Edwards just weeks after saying they were united.
+His "if there isn't alignment here, we're dead in the water before we start" comment at the fans' Q&A last month could come back to haunt him and the club.
+Edwards called Wolves a mess and had been working to change the culture of the club and squad but that blueprint will now be ripped up.
+Midfielder Andre signed a new deal while Kieran Trippier and Raul Jimenez have joined on free transfers. A large part of the three committing their future to Wolves was because of Edwards.
+He left Middlesbrough to join Wolves in November when they were second in the Championship and five points behind leaders Coventry.
+He was planning another promotion assault and this time had a better squad and would have been backed financially, so why sack him now?
+Wolves had been planning for the Championship since January, a strategy was in place and there appeared to be clear thinking.
+Edwards did only win three Premier League games and there were doubts from the fans but it did at least feel the club was finally on the same page.
+It cost Wolves close to £4m to bring him and Watling to Molineux from Boro and it will not be cheap to pay them off.
+Reported replacement Cesar Peixoto, currently manager of Gil Vicente in Portugal, will also cost money.
+He is a client of Jorge Mendes' Gestifute agency - who have a close relationship with Wolves owners Fosun.
+Peixoto has never managed outside of the country and would come into one of the toughest leagues in Europe.
+That does not mean he cannot be a success but it is a gamble Wolves desperately need to pay off.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e5/live/38fcf5c0-641c-11f1-b1db-af71d47507d6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/46f9/live/b1f7db30-6281-11f1-86be-0da436fa9788.jpg
+  https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/0f7e/live/5d2e1740-6565-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78b3/live/bd4cfcf0-64ba-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  ... and 13 more

@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/art-and-design
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:12:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (334 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Art and design2 Jun 2026Nine of the most striking images of 2026 so farAn expert's guide to the some of the most eye-catching photographs of the year – and how they echo masterpieces from art history.2 Jun 20261 Jun 2026The story of Marilyn Monroe's intimate last photosOn the 100th anniversary of her birth, images from the Hollywood icon's final photoshoot reveal a carefree joyfulness that's far removed from the shocking tragedy of her death.1 Jun 202621 May 2026Whistler would hate his 1871 painting's successAt first overlooked, Whistler's 1871 painting of his mother rose to fame over decades to become considered a national masterpiece, a maternal figurehead and a diverse meme.21 May 202616 Apr 202610 intimate images of a lost, decadent 1930s ParisMoving "from the slums to the exclusive salons", Brassaï captured the brothels, gay bars and backstreets of Paris's hazy night-time in its radical inter-war years.16 Apr 20269 Apr 2026Why this 16th-Century painting isn't what it seemsOverpainted images found hidden inside Raphael's mysterious Portrait of a Young Woman with a Unicorn show how the image of the ideal woman has been carefully controlled by men.9 Apr 202618 Mar 2026The ancient wisdom in Ovid's 2,000-year-old talesMetamorphoses, an ancient compendium of Greek myths, has surprising parallels with contemporary concerns, from climate change to gender-based violence.18 Mar 202613 Mar 2026Eight of the world's most stunning penthousesFrom a luxe haven with dizzying ocean vistas to the highest private home on the US west coast, these sky-high masterworks of design are among the most breathtaking ever built.13 Mar 202627 Feb 2026Why Tracey Emin's messy bed shocked the art worldIn 1999, an artwork of a dishevelled divan strewn with condoms and lager cans sparked a media frenzy and turned artist Tracey Emin into a celebrity. Why? And what happened next?27 Feb 202620 Feb 202611 of the Winter Olympics' most striking imagesAs the 2026 Winter Olympics close, the BBC rounds up some of the most stunning photos captured from the Games, and compares them to historic works of art.20 Feb 2026123456
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n3jfrk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npgyl6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2h2dw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npbfjl.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n8ggcp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n79qhh.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nc9mwv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nd9nkj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmc4fc.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,75 @@
+URL        : https://www.bbc.com/portuguese/articles/c3ey8z0lnl3o
+TITLE      : A onda de protestos violentos na Irlanda do Norte após homem estrangeiro ser acusado de ataque com faca - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (884 words, 40 lines)
+MEDIA      : 34 images
+────────────────────────────────────────────────────────────
+
+A onda de protestos violentos na Irlanda do Norte após homem estrangeiro ser acusado de ataque com faca
+- Author, Auryn Cox
+- Author, Angus Harron
+- Role, Da BBC News na Irlanda do Norte
+- Published
+- Tempo de leitura: 5 min
+Uma onda de protestos violentos, com incêndios, iniciada após um ataque com faca, obrigou diversas pessoas a abandonar suas casas em Belfast, na Irlanda do Norte.
+Casas e carros foram incendiados e todo o transporte público foi suspenso na cidade.
+Um homem sudanês de 30 anos deve comparecer ao tribunal nesta quarta-feira (10/06) acusado de tentativa de homicídio após o ataque com faca ocorrido no norte de Belfast na noite de segunda-feira.
+Ele também foi acusado de posse de objeto cortante em local público e de ameaças de morte. As autoridades disseram que ele ganhou status de refugiado no Reino Unido em 2023.
+Um homem na faixa dos 40 anos permanece hospitalizado com ferimentos graves nos olhos, pescoço e costas após o ataque por volta das 22h30 no horário local.
+Um vídeo difundido pela internet mostra várias pessoas — incluindo uma empunhando um taco de hurling (um esporte praticado na Irlanda do Norte) — confrontando o suposto agressor até a chegada da polícia.
+O Serviço de Polícia da Irlanda do Norte (PSNI) fez um apelo por calma depois que "focos esporádicos de distúrbios" surgiram em diversas partes da Irlanda do Norte em resposta ao ataque.
+Protestos violentos
+Houve protestos em diversas cidades, como Londonderry, Antrim, Newtownabbey, Ballymena, Bangor e Belfast. Algumas manifestações foram pacíficas, mas também houve episódios de violência.
+"Carros foram incendiados na rua, o que atingiu minha casa, e homens mascarados estavam arrombando portas", disse um morador do leste de Belfast à BBC.
+Um grupo de cerca de 100 pessoas mascaradas no leste de Belfast chutou portas e quebrou janelas. Um grande número deles eram adolescente, segundo o líder do Partido Unionista do Ulster (UUP), Jon Burrows.
+Lixeiras e um ônibus também foram incendiados. Um porta-voz da empresa de transportes públicos Translink condenou o ataque ao ônibus e suspendeu os serviços.
+Na noite de terça-feira, a ministra da Justiça, Naomi Long, disse que não há lugar para "bandidos mascarados" na Irlanda do Norte.
+"Embora eu reconheça e compreenda as preocupações decorrentes do ataque no norte de Belfast, não se pode permitir que o ódio vença."
+O chefe assistente de polícia Ryan Henderson apelou para que "vozes influentes nas comunidades locais incentivem protestos pacíficos e desencorajem qualquer envolvimento em violência ou desordem".
+O Serviço de Bombeiros e Resgate da Irlanda do Norte (NIFRS) respondeu a 62 ocorrências na noite de terça-feira.
+"A maioria desses incidentes ocorreu na região da Grande Belfast, onde foi necessário o envio adicional de 21 viaturas de bombeiros de toda a Irlanda do Norte para atender à demanda", afirmou o NIFRS em comunicado.
+Mais cedo, o chefe de polícia Jon Boutcher disse que haveria aumento da presença policial nas ruas nos próximos dias.
+Em outro local, um Land Rover da polícia foi atacado e casas e carros foram incendiados nas proximidades.
+Um pastor que ajudou pessoas visadas na área disse que membros de sua igreja "que estão conosco há 20 anos" estavam sendo expulsos de suas casas "por serem negros".
+"Estou com raiva e decepcionado que essa seja a resposta de pessoas em nossa comunidade", disse o pastor Jack McKee.
+Uma barbearia turca foi atacada no condado de Antrim.
+O ministro do Reino Unido para a Irlanda do Norte, Hilary Benn, disse que “não há nenhuma justificativa para esse tipo de destruição e violência”.
+Os líderes dos cinco principais partidos da Irlanda do Norte divulgaram uma declaração afirmando que estavam "unidos" em condenar o "incidente horrível".
+Após o início dos tumultos, a primeira-ministra Michelle O'Neill criticou o que descreveu como "grupos de homens mascarados expulsando famílias de suas casas com incêndios".
+"O ataque no norte de Belfast foi hediondo e errado, mas há tentativas perigosas de explorar isso para atingir e atacar pessoas inocentes", acrescentou.
+Quem é o suposto agressor?
+Inicialmente as autoridades disseram que o suposto agressor era da Somália, mas posteriormente foi confirmado que se tratava de um homem do Sudão. Elas afirmaram ter recuperado uma faca de cozinha no local.
+O Ministério do Interior disse que o suposto agressor tinha permissão para morar no Reino Unido até 2028.
+Ele entrou no Reino Unido em 2023 e recebeu o status de refugiado no mesmo ano.
+“O indivíduo afirma ter entrado no Reino Unido pela Zona Comum de Viagens”, disse um porta-voz. A Zona Comum de Viagens é um acordo que permite a livre circulação sem passaporte entre cidadãos do Reino Unido, Irlanda e outras ilhas na região.
+O chefe de polícia do PSNI disse acreditar que o suspeito viajou do Sudão para Paris antes de voar para Dublin e, em seguida, seguir de ônibus para Belfast em 10 de fevereiro de 2023 — data em que solicitou asilo.
+O suspeito não era conhecido da polícia e não há registro dele em nenhum dos bancos de dados de segurança nacional do PSNI, disse Boutcher.
+- Usamos inteligência artificial para traduzir esta reportagem, originalmente escrita em inglês. O texto foi revisado por um jornalista da BBC antes da publicação. Saiba mais aqui sobre como a BBC está usando a inteligência artificial (link para texto em inglês).
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a2ca/live/20841970-5e0d-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/images/ic/512xn/p0nr1jpm.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/815a/live/47cce250-64d4-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9c58/live/bee3b4e0-643e-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/512xn/p0nr1ssg.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8745/live/b8a8f710-650c-11f1-b1db-af71d47507d6.jpg.webp
+  ... and 14 more

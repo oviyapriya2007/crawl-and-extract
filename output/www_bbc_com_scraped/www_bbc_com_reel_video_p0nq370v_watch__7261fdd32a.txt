@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0nq370v/watch
+TITLE      : SpaceX seeks $1.75 trillion valuation ahead of IPO
+SCRAPED    : 2026-06-11T15:33:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (50 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+SpaceX seeks $1.75 trillion valuation ahead of IPO
+Dan Ives, Senior Equity Analyst at Wedbush Securities, says SpaceX is set to become the flagship foundation of the space sector.
+Dan Ives, Senior Equity Analyst at Wedbush Securities, says SpaceX is set to become the flagship foundation of the space sector.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np1tq9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nlxknm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njmzn7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhk5rq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl0pfx.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnc9rc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nklxyd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfb2v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnj3p0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nj93z6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkt01c.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

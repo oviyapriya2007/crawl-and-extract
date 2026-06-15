@@ -1,0 +1,130 @@
+URL        : https://www.bbc.com/mundo/topics/cdr56175q87t
+TITLE      : Australia - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (619 words, 95 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Australia
+Muere el doctor australiano que fue pionero en el tratamiento de su propio tumor cerebral
+9 junio 2026
+La carrera de Australia por convertirse en el primer país del mundo en eliminar el cáncer de cuello uterino
+15 mayo 2026
+"El dilema de Malaca": por qué otro paso crítico para la navegación genera preocupación en el comercio global
+20 abril 2026
+Prisioneros esposados y ejecutados: los cargos por crímenes de guerra contra el soldado australiano más condecorado
+18 abril 2026
+Qué hace a Terence Tao "el mejor matemático vivo del mundo"
+18 abril 2026
+Quién es la mujer más rica de Australia y por qué ahora tendrá que compartir su fortuna
+15 abril 2026
+El militar australiano vivo más condecorado es detenido acusado de presuntos crímenes de guerra
+8 abril 2026
+Los 3 hermanos que lograron la hazaña de remar 15.000 km desde Perú a Australia
+20 marzo 2026
+"Traidoras en tiempos de guerra": las jugadoras de la selección femenina de fútbol de Irán que se negaron a cantar el himno obtienen visas en Australia
+9 marzo 2026
+Por qué los ciudadanos de Nueva Zelanda están abandonando su país en números récord
+3 marzo 2026
+La mujer que tiene la misión de sacar a los niños de las redes sociales (y las amenazas que recibe por ello)
+16 febrero 2026
+EN VIDEO La entrevista al niño de 13 años que nadó durante 4 horas para salvar a su madre y a sus hermanos
+4 febrero 2026
+0:56
+Video,
+VIDEO La entrevista al niño de 13 años que nadó durante 4 horas para salvar a su madre y a sus hermanos
+, Duración 0,56
+4 febrero 2026
+"No creo ser un héroe": el niño que nadó de forma "sobrehumana" durante 4 horas para salvar a su madre y sus hermanos
+3 febrero 2026
+4 ataques en 48 horas: cómo las playas del este de Australia se convirtieron en la tormenta perfecta para los tiburones
+24 enero 2026
+"El sol de Australia no es broma": la foto de una tenista mexicana que muestra el riesgo en el país con las tasas de cáncer de piel más altas del mundo
+14 enero 2026
+Fuegos artificiales y espectáculos de luces: las imágenes de las celebraciones de Año Nuevo alrededor del mundo
+1 enero 2026
+El "meticuloso" plan que los autores del tiroteo en la playa australiana de Bondi desarrollaron durante meses
+22 diciembre 2025
+Estado Islámico ha sido vinculado a la matanza en Bondi Beach en Australia: ¿se está fortaleciendo nuevamente el grupo extremista?
+20 diciembre 2025
+"Un héroe de la vida real": quién es Ahmed al Ahmed, el hombre que frenó a uno de los atacantes en el tiroteo de Bondi Beach en Australia
+19 diciembre 2025
+"Sentimos un profundo orgullo por su valentía": Boris y Sofía, la pareja que murió al tratar de detener a los atacantes en la playa Bondi Beach de Australia
+16 diciembre 2025
+Quiénes eran los atacantes y otras 3 preguntas sobre el tiroteo que dejó 15 muertos en la playa Bondi Beach de Australia
+16 diciembre 2025
+Una niña de 10 años, dos rabinos y un sobreviviente del Holocausto: quiénes son las víctimas del tiroteo en Bondi Beach que dejó 15 muertos
+15 diciembre 2025
+Al menos 15 muertos en un tiroteo durante un evento de la comunidad judía en Bondi Beach, la playa más famosa de Australia
+14 diciembre 2025
+Página
+1
+de
+10
+1
+2
+3
+4
+5
+6
+7
+10
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/51d8/live/50b39050-defe-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/592c/live/e06f9c10-171c-11f1-b787-dd8097b9508d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16c0/live/9314e4a0-dad3-11f0-aae2-2191c0e48a3b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f01/live/ff61bc20-f93a-11f0-814e-71ff186d4f46.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b1c/live/84d09950-d936-11f0-a0cb-ed96242f7dfd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df2b/live/6417f7e0-db7e-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d177/live/9e7632b0-38d2-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/91ff/live/23f6fbe0-232f-11f1-a786-bd0fecd3af67.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c426/live/fc1ddf20-d9a6-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ed5/live/20065a50-3291-11f1-a06d-efde436183e6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/804c/live/0da58780-0205-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/24f7/live/842a1dc0-f16c-11f0-b34c-412d8cd6a3dc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/505d/live/baf1fcc0-3374-11f1-98b1-a33d5d12908a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8bdc/live/86bc02c0-0200-11f1-b7e1-afb6d0884c18.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/04fd/live/68184530-1bce-11f1-8af8-eb759562ec6a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7198/live/75659290-3994-11f1-afdb-63f82099d974.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e08/live/690aeea0-3a43-11f1-a743-c960ad2c2c95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0e8/live/c23a6410-d990-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c108/live/21da3800-6249-11f1-a7c4-8d00479306ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cdr56175q87t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acdr56175q87t]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Australia]
+  ... and 5 more

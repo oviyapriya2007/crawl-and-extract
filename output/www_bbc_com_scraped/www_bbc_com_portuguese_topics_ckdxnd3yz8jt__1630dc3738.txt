@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/portuguese/topics/ckdxnd3yz8jt
+TITLE      : Saúde da Mulher - BBC News Brasil
+SCRAPED    : 2026-06-11T15:43:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (516 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Saúde da Mulher
+Marjane Satrapi faleceu 'de tristeza': é possível morrer pela perda da pessoa amada?
+6 junho 2026
+O que uma descoberta revolucionária sobre queda de cabelo pode significar para mulheres como eu
+4 junho 2026
+'É como se a morte viesse nos buscar todo mês': o pesadelo das mulheres com transtorno disfórico pré-menstrual
+30 maio 2026
+'Hipersexualização dos seios traz ansiedade para mulheres': o que uma socióloga descobriu ao estudar o tema
+26 maio 2026
+1:53
+Vídeo,
+Como guerra leva mulheres na Ucrânia a se tornarem barriga de aluguel — e por que prática está sob 'ameaça'
+, Duration 1,53
+26 maio 2026
+O legado controverso de Margaret Sanger, 'mãe' do controle de natalidade que mudou planejamento familiar no mundo
+24 maio 2026
+'Vou ter quantos bebês meu corpo aguentar': como a guerra leva mulheres a se tornarem barrigas de aluguel na Ucrânia
+10 maio 2026
+Por que tantas mulheres africanas clareiam a pele?
+3 maio 2026
+O caso incomum da colombiana que ficou grávida de dois homens ao mesmo tempo
+23 abril 2026
+'Meu filho nasceu no caminho para o hospital': por que partos rápidos acontecem 'com mais frequência do que se imagina'
+23 abril 2026
+'Minha avó mutilou minha filha às escondidas com apenas 6 meses': o ciclo da mutilação genital que mulheres colombianas lutam para encerrar
+20 abril 2026
+Como chatbot de IA descobriu condição rara de mulher após anos de diagnósticos errados
+13 abril 2026
+'A voz da filha que perdi está sendo honrada': as tragédias que o novo estatuto do paciente pretende evitar
+13 abril 2026
+'O que tem não mata minha fome': as grávidas cubanas que sofrem com país à beira do colapso
+6 abril 2026
+As famílias que dizem terem sido enganadas por clínicas de fertilização: 'Quando meu filho nasceu, vi que algo estava errado'
+5 abril 2026
+Os trabalhos imperceptíveis que deixam as mulheres cansadas o tempo todo
+4 abril 2026
+Os segredos sobre a saúde da mulher escondidos no sangue da menstruação
+28 março 2026
+As mulheres que se arrependem de serem mães: 'Uma armadilha impossível de escapar'
+20 março 2026
+'Passei de me sentir sozinha 24 horas por dia a nunca mais estar só': as mulheres que escolheram viver com outras mulheres ao envelhecer
+11 março 2026
+O que você deve comer em cada fase da vida
+8 março 2026
+Mulheres grávidas perdem massa cinzenta para prepará-las à maternidade, indica estudo
+4 março 2026
+Como uma segunda gravidez altera de forma 'única' o cérebro das mulheres, segundo estudo
+28 fevereiro 2026
+'Me diziam que eu era sortuda, mas eu sofria': como ter seios grandes pode afetar sua saúde
+27 fevereiro 2026
+8:34
+Áudio,
+Em áudio | 'Saí do meu grupo tóxico de mães porque não aguentava mais ser julgada'
+, Duration 8,34
+16 fevereiro 2026
+Página
+1
+de
+22
+1
+2
+3
+4
+5
+6
+7
+22
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d003/live/c5152bd0-0bf8-11f1-b726-1d6e709ef554.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c594/live/b4384410-10d9-11f1-801d-ed3cff6bf876.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc84/live/2611b0d0-3e52-11f1-9679-171672b01c6d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f972/live/8c736d10-3285-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/399f/live/80548a20-5c27-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e5e/live/12506240-0b16-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3532/live/02b5e580-4400-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2661/live/2f256120-1bb7-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2312/live/bb272360-605f-11f1-8194-8105d46fb81b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d05d/live/d0314920-1348-11f1-9f20-795c0d2a8d6b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eabf/live/36bef6c0-278e-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d2ed/live/7b63b010-0743-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/254e/live/6381e030-6106-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d78c/live/63098120-58dd-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb67/live/3e359f50-329a-11f1-8cba-9df81803c83c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c7ec/live/63fc5de0-16f8-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29b3/live/f44dd230-036f-11f1-b2b0-9334652d5b50.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f42f/live/5b76e0f0-334a-11f1-9f60-37eac42daa69.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3172/live/bc3e28c0-2824-11f1-a79a-77e93010d956.jpg.webp
+  ... and 5 more

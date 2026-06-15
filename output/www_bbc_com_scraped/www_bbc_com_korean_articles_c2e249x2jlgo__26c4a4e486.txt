@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/korean/articles/c2e249x2jlgo
+TITLE      : '이수지 유치원 패러디 영상, 웃으며 볼 수 없었어요' 전현직 교사들이 말하는 사립유치원의 현실 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (274 words, 14 lines)
+MEDIA      : 12 images
+────────────────────────────────────────────────────────────
+
+'유치원 패러디 영상, 웃으며 볼 수 없었어요' 전현직 교사들이 말하는 유치원의 현실
+"새 발의 피라고 생각해요." 전직 유치원 교사인 이은빈 씨는 최근 화제가 된 '핫이슈지' 채널의 유치원 교사 패러디 영상에 대해 이렇게 말했다.
+코미디언 이수지 씨의 유튜브 채널 '핫이슈지'는 지난 4월부터 최근까지 세 편의 유치원교사 관련 영상을 올렸다. 학부모 민원과 격무에 시달리는 유치원 교사들의 현실을 패러디한 이 영상은 첫 편이 600만회 넘게 조회될 정도로 큰 화제를 모았다. 특히 전현직 교사들이 자신들의 현실을 증언하는 댓글들을 줄이어 남겼다.
+BBC는 이 영상을 계기로 전현직 유치원 교사 세 명을 만나 유치원의 현실, 특히 사립유치원의 현실에 대해 들었다.
+이들은 하나같이 사립유치원 교사의 노동 환경이 열악하다고 입을 모았다. 전직 유치원 교사인 오윤지 씨는 "학부모 민원이 정말 많다"며 "기본적인 교육을 위한 일과 업무도 많은데, 서류 업무나 행사 업무도 많고, 그걸 다 해야 하는 와중에 학부모 민원이 항상 1등"이라고 지적했다.
+오 씨는 또 아파도 쉴 수 없는 현실에 대해서도 이야기했다. 그는 최근 독감에도 출근을 강행하다가 병세가 악화돼 사망한 부천의 한 사립 유치원 교사의 사례에 대해 "우리 모두 독감 걸려도 억지로 출근하는 일을 우리 모두 겪어봤다"며 "터질 게 터졌다고 생각한다"고 전했다.
+이은빈 씨도 "한 사람의 생명을 앗아가는 상황이 생길 때까지 왜 아무도 여기에 집중해주지 않았냐"며 의문을 제기했다.
+현직 교사인 민희진(가명) 씨는 사립유치원의 특성상 교육청의 철저한 관리감독이 이뤄지지 않는다며 "교육청에서 관리감독을 하지 않으면 누구도 법을 지키지 않는다"고 말했다.
+이들은 '부천 교사 사망 사건도 점점 잊히고 있다'며, 유치원 교사의 현실에 대한 사회적 관심을 호소했다.
+각 시도 교육청은 병가를 1년 최대 60일까지 사용하도록 안내하고 있지만, 현장 교사들은 현실에선 이러한 규정이 지켜지기 어렵다고 지적한다. 2023년 '참교육을 위한 전국학부모회'의 설문조사에 따르면, '휴가를 제대로 사용할 수 없다'고 답한 사립유치원 교사는 56.5%였다.
+또 응답자의 78.7% 가 '초과근무수당을 받지 못한다'고 답했다.
+기획 : 이선욱, 김효정
+촬영 : 최유진
+영상 : 이선욱
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.articles.c2e249x2jlgo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac2e249x2jlgo]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[&#x27;%EC%9D%B4%EC%88%98%EC%A7%80%2520%EC%9C%A0%EC%B9%98%EC%9B%90%2520%ED%8C%A8%EB%9F%AC%EB%94%94%2520%EC%98%81%EC%83%81%2C%2520%EC%9B%83%EC%9C%BC%EB%A9%B0%2520%EB%B3%BC%2520%EC%88%98%2520%EC%97%86%EC%97%88%EC%96%B4%EC%9A%94&#x27;%2520%EC%A0%84%ED%98%84%EC%A7%81%2520%EA%B5%90%EC%82%AC%EB%93%A4%EC%9D%B4%2520%EB%A7%90%ED%95%98%EB%8A%94%2520%EC%82%AC%EB%A6%BD%EC%9C%A0%EC%B9%98%EC%9B%90%EC%9D%98%2520%ED%98%84%EC%8B%A4]&amp;x11=[2026-05-23T08%3A29%3A13.588Z]&amp;x12=[2026-05-23T08%3A29%3A13.588Z]&amp;x13=[Society~Education~Human%2Brights~Children]&amp;x14=[5307a8d9-f620-40f5-92d4-f99c919a6ffa~6942cb29-9d3f-4c9c-9806-0a0578c286d6~8b04c2e8-5409-4e7d-9877-3ccaf04727af~992e096e-28e6-412d-b6a1-652f78be63c7]&amp;x17=[Society~Education~Human%2Brights~Children]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0193/live/117a7180-5fc1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/17ad/live/563b2530-4aca-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/84a7/live/a138c4f0-4969-11ee-9b58-cb80889117a8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05af/live/aaabdc10-5678-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e850/live/d1e9a590-34c8-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a798/live/e5f035a0-5f60-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7756/live/fbf752c0-614a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7AFF/production/_105878413_origin_.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d2ac/live/e1c33010-49ad-11ef-aada-8989b38db4a8.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0FF0/production/_104408040_origin_.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

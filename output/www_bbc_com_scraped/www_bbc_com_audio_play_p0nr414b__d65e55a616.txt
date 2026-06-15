@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/audio/play/p0nr414b
+TITLE      : BBC Audio | More Than The Score | World Cup 2026: which of USA, Canada and Mexico will perform best?
+SCRAPED    : 2026-06-11T15:26:10
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (177 words, 10 lines)
+MEDIA      : 2 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+More than the Score
+More Than The Score
+World Cup 2026: which of USA, Canada and Mexico will perform best?
+10 June 2026
+24 minutes
+Available for over a year
+USA, Canada and Mexico are co-hosting the biggest ever World Cup, but which nation will go furthest in the tournament?
+The BBC’s Mani Djazmi is joined by CONCACAF football expert Jon Arnold to assess the co-hosts chances. We also hear from Canada manager Jesse Marsch, Former USA captain Marcelo Balboa and Mexican journalist Ricardo Otero.
+Marsch tells us he believes his side can make history in a home World Cup and it’s an opportunity to create future stars.
+More than the Score brings you more than the men’s football World Cup - the new teams, standout stars, trends and fandoms shaping the tournament in ways the stats don’t show. With 48 teams competing across Mexico, the US and Canada, BBC World Service promises to take you deeper - from the group stages to the final. Search for More than the Score wherever you get your BBC podcasts.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr418x.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr6b9j.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

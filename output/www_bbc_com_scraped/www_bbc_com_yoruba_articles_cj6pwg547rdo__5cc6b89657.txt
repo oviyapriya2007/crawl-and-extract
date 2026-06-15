@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/yoruba/articles/cj6pwg547rdo
+TITLE      : 'Fóònù àti tẹlifíṣàn àwòjù le è ṣe àkóbá fún ọpọlọ ọmọ rẹ' - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (147 words, 8 lines)
+MEDIA      : 8 images
+────────────────────────────────────────────────────────────
+
+'Fóònù àti tẹlifíṣàn àwòjù le è ṣe àkóbá fún ọpọlọ ọmọ rẹ'
+'Fóònù àti tẹlifíṣàn àwòjù le è ṣe àkóbá fún ọpọlọ ọmọ rẹ'
+Published
+Njẹ o mọ pe awoju mohunmaworan ati ẹrọ ibanisọrọ le e fa ọpọ akude ba ọmọ rẹ?
+Bẹẹni! Iwadi ijinlẹ kan fi idi rẹ mulẹ wi pe bi awọn ọmọde ma n ran oju mọ oju tẹlifiṣan tabi foonu ju, o lee maa fa ikayasoke ati awọn ohun miran fun wọn.
+Iwadi naa ni o dara ki awọn obi tabi alagbatọ o maa fi gbendeke le iye akoko ti awọn ọmọ wọn le lo pẹlu awọn ohun mejeeji yii.
+Iwadii naa ni eyi ṣe pataki bibẹẹkọ o lewu fun idagbasoke ọpọlọ ọmọ rẹ.
+Iṣẹ iwadii naa ti ajọ Amẹrican Institutue of Paediatrics ṣe sọ pe iye akoko ti awọn ọmọ n lo pẹlu mohunmaworan ati ẹrọ ibanisọrọ niiṣe pẹlu idagbasoke ọpọlọ wọn.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/83a1/live/291ec260-544e-11f1-bc99-1d37de959855.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc21/live/33207bc0-6572-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.cj6pwg547rdo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acj6pwg547rdo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[&#x27;F%C3%B3%C3%B2n%C3%B9%2520%C3%A0ti%2520t%E1%BA%B9lif%C3%AD%E1%B9%A3%C3%A0n%2520%C3%A0w%C3%B2j%C3%B9%2520le%2520%C3%A8%2520%E1%B9%A3e%2520%C3%A0k%C3%B3b%C3%A1%2520f%C3%BAn%2520%E1%BB%8Dp%E1%BB%8Dl%E1%BB%8D%2520%E1%BB%8Dm%E1%BB%8D%2520r%E1%BA%B9&#x27;]&amp;x11=[2026-05-21T09%3A14%3A20.608Z]&amp;x12=[2026-05-21T09%3A14%3A20.608Z]&amp;x13=[Family~Cyber-security~Internet~Mobile%2Bphones~Children~Social%2Bmedia]&amp;x14=[184cb2f7-e305-4c46-ab4f-2e18f60b0293~62d838bb-2471-432c-b4db-f134f98157c2~72d243a7-687b-4e7d-a022-1e36a138b0be~986d714c-6f18-43ff-9f37-e4b0267aeaf9~992e096e-28e6-412d-b6a1-652f78be63c7~ea2c5d34-4279-4e06-b69a-e699321d7f9f]&amp;x17=[Family~Cyber-security~Internet~Mobile%2Bphones~Children~Social%2Bmedia]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c1b8/live/d59e5870-54ee-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc26/live/cebf0640-655f-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

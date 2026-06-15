@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/vietnamese/topics/c95y3y67d41t
+TITLE      : Văn hóa - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (503 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Văn hóa
+Sách Chuyện với Thanh bị thu hồi và những ồn ào chưa dứt
+10 tháng 6 năm 2026
+Phạm Thiên Thư, tục lụy và giải thoát
+8 tháng 5 năm 2026
+Chiến tranh Việt Nam và dòng chảy nhạc đỏ-nhạc vàng
+30 tháng 4 năm 2026
+Cô đơn và vỡ mộng, giới trẻ Trung Quốc tìm kiếm hơi ấm từ 'cha mẹ ảo'
+21 tháng 4 năm 2026
+Nguyễn Viện và hiện thực thay thế
+12 tháng 4 năm 2026
+Đại học Stanford thắng kiện, được giữ nhật ký của cựu thư ký Mao Trạch Đông
+1 tháng 4 năm 2026
+'Ký ức của một thế hệ': Trung Quốc tiếc thương 'người chỉ đường cho học sinh nghèo' đột tử
+31 tháng 3 năm 2026
+Quần áo bẩn và giấy gói sô cô la: Cách tù nhân Venezuela bí mật gửi tin ra khỏi nhà tù
+8 tháng 3 năm 2026
+Tết Bính Ngọ 2026: Năm 'Song Hỏa' 60 năm mới có một lần có gì đặc biệt?
+13 tháng 2 năm 2026
+Quán Kỳ Nam muốn chữa lành nhưng vẫn cần giải cứu
+5 tháng 12 năm 2025
+Nhân Lễ Tạ ơn ở Hoa Kỳ, bàn về lao động, khổ đau và cứu rỗi
+26 tháng 11 năm 2025
+Cờ vàng từ biểu tượng chính trị đến giá trị văn hóa của người Việt
+17 tháng 11 năm 2025
+Nhà văn Nguyễn Ngọc Ngạn chia sẻ với BBC chuyện 'không về Việt Nam' và cuộc sống hiện tại
+15 tháng 11 năm 2025
+BBC xin lỗi ông Trump nhưng từ chối bồi thường
+14 tháng 11 năm 2025
+Việt Nam chọn phim Mưa đỏ tranh giải Oscar 2026: Thực tế hay xa vời?
+2 tháng 10 năm 2025
+Trấn Thành có thực sự là 'nốt trầm', 'lạc điệu', 'nguy hiểm'?
+7 tháng 9 năm 2025
+Thuyền của Nguyễn Đức Tùng: Đi và về, ở giữa là khoảng trống của mất mát
+25 tháng 6 năm 2025
+BBC có mặt tại Los Angeles, nơi diễn ra các cuộc biểu tình bạo động
+11 tháng 6 năm 2025
+Em bé Napalm: Ông Nguyễn Thành Nghệ nói gì sau hơn 50 năm im lặng?
+21 tháng 5 năm 2025
+Em bé Napalm: World Press Photo ngưng ghi tên tác giả bức ảnh lịch sử
+17 tháng 5 năm 2025
+Phường Sài Gòn, Gia Định, Chợ Lớn, vì sao gây tranh cãi?
+18 tháng 4 năm 2025
+Từ vũ nữ thoát y đến hy vọng giải Oscar
+2 tháng 3 năm 2025
+Người Việt trong số 299 người nhập cư bị Mỹ trục xuất sang Panama
+20 tháng 2 năm 2025
+Từ cậu bé ăn xin ở Triều Tiên đến thần tượng K-pop
+11 tháng 2 năm 2025
+Page
+1
+của
+12
+1
+2
+3
+4
+5
+6
+7
+12
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4592/live/36586fa0-17de-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/595b/live/edca1f30-1b77-11f0-8a1e-3ff815141b98.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6bd3/live/76fdd890-29ab-11f1-8fb4-0b615b172a31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dcbb/live/1fd1c4a0-273f-11f1-934f-036468834728.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/719c/live/e739dbb0-f714-11ef-9e61-71ee71f26eb1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3ccd/live/9b58c0b0-64b1-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/755b/live/5fd36360-07ff-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5dff/live/d9bf7d40-2d8d-11f1-a2af-63993b06e47b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68f6/live/76796c30-4aae-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f5f/live/3080e1a0-9eb4-11f0-9d1f-e7d83132d3ab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/535a/live/63a05d40-c0ab-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a1ec/live/7abae080-e82b-11ef-bd1b-d536627785f2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fda7/live/bb866aa0-d176-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/942c/live/58b2c430-c386-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cdf/live/3a8041b0-8b94-11f0-9cf6-cbf3e73ce2b9.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce89/live/7276e920-ee73-11ef-93f8-9f010c574ba7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21a2/live/be081b80-44e4-11f0-b3e6-a93c87c6b2be.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/963c/live/e31fbd90-1e93-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4e1/live/4c5bcda0-3315-11f0-96c3-cf669419a2b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d06/live/f1c87880-c927-11f0-9fb5-5f3a3703a365.jpg.webp
+  ... and 5 more

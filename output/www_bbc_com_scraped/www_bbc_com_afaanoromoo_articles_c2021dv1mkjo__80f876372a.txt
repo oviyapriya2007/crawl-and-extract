@@ -1,0 +1,60 @@
+URL        : https://www.bbc.com/afaanoromoo/articles/c2021dv1mkjo
+TITLE      : 'Nama wayii dhoofne' - Xiyyaarri daandiirra akkamiin nama ajjeese? - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (327 words, 27 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+'Nama wayii dhoofne' - Xiyyaarri daandiirra akkamiin nama ajjeese?
+Xiyyaarri Ameerikaatti balaliif ka'aa ture nama daandii xiyyaarri qubaturra qaxxaamuraa ture galaafate.
+Namni kuni dallaa Buufata Xiyyaaraa Idil-addunyaa Denver utaalee seenee ture jedhameera.
+Sagaleen tiraafika qilleensaa to'atu yeroo taateen kuni Jimaata galgala mudatu waraabeera.
+''Nama wayii dhoofne,'' jechuun balaliisaan balalii 4345 balalii'uf ture haqee to'attoota tiraafika qilleensaatti dubbate.
+''Injiniin keenya ibiddi qabateera,'' jedhe.
+Xiyyaara Airbus A321 keessa aarri kan mul'ate yoo ta'u hojjettoonni to'annoo balaa Denver battaluma ibidda sana dhaamsan.
+Nageenya isaaniif jechaa imaltoonni xiyyaaraa 224 hundi isaaniiyyuu akka dafanii mucucaachaa xiyyaara keessaa bahan taasifamuu Daandiin Qilleensa Firontiyeer beeksiseera.
+''Taatee mudateen baay'ee gaddine,'' jechuun Daandiin Qilleensaa kuni dubbate.
+Oduufi xiinxala kallattiin bilbila keessan irratti argachuuf ammuma
+Asiin seenaa
+End of podcast promotion
+Imaltoonni 12 xiyyaararra turan miidhaan salphaa akka isaan qunname gabaafamu buufati xiyyaarichaa ibseera.
+Namoonni miidhaman shan gara hospitaalaa geeffamuu aangawoonni buufata xiyyaaraa dubbataniiru. Haalli amma isaan keessa jiran ifa miti.
+Balaliin Daandii Qilleensaa Firoontiyeer gara Buufata Xiyyaaraa Idil-addunyaa Los Anjalasitti imaluuf halkan sa'aatii 5'tti yeroo ka'uf jedhu namicha kan rukute, akka aangawoonni jedhanitti.
+To'attoonni tiraafika qilleensaa balaliisaa xiyyaaraatiin balali'u akka danda'u itti himanii, halkan gaarii ittiin jedhanii turan.
+Turtii muraasa booda, balaliisaan gara to'attotaatti bilbiluu sagaleen waraabame mul'isa.
+Booda ''Daandii xiyyaarri batattisee ka'uurratti dhaabanneerra,'' jechuun paayileetiin nama dhahanii akka dhaabbatan dubbate.
+''Daandii xiyyaarri irra deemurra namatu ture,'' jechuun balaliisaan dubbate.
+Hojjettoota xiyyaaraa torba dabalatee walumaagala imaltoonni 231 xiyyaararra akka turan dubbate.
+Xiyyaarichi ''saffisa olaanaan'' adeemaa akka ture Ministirri Geejjibaa US Shoon Dafii dubbataniiru.
+Namichi dallaa cabsee seenuufi ''namni tokkollee'' waan akkanaa akka hin raawwanne ibsa baasaniin akeekkachiisan.
+Xiyyaaronni daldalaa yeroo baay'ee batattisanii balali'uf sa'aatiitti saffisa 240km-290 fayyadamu.
+Namichi kana raawwate hojjetaa Buufata Xiyyaaraa Denver akka ta'e amanama.
+Imaltoota keessaa tokko suuraafi viidiyoo qoode keessatti aarri xiyyaara keessa mul'ata.
+Imaltoota keessaa tokko kan ta'e Josee Servaantes Ameerikaatti michuu BBC kan ta'e CBS'tti akka dubbatetti sagalee dhagahuufi ''koochoon mirgaa [xiyyaarichaa] yeroo ibiddi qabatu arge,'' jedhe.
+''Waanan gubadhee du'u natti fakkaate,'' jechuun dubbate. Eegasii booda hojjettoonni balaa tasaa qaqqabani.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/47bb/live/d87cef00-4c35-11f1-a8b1-1919cbe8150f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/929f/live/839d3000-939d-11ef-8e6d-e3e64e16c628.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2376/live/ac153b40-c34f-11ef-a2ca-e99d0c9a24e3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/f5c9/live/48751e50-5ff4-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6bfc/live/76d988a0-64fc-11f1-b1db-af71d47507d6.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8dd/live/94880980-6484-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8af5/live/e5a28ec0-9073-11f0-84c8-99de564f0440.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/294b/live/f52e37c0-4239-11ee-9b58-cb80889117a8.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.articles.c2021dv1mkjo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac2021dv1mkjo]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[&#x27;Nama%2520wayii%2520dhoofne&#x27;%2520-%2520Xiyyaarri%2520daandiirra%2520akkamiin%2520nama%2520ajjeese%3F]&amp;x11=[2026-05-10T07%3A00%3A50.084Z]&amp;x12=[2026-05-10T07%3A00%3A50.084Z]&amp;x13=[United%2BStates~Air%2Btravel~Travel~Aviation%2Baccidents%2Band%2Bincidents]&amp;x14=[82857f8e-8134-462a-bb32-b7b14f4eab75~8ce9d18a-8023-49bb-b29a-263376b81198~9b7fd209-3fb1-4c73-b261-e59a09d2372d~9e01b821-c3d3-45e3-a58b-f509fbe4c8e8]&amp;x17=[United%2BStates~Air%2Btravel~Travel~Aviation%2Baccidents%2Band%2Bincidents]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b23d/live/93f6b090-6103-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/06ca/live/4046ab40-8bb5-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/27cd/live/f13eda40-59ef-11f1-b956-f5c74e0d8137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d86d/live/67b347e0-6195-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1ac7/live/34064e80-5ff9-11f1-a129-231866914bc9.jpg.webp

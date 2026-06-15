@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/c404v587340t
+TITLE      : Historia - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:07
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (571 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Historia
+Bishkek, la moderna capital de Kirguistán que está demoliendo su imponente arquitectura soviética
+7 junio 2026
+Por qué Henry Ford creó la semana laboral de 5 días hace 100 años y cómo la medida impactó al mundo
+6 junio 2026
+Por qué sentir miedo por la caída mundial de la natalidad podría ser un error
+31 mayo 2026
+Muere Edgar Morin, el filósofo francés que aportó "una nota de esperanza frente a un mundo que se deteriora"
+30 mayo 2026
+Un golpe de suerte: cómo un desconocido farmacéutico británico inventó por casualidad los fósforos de madera hace 200 años
+30 mayo 2026
+Por qué las ideas de un gran estratega de las Guerras Napoleónicas siguen vigentes para entender el actual conflicto en Irán
+24 mayo 2026
+"Nervios de acero": Tammie Jo Shults, la piloto de combate que salvó la vida de 148 pasajeros
+23 mayo 2026
+"Panamá no es un país inventado por EE.UU. para hacer un canal"
+22 mayo 2026
+"EE.UU. se beneficia de la estabilidad en América Latina, que se produce mediante el desarrollo y las clases medias. Debería promover eso en lugar de intervenciones"
+21 mayo 2026
+Qué fue la Revolución Cultural de Mao Zedong y cómo marcó la historia de China hace 60 años
+17 mayo 2026
+"En la ruina y profundamente endeudado": así murió, hace 100 años, Mehmed VI, el último sultán del Imperio otomano
+16 mayo 2026
+Qué es la trampa de Tucídides y por qué Xi cree que define la relación de EE.UU. con China
+15 mayo 2026
+Nagatitán: identifican un nuevo dinosaurio gigante a partir de fósiles en Tailandia
+15 mayo 2026
+Qué fueron las "7 hermanas" de la industria petrolera y qué papel tuvieron en Venezuela
+11 mayo 2026
+Por qué 500 años después la figura de Hernán Cortés sigue generando disputas entre México y España
+10 mayo 2026
+"Quienes buscan reivindicar a Hernán Cortés y sus atrocidades, están destinados a la derrota": las críticas de la presidenta Claudia Sheinbaum a la líder derechista española Isabel Díaz Ayuso
+5 mayo 2026
+6 antiguas tecnologías que desconcertaron a la ciencia moderna (y aún son difíciles de replicar)
+3 mayo 2026
+La extraordinaria historia de Hércules, el oso al que una pareja adoptó y crio como parte de su familia
+3 mayo 2026
+Mercenarios y oportunistas: la verdadera historia de los samurái, los guerreros milenarios de Japón
+2 mayo 2026
+La fascinante historia del Koh-i-Noor, el diamante de la Casa Real británica que el alcalde de Nueva York dijo debería ser devuelto a India
+30 abril 2026
+Qué pasó en los 9 meses en los que la bandera de EE.UU. ondeó en el Zócalo de Ciudad de México
+25 abril 2026
+Por qué fue tan odiada María Antonieta, la reina más controvertida de la historia
+25 abril 2026
+"Tuve que huir descalza con mi vestido de novia": el traumático recuerdo de la última boda en Chernóbil a 40 años del accidente nuclear
+24 abril 2026
+"El romance de Genji", la primera novela del mundo escrita hace más de mil años (y el misterio sobre su autora)
+23 abril 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bf0/live/248b7760-e4ec-11f0-8baf-35c7406d9d3d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0456/live/9f64c560-37f6-11f1-a445-59df4d41808f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/384b/live/0121e4b0-5acd-11f1-824c-2d27d300392d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fc0/live/e9eab6c0-4a62-11f1-a4c0-1961880a461f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf50/live/28528340-31d4-11f1-bf60-311fd3da206f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b842/live/954096e0-5c3b-11f1-ac55-b323309b5bd7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ed4/live/12b28fc0-4fd0-11f1-8bad-4389c2128e5b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/536a/live/6db1fcf0-5a0a-11f1-bb62-8f1e891ff72e.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c404v587340t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404v587340t]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Historia]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b874/live/0b7dddf0-5385-11f1-b17f-2b9f9e9ed95d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cbb1/live/8b8eeab0-94eb-11f0-9f25-f7288bdf1d3d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a46/live/fbdd3180-48d4-11f1-ad1e-911bbd19742e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7af/live/12ef8c60-4b28-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e2d0/live/853839b0-1e1f-11f1-bd56-df0cd723329e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b03/live/c2109ea0-4fb5-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/48fb/live/eaf67f90-3a4a-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e51/live/9049eb10-4e11-11f1-bd2e-5b25b00aa23c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a491/live/735a50d0-52d0-11f1-a138-8bc30d70ab4d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0570/live/a0e36760-4431-11f1-869a-f751bfe1072c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2de/live/74226c10-61d4-11f1-afd7-51f766d91768.jpg.webp
+  ... and 5 more

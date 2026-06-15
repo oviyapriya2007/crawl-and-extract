@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/technology/intelligence-revolution
+TITLE      : Intelligence Revolution | BBC Technology
+SCRAPED    : 2026-06-11T15:31:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (274 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Intelligence RevolutionHow AI unlocked a 400-year-old cipher at the Vatican The coded text is among the historic documents and messages that are being cracked with the help of machine learning.See moreThe next revolution in hip replacementsNew materials designed by artificial intelligence promise to provide stronger hip replacements and improve how fractures heal.Colossal 'fatbergs' clot sewers around the world. Can scientists stop them?Reeking coagulations of grease and debris are clotting city sewers on a colossal scale. New technologies are being used to control this modern menace.Finding 'hidden sperm' in men deemed infertileA new AI-powered technology is locating sperm cells in men who were told they had none – and giving couples who have been trying for years another chance at having children.Can we predict the next global crisis?Spotting the events that might lead to a major period of upheaval is notoriously difficult. Could artificial intelligence be the crystal ball we need?How AI is helping villages spot danger in the hillsSudden and unexpected, landslides and avalanches claim thousands of lives each year and cause billions of dollars in damage. What if we could see them coming?AI is finding treatments for 'incurable' diseasesArtificial intelligence is rapidly inventing new drugs for diseases from Parkinson's disease and antibiotic-resistant superbugs to rare lung conditions.How AI can read your thoughtsThe crackle of electricity inside your brain has long been too complex to decode. Artificial intelligence is changing that.A red pixel in the snow: How AI found a lost climberScouring remote areas for missing walkers and climbers can take rescuers weeks and sometimes months. AI can do the job in a matter of hours in some cases – and potentially save lives.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0ng01g9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnn4yk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nh9j4l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nkljxk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm9s4j.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n8cpg6.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n5lbl5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n3kt76.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0msxhrc.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

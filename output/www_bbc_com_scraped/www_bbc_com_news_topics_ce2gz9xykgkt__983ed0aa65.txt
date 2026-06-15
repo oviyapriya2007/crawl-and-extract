@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/ce2gz9xykgkt
+TITLE      : Doctor Who - BBC News
+SCRAPED    : 2026-06-11T15:17:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (226 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Doctor Who20 hrs agoLifelong Doctor Who collection fetches £49,000The extensive collection of memorabilia belonged to former Workington FC chairman Dale Brotherton.20 hrs ago22 hrs agoBBC cancels Doctor Who Christmas special and Russell T Davies announces exitThe BBC said the decision was made "after careful consideration" and had "not been taken lightly".22 hrs ago8 May 2026'You're the Obi-Wan for me' - Two Star Wars fans get marriedZoe and Kirby's May the Fourth wedding featured characters from Star Wars and Doctor Who.8 May 202619 Apr 2026Sci-fi fans bring the force to seaside townCharacters from a galaxy far, far away descend at Scarborough Spa for a sci-fi convention.19 Apr 202613 Apr 2026Doctor Who's Colin Baker tours as Sherlock Holmes13 Apr 202612 Apr 2026Church to hold Doctor Who service and unveil TardisThe event is expected to have special appearances from Daleks, Cybermen and Weeping Angels. 12 Apr 20263 Apr 2026The Luton writer behind the original Airplane!How a play broadcast live on Canadian television in 1956 became the famous comedy film Airplane!.3 Apr 202631 Mar 2026Lost Doctor Who episodes to be released this weekThey have been restored after being found in a private collection donated to a Leicester film trust.31 Mar 202619 Mar 2026Weekly quiz: How did this man accidentally turn himself blue?How much attention did you pay to what happened in the world over the past seven days?19 Mar 202612345...26
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/530b/live/0dcd77f0-34f4-11f1-955f-add91a6f90f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f4e5/live/32731450-0c47-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a83d/live/cd256430-3bc2-11f1-b265-67d4e128081a.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/32a9/live/5ac6fe70-6409-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a888/live/d2629660-374a-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/59dc/live/c8ba7f10-2d13-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/614e/live/fe532290-64b7-11f1-bedc-d9888df33c20.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d39e/live/b4438bf0-4af3-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9b3b/live/159d9700-23b8-11f1-a79a-77e93010d956.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

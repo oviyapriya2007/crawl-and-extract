@@ -1,0 +1,84 @@
+URL        : https://www.vikatan.com/pasumaivikatan?pfrom=header-submenu
+TITLE      : Pasumai Vikatan - பசுமை விகடன்- Issue date - 25-June-2026
+SCRAPED    : 2026-06-11T13:41:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (52 words, 22 lines)
+MEDIA      : 70 images, 30 videos, 2 iframes
+────────────────────────────────────────────────────────────
+
+ஆசிரியர் பக்கம்
+நாட்டு நடப்பு
+நியாயமான விலையில் பச்சைப்பயறு கொள்முதல்!
+பசுமை விகடன் டீம்
+Listen 2 Mins
+மூலநோயை விரட்டும் மூக்கிரட்டை!
+பசுமை விகடன் டீம்
+Listen 3 Mins
+மாத்தியோசி
+ஒரு கிலோ மாம்பழம் 3 லட்சம் ரூபாய்!
+மண்புழு மன்னாரு
+Listen 2 Mins
+மகசூல்
+கால்நடை
+கேள்வி-பதில்
+தொடர்கள்
+மரத்தடி மாநாடு!
+அறிவிப்பு
+பசுமை சந்தை..!
+பசுமை விகடன் டீம்
+பசுமை ஒலி..!
+பசுமை விகடன் டீம்
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://media.vikatan.com/vikatan%2F2026-04-09%2F4nsok27s%2F001.jpg?q=75&amp;auto=format%2Ccompress&amp;w=190
+  https://fea.assettype.com/vikatan/assets/vikatan-icon-18fef6d20de07d3f0117.png
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fmx9f6ktp%2F6a2887405bea8.jpg?rect=176%2C0%2C1132%2C849&amp;q=75&amp;auto=format%2Ccompress&amp;w=242
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fbafhnc2h%2F6a288601c9598.jpg?rect=290%2C0%2C1132%2C849&amp;q=75&amp;auto=format%2Ccompress&amp;w=242
+  https://media.vikatan.com/vikatan/2026-01-09/su7egkh9/android-chrome-192x192.png?q=100&amp;w=48
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fwwx6wefy%2F6a28992312308.jpg?rect=368%2C0%2C1132%2C849&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan/2023-11/01c5dc9d-b1fe-475f-9a3b-6522b51a9a71/new_pdf.png
+  https://media.vikatan.com/vikatan%2F2026-06-09%2F5ao1q7s4%2F6a28993089b18.jpg?rect=341%2C0%2C1132%2C849&amp;auto=format%2Ccompress&amp;w=1200
+  https://www.vikatan.com/icons/icon-192x192.png
+  https://media.vikatan.com/vikatan%2F2026-04-09%2F4nsok27s%2F001.jpg?auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-05-25%2Fw75vcymq%2F001.jpg?auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-04-25%2Fmrrirgsa%2FPV_10052026.jpg?q=75&amp;auto=format%2Ccompress&amp;w=190
+  https://media.vikatan.com/vikatan%2F2026-06-09%2F0dk3ipal%2F6a28994a65188.jpg?rect=308%2C0%2C1132%2C849&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-03-25%2Fmwmkvwcy%2F001.jpg?auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fubr8yvy2%2F6a28995b81d73.jpg?rect=299%2C0%2C1132%2C849&amp;q=75&amp;auto=format%2Ccompress&amp;w=242
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fzr5o9bxc%2F6a2886b08041c.jpg?rect=209%2C0%2C1132%2C849&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan/2025-10-03/pco573q3/app-install-close.png?q=100&amp;w=28
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fcdwbbz6x%2F6a283961b086f.jpg?rect=65%2C0%2C1132%2C849&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-06-10%2Fllcsdnhp%2FUntitled-1.jpg?rect=172%2C0%2C599%2C449&amp;auto=format%2Ccompress&amp;w=1200
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Frtjmlv1o%2F6a283938b100c.jpg?rect=230%2C0%2C1132%2C849&amp;q=75&amp;auto=format%2Ccompress&amp;w=242
+  ... and 50 more
+
+[VIDEOS]
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fex92nu8y%2F6a283b9d848db.jpg?rect=218%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-03-25%2Fmwmkvwcy%2F001.jpg?auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fdv0i0p26%2F6a283bcf295b3.jpg?rect=26%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2F5ao1q7s4%2F6a28993089b18.jpg?rect=341%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2F0dk3ipal%2F6a28994a65188.jpg?rect=308%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2024-09-20%2F6ah6f7p8%2F66ed0328897b1.jpg?rect=164%2C0%2C756%2C567&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-10%2Fllcsdnhp%2FUntitled-1.jpg?rect=172%2C0%2C599%2C449&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-10%2Fvmw4up5p%2FPVThalaiyangamdesktop.png?rect=148%2C0%2C755%2C566&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fu4ocpyd6%2F6a2885a8cd2fe.jpg?rect=462%2C0%2C849%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-10%2F2xzzezzy%2FPV_25062026.jpg?auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-05-25%2Fw75vcymq%2F001.jpg?auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-05-10%2F7o44zkt6%2F001.jpg?auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-04-09%2F4nsok27s%2F001.jpg?auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fm7u25srm%2F6a28991652a58.jpg?rect=239%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fg3hjmfyu%2F6a28390e24d51.jpg?rect=143%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fmx9f6ktp%2F6a2887405bea8.jpg?rect=176%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2F04rad83d%2F6a2838b288cd4.jpg?rect=185%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2F026zl7qe%2F6a2887900e66b.jpg?rect=200%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fubr8yvy2%2F6a28995b81d73.jpg?rect=299%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  https://media.vikatan.com/vikatan%2F2026-06-09%2Fbafhnc2h%2F6a288601c9598.jpg?rect=290%2C0%2C1132%2C849&amp;auto=format%2Ccompress
+  ... and 10 more
+
+[IFRAMES]
+  https://z134105365.webengage.co/storage-frame-1.18.htm?cdn=y&amp;cbf=webengage-engagement-callback-frame&amp;lc=~134105365
+  about:blank

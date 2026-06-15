@@ -1,0 +1,137 @@
+URL        : https://www.bbc.com/uzbek/topics/cpzd4d4r9gqt/cyr
+TITLE      : Афғонистон - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:49:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (359 words, 102 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Афғонистон
+1:17
+Видео,
+Hirotda namoyish: qurbonlar bor
+, Давомийлиги 1,17
+10 июн 2026
+Нега Афғон оилалари қизларини эрга беришни сўнгги чора сифатида кўришмоқда?
+9 июн 2026
+0:59
+Видео,
+Nega Qirg‘iziston suv uchun tovon puli so‘ramoqda?
+, Давомийлиги 0,59
+5 июн 2026
+3:56
+Видео,
+Islom nima deydi?
+, Давомийлиги 3,56
+2 июн 2026
+1:04
+Видео,
+Tolibon g‘oyalari O‘zbekistonga xavfmi?
+, Давомийлиги 1,04
+2 июн 2026
+Ўзбекистон ва Марказий Осиёга Толибон ғоялари сизиб кирадими?
+2 июн 2026
+1:40
+Видео,
+Сертошқин ёғингарчилик одатий об-ҳавога айланиши мумкин
+, Давомийлиги 1,40
+28 май 2026
+Жон сақлаш учун фарзандини сотаётганлар: Афғонистонда оталар чорасиз танлов қаршисида
+28 май 2026
+Россия: Путин МДҲ чегаралари хавфсизлигидан хавотирда – нима гап?
+26 май 2026
+1:31
+Видео,
+Yangilik: O‘zbekistonliklar Afg‘onistonda kartoshka yetishtirishmoqchi
+, Давомийлиги 1,31
+25 май 2026
+0:44
+Видео,
+Rossiya ogohlantirdi - O‘zbekiston, mintaqaga tahdid kuchaydimi?
+, Давомийлиги 0,44
+20 май 2026
+Ўзбекистон ва минтақа: Кремл босими кучайдими ёки Россия таъсири кучсизланди?.. Видео
+19 май 2026
+'Куф-суф' ва дамсув билан саратонни қандай даволашмоқчи?
+15 май 2026
+Тожикистондан афғон қочқинлари депортация қилиняпти - Афғонистон матбуоти
+6 май 2026
+Афғонистон шимолидаги Ўзбек, Тожик ва Туркманлар нимадан норози?
+30 апрел 2026
+Афғонистон Ўзбеклари дўпписи ижтимоий тармоқларда норозилик тимсолига айланди - Видео
+10 апрел 2026
+Толибон нега Марказий Осиёга юзланмоқда? Бу Яқин Шарқдаги можаролар "салбий таъсири"ни юмшатишга ёрдам берадими?
+7 апрел 2026
+Сув ортиқ иқлим муаммоси эмас, Марказий Осиё учун хавфсизлик масаласи
+3 апрел 2026
+Дайжест: Куч тизимлари раҳбарлигига аёллар, исломий банк томон яна бир қадам
+30 март 2026
+Покистон Афғонистонда камида 100 кишини ўлдирдими? (видео)
+17 март 2026
+Толибон раҳбари китобини Ўзбек тилида ҳам нашр этишмоқчи
+11 март 2026
+Ўзбекистон ва минтақа: Россия нимани кўзлаяптию Тошкент нима қилмоқчи? Видео
+10 март 2026
+Янгиликлар: Покистон Толибонни 'янчиш'га тайёрлигини билдирди, 'очиқ уруш' эълон қилди – кескинлик Марказий Осиё хавфсизлигига янги таҳдидми? Видео
+27 феврал 2026
+Ўзбекистон ва Марказий Осиё: Энди Россия ҳарбий ҳозирлиги кучаядими, Хитой-чи, вазиятга аралашадими – янги қўрқув ва хавотирлар қанчалик асосли? Видео
+10 феврал 2026
+саҳифа
+1
+...нинг
+26
+1
+2
+3
+4
+5
+6
+7
+26
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/44f1/live/7842f630-2c31-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da93/live/d4861f80-1d68-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b21/live/76d5d350-34d1-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e421/live/b35cd6b0-58ef-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b38b/live/bb0494a0-57b6-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f1f8/live/5f67f710-21cc-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eadb/live/6415f7c0-5e72-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.topics.cpzd4d4r9gqt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acpzd4d4r9gqt]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D0%90%D1%84%D2%93%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%BE%D0%BD]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df69/live/742a2ab0-5804-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/726e/live/7fc0e660-328a-11f1-9fac-89e41bab67f2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/15ab/live/7894e140-5e7a-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1e8/live/07585870-543b-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b1d/live/923df8a0-5aa3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d9c/live/43212f30-64c1-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/796f/live/5581e870-2f67-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e804/live/e70b3150-0665-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebb5/live/98fcfe60-449c-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76e2/live/d082b8f0-52cc-11f1-b4b8-8bc40cabb834.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b68a/live/66720c30-43c3-11f1-a0e9-f392511be4c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2443/live/8508e7f0-1b90-11f1-801d-ed3cff6bf876.jpg.webp
+  ... and 5 more

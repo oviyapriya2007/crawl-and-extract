@@ -1,0 +1,58 @@
+URL        : https://www.bbc.com/arabic/topics/cz9mm6r1q5et
+TITLE      : فيديو - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (331 words, 23 lines)
+MEDIA      : 31 images
+────────────────────────────────────────────────────────────
+
+فيديو
+آخر الفيديوهات
+فيديو, ما تفاصيل الأجسام الطائرة المجهولة التي يتحدث عنها البنتاغون؟, المدة 2,52
+نشرت وزارة الدفاع الأمريكية "البنتاغون" عشرات الملفات المتعلقة بالأجسام الطائرة المجهولة
+فيديو, لماذا تُصيب فيروسات الحيوانات البشر بوتيرة أكبر؟, المدة 6,32
+يتوقع العلماء أن يكون الوباء القادم على الأرجح ناجماً عن فيروس ينتقل من الحيوانات.
+فيديو, راؤول كاسترو، حكاية رئيس كوبا السابق الذي تلاحقه واشنطن, المدة 5,35
+وجهت الولايات المتحدة اتهامات إلى الرئيس الكوبي السابق راؤول كاسترو، بالتآمر لقتل مواطنين أمريكيين وبجرائم أخرى. فمن هو راؤول كاسترو، ولماذا تتهمه واشنطن بقتل أمريكيين؟
+فيديو, اتهامات لسيارات بالتجسس على سائقيها، ما الذي يحدث؟, المدة 2,51
+من وزنك وتعابير وجهك إلى وجهتك اليومية، تجمع السيارات الحديثة كماً هائلاً من البيانات عنك دون أن تدرك ذلك… وقد يمتد تأثير هذه المعلومات إلى أمور عملية مثل تحديد كلفة التأمين الخاصة بك.
+فيديو, مسيرات الألياف الضوئية، تحدٍ جديد في ساحات المعارك, المدة 3,51
+شهد صناعة الطائرات المسيرة نمواً كبيراً في الحرب الروسية الأوكرانية، و طور الطرفان أنظمة تحاول التصدي لها، ما دفع لظهور مسيرات جديدة يصعب التشويش عليها وهي مسيرات الألياف الضوئية.
+الشرق الأوسط وشمال أفريقيا
+فيديو, هل تصبح سوريا ممراً للطاقة بديلاً عن مضيق هرمز؟, المدة 3,44
+تروج الحكومة السورية لمبادرتين رئيسيتين: مشروع البحار الأربعة وخطة 4+1. ما هي هذه المبادرات؟
+فيديو, الإمارات تعلن تعرضها لهجمات إيرانية على الفجيرة، فما أهمية ميناء الفجيرة؟, المدة 2,43
+تعتمد الإمارات على الفجيرة ضمن استراتيجية أوسع لتنويع منافذها البحرية وتقليل الاعتماد على مضيق هرمز.
+فيديو, هل تستفيد الجزائر وليبيا من أزمة مضيق هرمز؟, المدة 3,37
+تبحث الكثير من الدول حول العالم عن بدائل لاستيراد النفط والغاز، بعد الحرب الأمريكية الإسرائيلية مع إيران، وتعثر مرور ناقلات النفط عبر مضيق هرمز
+فيديو, ما هي الممرات المائية التي تفرض رسوماً للعبور؟, المدة 3,49
+مع استمرار التوترات في مضيق هرمز، ونية إيران فرض رسوم على السفن العابرة للممر المائي الاستراتيجي، فما آلية تحصيل الرسوم على بعض أهم الممرات المائية في العالم؟
+فيديو, عندما حظرت السعودية ودول عربية أخرى النفط عن الولايات المتحدة, المدة 6,27
+لفهم حجم الأزمة الحالية، نتوقف عند صدمة النفط في السبعينيات وكيف غيرت أنماط الحياة الأمريكية.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/854e/live/d20601c0-3a5b-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/42ce/live/328db4d0-ae5b-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/828f/live/44ef4380-574f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9202/live/d49ae8f0-55f0-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb4b/live/26b44090-4c83-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89da/live/58654160-56bb-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0d0/live/114ce8e0-543c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d32d/live/8a3326f0-fd04-11f0-b7e1-afb6d0884c18.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.cz9mm6r1q5et.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acz9mm6r1q5et]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%81%D9%8A%D8%AF%D9%8A%D9%88]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d77e/live/b3c06e70-5073-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0840/live/84d8aab0-52bb-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f072/live/777b2df0-a1fb-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf24/live/be489130-2ab5-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/53a5/live/48603410-575f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb55/live/8da756e0-4ed9-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e57/live/50aaaac0-4a2a-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a95d/live/58c10ed0-488a-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1fb/live/2a39fc90-51c0-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/370c/live/b55173d0-22c2-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b92/live/46601aa0-366b-11f1-879d-1b2f5c3919b8.jpg.webp
+  ... and 11 more

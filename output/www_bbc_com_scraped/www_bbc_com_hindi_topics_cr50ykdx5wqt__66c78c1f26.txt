@@ -1,0 +1,136 @@
+URL        : https://www.bbc.com/hindi/topics/cr50ykdx5wqt
+TITLE      : स्वास्थ्य - BBC News हिंदी
+SCRAPED    : 2026-06-11T15:05:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (466 words, 101 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+हिंदी
+सामग्री को स्किप करें
+साइन इन
+सेक्शन
+होम पेज
+भारत
+विदेश
+लाइव टीवी
+मौजूदा पन्ना,
+हेल्थ
+मनोरंजन
+करियर
+फ़ाइनेंस
+खेल
+विज्ञान-टेक्नॉलॉजी
+सोशल
+वीडियो
+पॉडकास्ट
+होम पेज
+भारत
+विदेश
+लाइव टीवी
+मौजूदा पन्ना,
+हेल्थ
+मनोरंजन
+करियर
+फ़ाइनेंस
+खेल
+विज्ञान-टेक्नॉलॉजी
+सोशल
+वीडियो
+पॉडकास्ट
+स्वास्थ्य
+दिल्ली आग: मालवीय नगर में इतने विदेशी नागरिकों की जान क्यों गई?
+9 जून 2026
+आलू खाने से क्या गैस की समस्या बढ़ती है या खाने का तरीक़ा सुधारने की ज़रूरत
+9 जून 2026
+डे-ड्रीमिंग: जब कल्पनाओं में डूबना लत बन जाए तो क्या करें
+6 जून 2026
+एग्ज़िट बंद थे और खिड़कियां सील... आग से 21 ज़िंदगियां लेने वाले इस होटल में थीं कई खामियां
+4 जून 2026
+स्तन कैंसर के लाखों मरीज़ बच सकते हैं थैरेपी से... जानिए क्या कहता है नया शोध
+31 मई 2026
+1:12
+वीडियो,
+डीहाइड्रेशन से बचाने के लिए नमक-चीनी का सॉल्यूशन कौन से डॉक्टर ने बनाया?
+, अवधि 1,12
+30 मई 2026
+पुरुषों से ज़्यादा क्यों जीती हैं महिलाएं?
+27 मई 2026
+दिमागी उम्र बढ़ने की रफ़्तार कम करने के तीन दिलचस्प तरीक़े
+24 मई 2026
+'काश मैंने ये सर्जरी पहले कराई होती', ब्रेस्ट रिडक्शन सर्जरी के ट्रेंड बढ़ने की कहानी
+23 मई 2026
+बस पांच मिनट की कसरत से लंबा जीना संभव, जानिए क्या है एक्सरसाइज़ स्नैकिंग
+22 मई 2026
+पैकेज्ड फ़ूड ने बढ़ाई खाने की मात्रा, थाली परोसते समय किन बातों का रखें ध्यान?
+21 मई 2026
+बाज़ार में बिकने वाले खाद्य पदार्थों की क्वालिटी की नियमित जांच क्यों नहीं हो पा रही है?
+21 मई 2026
+0:53
+वीडियो,
+इबोला के लक्षण क्या हैं और इससे बचाव कैसे हो सकता है?
+, अवधि 0,53
+20 मई 2026
+लू कब बन जाती है जानलेवा, जानिए इससे बचने के क्या हैं तरीके
+20 मई 2026
+देहरादून में टंकी पर चढ़कर क्या मांग कर रहे थे नर्सिंग अफ़सर, महिला कांग्रेस नेता ने जान देने की कोशिश की
+16 मई 2026
+साँप अगर आपकी वॉशिंग मशीन या गाड़ी में घुस जाए तो जानिए क्या करना चाहिए
+16 मई 2026
+इम्यूनोथेरेपी क्या है और कैंसर के इलाज में कितनी असरदार है?
+12 मई 2026
+क्या चिकन के पंजे खाए जा सकते हैं?
+11 मई 2026
+हंता वायरस क्या है और यह कैसे फैलता है?
+8 मई 2026
+मुंबई में एक ही परिवार के चार लोगों की मौत का मामला: मृतकों के पेट और तरबूज में क्या पाया गया?
+7 मई 2026
+स्तन कैंसर: कारण, इलाज और दोबारा होने की वजह, जानिए हर ज़रूरी सवाल का जवाब
+6 मई 2026
+कुत्ते क्या सूंघकर पहचान सकते हैं कैंसर, भारत में कहां चल रहा है इस पर काम
+3 मई 2026
+मौसम बदलते ही होने वाली एलर्जी से बचने के 9 तरीक़े
+2 मई 2026
+जलवायु परिवर्तन के असर से घटेगी इंसानों की हाइट?
+1 मई 2026
+Page
+1
+र
+40
+1
+2
+3
+4
+5
+6
+7
+40
+अगला
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3e4/live/867dc970-5c22-11f1-92d1-ab2daf594570.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9653/live/341e5d50-63bd-11f1-9da2-67f039688aec.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d6e9/live/a2833f30-5fd1-11f1-816f-832c7588900b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/969a/live/cb8572c0-59b1-11f1-a4b7-619c279792a3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d6f/live/46c01340-4153-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0bf7/live/20af6b80-61b8-11f1-bd2b-bf85d34aede9.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=52&amp;p=hindi.topics.cr50ykdx5wqt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acr50ykdx5wqt]&amp;x2=[responsive]&amp;x3=[news-hindi]&amp;x4=[hi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/873d/live/6101bf80-42be-11f1-b05f-291adf99c47a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b03c/live/f7532900-5089-11f1-b65e-7792809e12cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a774/live/b3093560-5c45-11f1-aa7a-8946e5cbf1e0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e209/live/84da3200-5413-11f1-8e76-013556ab836b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/857a/live/5fe544b0-50f0-11f1-a68e-c34d4e405829.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5541/live/e9b09810-54e3-11f1-a391-35a366b074e8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c77/live/70d134f0-4dee-11f1-8191-8bac3ae59130.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2f4/live/e6436c50-4612-11f1-bb43-9bd603ff2e0c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08b8/live/39fcac10-49fd-11f1-a9e7-0f8f590f205b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/31cd/live/e56380a0-5589-11f1-8333-ab42070b647f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/874f/live/bad47ad0-4619-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/96d2/live/3c26cca0-5772-11f1-907e-c389fdeeba6e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/11a0/live/545cbc10-622d-11f1-84fa-bd53de7845dd.jpg.webp
+  ... and 5 more

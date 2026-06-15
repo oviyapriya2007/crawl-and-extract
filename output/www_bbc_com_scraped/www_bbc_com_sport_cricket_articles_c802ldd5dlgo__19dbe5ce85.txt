@@ -1,0 +1,66 @@
+URL        : https://www.bbc.com/sport/cricket/articles/c802ldd5dlgo
+TITLE      : Women's T20 World Cup: Nat Sciver-Brunt stars as India win boosts England's preparation - BBC Sport
+SCRAPED    : 2026-06-11T15:13:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (637 words, 31 lines)
+MEDIA      : 33 images
+────────────────────────────────────────────────────────────
+
+Sciver-Brunt finds form as England overcome India
+- Published
+ICC Women's T20 World Cup warm-up, Cardiff
+England 171-6 (20 overs): Sciver-Brunt 57 (45); Patil 2-29
+India 166 (19.5 overs): Ghosh 68 (36); Smith 3-42
+England won by five runs
+Nat Sciver-Brunt scored 57 as England concluded their T20 World Cup preparation by holding their nerve in a thrilling five-run win over India.
+Chasing 172 in Cardiff, India slumped to 87-5, and with an unlikely 38 required off the last two overs, Richa Ghosh whacked 21 off Issy Wong's penultimate over and then a six and a four off Linsey Smith to leave six required off three balls.
+But Smith won the battle to have Ghosh stumped for a sensational 68 from 36 balls and then removed Renuka Singh Thakur to secure a confidence-boosting win before the World Cup opener against Sri Lanka on Friday.
+Sciver-Brunt spent welcome time in the middle, and alongside Amy Jones' fluent 64 at the top of the order and a late cameo of 30 from 12 balls from all-rounder Dani Gibson, England posted a competitive 171-6.
+The skipper had made just three in the previous warm-up against Australia, which England lost by five wickets, but has now alleviated some concerns about her lack of game time before the tournament.
+The Australia match on Monday was Sciver-Brunt's first international appearance this summer as she has been managing a calf injury.
+After Danni Wyatt-Hodge was dismissed early again for just three, the newly promoted Jones and Sciver-Brunt added 70 for the second wicket, before India wrestled back some control in the middle overs with three quick wickets.
+Jones was bowled by Shafali Verma before Alice Capsey and Freya Kemp also fell cheaply to spin, but the form of power-hitter Gibson at the death was another tick in the box for head coach Charlotte Edwards' gameplan.
+Her counter-attacking knock included four fours and a six with 19 coming from the final over to ensure England did not lose momentum after Sciver-Brunt fell with seven balls to go.
+Gibson also took two wickets as the hosts again rotated their bowlers, resting seamer Lauren Bell and giving more overs to Tilly Corteen-Coleman, Wong and Lauren Filer, while reserve keeper Capsey replaced Jones behind the stumps.
+Self-doubt to the summit - the rise of England's Smith
+- Published1 day ago
+A shock group-stage exit? T20 World Cup team guide
+- Published21 hours ago
+Women's T20 World Cup schedule, fixtures, times & results
+- Published3 June
+England take momentum into World Cup opener
+After the defeat by favourites Australia gave England a bit of a wake-up call about the quality they can expect to see over the next few weeks, they responded with a fine all-round performance up until Ghosh's last-gasp fireworks.
+Collectively, England will be breathing a sigh of relief because of Sciver-Brunt's knock as it feels like the final piece of the puzzle has been laid in Edwards' plans.
+And crucially, after a rain delay resulted in a slower outfield and Sciver-Brunt had to push hard between the wickets for quick singles and twos, she looked untroubled by her calf and came through the test unscathed.
+There is some concern, however, around Wyatt-Hodge's form with a highest score of 29 in four innings, but the recent efforts of Jones, Capsey, Knight, Gibson and now Sciver-Brunt means that most batters go into Friday with confidence.
+Bar a dropped catch for Wong, England also outclassed their opponents in the field with teenager Corteen-Coleman's stunning grab at square leg to dismiss opener Smriti Mandhana the highlight.
+The 18-year-old also claimed the wickets of captain Harmanpreet Kaur and Radha Yadav to finish with impressive figures of 2-22 to press her case for selection, while fellow spinners Smith and Charlie Dean claimed 3-42 and 2-16 respectively.
+Related topics
+- Published2 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/753b/live/3b5f3230-64ec-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/908/cpsprodpb/e364/live/d3562ff0-64c2-11f1-8f51-b550443b533b.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  ... and 13 more

@@ -1,0 +1,61 @@
+URL        : https://www.bbc.com/polska/articles/cn8kg4lezy2o
+TITLE      : Francuski rząd pod presją po morderstwie 11-letniej Lyhanny - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (555 words, 27 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+Rząd Francji pod presją po morderstwie 11-letniej Lyhanny
+- Autor, Hugh Schofield
+- Stanowisko, Korespondent BBC News w Paryżu
+- Data publikacji
+- Czas czytania: 4 min
+Rząd Francji znalazł się pod rosnącą presją w związku z morderstwem jedenastoletniej uczennicy. Domniemany zabójca Lyhanny był wcześniej wielokrotnie zgłaszany na policję jako przestępca seksualny.
+W poniedziałkowych protestach w całym kraju wzięło udział ponad 60 tys. osób. Wiele z nich domagało się dymisji ministra sprawiedliwości Géralda Darmanina - jednego z czołowych polityków rządu.
+Oburzenie wynika z faktu, że podejrzany - 41-letni Jérome Barella - został zgłoszony na policję w sierpniu ubiegłego roku przez matkę 10-letniej Rosy. Według kobiety Barella wielokrotnie wykorzystywał seksualnie jej córkę.
+Analizy medyczne potwierdziły, że dziewczynka była ofiarą przemocy seksualnej. Mimo to w ciągu dziewięciu miesięcy od złożenia skargi śledczy ani razu nie przesłuchali Barelli.
+Oburzeni Francuzi przekonują, że gdyby policja skontaktowała się z podejrzanym, Barella wiedziałby, że jest obserwowany - co mogłoby zapobiec śmierci Lyhanny.
+Ciało dziewczynki znaleziono w zeszły czwartek na terenie gospodarstwa rolnego około 10 kilometrów od miasta Fleurance na południowym zachodzie Francji. To tam ostatni raz widziano Lyhannę, po zakończeniu lekcji sześć dni wcześniej.
+Barella - ojciec dziecka chodzącego do tej samej szkoły - został zatrzymany trzy dni po zaginięciu Lyhanny.
+Mężczyzna zaprzecza, by miał jakikolwiek udział w śmierci dziewczynki. Mówi, że zabrał Lyhannę samochodem na miejscowy basen. Podczas przesłuchania przez sędziego śledczego odmówił odpowiedzi na jakiekolwiek pytania.
+Od tej pory wyszło na jaw, że Bardella był wymieniany w kilku innych sprawach dotyczących domniemanego wykorzystania seksualnego.
+To oznacza, że organy ścigania powinny były potraktować sprawę Rosy priorytetowo - jednak tak się nie stało.
+Matka Rosy poinformowała za pośrednictwem prawników, że wnosi pozew przeciwko państwu i ministrowi sprawiedliwości.
+Darmanin - czołowy polityk w partii Renaissance (Odrodzenie), która popiera zwykle prezydenta Emmanuela Macrona - przyznał, że sprawa Lyhanny ujawnia „szokujące i niedopuszczalne uchybienia w świadczeniu usług przez państwo". Wykluczył jednak złożenie dymisji.
+Darmanin i reszta rządu znaleźli się w trudnej sytuacji. Z jednej strony stawiają czoło coraz bardziej oburzonej opinii publicznej. Po drugiej stronie znajduje się wymiar sprawiedliwości - sędziowie i prokuratorzy, którzy nie chcą być kozłami ofiarnymi.
+Francuska Wyższa Rada Sądownictwa (CSM) poinformowała, że „ubolewa nad dyskredytowaniem tysięcy sędziów" w związku ze sprawą Lyhanny. Przekonywała, że sprawa jest „wykorzystywana przez osoby, które z góry uznały sędziów za winnych".
+Według CSM sędziowie śledczy - którzy we Francji nadzorują prowadzone przez policję postępowania karne - nie dysponują wystarczającymi funduszami i personelem, by należycie wykonywać obowiązki.
+Darmanin twierdzi jednak, że w sprawie Lyhanny problemem nie był brak zasobów.
+„W tej sprawie nie chodzi o brak nowej ustawy, o brak pieniędzy, o brak lepszych rozwiązań informatycznych. Chodzi o konieczność priorytetowego traktowania zarzutów o gwałt," przekonywał minister we wtorkowym przemówieniu przed senacką komisją.
+„Należało zastosować zasadę ostrożności, by usunąć pana Barellę z obiegu i ustalić, czy zarzuty wobec niego były prawdziwe. Mieliśmy wszystkie [niezbędne do tego] elementy. Dziewięć miesięcy później jest zupełnie niezrozumiałe, dlaczego nigdy nie został zatrzymany," mówił Darmanin.
+Polecił też państwowym prokuratorom pilne rozpatrzenie około 70 tys. skarg dotyczących wykorzystywania seksualnego nieletnich.
+Premier Sébastien Lecornu obiecał również zaostrzyć ustawę o ochronie dzieci, nad którą pracuje obecnie parlament. W ramach zaktualizowanej ustawy seryjni gwałciciele mogliby zostać skazani na dożywocie. Obecny maksymalny wyrok wynosi 20 lat więzienia.
+Tekst został napisany i sprawdzony przez dziennikarzy BBC. Przy tłumaczeniu użyto narzędzi AI, w ramach projektu pilotażowego.
+Edycja: Joanna Kozłowska
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.cn8kg4lezy2o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acn8kg4lezy2o]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Francuski%2520rz%C4%85d%2520pod%2520presj%C4%85%2520po%2520morderstwie%252011-letniej%2520Lyhanny]&amp;x11=[2026-06-10T08%3A29%3A43.505Z]&amp;x12=[2026-06-10T08%3A29%3A43.505Z]&amp;x13=[Europe~Sexual%2Bviolence~France~Law%2Band%2Border]&amp;x14=[0b0bfd5a-81b8-43fa-91fc-57f1fcd24487~46179660-2af3-49c7-a80b-b483412fbfb6~61ef4416-de68-49ff-9c97-e0779dafd9d2~d94f45db-bb47-4e7b-b1a2-5bc3e6afd0aa]&amp;x17=[Europe~Sexual%2Bviolence~France~Law%2Band%2Border]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3c87/live/4b521ae0-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3c87/live/4b521ae0-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a989/live/17510080-5d99-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/77a0/live/9a07f240-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f5b9/live/771c9e40-640e-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8a79/live/ddbe4530-5e8d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d1ba/live/02f55c70-55fc-11f1-9773-43c89bcb1e91.jpg.webp

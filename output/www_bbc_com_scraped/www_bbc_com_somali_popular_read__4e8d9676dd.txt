@@ -1,0 +1,47 @@
+URL        : https://www.bbc.com/somali/popular/read
+TITLE      : Ugu Aqris Badan - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (107 words, 32 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Ugu Aqris Badan
+1
+TOOS
+Maraykanka iyo Iran ayaa maalinti labaad oo isku xigta duqeymo ka wada bariga dhexe
+2
+FIFA oo ka hadshay diidmada uu Mareykanka u diiday Cumar Cartan inuu galo dalkooda
+3
+Halkee ciidamada Mareykanka kaga sugan yihiin bariga dhexe, sababtu se maxay tahay?
+4
+Cumar Cartan oo markii ugu horeysay ka hadlay safarkiisii Maraykanka
+5
+Mareykanka waxay sheegeen in ay qarka u saaran yihiin bixinta amar oo ka dhan ah Iiraan
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.popular.read.page&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[list-datadriven]&amp;x8=[simorgh-nojs]&amp;x9=[Ugu%2520Aqris%2520Badan]&amp;x11=[2026-06-11T07%3A02%3A00Z]&amp;x12=[2026-06-11T09%3A02%3A00Z]

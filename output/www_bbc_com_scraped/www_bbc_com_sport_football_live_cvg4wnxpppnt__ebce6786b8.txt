@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/sport/football/live/cvg4wnxpppnt
+TITLE      : Fifa World Cup 2026: Opening ceremony information, fixtures, groups, latest - BBC Sport
+SCRAPED    : 2026-06-11T15:31:29
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (128 words, 7 lines)
+MEDIA      : 79 images
+────────────────────────────────────────────────────────────
+
+Group E - who are the key players?published at 10:58 BST
+Germany, Curacao, Ivory Coast, Ecuador
+Though not fully fit after returning from a broken leg and dislocated ankle, Germany's Jamal Musiala is among the most exciting young players on the planet.
+Kai Havertz could be key up top for the group favourites, as will recently un-retired goalkeeper Manuel Neuer.
+Juninho Bacuna is the main creative force for Curacao, while his brother and captain Leandro Bacuna has nearly 100 Premier League appearances under his belt.
+Bundesliga rookie of the year Yan Diomande will look to fire Ivory Coast into the knockouts, as will Manchester United's Amad Diallo.
+Two-time Champions League winning defender Willian Pacho will organise the Ecuador defence, while Chelsea midfielder Moises Caicedo offers quality in midfield.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/belgium.2b9535a4ce.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/cape-verde.4972bcc275.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/croatia.3bea7ae714.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/usa.d67eb055dc.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/new-zealand.9ff2bda34d.svg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/3de98610-cbff-44a4-8898-dca30a8bc9b4.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/8c84c97d-ed31-4ffd-9273-23368a49e362.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/5e3d244c-669a-4b44-86ca-1e3df0d981f8.jpg.webp
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/england.59b13579db.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/czech-republic.1c1c36a56c.svg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/5c2f5c3a-c577-4b52-9d8e-923b612bd433.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/9f6cc7cf-e872-4ca9-a566-e53fd6019ef8.png.webp
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/iraq.056817ed68.svg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/3ba52f45-50f1-43de-9f22-b835c6dcd47e.png.webp
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/67e5/live/52c3e3d0-6573-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/australia.794143c75a.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/uruguay.31b5312cff.svg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/b651ef94-ce5e-4890-9d3b-1b6f5f018c17.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  ... and 59 more

@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/sport/cricket/articles/cy8wn51qp43o
+TITLE      : Keith Piper: Former Warwickshire wicketkeeper dies at the age of 56 - BBC Sport
+SCRAPED    : 2026-06-11T15:14:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (339 words, 15 lines)
+MEDIA      : 34 images
+────────────────────────────────────────────────────────────
+
+Former Warwickshire wicketkeeper Piper dies aged 56
+- Published
+Former Warwickshire wicketkeeper Keith Piper has died at the age of 56.
+Piper spent 16 years with the Bears and was a key part of the club's treble-winning side in 1994.
+Under the captaincy of Dermot Reeve, Warwickshire won the County Championship, the 40-over Sunday league and 55-over Benson and Hedges Cup and were only denied a clean sweep of silverware by rivals Worcestershire in the 60-over Natwest Trophy final at Lord's.
+That year Piper claimed 66 red-ball dismissals, including a county record seven catches in an innings against Essex and scored a career-best unbeaten 116 against Durham at Edgbaston, supporting Brian Lara in his world-record innings of 501 not out.
+That century was one of two, along with 14 half-centuries, in his 4,618 first-class runs.
+In total, he claimed 540 first-class dismissals, including more than 500 catches, and added another 308 dismissals in one-day games.
+Piper helped Warwickshire win 10 trophies between his debut in 1989 and his final season in 2005.
+Six of those were claimed in three years, from 1993 to 1995, as the Bears became a dominant force in the decade.
+Although he never played for England, Piper's form in 1994 earned him a call up to an A tour to India that winter and another one to Pakistan the following year, after the Bears won the County Championship and Natwest Trophy.
+Piper was banned for one match and fined £500 for failing a drugs test in 1997 and tested positive for cannabis during the opening round of championship matches in 2005 and was suspended for four months.
+That ultimately led to the end of his playing contract at Edgbaston but he remained as second XI coach until 2008.
+Piper joined the coaching set-up at Leicestershire in July 2015 before becoming elite development coach, until he left a year later.
+In a statement,, external Warwickshire said they were "saddened" to hear of Piper's passing adding "everyone at Warwickshire sends their condolences to Keith's family and friends".
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/753b/live/3b5f3230-64ec-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/304f/live/bb7b0370-64b7-11f1-bedc-d9888df33c20.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  ... and 14 more

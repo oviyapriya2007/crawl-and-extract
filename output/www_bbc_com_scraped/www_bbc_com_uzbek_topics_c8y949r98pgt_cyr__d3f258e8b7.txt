@@ -1,0 +1,154 @@
+URL        : https://www.bbc.com/uzbek/topics/c8y949r98pgt/cyr
+TITLE      : Ўзбекистон - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:49:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (341 words, 119 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Жорий саҳифа,
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Жорий саҳифа,
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Жаҳон чемпионатида ғалабалар: тарихдан кутилмаган сабоқлар
+2 соатлар аввал
+1:46
+Видео,
+O‘zbekiston: Olmaliqlik yigit nega hamon adolat izlayapti?
+, Давомийлиги 1,46
+10 июн 2026
+Президент Мирзиёев сих ҳам, кабобни ҳам куйдирмаяптими?
+9 июн 2026
+1:36
+Видео,
+Федин ўрмонига қайтди
+, Давомийлиги 1,36
+9 июн 2026
+1:39
+Видео,
+Милиция ва суд тизимидаги инқироз: Аризалар нега қабул қилинмайди?
+, Давомийлиги 1,39
+9 июн 2026
+Қашқадарёдаги газ қуйиш шохобчасида портлаш: олти киши ҳалок бўлди
+8 июн 2026
+0:35
+Видео,
+O‘zbekiston: Gaz portlashida 6 kishi halok bo‘ldi. Nimalar ma’lum?
+, Давомийлиги 0,35
+8 июн 2026
+Адабиётшунос олим ва машҳур таржимон Иброҳим Ғафуров 89 ёшида вафот этди
+7 июн 2026
+1:00
+Видео,
+Namanganning 300-yillik siri
+, Давомийлиги 1,00
+6 июн 2026
+Футбол бўйича жаҳон чемпионатини BBC билан кузатинг
+5 июн 2026
+0:59
+Видео,
+Nega Qirg‘iziston suv uchun tovon puli so‘ramoqda?
+, Давомийлиги 0,59
+5 июн 2026
+Зеленский Путинни чарчоқ оқибатидан огоҳлантирди, Мирзиёев Санкт-Петербургдан Ўзбек АЭСи қурилишини бошлади
+5 июн 2026
+1:54
+Видео,
+Rossiyada migrantlar uchun yangi qoidalar
+, Давомийлиги 1,54
+4 июн 2026
+1:54
+Видео,
+Rossiyada yangi qoidalar
+, Давомийлиги 1,54
+9 июн 2026
+Россия – Ўзбекистон: Санкт-Петербург Халқаро Иқтисодий форуми, Ўзбекистондаги АЭС лойиҳаси ва Украина дрон ҳужумлари
+4 июн 2026
+2:02
+Видео,
+O‘zbekistonda AES: Tarixiy qadam yoki tavakkal?
+, Давомийлиги 2,02
+4 июн 2026
+Деҳлидаги ёнғинда Ўшдан шифо излаб келган оила ҳалок бўлди
+4 июн 2026
+"Буларнинг қонунлари тугамади". Россияда қоидалар яна қаттиқлашди
+3 июн 2026
+Ўзбекистон: 52 миллионлик келажак, адабиёт учун янги давр ва уруш таъсиридаги тақдирлар
+2 июн 2026
+1:04
+Видео,
+Tolibon g‘oyalari O‘zbekistonga xavfmi?
+, Давомийлиги 1,04
+2 июн 2026
+Ўзбекистон ва Марказий Осиёга Толибон ғоялари сизиб кирадими?
+2 июн 2026
+Ўзбекистонда нечта лочин қолди?
+1 июн 2026
+1:33
+Видео,
+Tarixni kim yozadi?
+, Давомийлиги 1,33
+1 июн 2026
+1:29
+Видео,
+Toshkentda kallar nega uchrashdi?
+, Давомийлиги 1,29
+31 май 2026
+саҳифа
+1
+...нинг
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1343/live/36db66b0-6029-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d7b4/live/05da5eb0-64c8-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f65/live/1d675b90-5e7a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/40d6/live/06427460-63cd-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c124/live/c97e8220-61a7-11f1-8092-8faa4c140909.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eadb/live/6415f7c0-5e72-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/950f/live/803c0400-4408-11f1-8519-dfa571f73b2d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7efb/live/7e7652c0-5fe1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/acd8/live/693596a0-634c-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81d1/live/bcb7ae10-6015-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.topics.c8y949r98pgt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac8y949r98pgt]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D0%8E%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%BE%D0%BD]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad43/live/42d779e0-63ee-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1580/live/f7acad10-6013-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0786/live/35583e90-6028-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c36/live/d5981cb0-60bc-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/51c6/live/19475f00-5da9-11f1-baa9-1f66f2ed2a5f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17b4/live/95092df0-5d11-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46d0/live/60443de0-6265-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a5c/live/d04c7c20-6011-11f1-8252-657841956bfc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f128/live/3f7bd360-634c-11f1-8546-8f19e4fe30f4.jpg.webp
+  ... and 5 more

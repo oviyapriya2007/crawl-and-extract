@@ -1,0 +1,124 @@
+URL        : https://www.bbc.com/mundo/topics/cwr9j26wk5pt
+TITLE      : Inflación - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (576 words, 89 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Inflación
+"Me encanta la inflación": Trump asegura que no le preocupa el alza de precios del 4,2% en EE.UU., la cifra más alta en 3 años
+10 junio 2026
+Cómo Chile se convirtió en el "shopping" de cada vez más compradores argentinos
+26 mayo 2026
+Por qué es tan cara la ropa en Argentina y hasta el gobierno promueve comprarla en el extranjero
+7 mayo 2026
+Por qué Uruguay tiene la inflación más baja en 70 años y cómo eso plantea desafíos inusuales
+24 abril 2026
+Qué significa para la economía de Venezuela que EE.UU. haya suavizado las sanciones contra los bancos estatales del país
+17 abril 2026
+"El precio de la guerra": por qué Irán representa un enorme riesgo político para Trump
+10 marzo 2026
+Qué ha hecho Trump para cumplir su gran promesa de bajar los precios en EE.UU. (¿y lo ha logrado?)
+7 noviembre 2025
+"Es una traición": la furia de los ganaderos en EE.UU. porque el gobierno de Trump quiere importar más carne argentina
+29 octubre 2025
+Los países de América Latina que tienen deflación y por qué una caída de precios no siempre es tan buena como parece
+17 octubre 2025
+El precio mundial de la carne marca un récord histórico con un explosivo aumento en el último año
+15 octubre 2025
+Qué promesas ha cumplido Trump en sus primeras semanas como presidente (y cuáles no)
+7 marzo 2025
+Cómo la brecha entre las buenas cifras macroeconómicas y la economía familiar ayuda a explicar el triunfo de Trump
+12 noviembre 2024
+Cómo logró Viena un modelo de arriendos baratos que envidia el resto de capitales europeas
+11 noviembre 2024
+¿Quién ganará? Qué dicen las encuestas y qué necesitan Kamala Harris y Donald Trump para lograr la presidencia de EE.UU.
+5 noviembre 2024
+Economía, migración y aborto: cómo los 3 temas clave de las elecciones favorecen o perjudican a Trump y Kamala Harris (y qué peso tiene la guerra en Gaza)
+31 octubre 2024
+"El dinero alcanza cuando nadie roba": la apuesta de Bukele para bajar el alto precio de los alimentos en El Salvador (y las incógnitas que genera)
+3 octubre 2024
+Cómo afecta a América Latina la primera bajada de las tasas de interés en Estados Unidos en 4 años
+18 septiembre 2024
+Las razones que explican el arrollador triunfo del laborismo y la debacle de los conservadores en las elecciones de Reino Unido
+5 julio 2024
+Las nuevas medidas anunciadas por el gobierno de Cuba tras declararse en “economía de guerra”
+2 julio 2024
+"El fin de la deflación": por qué Japón deja de ser el único país con tasas de interés negativas y acaba con un "experimento monetario" extraordinario
+20 marzo 2024
+3 razones por las que la economía de EE.UU. está creciendo más rápido que las de otros países ricos
+13 febrero 2024
+3 claves del paro nacional en Argentina contra las reformas de Milei tras 45 días de gobierno
+24 enero 2024
+3 consejos para ahorrar para tus hijos (y enseñarles el valor del dinero)
+1 enero 2024
+Los 6 puntos del “megadecreto” presentado por Milei en Argentina que generan más controversia
+21 diciembre 2023
+Página
+1
+de
+5
+1
+2
+3
+4
+5
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbe9/live/bbd8b6d0-b4ce-11f0-ae37-2fc53b10a225.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f82/live/bb309950-922e-11ef-9347-4b3dd7fd1c89.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cwr9j26wk5pt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acwr9j26wk5pt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Inflaci%C3%B3n]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a1fd/live/f20545a0-a059-11ef-a066-a951ae9ab179.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6597/live/874a5fd0-a045-11ee-83e2-635e599cf53e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c42f/live/a85ad5a0-38c6-11ef-919b-cb9b68185bd8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/958f/live/fb272140-81a4-11ef-b9cf-b3b8b58e312b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0328/live/abf47480-fa10-11ef-8603-c128b3471d65.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05df/live/935e5e80-a147-11ef-a5e1-15d1483c3898.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4871/live/db1c6ca0-39ab-11f1-935d-b365217506c0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10ad/live/8357cce0-e6e6-11ee-8574-8bbd267942c7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/27d4/live/c5c65e20-badb-11ee-bd7a-555a313ca61d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1bbd/live/729d0bb0-64e1-11f1-bac9-d90357f227c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d529/live/5ef99f00-4a07-11f1-9595-b54f38a93bc1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1384/live/643fabc0-aa08-11f0-9a01-f58e47cda852.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebee/live/6343ae10-1c4f-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d12d/live/032fd570-9afb-11ef-91bc-9396b3b29c98.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b8b8/live/e5dc8410-75fb-11ef-b85d-05db734995da.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a0ba/live/b90ec890-3fcf-11f1-8d04-6f63ea2b2d4b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3c5/live/50da6170-9d8e-11ee-bac6-4d41233f440b.jpg.webp
+  ... and 5 more

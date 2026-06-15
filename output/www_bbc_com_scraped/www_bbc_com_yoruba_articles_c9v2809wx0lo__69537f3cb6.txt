@@ -1,0 +1,49 @@
+URL        : https://www.bbc.com/yoruba/articles/c9v2809wx0lo
+TITLE      : Ṣé lóòótọ́ ni Boko Haram ti yọ̀ǹda èèyàn 416 tí wọ́n jí gbé ní Borno? Ohun tí a mọ̀ rèé - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:51:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (346 words, 14 lines)
+MEDIA      : 29 images
+────────────────────────────────────────────────────────────
+
+Ṣé lóòótọ́ ni Boko Haram yọ̀ǹda èèyàn 416 tí wọ́n jí gbé ní Borno? Ohun tí a mọ̀ rèé
+Iroyin kan to gbode bayii ni pe ko din ni eeyan mẹrindin ni ookolenirinwo (416) ti awon ẹgbẹ agbesunmọmi Boko Haram ti tu silẹ bayii lẹyin ti wọn ji wọn gbe niluu Ngoshe, ijọba ibilẹ Gwoza, ipinlẹ Borno loṣu Kẹta ọdun 2026 yii.
+Ẹka iroyin Punch to kede iroyin naa lọjọ Aiku, ọjọ keje oṣu Kẹfa ọdun 2026 yii, sọ pe aarẹ ẹgbẹ awọn ọdọ kan ni Borno, 'Borno South Youth Alliance', (BOSYA) Samaila Kaigama,lo fidi ẹ mulẹ pe ana ode yii ti i ṣe ọjọ Satide ni wọn fi awọn eeyan naa silẹ.
+Ọpọ obinrin ati awọn ọmọde ni wọn pe awọn ti wọn ni Boko Haram tu silẹ naa.
+Alaye BOSYA
+Aarẹ ẹgbẹ BOSYA, Samaila Kaigama, ṣalaye fun Punch pe ẹgbẹ yii lo jẹ alarena laaarin ikọ agbesunmọmi naa ati awọn ti wọn ji gbe.
+Wọn fi kun un pe BOSYA lo n ba awọn akọroyin sọrọ lati ọjọ kẹwaa oṣu Kẹrin ọdun yii nipa bi ohun gbogbo ṣe n lọ laaarin awọn ajinigbe atawọn to wa nigbekun wọn.
+Kaigama sọ fun Punch pe:
+"BOSYA ti gba awọn obinrin atawọn ọmọde Ngoshe ti iye wọn jẹ 416. Wọn fi wọn silẹ lọjọ kẹfa, oṣu Kẹfa.
+"Inu wa dun, a si dupẹ pe lati ara igbiyanju wa, ẹkun asunndakẹ wa ati ajọsọ ọrọ fun igba pipẹ, ati ri esi bayii."
+O rọ ijọba apapọ Naijiria ati ijọba ipinlẹ Borno atawọn ẹka to ba yẹ gbogbo, lati ṣayẹwo finnifinni fawọn ti wọn ṣẹṣẹ ti ibuba ajinigbe de yii.
+Tẹ o ba gbagbe, ọjọ kẹrin oṣu Kẹta ọdun 2026 yii ni iroyin jade, pe awọn agbebọn yabo ileeṣẹ awọn ologun Naijiria to wa niluu Ngoshe, nipinlẹ Borno.
+Wọn dana sun awọn ọkọ tawọn ologun naa n lo, ṣi ọpọ ologun nidii kuro ni aaye wọn, bẹẹ ni wọn si pa ọpọ eeyan, wọn gbe pupọ wọgbo lọ.
+Afikun:Ileeṣẹ ọlọpaa tabi ẹka kankan ko ti i fi atẹjade sita lori ọrọ yii nigba ti a pari akojọpọ iroyin yii.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0a43/live/6759e260-6247-11f1-9088-3da3a0e1bdf9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  ... and 9 more

@@ -1,0 +1,116 @@
+URL        : https://www.bbc.com/vietnamese/topics/cnq686xnn31t
+TITLE      : Indonesia - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:56:05
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : good (527 words, 81 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Indonesia
+Việt Nam và Indonesia 'chịu đòn giáng từ chiến sự Iran nặng nhất tại Đông Nam Á'
+25 tháng 5 năm 2026
+Điều tra sơ bộ về xe VinFast trong vụ tai nạn tàu hỏa ở Indonesia hé lộ điều gì?
+24 tháng 5 năm 2026
+Tài xế xe VinFast liên quan vụ đâm tàu ở Indonesia bị bắt
+29 tháng 4 năm 2026
+Xe VinFast liên quan vụ tai nạn tàu hỏa chết người nghiêm trọng ở Indonesia
+28 tháng 4 năm 2026
+Cuộc cách mạng Gen Z ở châu Á cho thấy mạng xã hội là con dao hai lưỡi
+25 tháng 9 năm 2025
+Đảo thuyền nhân Việt Nam nhận 2.000 người tị nạn từ Gaza
+4 tháng 9 năm 2025
+Cái chết của một tài xế công nghệ đã châm ngòi cho làn sóng biểu tình ở Indonesia thế nào
+2 tháng 9 năm 2025
+Prabowo Subianto: Quá khứ ‘đẫm máu’, tương lai khó lường
+17 tháng 2 năm 2024
+2:46
+Video,
+Bầu cử Indonesia: Thầy cúng sát cánh cùng ứng viên
+, Thời lượng 2,46
+14 tháng 2 năm 2024
+Prabowo Subianto: 'Ông nội đáng yêu' với quá khứ đẫm máu
+9 tháng 2 năm 2024
+TikTok lại bán hàng được ở Indonesia nhờ liên doanh với công ty nội địa
+11 tháng 12 năm 2023
+Nhận hàng tỷ USD từ G7, Việt Nam, Indonesia chuẩn bị chuyển sang năng lượng sạch như thế nào
+2 tháng 11 năm 2023
+Vì sao ngày càng có nhiều vụ cá sấu tấn công người ở Indonesia?
+22 tháng 10 năm 2023
+Vành đai & Con đường hàng nghìn tỷ USD của Trung Quốc đã thay đổi thế giới như thế nào?
+17 tháng 10 năm 2023
+Mưu sinh bằng chặt đốt cây đước ở Indonesia: 'Tôi muốn từ bỏ nếu có thể'
+15 tháng 8 năm 2023
+BBC phát hiện đường dây tra tấn khỉ trên quy mô toàn cầu
+20 tháng 6 năm 2023
+1:23
+Video,
+‘Tôi xây ngôi nhà nhỏ từ 35.000 chiếc túi nhựa’
+, Thời lượng 1,23
+9 tháng 5 năm 2023
+Indonesia: Án tù trong vụ giẫm đạp 135 người chết
+9 tháng 3 năm 2023
+Indonesia: Luật quan hệ tình dục mới sẽ có hệ quả gì đối với ngành du lịch?
+7 tháng 12 năm 2022
+Sau G20, Mỹ có thực sự trở lại và Trung Quốc muốn gì?
+25 tháng 11 năm 2022
+Nhiều học sinh thiệt mạng vì động đất ở Indonesia
+22 tháng 11 năm 2022
+Indonesia: Thượng đỉnh G20 khai mạc tại Bali với Ukraine đứng đầu chương trình nghị sự
+15 tháng 11 năm 2022
+G20 ở Bali: Rắc rối ở thiên đường khi lãnh đạo thế giới nhóm họp
+12 tháng 11 năm 2022
+2:09
+Video,
+'Kết quả một trận đấu không đáng trả bằng mạng sống của con người'
+, Thời lượng 2,09
+5 tháng 10 năm 2022
+Page
+1
+của
+3
+1
+2
+3
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/92ac/live/3b35b580-c66b-11ee-ace0-c35c1b4f6d82.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/606e/live/8e2bc780-6b7a-11ee-abd4-71b90b8a5d1a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/627E/production/_129641252_p0fm5skj.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a9a/live/6f82db80-709c-11ee-a503-4588075e3427.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/071d/live/0f62a090-793a-11ee-9cde-c560aaf1ed2c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/959d/live/6ed59a30-87b8-11f0-9cf6-cbf3e73ce2b9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8e2d/live/44eefd00-cd43-11ee-8f28-259790e80bba.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c978/live/5bb34fc0-4387-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1145/live/d13a4040-0eb1-11ee-9e94-25f17ea6acca.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cnq686xnn31t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acnq686xnn31t]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Indonesia]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5cf3/live/5c7c2df0-3b3d-11ee-bde6-7ffba94c56ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/335a/live/94a777c0-42ab-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86FD/production/_126975543_p0d4mcxj.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8feb/live/1e0aa530-75e8-11ed-94b2-efbc7109d3dd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c42/live/ddd6b750-995d-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/156CD/production/_127775778_47873054-e3c2-486e-bb36-83c330ccdd3c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/144b/live/531c8270-6a62-11ed-94b2-efbc7109d3dd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7718/live/9a3243f0-64bf-11ed-b950-4dadc68f0cfc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/37f0/live/66d233b0-57f2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/48dc/live/c596c1b0-97f4-11ee-8df3-1d2983d8814f.jpg.webp
+  ... and 5 more

@@ -1,0 +1,122 @@
+URL        : https://www.bbc.com/sport/football/premier-league
+TITLE      : Premier League Football - Latest news, results, stats &amp; transfers - BBC Sport
+SCRAPED    : 2026-06-11T15:14:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (364 words, 87 lines)
+MEDIA      : 61 images
+────────────────────────────────────────────────────────────
+
+Premier League
+Follow your club
+Get the latest news, punditry, analysis, fan views, stats and gossip
+Top stories
+Wolves sack Edwards after seven months
+Wolves sack head coach Rob Edwards just seven months after appointing him.
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted22 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted6 days ago
+Premier League highlights
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+More Premier League news
+Man Utd will not be swayed on transfer plan - Berrada
+Manchester United chief executive Omar Berrada says the club will not bow to pressure and overpay in the summer transfer window.
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted7 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted2 June
+Must-watch video - analysis and reaction
+'We're excited to move forward' - Edwards' last interview at Wolves Video, 00:01:51
+In his last interview as Wolves head coach, Rob Edwards told BBC Sport he's looking forward to a "fresh start" with the club over the summer, following their relegation from the Premier League.
+- Attribution
+- Posted20 minutes ago
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+Never miss a moment
+Viewing this on mobile? Get the BBC Sport app to receive notifications and follow your team with My Sport
+What do you want to know about your Premier League club?
+Ask questions about your team and we'll get them answered
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2fe6/live/4f2b6180-6307-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9c69/live/e36c4490-636b-11f1-b400-a9a3aa116c11.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2928/live/62f07a60-57aa-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ffb0/live/64aee360-6307-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/abd0/live/83a507e0-5f4c-11f1-ae51-c396b5163a64.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5525/live/78b28350-5793-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6935/live/ebfbdec0-50f4-11f0-86d5-3b52b53af158.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/edd4/live/1d0c1150-64be-11f1-8f51-b550443b533b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4bca/live/ccdf4f20-407a-11f0-835b-310c7b938e84.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8a02/live/11e0aa40-57a6-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7d37/live/7395b8b0-579d-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/deeb/live/35d74ea0-0b2e-11f1-9972-d3f265c101c6.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/678a/live/d13c3cd0-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fad3/live/ba4b1c90-f114-11f0-a422-4ba8a094a8fa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3224/live/a36d5270-64f2-11f1-bd2c-31771051a1f5.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a27f/live/e3eb2590-5f5a-11f1-8dad-8347ac6f73d8.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0f7e/live/5d2e1740-6565-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2534/live/13049d60-5791-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/61bc/live/b4de33f0-5799-11f1-89a3-d1f559421220.jpg
+  ... and 41 more

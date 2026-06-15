@@ -1,0 +1,71 @@
+URL        : https://www.bbc.com/sport/football/articles/cx2jk042y7vo
+TITLE      : World Cup 2026: US prepares to host World Cup for first time since 1994 - BBC Sport
+SCRAPED    : 2026-06-11T15:32:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1050 words, 36 lines)
+MEDIA      : 37 images
+────────────────────────────────────────────────────────────
+
+'Gridlock alert days' and a race for tickets as US prepares to host World Cup
+- Published
+It's been more than 30 years since the United States hosted a World Cup. This summer, it will do so as part of a joint effort with Canada and Mexico.
+In the lead-up to the tournament, there have been several issues to contend with including geopolitical tensions, anger over visa restrictions, and expensive tickets.
+But there is also the matter of whether the US is prepared and able to handle the pressure of co-hosting what many see as the biggest global sporting event.
+Brazil's national team have set up camp at the Red Bull training facility in Morristown, New Jersey.
+As they run through drills, excited fans catch a rare glimpse of their favourite players in the flesh, and some are rewarded with autographs and photos.
+Manchester United forward Matheus Cunha tells the BBC the fans have been amazing and, so far, it's off to a good start. He compliments the facility, the pitch and everything else, including the weather, which reminds him of Brazil.
+"The only thing... it's called football, not soccer," he jokingly tells the BBC.
+But for local fans, the excitement is tempered by fears that traffic - already congested in this region - will wreak havoc.
+Brazilian-American Vivi de Castro says ticket holders could arrive late or miss matches if they don't plan correctly, as she found out during a March friendly between Brazil and France in Boston.
+"We had pitchside access and we missed it, which sucks, because of how much traffic there was," she told the BBC. "People walking were getting there quicker than our bus that we had."
+Across New York and New Jersey's motorways and tunnels, signs warn that traffic will be more congested than usual, and to check for advisories. At transit hubs, posters warn that streets and trains will be much busier this summer and to "know before you go".
+The city is designating each matchday a 'gridlock alert day' to discourage unnecessary driving and will have dedicated travel corridors. New York is also deploying more than 100 staff throughout midtown to manage traffic operations, and public transport has also been modified to handle extra commuters.
+At Brooklyn's Prospect Park, several young players from the SC Gjøa Soccer club told the BBC they were lucky enough to secure tickets to the tournament.
+Goalkeeper Baxter Rowland is attending two matches - one with his family and the other with a group of friends who have chartered a bus.
+But it turns out getting tickets was only the first battle. His mother, Alice Baxter, has decided to drive to the first game. She says she's been researching and is worried about the traffic getting to the stadium, parking and then leaving.
+"I think it's going to be a little bit stressful, and I think it might be difficult for the first few games, at least," she says. "Hopefully it'll get better and they'll work out the kinks, especially with the final here in New Jersey and New York."
+Similarly, Dennis Wyrwoll is excited he is able to take his 10-year-old son Nicholas to four matches, but has already accepted that getting there is going to be more painful than it was the last time the US hosted.
+"I was here in 1994, when we had the last World Cup, and at that point, nobody knew anything about football," he told the BBC. "It was easy to get tickets. I think this time around, there's lot of excitement in New York but I'm curious to see how it builds outside of the big cities where there aren't as many soccer fans."
+The beautiful game may have a smaller footprint in the United States, but the public interest has been growing over the years.
+Coach Kaha Tavadze says that in the past year, the club has had triple the amount of players joining and trying out, and believes that's directly due to the World Cup being hosted here. He says children now follow the sport more closely, know every player and wear their favourite team's jersey.
+This World Cup could even inspire some to dream of going professional, he suggested. "Watching live games, especially at that level, will change their mindset," he said.
+Other families are hoping they'll be able to find last-minute tickets. Shantay Armstrong's seven-year-old son has been playing football with the club for five years and really wants to go. She recently tried the raffle for affordable tickets offered by New York, but says within minutes the website said the raffle was closed for any more submissions.
+"It's almost heartbreaking that there's like a lack of accessibility for people who can't afford to go," she told the BBC. "I wanted to give him that opportunity, but that lack of opportunity makes me feel locked out, and almost like... we're here but we're not here."
+Officials are hosting free fan zones where those without tickets can join in on the experience.
+But there's also a push to get residents and visitors into local businesses in the hope they too will benefit from Fifa's financial windfall.
+Enda Keenan owns Legends Bar - across from the Empire State Building and the home bar to many overseas clubs. He believes New York businesses will see a massive boost and has had to turn down business, including from Fifa.
+"My son Evan had a meeting with one of the officials from New York, New Jersey Fifa," he said. "A lady came in to see in what way we could help. I said we can't help ourselves it's going to be so crazy. We'd love to help, but there's nothing we can do."
+For the Champions League final, Legends had 1,300 people inside the bar and another 700 outside, where they had set up an 85in television and sold beers right on the sidewalk. They sent the overflow of customers to five other nearby bars.
+With approximately 1.2 million visitors expected to travel to the New York, New Jersey region during the World Cup, Keenan anticipates it being even busier, saying it's a "different level altogether".
+Whether the US is ready, or not, will be quickly apparent.
+Related topics
+- Published2 days ago
+- Published4 days ago
+- Published1 April
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/00a5/live/0589a1a0-64ff-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/733/cpsprodpb/dea6/live/e3b80110-640f-11f1-9216-c3eba4acaf31.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c1b/live/c3185750-6411-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f19/live/f3a494a0-637c-11f1-b868-41bbfe599898.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/d530/live/49ba3640-5524-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr80vc.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/4552/live/7b117000-5524-11f1-b682-cf91850925ea.jpg
+  ... and 17 more

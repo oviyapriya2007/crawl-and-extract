@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0jpptt2/watch
+TITLE      : Inside the ancient royal tomb found by accident
+SCRAPED    : 2026-06-11T15:00:07
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (64 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Inside the ancient royal tomb found by accident
+Hundreds of ancient burial mounds dot the landscape around Kazanlak in central Bulgaria. They were made between the fifth century BCE and the first century CE by the ancient Thracians for their kings.
+The Thracian Tomb of Kazanlak is one of the best preserved and was accidentally discovered by Bulgarian soldiers digging up shelters in 1944.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n49jjc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09xtrlk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cp84kk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0b6b7p8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0bc1y65.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jnbpvk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0c3fqlc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fvkyvc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0d9lqs7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g54gxf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jn1g9b.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

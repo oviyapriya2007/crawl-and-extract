@@ -1,0 +1,59 @@
+URL        : https://www.bbc.com/news/videos/ckgp6jgwnejo
+TITLE      : 'Time for a lie-in' after FTD Brothers finish marathon challenge
+SCRAPED    : 2026-06-11T15:48:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (377 words, 21 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Read more here.
+Pope Leo XIV says Barcelona's iconic Sagrada Família is a masterpiece of "stones, colours and light" during his visit to Spain.
+Two men were injured in the explosion and were taken to hospital with minor injuries.
+Nearly 800 people were arrested after clashes with police following the Champions League final.
+A Russian drone hit a block of flats in Romania on Friday, causing a fire and injuring two people, Romanian officials say.
+Hugh Schofield reports from Paris as a heat dome settled over Western Europe bringing temperatures above the average for May.
+The monumental structure was created by Parisan artist JR - often dubbed the French Banksy
+The BBC's Frank Gardner explained how the incident highlighted tense relations between Russia and Nato.
+The 27-year-old's tune Bangaranga won Bulgaria its first ever title in the song contest.
+Bulgarian singer Dara stormed to victory in the contest, while Ukraine broke the record for the longest note ever sung at Eurovision.
+Russia launched one of the biggest air strikes on Kyiv since the start of the war with several apartment blocks hit.
+The Princess of Wales received an enthusiastic welcome from Italian crowds, on her return to overseas visits following her treatment for cancer.
+The BBC's Russia editor reports from Moscow, where the annual Victory Day display was quieter than usual.
+The BBC's Guy Hedgecoe reports from Tenerife, where some locals fear the ship's arrival could bring health risks.
+People on Tenerife in the Canary Islands have told the BBC they are concerned about the arrival of MV Hondius.
+The Ukrainian army spotted the woman using a drone and sent the machine to her rescue as she was trying to leave her war-torn village.
+The BBC's Jessica Parker visits Pripyat, which was abandoned in 1986 after an explosion at the nearby Chernobyl nuclear power plant.
+Officials say the restrictions are for public safety, but businesses and the public are feeling the impact.
+A proposed three-year deal with Paris is aimed at stopping migrants crossing the Channel on small boats.
+One of the charity draw organisers tells BBC Radio 4's Front Row about calling the painting's new owner.
+The pro-EU leader's Tisza party has won a landslide victory, bringing to an end Viktor Orbán's 16 years in power.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3673/live/82a77060-2eac-11f1-b61b-b75b7cb9c2c8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f67/live/5ab0d640-aece-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/075d/live/9ab469c0-3914-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dda6/live/872407f0-55f5-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e207/live/48717580-a2de-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e532/live/912865d0-9de9-11f0-92db-77261a15b9d2.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7f15/live/0b12a700-1d35-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3822/live/9d3719b0-af6f-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8a33/live/f493da20-3fef-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9675/live/faa49920-9eac-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ba9/live/21274a60-434a-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a023/live/722bc5b0-4d5b-11f1-a84e-777fb0e2277b.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/1024x1024/p0hq72jn.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb1e/live/e95f8780-0205-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

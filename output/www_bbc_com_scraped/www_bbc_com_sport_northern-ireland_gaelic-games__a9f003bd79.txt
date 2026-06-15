@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/sport/northern-ireland/gaelic-games
+TITLE      : Gaelic Games - latest GAA news, results and fixtures - BBC Sport
+SCRAPED    : 2026-06-11T15:45:36
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (296 words, 15 lines)
+MEDIA      : 28 images
+────────────────────────────────────────────────────────────
+
+Ulster sides kept apart in Tailteann Cup quarterspublished at 09:04 BST 8 June
+Antrim will host Oisin McConville's Wicklow in the quarter-final of the Tailteann Cup as all of the Ulster sides were kept apart in Monday's draw.
+Mark Doran's Saffrons will have the home comforts of Corrigan Park thanks to their win over Tipperary in Round 2A and will take on the Garden County who eliminated Tipperary in Round Three with an eight-point win on Saturday in Aughrim.
+Antrim had a seven-point win when the teams met in the league earlier this year.
+Fermanagh are also at home for their quarter-final against Sligo due to their winning run in the competition, but were tasked with an additional preliminary quarter-final at the weekend due to New York's inclusion in the competition at this stage.
+Still, Declan Bonner's men romped to a 20-point win to move into the last eight and they will take on a Sligo side that have recovered from an opening round defeat by Tipperary to overcome Waterford and London with goals from Canice Mulligan and Gavin Gorman proving the difference against the Exiles in Ruislip at the weekend.
+Sligo were winners when the sides met in Division Three back in February.
+Down bounced back from their Round 2B defeat by Offaly with an impressive away win in Longford at the weekend and their reward is another away day as they will travel to face Laois.
+Conor Laverty's side lost to the same opposition in the final round of the league, but had already qualified for the Division Three final at this stage.
+All games take place this Saturday, 13 June.
+Tailteann Cup quarter-final draw (all times BST)
+Offaly v Wexford (13:00)
+Antrim v Wicklow (14:00)
+Laois v Down (16:00)
+Fermanagh v Sligo (17:00)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a0bf/live/4608c780-5daa-11f1-8132-9508271dd882.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bc69/live/1f77a5d0-5d39-11f1-abe4-b76714d35c65.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4b49/live/be116880-5b71-11f1-a914-b7de1b16af02.png
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0036/live/cce47c90-5f4e-11f1-ae51-c396b5163a64.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f3ad/live/cd43ea70-60ea-11f1-92fe-5faf9b4f0321.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/76d5/live/c9110540-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/08da/live/bceed6d0-61da-11f1-a211-b739dafd566d.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4126/live/ebaa8530-5e58-11f1-a8d1-c3a6936cb189.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/78f2/live/4a2ac460-5d11-11f1-ac21-9b9cfe1eeb69.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4f91/live/89a3d810-5c63-11f1-aeb2-75cc9209ef5d.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5f48/live/9d376fa0-5eba-11f1-8f3a-6f397d93ceb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5900/live/535e7370-5cde-11f1-b8bc-95bfa9ad767c.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/db29/live/765fa790-5c52-11f1-998d-a9332a228e20.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/82cc/live/54cd4280-5cda-11f1-985e-1b36c9366820.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5a83/live/1717d410-5aa4-11f1-9626-f75d5d5577d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/eda7/live/8cdb4b30-61db-11f1-a211-b739dafd566d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5864/live/cf3670f0-5f50-11f1-b658-099eb92ce9d6.jpg
+  ... and 8 more

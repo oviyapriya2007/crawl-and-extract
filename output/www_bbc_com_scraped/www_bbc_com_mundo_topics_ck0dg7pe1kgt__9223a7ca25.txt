@@ -1,0 +1,172 @@
+URL        : https://www.bbc.com/mundo/topics/ck0dg7pe1kgt
+TITLE      : Video - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (580 words, 137 lines)
+MEDIA      : 23 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Página actual,
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Video
+0:28
+Video,
+En video: el momento en el que explota un cohete de Blue Origin que iba a llevar al espacio satélites de Amazon
+, Duración 0,28
+29 mayo 2026
+6:47
+Video,
+De qué acusa EE.UU. a Raúl Castro en Cuba y cómo su caso se compara con el de Maduro en Venezuela
+, Duración 6,47
+21 mayo 2026
+6:37
+Video,
+¿Por qué imitamos otros acentos sin querer?
+, Duración 6,37
+12 mayo 2026
+7:35
+Video,
+EN VIDEO: Cómo el narco usa el oro para lavar dinero | Especial de BBC Mundo
+, Duración 7,35
+1 mayo 2026
+7:55
+Video,
+En Video | "Carteles gringos": las pandillas que venden en EE.UU. la droga producida en América Latina (y por qué no tienen capos como "El Chapo")
+, Duración 7,55
+29 abril 2026
+2:30
+Video,
+"Hicieron el amor para aliviar el dolor": el horror que vivió una pareja víctima de la tragedia de Chernóbil hace 40 años
+, Duración 2,30
+27 abril 2026
+29:44
+Video,
+En video: la BBC visita Chernobyl y reconstruye los eventos que llevaron al peor desastre nuclear de la historia hace 40 años
+, Duración 29,44
+25 abril 2026
+1:38
+Video,
+La historia del cementerio de EE.UU. en plena Ciudad de México
+, Duración 1,38
+22 abril 2026
+0:51
+Video,
+En video: el momento en el que un navío de EE.UU. intercepta un barco carguero de Irán
+, Duración 0,51
+20 abril 2026
+El emocionante video que muestra la apertura de la cápsula en la que regresaron a la Tierra los astronautas de Artemis II
+14 abril 2026
+0:38
+Video,
+"Bebió el dulce y puro trago del martirio": así anunció entre lágrimas un presentador de la televisión estatal iraní la muerte del ayatolá Alí Jamenei
+, Duración 0,38
+1 marzo 2026
+0:56
+Video,
+VIDEO La entrevista al niño de 13 años que nadó durante 4 horas para salvar a su madre y a sus hermanos
+, Duración 0,56
+4 febrero 2026
+0:45
+Video,
+En video: las imágenes de las explosiones registradas en Caracas
+, Duración 0,45
+3 enero 2026
+0:43
+Video,
+En video: el momento en el que la Luna tapa al Sol por completo durante el eclipse total de este lunes
+, Duración 0,43
+8 abril 2024
+0:29
+Video,
+El momento en el que se derrumba el puente Francis Scott Key de Baltimore tras ser golpeado por un barco carguero
+, Duración 0,29
+26 marzo 2024
+26:15
+Video,
+Especial BBC: los paramédicos de Gaza que están en primera línea de los horrores de la guerra
+, Duración 26,15
+16 febrero 2024
+0:59
+Video,
+Las imágenes del momento en el que encontraron a los niños perdidos en selva de Colombia durante 40 días
+, Duración 0,59
+13 junio 2023
+1:32
+Video,
+Las inundaciones que provoca la represa dañada de Ucrania
+, Duración 1,32
+6 junio 2023
+2:43
+Video,
+"Antes odiaba mi cara, pero ahora estoy orgulloso de ella"
+, Duración 2,43
+26 mayo 2023
+0:24
+Video,
+La cabina del avión de Asiana Airlines con la puerta de emergencia abierta en pleno vuelo
+, Duración 0,24
+26 mayo 2023
+0:12
+Video,
+Tina Turner: 8 de las canciones más legendarias de la reina del rock
+, Duración 0,12
+24 mayo 2023
+0:07
+Video,
+Luis Mónaco
+, Duración 0,07
+23 mayo 2023
+Página
+1
+de
+4
+1
+2
+3
+4
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14E18/production/_129882558_p0fqp11d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3481/live/e42a31e0-4a47-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb9d/live/91cfe0a0-f5f0-11ee-8369-47dc4454b972.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/138E/production/_129860050_p0fq6y48.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8619/live/122515c0-423b-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1618C/production/_130080509_p0ftzp83.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2dfe/live/0bb1adf0-1565-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d244/live/5ce6db10-5b5f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/490d/live/63e692a0-eb6a-11ee-8bf3-195418ba9285.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1144A/production/_130003707_ukraine_dam_2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/290b/live/d0add7e0-554e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e4b/live/46b73c20-3fff-11f1-b11d-6552be9f85b2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f267/live/d9284460-ccf6-11ee-b83b-0f87a864f372.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/E082/production/_129847475_p0fq04v1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8bdc/live/86bc02c0-0200-11f1-b7e1-afb6d0884c18.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/11E02/production/_129881237_p0fqnfyc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1be/live/ad819e30-43e9-11f1-9113-1988573e8ff7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d50c/live/e6181000-3e92-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/457c/live/e098aef0-3839-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.ck0dg7pe1kgt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ack0dg7pe1kgt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Video]
+  ... and 3 more

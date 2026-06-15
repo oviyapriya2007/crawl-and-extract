@@ -1,0 +1,77 @@
+URL        : https://www.bbc.com/punjabi/topics/cdr56ryj6jkt
+TITLE      : ਲੀਬੀਆ - BBC News ਪੰਜਾਬੀ
+SCRAPED    : 2026-06-11T15:18:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (308 words, 47 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+ਪੰਜਾਬੀ
+ਸਮੱਗਰੀ 'ਤੇ ਜਾਓ
+ਖ਼ਬਰਾਂ
+ਵੇਖੋ
+ਸੈਕਸ਼ਨਜ਼
+ਖ਼ਬਰਾਂ
+ਪਾਠਕਾਂ ਦੀ ਪਸੰਦ
+ਭਾਰਤ
+ਕੌਮਾਂਤਰੀ
+ਪਾਠਕਾਂ ਦੀ ਪਸੰਦ
+ਭਾਰਤ
+ਕੌਮਾਂਤਰੀ
+ਲੀਬੀਆ
+'ਫਿਰੌਤੀ ਦਿਓ ਜਾਂ ਗੁਰਦਾ': ਬ੍ਰਿਟੇਨ ਜਾਣ ਵਾਲੇ ਗ਼ੈਰ-ਕਾਨੂੰਨੀ ਪਰਵਾਸੀਆਂ ਨੂੰ ਰਸਤੇ ਵਿੱਚ ਅਗਵਾ ਕਰਕੇ ਜਦੋਂ ਕੀਤੀ ਤਸ਼ੱਦਦ
+7 ਘੰਟੇ ਪਹਿਲਾਂ
+ਟਰੰਪ ਟਰੈਵਲ ਪਾਬੰਦੀ : ਕਿਹੜੇ 12 ਦੇਸਾਂ ਦੇ ਲੋਕ ਨਹੀਂ ਜਾ ਸਕਣਗੇ ਅਮਰੀਕਾ, ਕਿਸ ਨੂੰ ਮਿਲੀ ਹੈ ਛੋਟ
+5 ਜੂਨ 2025
+ਲੀਬੀਆ 'ਚ ਬਲਾਤਕਾਰ ਅਤੇ ਸ਼ੋਸ਼ਣ ਦਾ ਸ਼ਿਕਾਰ ਹੋਈਆਂ ਸੁਡਾਨੀ ਔਰਤਾਂ ਦੀ ਹੱਡਬੀਤੀ
+24 ਜਨਵਰੀ 2025
+ਮੁਆਮਰ ਗੱਦਾਫ਼ੀ: ਕਿਸਾਨ ਦਾ ਪੁੱਤ ਜਿਸ ਦੀ ਸੁਰੱਖਿਆ ਲਈ ਔਰਤਾਂ ਤਾਇਨਾਤ ਹੁੰਦੀਆਂ ਸਨ, ਕਿਵੇਂ 40 ਸਾਲ ਦੇ ਸ਼ਾਸ਼ਨ ’ਚ ਦੁਨੀਆਂ ਦੀ ਖਿੱਚ ਦਾ ਕਾਰਨ ਬਣਿਆ
+19 ਜਨਵਰੀ 2025
+ਬ੍ਰਿਟੇਨ ਦੇ ਸਭ ਤੋਂ ਅਮੀਰ ਪਰਿਵਾਰ ਦੇ ਮੈਂਬਰਾਂ ਨੂੰ ਸਜ਼ਾ: ਨੌਕਰਾਂ ’ਤੇ ਤਸ਼ੱਦਦ ਕਰਨ ਤੇ ਕੁੱਤਿਆਂ ਤੋਂ ਵੀ ਮਾੜੇ ਹਾਲ ’ਚ ਰੱਖਣ ਦੇ ਇਲਜ਼ਾਮ – ਪੂਰਾ ਮਾਮਲਾ
+22 ਜੂਨ 2024
+ਲੀਬੀਆ ਹੜ੍ਹ: 10,000 ਤੋਂ ਵੱਧ ਮੌਤਾਂ, 20,000 ਲਾਪਤਾ ਅਤੇ 30,000 ਲੋਕ ਹੋਏ ਬੇਘਰ
+15 ਸਤੰਬਰ 2023
+ਲੀਬੀਆ 'ਚ ਪੰਜਾਬੀ ਦੀ ਮੌਤ: 'ਖਾਣ ਲਈ ਕੁਝ ਨਹੀਂ ਦਿੰਦੇ ਸੀ, ਬੈਲਟਾਂ ਤੇ ਪਲਾਸਟਿਕ ਪਾਈਪਾਂ ਨਾਲ ਕੁੱਟਦੇ ਸੀ'
+25 ਅਗਸਤ 2023
+'ਮਾਂ ਨੂੰ ਕਹਿਣਾ ਇਹ ਆਖ਼ਰੀ ਮੈਸੇਜ ਹੈ',‘ਖ਼ਤਰਨਾਕ’ ਰਸਤੇ ਯੂਰਪ ਗਏ ਪੁੱਤਾਂ ਦਾ ਮੈਸੇਜ ਸੁਣ ਕੇ ਮਾਂ ਘੰਟਿਆਂ ਬੱਧੀ ਰੋਂਦੀ
+2 ਅਗਸਤ 2023
+ਲੀਬੀਆ ਤੋਂ ਵਾਪਸ ਮੁੜੇ ਪੰਜਾਬੀ ਦਾ ਦਰਦ: 'ਸਾਨੂੰ ਉਦੋਂ ਤੱਕ ਕੁੱਟਦੇ ਜਦੋਂ ਤੱਕ ਉਹ ਆਪ ਨਾ ਥੱਕ ਜਾਂਦੇ'
+15 ਫ਼ਰਵਰੀ 2023
+4:45
+ਵੀਡੀਓ,
+ਲੀਬੀਆ ਤੋਂ ਮੁੜੇ ਪੰਜਾਬੀ ਦੇ ਬੋਲ - ‘ਲਗਦਾ ਸੀ ਮੇਰੀ ਲਾਸ਼ ਵੀ ਨਹੀਂ ਆਏਗੀ’
+, Duration 4,45
+15 ਫ਼ਰਵਰੀ 2023
+ਲੀਬੀਆ ’ਚ ਫਸੇ ਪੰਜਾਬੀ: ‘ਸਾਨੂੰ ਕੁੱਟਿਆ ਜਾ ਰਿਹਾ, ਭੁੱਖਿਆਂ ਰੱਖਿਆ ਜਾ ਰਿਹਾ, ਸਾਨੂੰ ਇੱਥੋਂ ਕੱਢ ਲਓ’
+4 ਫ਼ਰਵਰੀ 2023
+ਕਿਵੇਂ 6 ਭਰਾਵਾਂ ਨੇ ਆਪਣੇ ਸ਼ੇਰਾਂ ਨਾਲ ਦਹਿਸ਼ਤ ਮਚਾਈ ਤੇ ਕਤਲੇਆਮ ਕੀਤਾ
+11 ਜਨਵਰੀ 2021
+ਸ਼ਰਨਾਰਥੀਆਂ ਦਾ ਜਹਾਜ਼ ਲਿਬੀਆ ਨੇੜੇ ਡੁੱਬਿਆ, 150 ਮੌਤਾਂ ਦੀ ਸੰਭਾਵਨਾ
+26 ਜੁਲਾਈ 2019
+ਇੱਥੇ ਔਰਤਾਂ ਨੇ ਬੁੱਲ੍ਹ ਸਿਉਂ ਕੇ ਪ੍ਰਦਰਸ਼ਨ ਕਿਉਂ ਕੀਤਾ
+4 ਜੁਲਾਈ 2019
+ਲੀਬੀਆ : ਹਵਾਈ ਹਮਲੇ ਵਿੱਚ ਦਰਜਨਾਂ ਪਰਵਾਸੀਆਂ ਦੀ ਮੌਤ
+3 ਜੁਲਾਈ 2019
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ec9/live/9083b970-60cd-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc2a/live/be55fa30-304f-11ef-90be-b75b34b0bbb2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3AC3/production/_128634051_p0f35lnr.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57A1/production/_128633422_111.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97e0/live/e3b86960-3137-11ee-a738-adca95ad54f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2879/live/0512aa80-a4a2-11ed-8f65-71bfa0525ce3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5D4B/production/_108038832_115d31ea-eec7-436e-8fab-998e6dba163f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7263/production/_107738292_57ff0ff7-12d4-4583-8048-e44b0ec481af.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/476e/live/a540fd10-d667-11ef-94cb-5f844ceb9e30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0885/production/_116418120_03e35d6d-c789-4514-98b2-190a9cf7317b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f79/live/cee48200-430a-11ee-a908-a9a49e84f3dc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14a5/live/97cbd460-41b1-11f0-aff3-f5680ce1aa55.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=73&amp;p=punjabi.topics.cdr56ryj6jkt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acdr56ryj6jkt]&amp;x2=[responsive]&amp;x3=[news-punjabi]&amp;x4=[pa]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A8%B2%E0%A9%80%E0%A8%AC%E0%A9%80%E0%A8%86]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8454/live/7adc4920-d7ee-11ef-94cb-5f844ceb9e30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4eda/live/70a1db30-51ff-11ee-8a5e-9b8e58b36a19.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05AC/production/_107725410_mediaitem107724459.jpg.webp

@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/videos/c5yzpg514v0o
+TITLE      : Watch: Residents flee as cars and houses burn in Belfast
+SCRAPED    : 2026-06-11T15:28:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (115 words, 6 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Watch: Residents flee as cars and houses burn in Belfast
+Residents have been forced to flee their homes in Belfast amid disorder on the streets following a knife attack.
+Houses and cars have been set on fire, while all public transport has been paused in the city.
+A 30-year-old Sudanese man is due to appear in court on Wednesday charged with attempted murder following the attack in north Belfast on Monday night.
+A man in his 40s remains in hospital with serious injuries to his eyes, neck and back.
+The Police Service of Northern Ireland have called for calm as "sporadic pockets of disorder" have broken out across Northern Ireland in response to the attack.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cde0/live/70549b60-471e-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/01be/live/27f0f840-5052-11f1-82d0-dba52fc3f32a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/741d/live/27687560-600b-11f1-b2a6-1d4191f0f436.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/00e2/live/7b4fbd00-55de-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a4c/live/1e2c2570-34e9-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3ea1/live/b79e27b0-4558-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b803/live/057c2ec0-64ec-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2c15/live/ac96db20-5041-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6933/live/bb3f1280-5f3e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bfc2/live/7f8b3d20-60fd-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0e12/live/e536adf0-4a49-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1d2/live/1b110810-5f41-11f1-ae51-c396b5163a64.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1a25/live/e9cd06f0-64cc-11f1-b6a3-ad1d6981e942.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/03e0/live/808b4080-6017-11f1-b682-cf91850925ea.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a52a/live/dce00ff0-50f4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fda7/live/0b72fe60-6421-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f9fb/live/0ccfcb00-64ec-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3afb/live/77edd1a0-3e56-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ec0/live/59bf8590-5b6e-11f1-a914-b7de1b16af02.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

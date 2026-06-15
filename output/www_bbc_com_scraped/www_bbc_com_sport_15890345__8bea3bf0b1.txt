@@ -1,0 +1,62 @@
+URL        : https://www.bbc.com/sport/15890345
+TITLE      : RSS Feed (Really Simple Syndication) - BBC Sport
+SCRAPED    : 2026-06-11T15:45:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (673 words, 27 lines)
+MEDIA      : 32 images
+────────────────────────────────────────────────────────────
+
+RSS Feed (Really Simple Syndication)
+- Published
+What is RSS?
+In a world heaving under the weight of billions of web pages, keeping up to date with the information you want can be a drag.
+Wouldn't it be better to have the latest news and features delivered directly to you, rather than clicking from site to site?
+Using RSS (Really Simple Syndication) allows you to see when sites from all over the internet have added new content. You can get the latest headlines and articles (or even audio files, photographs or video) in one place, as soon as they are published, without having to remember to visit each site every day.
+RSS takes the hassle out of staying up-to-date, by showing you the very latest information that you are interested in.
+RSS feeds are just a special kind of web page, designed to be read by computers rather than people. It might help to think of them as the free, internet version of the old-fashioned ticker-tape news wire machines.
+Not all websites currently provide RSS and not all sections of the BBC or BBC Sport website are available as feeds.
+How do I start using RSS feeds?
+In general, the first thing you need is something called a news reader.
+This is a piece of software that checks RSS feeds and lets you read any new articles that have been added to them. There are many different versions, some of which are accessed using a browser, and some of which are downloadable applications. Browser-based news readers let you catch up with your RSS feed subscriptions from any computer, whereas downloadable applications let you store them on your main computer, in the same way that you either download your e-mail using Outlook, or keep it on a web-based service like Hotmail.
+Once you have chosen a news reader, all you have to do is to decide what content you want to receive in your news reader, by finding and subscribing to the relevant RSS feeds. For example, if you would like the latest BBC Sport Cricket stories, simply visit the Cricket section and you will notice an orange RSS button.
+Most modern browsers, including Firefox, Opera, Internet Explorer, Safari and Chrome, automatically check for RSS feeds for you when you visit a website, and display the orange RSS icon when they find one. This can make subscribing to RSS feeds much easier. For more details on these, please check their websites.
+How do I get a news reader?
+There is a range of different news readers available and new versions are appearing all the time.
+Different news readers work on different operating systems, so you will need to choose one that will work with your computer.
+Once you have chosen a news reader, all you have to do is to decide what content you want it to receive.
+If you click on the RSS button you can subscribe to the feed in various ways, including by dragging the URL of the feed into your news reader or by cutting and pasting the same URL into a new feed in your news reader.
+Using BBC Sport RSS feeds on your site
+If you run your own website, you can use RSS feeds to display the latest headlines from other sites on your site.
+We encourage the use of BBC Sport RSS feeds as part of a website, subject to our Terms of Use.
+However, we do require that the proper format and attribution is used when BBC Sport content appears. The attribution text should read "BBC Sport" or "From BBC Sport" as appropriate. You may not use any BBC logo or other BBC trademark.
+We reserve the right to prevent the distribution of BBC Sport content. Please read our Terms of Use for further instructions.
+The BBC does not accept any liability for its RSS feeds. Please see the Terms of Use for full details.
+Feeds from other BBC websites
+For information on BBC News RSS feeds, please please head to BBC News RSS feeds.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2b0f/live/82c50b10-64d1-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e5/live/38fcf5c0-641c-11f1-b1db-af71d47507d6.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  ... and 12 more

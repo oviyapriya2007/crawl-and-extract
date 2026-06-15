@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/cg726188yd2t
+TITLE      : Cambio climático - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (571 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Cambio climático
+"Las mañanas y las noches ya no existen": así es la vida en uno de los lugares más húmedos y calurosos del planeta
+7 junio 2026
+La restauración del monumento milenario más "obsceno" de Reino Unido
+29 mayo 2026
+"Es una locura alucinante": por qué esta semana se están pulverizando los récords de temperatura en Europa occidental
+26 mayo 2026
+El proyecto fruto de la Segunda Guerra Mundial que hace que los japoneses sufran cada vez más alergias
+22 mayo 2026
+Cómo una quemadura de sol inspiró a una profesora de química a desarrollar una nueva manera de almacenar energía
+13 mayo 2026
+Qué es el "Súper El Niño" que pronostican algunos científicos y qué consecuencias podría tener en el clima del planeta
+12 mayo 2026
+La revolución tecnológica del "food valley": cómo Países Bajos logró ser el tercer exportador mundial de alimentos con un territorio tan pequeño
+9 mayo 2026
+Qué originó el megatsunami en Alaska del año pasado que acaba de ser registrado como el segundo más grande de la historia
+6 mayo 2026
+Qué es el domo de calor por el que México está teniendo altas temperaturas en casi todo el país
+27 abril 2026
+Cuánto depende México del gas de Texas y cómo Sheinbaum busca la "independencia" con el polémico fracking
+27 abril 2026
+Cómo el abandono de un sistema de alerta de inundaciones en el Everest está poniendo a miles de personas en riesgo
+25 abril 2026
+La polémica en Argentina por la ley que modifica la protección de los glaciares para que pueda haber actividad minera
+9 abril 2026
+Qué es la intrusión salina y qué efectos puede tener en la economía y nuestra salud
+6 marzo 2026
+La "revolución silenciosa" que lidera Uruguay con los autos eléctricos en América Latina (y qué límites encuentra)
+18 febrero 2026
+Por qué Trump proclama una victoria con el mayor cambio de política climática jamás visto en EE.UU.
+13 febrero 2026
+Trump revoca un histórico fallo que permitía al gobierno de EE.UU. regular los gases de efecto invernadero para luchar contra el cambio climático
+12 febrero 2026
+Por qué algunos osos polares están "más gordos y sanos" a pesar del derretimiento del hielo marino
+30 enero 2026
+Qué es el vórtice polar, el principal detonante de la mayor tormenta de nieve en Estados Unidos en décadas
+27 enero 2026
+"Es una especie de asedio ártico": la potente tormenta de nieve y hielo que afecta a gran parte de EE.UU. deja al menos 20 muertos
+26 enero 2026
+El mapa que revela en detalle los paisajes que se ocultan bajo el hielo de la Antártida
+21 enero 2026
+Las imágenes de los incendios en Chile que dejan al menos 20 muertos y por los que se declaró el estado de catástrofe
+19 enero 2026
+"No sirven a nuestros intereses": Trump anuncia que EE.UU. se retira de más de 60 organizaciones internacionales, convenciones y tratados
+8 enero 2026
+5 razones para mirar el futuro con optimismo
+1 enero 2026
+6 buenas noticias para el medio ambiente y la naturaleza en 2025
+28 diciembre 2025
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cg726188yd2t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg726188yd2t]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Cambio%2520clim%C3%A1tico]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de0d/live/14290d90-f493-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b00/live/04599680-e4e1-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/001b/live/825a5210-3fd4-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa61/live/8f1c7800-fc56-11f0-8617-9b1f1bfe5268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b85b/live/afae0290-4e46-11f1-ae62-ab9d6bf96137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb9f/live/604a8500-0848-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19a3/live/fc30f3c0-fb99-11f0-a1ee-f9a3598885a9.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46f5/live/f136fcc0-4b22-11f1-be9e-ad2f8d891a76.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b7a5/live/a2bc1230-4274-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/63d8/live/e960bf80-3417-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7ec/live/a3e546a0-ec56-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/099c/live/feab8520-55f8-11f1-9773-43c89bcb1e91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc2e/live/96bb2fa0-0f31-11f1-ba0f-9b79f390a896.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8681/live/8dd2e850-3c91-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e40/live/b19faf40-0cf1-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3642/live/5902acb0-487f-11f1-b133-d51692f10715.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e285/live/a82bd030-5952-11f1-97b9-c54e8e0c397c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7989/live/c8e61930-f24a-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d374/live/b286ba40-5d8a-11f1-9eb5-ab3a963c44d3.jpg.webp
+  ... and 5 more

@@ -1,0 +1,122 @@
+URL        : https://www.bbc.com/arabic/topics/cqywj97d487t
+TITLE      : الاقتصاد - BBC News عربي
+SCRAPED    : 2026-06-11T15:33:29
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (394 words, 87 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+عربي
+إذهب الى المحتوى
+الصفحة الحالية,
+رئيسية
+شاهد
+استمع
+أقسام
+رئيسية
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+أخبار
+الصفحة الحالية,
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+الاقتصاد
+كيف يمكنني تسلية طفلي في الإجازة بدون أعباء مالية إضافية؟
+7 يونيو/ حزيران 2026
+لماذا تزداد الشكاوى من التمويل الاستهلاكي في مصر ؟
+6 يونيو/ حزيران 2026
+لماذا تخضع "طيران الشرق الأوسط" للتدقيق؟ وهل يتأثر مطار بيروت؟
+4 يونيو/ حزيران 2026
+ما أهمية مضيق باب المندب الذي تهدد إيران بإغلاقه؟
+2 يونيو/ حزيران 2026
+فاكهة القشطة.. من محصول محلي إلى قصة نجاح في الهند
+29 مايو/ أيار 2026
+إجازة عيد الأضحى بلا "كاش" في مصر.. ما السبب؟
+27 مايو/ أيار 2026
+كيف كشفت حرب إيران هشاشة الاقتصاد العراقي؟
+27 مايو/ أيار 2026
+الرابحون والخاسرون: كيف تهزّ الحرب مع إيران العملات العالمية؟
+26 مايو/ أيار 2026
+لماذا ينجذب الشباب إلى أسواق الرهانات والتداول؟
+22 مايو/ أيار 2026
+مشروع الدلتا الجديدة في مصر: لماذا قد لا يحقق الاكتفاء الذاتي الزراعي؟
+18 مايو/ أيار 2026
+لماذا يُطلب من الهنود عدم شراء الذهب لمدة عام؟
+14 مايو/ أيار 2026
+جدل برلماني وشعبي في مصر بعد زيادة أسعار باقات الإنترنت
+8 مايو/ أيار 2026
+وزير ألماني: حرب ترامب "غير المسؤولة" وراء التباطؤ الاقتصادي
+8 مايو/ أيار 2026
+هل تصبح سوريا ممراً للطاقة بديلاً عن مضيق هرمز؟
+5 مايو/ أيار 2026
+"نحن أمام مشهد أشبه بفيلم رعب اقتصادي" - مقال في الإندبندنت
+2 مايو/ أيار 2026
+حرائق المصانع في مصر: حين تتحول بيئة العمل إلى خطر قاتل
+30 أبريل/ نيسان 2026
+4:03
+فيديو,
+ماذا نعرف عن أوبك وأوبك+ التي أعلنت الإمارات انسحابها منها؟
+, المدة 4,03
+29 أبريل/ نيسان 2026
+"بطء النظام الجديد" يعطل صرف معاشات المصريين وسط غضب برلماني
+29 أبريل/ نيسان 2026
+كيف تسببت حرب إيران في رفع أسعار "الواقيات الذكرية"؟
+22 أبريل/ نيسان 2026
+إيران تشهد موجة تسريح أعداد كبيرة من الموظفين بسبب الحرب مع الولايات المتحدة وإسرائيل
+22 أبريل/ نيسان 2026
+"صُنع في الصين": موجة جديدة من الصادرات تجتاح العالم
+22 أبريل/ نيسان 2026
+ارتفاع أسعار الوقود يرفع التضخم في الولايات المتحدة إلى أعلى مستوياته منذ نحو عامين
+11 أبريل/ نيسان 2026
+هبوط أسعار النفط وصعود الأسهم بعد اتفاق وقف إطلاق النار بين الولايات المتحدة وإيران
+8 أبريل/ نيسان 2026
+في مواجهة صدمة طاقة جديدة: هل إحياء الطاقة النووية في أوروبا هو الحل؟
+4 أبريل/ نيسان 2026
+صفحة
+1
+من
+40
+1
+2
+3
+4
+5
+6
+7
+40
+التالي
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4685/live/1d857bd0-43a8-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2be5/live/410aaf40-55ef-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/26e8/live/392d9d80-5f4c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9660/live/ea8aec00-3df9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47d8/live/23d346c0-4b7d-11f1-8c26-6bd0062f709f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f20/live/f834f940-626b-11f1-803e-eb6c61688af4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/31f1/live/4f3d4390-4873-11f1-b010-8f8612d9ae2e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8613/live/410bfea0-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f824/live/955c04d0-3e44-11f1-b391-43d7c77488ed.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/733a/live/ec0e1860-336b-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a3c2/live/c99099b0-3006-11f1-a1a5-7555ad51d4c1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2fdb/live/8230fa30-59d5-11f1-a86d-8bf9558fa476.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2306/live/5b1ea9e0-43d4-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c74e/live/476636a0-3dd7-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f5f/live/b29605c0-616a-11f1-93e7-49566e95f4d1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/db43/live/b8eb7040-52e2-11f1-a715-3d459a6fd9cd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/74c8/live/25c30120-4a72-11f1-b35c-531800652ec0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a01f/live/dd0ffe30-4e02-11f1-b55d-0f258dce1735.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.cqywj97d487t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acqywj97d487t]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b5b/live/55b71ed0-43d7-11f1-bd52-e755d604ece4.jpg.webp
+  ... and 5 more

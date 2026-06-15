@@ -1,0 +1,61 @@
+URL        : https://www.bbc.com/yoruba/articles/cgjpnv949j1o
+TITLE      : Àwọn èèyàn fi àìrọ́mọbí bú mi lójú mi rí-Ooni Ogunwusi - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (590 words, 26 lines)
+MEDIA      : 29 images
+────────────────────────────────────────────────────────────
+
+Àwọn èèyàn fi àìrọ́mọbí bú mi lójú mi rí-Ooni Ogunwusi
+Tọ̀sán-tọ̀sán ni oju n pọn Aitalẹ, to ba di alẹ a di olounjẹ.
+Ati pe to ba pẹ titi ti eeyan ti n da obi, to ba ya, obi yoo pada yan ni.
+Eyi ni akawe to ba Ọọni Ile Ife; Ọba Enitan Adewoye Ogunwusi, mu, bi Kabiyesi naa ṣe ṣalaye ohun ti oju rẹ ti ri laye ri, ẹgan to ti fi ara gba ri ko too pada ja si ọpẹ ati ayọ lonii.
+Lọjọ Abamẹta to kọja ni Ọọni Adeyeye ṣalaye itan aye rẹ, paapaa labala aitete di ọlọmọ lẹyin to gun ori itẹ, to bẹẹ to ni awọn kan tile fi aibimọ naa bu oun loju oun.
+"Irinajo mi kun fun idojukọ ti mi o rokan, mi o rokan lati fẹ iyawo pupọ laye mi"
+Atẹjade kan ti Akọwe iroyin Ọọni, Moses Olafare, fi sita lọjọ Abameta naa lo ṣalaye awọn nnkan to ti ṣẹlẹ si Ọọni Ogunwusi ri, to fi pada n kọrin idupẹ bayii.
+Nibi ayẹyẹ ti awọn alabaaṣe ti waa ba Kabiyesi Adeyeye yọ n'Ile Ife, fun ti ibeji ti Yeyeluwa, Mariam Anako Ogunwusi bi ni Ọọni ti ṣalaye ọrọ pe:
+"Mo dupẹ fun Ọlọrun fun ọjọ oni, ko sohun ti Ọlọrun ko le ṣe."
+Gẹgẹ bi Kabiyesi Ogunwusi ṣe wi, o ni irinajo aye oun kun fun idojukọ ti oun ko rokan atawọn nnkan iyanu oriṣiriṣi.
+Ọọni sọ pe ọmọ ọdun mọkandinlogun pere (19) ni oun wa nigba ti oun kọkọ di ọlọmọ laye.
+O ni igbesẹ naa ka oun laya nigba naa, o si ju ọjọ ori oun lọ.
+"Ọpẹlọpẹ iya mi to gba mi niyanju lati tẹsiwaju"
+Kabiyesi tẹsiwaju ninu itan aye rẹ naa, pe ọpẹlọpẹ iya to bi oun lọmọ, to duro tan nigba naa to si gba oun niyanju lati ma ṣe rẹwẹsi, ṣugbọn ki oun tẹsiwaju ninu irinajo aye.
+Ọọni sọ pe loun ba bẹrẹ si I ba a bọ bẹẹ, ṣugbọn oun ko ro o ri pe oun yoo pada ni iyawo pupọ laye oun.
+Kabiyesi sọ pe lẹyin ti oun gun ori itẹ Oduduwa bii ọba tan, awọn ohun to n ṣẹlẹ ati awon ohun ti Iṣẹṣe beere fun, pa irinajo aye oun da labala ọrọ obinrin.
+"Mo koju idojukọ gidi ni kete ti mo jọba tan, won n le mi lere pe ki n tete bẹrẹ iṣẹ igbeyawo ati ọmọ bibi."
+Ọọni Ogunwusi sọ nipa bo ṣe bẹ iyawo rẹ igba naa lati ko ẹru wa si Ile Ifẹ lati maa ba ọba gbe.
+O ni awon lọbaloba nla nla da si i ṣugbọn olori naa ko ko wa sile.
+Eebu ati awọn ọrọ to n bani lọkan jẹ ni Ọọni sọ pe oun koju latọdọ awọn eeyan nigba naa, ti wọn n bu oun nipa ailobinrin ati aitete ri ọmọ bi.
+Kabiyesi sọ pe niṣoju oun bayii ni awon eeyan kan ṣe fi airọmọbi laafin bu oun.
+"Mo dupẹ lọwọ Olodumare, pe ọmọ ti pọ laafin wayi"
+Amọ lasiko yii, Ọọni loun dupẹ lọwọ Olodumare, pe ọmọ ti sun oun bọ daadaa.
+Kabiyesi ni oun dupẹ pe aafin ti kun fun awọn ọmọ lasiko yii, pẹlu afikun ibeji ọkunrin meji ti Olori Maryam ṣẹṣẹ bi si Canada.
+Awọn Ẹdunjọbi to tun de yii ni Ọọni sọ pe wọn ti mu ẹnu to bu oun ri maa ki oun ku oriire ati ayọ ọmọ bayii.
+Olori Maryam paapaa n fi ikini ati idupẹ ranṣẹ lati Canada ni Kabiyesi Ogunwusi wi, bi kaluku ṣe n ba Aafin Adimula Ile Ifẹ yọ ayọ ọmọ meji lẹẹkan ṣoṣo.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.cgjpnv949j1o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acgjpnv949j1o]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%C3%80w%E1%BB%8Dn%2520%C3%A8%C3%A8y%C3%A0n%2520fi%2520%C3%A0%C3%ACr%E1%BB%8D%CC%81m%E1%BB%8Db%C3%AD%2520b%C3%BA%2520mi%2520l%C3%B3j%C3%BA%2520mi%2520r%C3%AD-Ooni%2520Ogunwusi]&amp;x11=[2026-05-18T11%3A40%3A26.992Z]&amp;x12=[2026-05-18T11%3A40%3A26.992Z]&amp;x13=[Nigeria~Culture~Children~Osun%2Bstate]&amp;x14=[3d5d5e30-dd50-4041-96d5-c970b20005b9~6a73afa3-ea6b-45c1-80bb-49060b99f864~992e096e-28e6-412d-b6a1-652f78be63c7~f213db91-b464-4919-9c27-c42faf0c0744]&amp;x17=[Nigeria~Culture~Children~Osun%2Bstate]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ba36/live/aea29f00-5215-11f1-a5ee-af750a14c013.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  ... and 9 more

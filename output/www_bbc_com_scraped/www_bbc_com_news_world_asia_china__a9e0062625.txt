@@ -1,0 +1,32 @@
+URL        : https://www.bbc.com/news/world/asia/china
+TITLE      : China | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:29:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (609 words, 1 lines)
+MEDIA      : 14 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NewsAsiaChinaIndiaFirst charges laid over deadly Hong Kong fireThe Wang Fuk Court blaze last year was the deadliest that Hong Kong had seen in 70 years, killing 168 people.21 hrs agoAsiaWorld's largest chipmaker does not rule out price rises as costs increaseIn a rare interview, a senior executive at TSMC discusses the AI boom, the geopolitics of chips and what it means for the price of electronics.1 day agoBusinessChina cracks down on soft porn, violence and materialism in viral micro dramasMicro dramas have surged in popularity, but drawn criticism for often sensationalist content.6 days agoBusinessChina bans four New Zealand MPs over Taiwan visitUpon their return from Taiwan last month, the lawmakers were told that China had banned them for a year.7 days agoAsiaWith no team in World Cup, China fans rally around a red card-happy refereeMa Ning, known for his stern style, has sparked viral memes and attracted major brand sponsorships.1 day agoAsiaXi Jinping and Kim Jong Un vow stronger ties as North Korea visit wraps up Xi has wrapped up a two-day visit to Pyongyang, his first official trip to North Korea since 2019.2 days agoWorldUS adds BYD to list of firms with alleged Chinese military tiesThe Pentagon list warns US firms of risks linked to working with flagged Chinese companies.2 days agoBusinessFeaturesWatch: Why is China's Xi Jinping visiting North Korea?The Chinese President Xi received a colourful welcome to Pyongyang for his first visit in seven years.Friendship or leverage: Why is Xi Jinping in North Korea?Beijing is trying to reassert influence over a strategically vital yet deeply unpredictable partner.China goes after 'ghost kitchens' to rein in cut-throat food delivery appsThe thousands of "ghost kitchens" - online shops that don't actually exist - have spooked Chinese consumers.Watch: Glass doors break as fans scramble to see Pursuit of Jade starHuge crowds formed outside a shopping centre in China to see actor Zhang Linghe.Grab what you can while you can: The new reality in the South China Sea After years of watching China create land to back its expansive claims, others are doing the same. Latest updates4 hrs agoChinese police detain man after dog torture videos spark outrageThe man allegedly posed as an "adopter" of animals but ended up abusing the dogs and cats he took in.4 hrs ago21 hrs agoFirst charges laid over deadly Hong Kong fireThe Wang Fuk Court blaze last year was the deadliest that Hong Kong had seen in 70 years, killing 168 people.21 hrs ago1 day agoWith no team in World Cup, China fans rally around a red card-happy refereeMa Ning, known for his stern style, has sparked viral memes and attracted major brand sponsorships.1 day ago2 days agoUS adds BYD to list of firms with alleged Chinese military tiesThe Pentagon list warns US firms of risks linked to working with flagged Chinese companies.2 days ago2 days agoXi Jinping and Kim Jong Un vow stronger ties as North Korea visit wraps up Xi has wrapped up a two-day visit to Pyongyang, his first official trip to North Korea since 2019.2 days ago3 days agoFriendship or leverage: Why is Xi Jinping in North Korea?Beijing is trying to reassert influence over a strategically vital yet deeply unpredictable partner.3 days ago3 days agoWatch: Why is China's Xi Jinping visiting North Korea?The Chinese President Xi received a colourful welcome to Pyongyang for his first visit in seven years.3 days ago3 days agoWhy is Xi Jinping in North Korea?Chinese leader Xi Jinping landed in North Korea for his first official visit since 2019.3 days ago6 days agoUS journalist pleads guilty to working as China's agentThomas Weir Pauken II, 50, knowingly worked with people employed by the Chinese government for years.6 days ago12345...12
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ac8/live/dce70a90-6318-11f1-aecd-df176a37a192.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9286/live/f3c26230-6342-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6e30/live/fe3146e0-64b0-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fb97/live/b8cac9f0-632a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e75e/live/fed6e420-639c-11f1-a458-bdcf0d8cd59b.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e7b2/live/b1528320-60c3-11f1-ba0c-494087e54831.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b592/live/64617a00-64a4-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8187/live/9ae7af80-5e47-11f1-bc28-25fe0a327fe4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f691/live/8f6a74c0-5dad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3a80/live/357b5b10-5e74-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3e2a/live/44b6eb20-6555-11f1-8d7e-ad7b338182d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0073/live/e8e49210-6424-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a32c/live/98b74fd0-63ca-11f1-997d-4b8ab5668d59.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

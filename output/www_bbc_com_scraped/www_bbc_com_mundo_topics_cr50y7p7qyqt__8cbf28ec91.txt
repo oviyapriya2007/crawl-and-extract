@@ -1,0 +1,83 @@
+URL        : https://www.bbc.com/mundo/topics/cr50y7p7qyqt
+TITLE      : Hay Festival - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:16
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (931 words, 40 lines)
+MEDIA      : 25 images, 6 iframes
+────────────────────────────────────────────────────────────
+
+Hay Festival
+Principales noticias
+"En gran parte, la historia de la Iglesia católica es la historia de la perversión del cristianismo": entrevista a Javier Cercas
+Javier Cercas acompañó al papa Francisco a Mongolia para hacerle una pregunta: si su madre volvería a encontrarse con su padre más allá de la muerte. El libro fruto de ese viaje explora los misterios de la fe y de la Iglesia católica "en un mundo sin Dios".
+"Los daneses nunca hemos tratado a los groenlandeses como iguales. Son nuestra colonia, daneses de segunda categoría"
+La escritora danesa, ensayista y exdiplomática en la ONU Janne Teller explora el concepto de justicia en su última novela.
+Lea Ypi: por qué decidí investigar la vida de mi abuela cuando una inquietante foto de ella se volvió viral
+La filósofa y escritora albanesa Lea Ypi reflexiona en su último libro sobre las ideas de dignidad, libertad, identidad y legado, y traza paralelismos entre el periodo convulso del primer tercio del siglo XX y el mundo de hoy.
+"Quienes nos gobiernan no quieren que sepamos que había políticos como Julio César que cumplían lo que prometían"
+En su último libro "Los tres mundos", Santiago Posteguillo, el autor más leído de novela histórica en lengua española, cierra la trilogía del ascenso de Julio César con el reto de escribir sobre la Galia, Roma y Egipto en los turbulentos años del 58 al 53 a.C.
+"Vivimos en una sociedad que ha castigado mucho más la emocionalidad en los hombres y eso dificulta construir una relación"
+Luciana Beccassino toma el estoicismo como guía para vivir — y amar— mejor.
+Destacamos
+7 utopías que se crearon en América Latina y qué sobrevive de sus ruinas
+Casi desde el momento mismo de la llegada de los conquistadores españoles, nuestra región se convirtió en territorio fértil para las utopías. Y todavía ocurre. En esta entrevista exploramos por qué.
+"Los zombis son algo patente y casi que predominante en el mundo animal"
+BBC Mundo entrevista al zoólogo y escritor mexicano a propósito de su más reciente libro, "Fieras interiores".
+"Las empresas de IA no tienen plan de negocio o sustancia real para sostener su valor. Una caída bursátil tendrá efectos enormes para el mundo"
+La periodista Karen Hao, quien describe a las empresas de IA como nuevos imperios, habla con BBC Mundo en el marco del Hay Festival de Cartagena en Colombia.
+"Yo era un chico": qué entendí al escribir una carta a mi padre muerto y revelarle mi sexualidad
+Cuando la escritora Fer Rivas inició su transición de género, su padre había muerto. BBC Mundo conversa con la autora sobre su primera novela, en la que emprende un diálogo imaginario con su progenitor con quien nunca se entendió.
+"Perú es una república en el papel y en las leyes, pero psicológicamente nos seguimos conduciendo como una colonia"
+El autor peruano resultó ganador del premio Alfaguara de novela con "Cien cuyes". Ahora ahonda en una historia sobre su familia.
+No te lo pierdas
+"Cualquier acto de migrar desde la colonia hacia la metrópolis es un acto de resistencia y de rebeldía, ya sea legalmente o de manera irregular"
+El escritor y activista por los derechos humanos camerunés relata en una entrevista con BBC Mundo su trayecto vital hasta llegar a España y las dificultades que afrontan los migrantes africanos.
+Jeremías Gamboa: "En el Perú, el mejor elogio que te pueden hacer es que no pareces peruano. Son pocos los peruanos que se identifican con su rostro, con su país"
+BBC Mundo entrevista al escritor y periodista peruano Jeremías Gamboa Cárdenas sobre su último libro "El principio del mundo" y la situación política en el país.
+"El verdadero peligro de la inteligencia artificial es la estupidez humana"
+La periodista y escritora española cree que estamos dejando a la inteligencia artificial decidir demasiadas cosas de nuestra vida. Su libro es un manual de resistencia a los algoritmos que nos rodean.
+Qué es la "izquierda caviar", cómo influye en la política de América Latina y por qué la desprecia la izquierda más de izquierda
+Eduardo Dargent, autor de “Caviar. Del pituco de izquierda al multiverso progre”, explora qué significa ser un “caviar de izquierda” en Perú y en otros países de América Latina. Sostiene que es posible defender ideas progresistas desde una posición acomodada, aunque eso a veces genere incomodidad y debate.
+"América Latina ha sido un laboratorio para todos los populismos imaginables que ahora están contagiando al resto del mundo"
+En una entrevista con BBC Mundo, el antropólogo y ensayista colombiano Carlos Granés analiza la conexión entre la política, la cultura y su rol en la actualidad.
+La historia de los aperreadores españoles que usaron jaurías para dominar a los incas en Perú
+En su nueva novela "Tierra de canes", el peruano Carlos Enrique Freyre escribe sobre un arma poco conocida con la que contaron los españoles en su avanzada contra los pueblos prehispánicos.
+"Nuestra visión del mundo está distorsionada por los mapas que ponen a Europa y EE.UU. en la cima. En realidad, no hay ni arriba ni abajo"
+Los mapas no solo nos aportan información geográfica, sino que nos ofrecen una visión del mundo, son una fotografía de un momento en la historia y de las personas que lo vivieron, cuenta el escritor noruego Thomas Reinertsen Berg.
+"La culpa es una de las principales enemigas: tiene que ver con nuestros vínculos primarios y con las exigencias de la sociedad, que pide cosas imposibles"
+La psicoanalista peruana Olga Montero Rose, que es parte de los diálogos de Hay Festival Arequipa, analizó este sentimiento en "Culpa", su segunda novela.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c787/live/57c3ac30-ba65-11f0-816b-0d9abffc79a0.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cr50y7p7qyqt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acr50y7p7qyqt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Hay%2520Festival]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d271/live/b5483ef0-8d7b-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc18/live/24c215c0-fafb-11f0-8d99-4d63080b9583.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ac4/live/701e2a50-f325-11f0-93be-b59669b0a56b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3366/live/7bf30fc0-f795-11f0-a485-a772fcde70e9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fcd5/live/1754fdf0-02dd-11f1-aed8-6f159d8910de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0b3/live/1f38e1c0-b509-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6698/live/929fd7e0-b8f6-11f0-bdde-755c869dcf51.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c407/live/ffddeac0-baa1-11f0-9fdd-f9e409c8f132.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08b6/live/fb608b20-b51e-11f0-8a63-4fd0694dd952.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4a5/live/7a62cd80-fe11-11f0-b7e1-afb6d0884c18.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f60/live/d170e940-b99c-11f0-a296-2db798c7811c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8748/live/40bbbac0-695b-11ef-ae46-19f76aad857d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea8c/live/c998c060-fc5b-11f0-a7b3-13a56b7a31f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8f7f/live/82330330-f7c3-11f0-803a-fbdecc9846db.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0146/live/22fbc530-ac4d-11f0-80da-bb3137bb460a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1bd2/live/e1508c60-ba39-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e99/live/14de5940-8fc9-11f0-98cb-fd5ed4a6011e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/db75/live/27cac610-fd65-11f0-9c09-35264ee739f3.jpg.webp
+  ... and 5 more
+
+[IFRAMES]
+  about:blank
+  https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10451983-ftInsert.js
+  https://cm.g.doubleclick.net/partnerpixels?gdpr=0&amp;gpp=DBABLA~BVQqAAAAAgA.QA&amp;gpp_sid=7&amp;url=https%3A%2F%2Fwww.bbc.com%2Fmundo%2Ftopics%2Fcr50y7p7qyqt
+  https://edigitalsurvey.com/l.php?id=INS-vt29-666188954&amp;v=7291&amp;x=1080&amp;y=600&amp;d=24&amp;c=null&amp;ck=1&amp;p=%2Fmundo%2Ftopics%2Fcr50y7p7qyqt&amp;fu=https%3A%2F%2Fwww.bbc.com%2Fmundo%2Ftopics%2Fcr50y7p7qyqt&amp;xdm=edr&amp;xdm_o=https%3A%2F%2Fwww.bbc.com&amp;xdm_c=edr0
+  https://www.google.com/recaptcha/api2/aframe
+  https://ep2.adtrafficquality.google/sodar/sodar2/254/runner.html

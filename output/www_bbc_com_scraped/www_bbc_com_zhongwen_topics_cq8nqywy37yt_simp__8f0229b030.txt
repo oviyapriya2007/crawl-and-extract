@@ -1,0 +1,131 @@
+URL        : https://www.bbc.com/zhongwen/topics/cq8nqywy37yt/simp
+TITLE      : 金融财经 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (108 words, 96 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+目前页面,
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+目前页面,
+财经
+金融财经
+在股市升空的SpaceX，可能是马斯克迄今最大的一次豪赌
+2026年6月10日
+台积电财务长黄仁昭BBC专访：经营成本上升，晶片不排除加价
+2026年6月9日
+人形机械人会走向战场吗？
+2026年6月9日
+中国房地产巨头退潮途中 国资如何对待当年的政府“包税人”
+2026年6月7日
+中国整治爆红微短剧中的软色情、暴力和拜金内容
+2026年6月5日
+法拉利寄望首款纯电车Luce迎战中国品牌，却引来批评
+2026年5月31日
+美国“失控”的小费文化是否正在向海外蔓延？
+2026年5月31日
+世界汽车制造商正努力与中国竞争
+2026年5月28日
+伊朗战争下，环球货币谁胜谁败？
+2026年5月26日
+亚马逊英国负责人：别再因失业问题责怪年轻人
+2026年5月22日
+BBC俄罗斯编辑：普京享受了习近平的中式欢迎，却没把输油管合同带回家
+2026年5月21日
+3:59:21
+视频,
+普京與習近平會談並出席簽約儀式
+, 节目全长 3,59,21
+2026年5月20日
+为何人们对斯沃琪的Royal Pop系列如此疯狂？
+2026年5月19日
+17名美国商界领袖随特朗普访华，尚未有大订单浮出水面
+2026年5月15日
+网路犯罪从线上延伸到线下，涉及人身威胁的案例暴增
+2026年5月14日
+1:20:14
+视频,
+特習會：特朗普與習近平在北京會晤
+, 节目全长 1,20,14
+2026年5月14日
+黄仁勋马斯克等十余位美国公司高管随特朗普访华
+2026年5月13日
+5:03
+视频,
+特朗普访华与“特习会”：站在重庆前瞻中美元首会晤
+, 节目全长 5,03
+2026年5月13日
+特朗普访华前夕 台湾立法院通过“阉割版”对美军购案背后的内外角力
+2026年5月13日
+3:51
+视频,
+特朗普二次访华：商贸代表团能带来多大经济成果？
+, 节目全长 3,51
+2026年5月12日
+世界银行前行长表示：中国应停止囤积粮食、化肥
+2026年5月12日
+大卫·艾登堡爵士百岁：BBC纪录片宗师如何塑造了“绿色好莱坞”
+2026年5月11日
+美国中期选举：选民将以经济表现评判特朗普，目前形势如何？
+2026年5月4日
+三星继承权之争内幕：被忽视的长子和身陷囹圄的巨头
+2026年4月30日
+Page
+1
+的
+25
+1
+2
+3
+4
+5
+6
+7
+25
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea8c/live/e0325f90-4dd0-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0073/live/e8e49210-6424-11f1-a614-bb0f90cd931c.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.cq8nqywy37yt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acq8nqywy37yt]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E9%87%91%E8%9E%8D%E8%B4%A2%E7%BB%8F]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c72/live/4dd0bfa0-4fe4-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9621/live/745b6a00-4d26-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc98/live/91c77b60-4eb6-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eda2/live/10992360-5a49-11f1-a7f6-656c5ce9b72d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/695d/live/496c2800-4daa-11f1-a2b3-e5c6e523fa77.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f31d/live/403b1fd0-5466-11f1-90bc-1d92dab59cbe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a96e/live/1731a100-4e98-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c73/live/3f32dc60-58ec-11f1-8409-e1d7d8df4ed8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2be5/live/410aaf40-55ef-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7227/live/3f8dbf70-6325-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b48/live/fcd95050-5770-11f1-907e-c389fdeeba6e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d5d0/live/0fa188f0-3eea-11f1-a821-9161fbfb806d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3d6/live/845de810-534d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/733a/live/0970f1e0-4369-11f1-bd5c-f7e837bf2c66.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/240xn/p0nl2y9z.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d78/live/f2f74de0-5387-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 5 more

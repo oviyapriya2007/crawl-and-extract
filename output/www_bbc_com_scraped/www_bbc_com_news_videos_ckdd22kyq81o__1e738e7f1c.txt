@@ -1,0 +1,59 @@
+URL        : https://www.bbc.com/news/videos/ckdd22kyq81o
+TITLE      : BBC Newsline signed summary
+SCRAPED    : 2026-06-11T15:01:16
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (403 words, 21 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+BBC Newsline signed summary on Wednesday 10th June with Kerry Thompson and Paula Clarke.
+The BBC's Will Grant got access inside the renovated venue ahead of the first game of the tournament.
+Scone fans get to sample a regional treat created by bakery students for a competition.
+David Wheatley says he trains using old tyres and gas canisters.
+The billionaire testified to Congress about his relationship with the late convicted sex offender.
+After more than a century of sharing the main entrance, Canadians were barred from using the library's US-side door by the Trump administration in 2025.
+Pope Leo XIV says Barcelona's iconic Sagrada Família is a masterpiece of "stones, colours and light" during his visit to Spain.
+The president also revealed that the US is 'taking out' millions of barrels of oil from Iran, saying Tehran didn't know 'until right now'.
+Graham Platner, whose campaign was plagued by scandals, has won the Maine primary and will run as the state's Democratic candidate for the US Senate in the November midterms.
+Bedford alpinist Fay Manners reflects on having skied down Mount Ranrapalca's icy south-west ridge.
+Watch the latest news summary from BBC World News. International news updated 24 hours a day.
+The BBC’s Nada Tawfik reports on readiness concerns in the New York-New Jersey region, where eight matches will take place.
+The BBC’s Quentin Sommerville travels to Myanmar - without the permission of the authorities - to meet a group of rebel fighters.
+The BBC spoke to voters in Maine on election day on who they want to challenge Republican Senator Susan Collins.
+The crew, who are all men, are scheduled to blast off in 2027 to test systems ahead of a planned Moon landing.
+The US president later insisted the reaction inside the arena was "mostly cheers", describing the atmosphere as "loud" and "enthusiastic".
+Former footballer Marcus Stewart's wife speaks about coping with his motor neurone disease diagnosis.
+The education, health and welfare systems are no longer fit for purpose in preparing young people for adult life, a new report says.
+In a call with the US president, the BBC’s Sarah Smith asked Trump about the war in Iran and his relationship with the Israeli leader.
+For the first time since the start of a precarious ceasefire two months ago, Israel and Iran have traded missile strikes.
+This occurrence of aurora australis, or Southern Lights, was captured by Nasa astronaut Jessica Meir.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fda7/live/0b72fe60-6421-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1d2/live/1b110810-5f41-11f1-ae51-c396b5163a64.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d42/live/ec739c90-6371-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/305a/live/a96b31c0-6389-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1a25/live/e9cd06f0-64cc-11f1-b6a3-ad1d6981e942.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b1c6/live/78d57db0-6512-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b152/live/37408140-6433-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/98ae/live/0c7b49c0-64e9-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/64d1/live/94cdde90-64a4-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/23a5/live/e91a0d90-656f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/01be/live/27f0f840-5052-11f1-82d0-dba52fc3f32a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/03e0/live/808b4080-6017-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f9fb/live/0ccfcb00-64ec-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/131c/live/56c9b6a0-655d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a713/live/ba48b6b0-6443-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ec0/live/59bf8590-5b6e-11f1-a914-b7de1b16af02.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8bf/live/2d88d5b0-64d5-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/954a/live/3f94a910-64ed-11f1-a1ac-711fb29896f6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

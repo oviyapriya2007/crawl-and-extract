@@ -1,0 +1,24 @@
+URL        : https://www.bbc.com/audio/play/p0nr8vs7
+TITLE      : BBC Audio | Rugby Union Weekly | Prem play-offs: DOR special
+SCRAPED    : 2026-06-11T15:28:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (173 words, 6 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Rugby Union Weekly
+Prem play-offs: DOR special
+11 June 2026
+52 minutes
+Available for over a year
+The pod has been given exclusive access to the four directors of rugby ahead of this weekend's play-offs. Chris heads to the Prem awards in central London to sit down with Phil Dowson, Johann van Graan, Rob Baxter and Geoff Parling to reflect on the Prem season so far and the quality of rugby. Has there been too many blowouts? And have the recent law changes made it a better or worse spectacle? We also look at the gruelling schedule for the game's top international players. Should Maro Itoje and his fellow Lions be rested this summer? What do the DORs think to the Champions Cup and how that is scheduled? We hear about the changes to the pool stages next season and what the four coaches would change about the competition. We also delve into the relationship between the clubs and England and whether the players should be spending more time with club than country.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwzcxx.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

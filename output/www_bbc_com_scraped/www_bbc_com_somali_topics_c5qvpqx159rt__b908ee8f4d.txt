@@ -1,0 +1,115 @@
+URL        : https://www.bbc.com/somali/topics/c5qvpqx159rt
+TITLE      : Nigeria - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (449 words, 80 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Nigeria
+Madaxweynaha Kenya oo ka caraysiiyey dadka Nayjeeriya ka dib markii uu ku "jeesjeesay" sida ay ugu hadlaan af-Ingiriiska
+24 Abriil 2026
+Malaayiin qof oo dhegeysanaya heesta cusub ee xiddigga Itoobiya taasoo uu ku durayo dowladda
+18 Abriil 2026
+Waa kuwee ciyaaryahannada Muslimiinta ah ee ciyaaraya iyaga oo soomman bisha Ramadaan?
+26 Febraayo 2026
+Maxaad ka taqanaa nuucyada suxuurta ugu caansan Afrika?
+24 Febraayo 2026
+Abubakar Cabdullaahi: Imaamka heystay billad-sharafta ugu sarreysa diinta oo geeriyooday
+17 Jannaayo 2026
+Duuliyihii meydka Siyaad Barre sida qarsoodiga ku keenay Soomaaliya oo markii ugu horreysay hadlay
+9 Jannaayo 2026
+Faahfaahin: Trump oo duqaymo ku gaaracay IS ta Nigeria
+26 Disembar 2025
+In ka badan 100 mayd oo laga helay 'kawaanka' xubnaha bani'aadaamka lagula baxo ee dalka Nayjeeriya
+9 Disembar 2025
+Haweenka aan guursan oo halis ugu jira kufsi iyo ka faa'iidaysi iyagoo raadinaya nolol wanaagsan
+7 Disembar 2025
+Calooshood u shaqeystayaasha Ruushka oo dalka Mali ka gaystay falal argagax leh, oo xitaa hilibka dadka ayaa la cunay
+26 Nofembar 2025
+Maraykanku awood ma u leeyahay in uu weeraro dalkan Afrikaanka ah ee uu Trump u dhaartay?
+3 Nofembar 2025
+Trump oo tallaabo milatari ugu hanjabay dal Afrikaan ah oo uu xagjirnimo Islaami ah ku eedeeyay
+2 Nofembar 2025
+Maxaad ka taqaan afarta bilyaneer ee xoolahoodu ka badan yihiin kala bar hantida Afrika
+18 Luulyo 2025
+Bashir Cabdillaahi: Ninkii tuugsan jiray ee hadda da' yarta bara sida lacag loo sameeyo.
+14 Luulyo 2025
+Lo' jir ilaa madaxweyne: Wax ka ogow taariikhdii Muxamadu Buhari oo xalay geeriyooday
+14 Luulyo 2025
+"Waxay i kufsadeen siddeed jeer muddo toddoba saacadood ah, waxay ahaayeen ilaa konton qof"
+11 Juunyo 2025
+Nolosha Adama Yusuf oo is bedeshay tan iyo markii uu sagaal ka mid ah qoyskiisa ku waayay daadadka
+2 Juunyo 2025
+Abubakar: Sida aan uga badbaaday weerarkii lagu dilay 16 saaxibaday ah
+6 Abriil 2025
+Haweeneey daawooyinka la isku caddeeyo marisay lix cunug oo ay dhashay iyo wixi ay la kulantay
+24 Maarso 2025
+‘Waxay uur lahayd’ muddo 15 bilood ah: Khiyaanada weyn ee uurka 'mucjisada ah'
+25 Nofembar 2024
+Maxaa ku dhacay cayaartoyda Nigeria ee Libya uga qeyb-geli lahaa koobka Afcon?
+15 Oktoobar 2024
+Maxay tahay sababta abalmarinta loo guddoonsiiyay ciidamada Nigeria ee ka howlgala Soomaaliya?
+6 Sebtembar 2024
+Dhaqtarad la afduubtay oo madax furasho laga doonayo iyo dhaqaatiir ka caraysan
+27 Agoosto 2024
+Sida gabadhan maqalka naafada ka ah ugu guuleysatay tartanka quruxda dal ay Soomaali ku badan yihiin
+12 Agoosto 2024
+Bog
+1
+of
+6
+1
+2
+3
+4
+5
+6
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9931/live/8edec590-6080-11f0-b5c5-012c5796682d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/913e/live/cec20cb0-08b2-11f0-97d3-37df2b293ed1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46d5/live/e2b49250-6c46-11ef-b43e-6916dcba5cbf.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5558/live/e07b9570-58c2-11ef-8f0f-0577398c3339.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6dd/live/baa640c0-aaf2-11ef-a4fe-a3e9a6c5d640.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ae9/live/3a0f65a0-8ac6-11ef-8936-1185f9e7d044.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad5c/live/5f0a27b0-645a-11ef-b970-9f202720b57a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f52/live/002d28d0-3fb7-11f0-b6e6-4ddb91039da1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b086/live/39d88590-f306-11f0-b2ab-f70ba525289e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89b8/live/97ae1f20-46d3-11f0-9471-e380f647874e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/04fb/live/a9902d30-63a4-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bca8/live/49c63050-1234-11f0-b234-07dc7691c360.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e98d/live/728e77c0-608d-11f0-a40e-a1af2950b220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c5qvpqx159rt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac5qvpqx159rt]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Nigeria]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f9f/live/45444460-d505-11f0-bca9-0ba5af666dd6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b1b/live/58872e60-b864-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a68c/live/635b5ba0-3fb8-11f1-b61b-1d0ccf7b6022.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/535b/live/e6cffa70-d38b-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1753/live/17f7ad00-10c7-11f1-b4d3-abf57a569766.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ffba/live/f6470800-ca75-11f0-a892-01d657345866.jpg.webp
+  ... and 5 more

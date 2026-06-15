@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/travel/destination/uzbekistan
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:50:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (320 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Uzbekistan8 days ago10 winning pictures from the World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.8 days ago20 Feb 2026The most anticipated museum openings of 2026From a futuristic sci-fi attraction in Los Angeles to a dramatic monument to a millennia-old Aboriginal civilisation, these long-awaited museums are worth travelling for.20 Feb 202622 Jul 2025The Silk Road oasis hiding in plain sightIn recent years, Uzbekistan has embarked on an ambitious nationwide tourism boom transforming much of the country. But its beating heart is in a stunning and largely secluded valley.22 Jul 202510 Feb 2025'It risks becoming a Venice in the desert': The dark side of Uzbekistan's tourism boomThe Uzbekistan government is on an ambitious tourism drive – but is sparring with heritage experts over how to protect its historical sites.10 Feb 202522 Feb 2024Plov: The ultimate Silk Road dishUzbekistan's beloved national dish, plov, is widely believed to have aphrodisiac qualities and so it's traditionally eaten on Thursdays – a popular day for conceiving children.22 Feb 202419 Feb 2024The Silk Road city most tourists missOnce an important oasis welcomed by weary travellers – and equally feared for its reputation for ruthless slave trading – Khiva is undeservedly overshadowed by Bukhara and Samarkand.19 Feb 202411 Jan 2024Central Asia's glittering new Silk Road jewelSamarkand was a major Silk Road trading hub for more than 2,500 years. Now, the Uzbek city has a major new tourism complex, which it hopes will reflect its former glories.11 Jan 20241 Dec 2023Karakalpakstan: The 'stan' you've never heard ofLittle known and rarely visited, Karakalpakstan is the largest province in Uzbekistan, but much of it is occupied by barren and inhospitable desert.1 Dec 20237 Sep 2020A mystery in Asia's forgotten desertIn one of the world’s least-visited corners, thousands of ancient stone dwellings dot the landscape, baffling archaeologists.7 Sep 202012
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h44p1y.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lrfs13.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p08ngsrd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h8l984.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hcpgqf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0n264kk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gvldsg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kprl6k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0npyph6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

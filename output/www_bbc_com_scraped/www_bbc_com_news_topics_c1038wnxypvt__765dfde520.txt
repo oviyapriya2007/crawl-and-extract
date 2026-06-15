@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c1038wnxypvt
+TITLE      : US economy - BBC News
+SCRAPED    : 2026-06-11T13:51:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (283 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+US economy8 hrs agoTrump says he 'loves the inflation' as US prices rise at fastest rate in three yearsConsumers are increasingly feeling the strain of the US-Israel war in Iran. 8 hrs ago9 hrs ago'A little goes a long way': New York's candy stores sweeten economic gloomWhile US consumer confidence is at an historic low the Big Apple's sweet shops are expanding.9 hrs ago15 hrs agoTrump: 'I love the inflation'The president also revealed that the US is 'taking out' millions of barrels of oil from Iran, saying Tehran didn't know 'until right now'.15 hrs ago6 days agoHospitality jobs boom as US prepares for World CupIt is the third month in a row US jobs figures have beaten expectations. 6 days ago6 days agoIs there an AI stock market bubble, and is it ready to burst?Despite the Iran war, inflation and debt fears, US markets keep hitting record highs, fueled largely by AI. BBC's Samira Hussain looks into whether that bubble will burst.6 days ago28 May 2026Is 'out of control' US tipping culture spreading overseas?With US waiting staff getting cross at receiving less than 20%, tips are also on the rise elsewhere.28 May 202622 May 2026Trump wants new Fed chair to be 'totally independent'The US president piled major pressure on Kevin Warsh's predecessor to cut interest rates.22 May 202613 May 2026US inflation jumps to 3.8% as energy costs surge from Iran warThe key measure of US inflation rises its highest level since May 2023 as consumers feel the impact of the Iran war.13 May 20269 May 2026US jobs data beats expectations for second month in a rowThe solid figures came despite rising gas prices and economic uncertainty sparked by the Iran war.9 May 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/da43/live/32545b10-6362-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3047/live/39bcce30-6049-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/954a/live/3f94a910-64ed-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5fba/live/32abefd0-64f5-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e03a/live/d0384590-5605-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c42/live/c5a8cda0-4ae0-11f1-8c8d-458160734f59.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f750/live/8172ffc0-4e00-11f1-aa37-6b8846c2f74e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d986/live/bdc2db70-60e4-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7b48/live/fcd95050-5770-11f1-907e-c389fdeeba6e.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

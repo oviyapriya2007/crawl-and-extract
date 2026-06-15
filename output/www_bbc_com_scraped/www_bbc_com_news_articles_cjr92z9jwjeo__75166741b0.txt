@@ -1,0 +1,35 @@
+URL        : https://www.bbc.com/news/articles/cjr92z9jwjeo
+TITLE      : NI Economy: NI 'still in running' for 600 Ryanair jobs
+SCRAPED    : 2026-06-11T13:51:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (221 words, 11 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NI 'still in running' for 600 Ryanair jobs
+Northern Ireland is still in the running to be a location for a Ryanair engine maintenance facility which could create up to 600 jobs, MLAs have been told.
+A senior official told Stormont's economy committee that discussions were now at an advanced stage, with another meeting due next week.
+There are no guarantees that the project will come to NI with the airline also considering sites in Spain and eastern Europe.
+"We are in a competitive environment, competing against a number of other sites across Europe," Ciaran McGarrity told the committee.
+He characterised next week's meeting as a workshop "to make sure we get the detail we require that would justify an investment into that project".
+He said some money from the NI Enhanced Investment Zone, a UK government funded initiative, could be directed towards the investment "if that project materialised".
+McGarrity said Ryanair had been looking at different aspects of what would be required for an investment.
+"They have been up here on a number of occasions looking at various opportunities, particularly on the skills opportunity with the colleges."
+Last week Ryanair said it was investing £40m to expand an existing maintenance operation at Prestwick in Scotland.
+The airline is planning to bring engine maintenance in-house to two facilities starting from 2029.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd60/live/7635b7d0-2851-11f1-937e-1d8f354c3b9a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4862/live/ada4eb20-5f68-11f1-94f2-15925644642f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/57409e20-64ca-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/af40/live/608cfde0-655e-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/06c1/live/f7fc9220-5f60-11f1-8dad-8347ac6f73d8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/551c/live/742e04c0-6027-11f1-95e8-2f6b295436fc.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

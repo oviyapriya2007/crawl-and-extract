@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/vietnamese/popular/read
+TITLE      : Phổ biến - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:56:04
+FETCH VIA  : Playwright-fallback
+TEXT VIA   : trafilatura
+QUALITY    : medium (186 words, 36 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Phổ biến
+1
+Siêu dự án sông Hồng: Nghi vấn lặp lại sai lầm Thủ Thiêm
+2
+Ông Trump tự nhận mình là Pikachu và Naruto, Tokyo nổi giận
+3
+'Tuyệt kĩ ngồi xổm châu Á' có lợi gì cho sức khỏe chúng ta?
+4
+Sách Chuyện với Thanh bị thu hồi và những ồn ào chưa dứt
+5
+Vì sao sách 'Chuyện với Thanh' về ông Hồ Chí Minh gây 'lời ong ve'?
+6
+'Kỳ tích sông Hồng': Những giá trị nào đang bị đánh đổi?
+7
+Gặp nhà sư Tuệ Nhân: Vì sao đoàn Bộ hành vì Hòa bình làm lay động hàng triệu người?
+8
+Tỷ phú Bill Gates nói từng bị tài phiệt Epstein gây sức ép về chuyện ngoại tình
+9
+Lịch thi đấu World Cup 2026: cập nhật mới nhất toàn bộ 104 trận
+10
+Philippines yêu cầu Trung Quốc dỡ cấu trúc nổi tại bãi cạn Scarborough
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.popular.read.page&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[list-datadriven]&amp;x8=[simorgh-nojs]&amp;x9=[Ph%E1%BB%95%2520bi%E1%BA%BFn]&amp;x11=[2026-06-11T05%3A12%3A00Z]&amp;x12=[2026-06-11T10%3A12%3A00Z]

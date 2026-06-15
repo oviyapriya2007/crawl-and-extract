@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/portuguese/topics/cg7267qwzx1t
+TITLE      : Política - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (536 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Política
+Redução da maioridade penal avança na Câmara: quais são os próximos passos?
+10 junho 2026
+TSE adia decisão sobre suspensão de pesquisa: entenda o que está sendo julgado e como sondagens são feitas
+10 junho 2026
+Quem está à frente nas pesquisas para presidente? Veja no agregador da BBC News Brasil
+10 junho 2026
+O que aconteceu no México, na Colômbia e na Venezuela após organizações serem classificadas como terroristas pelos EUA
+9 junho 2026
+Eleições no Peru: Roberto Sánchez ultrapassa Keiko Fujimori em disputa voto a voto para presidente
+9 junho 2026
+O economista que acreditava que trabalharíamos apenas 15h por semana — e por que sua previsão não deu certo
+9 junho 2026
+Como Trump tenta influenciar eleições em outros países — e por que seu apoio nem sempre tem o resultado esperado
+8 junho 2026
+PEC da Liberdade ou Escravidão? O que pode mudar no regime de trabalho por hora proposto por Flávio Bolsonaro para barrar fim da 6x1
+8 junho 2026
+Quem são Roberto Sánchez e Keiko Fujimori, e o que poderá ser decisivo na eleição no Peru, um país 'ingovernável'
+7 junho 2026
+Os megabanquetes 'patrióticos' no centro de disputa entre direita e esquerda na França
+6 junho 2026
+As duas eleições que podem consolidar 'círculo de fogo' pró-Trump em torno do Brasil
+6 junho 2026
+A solução de Oxford para reduzir polarização entre lulistas e bolsonaristas
+5 junho 2026
+Por que classificar PCC e CV como terroristas pode fortalecer facções, segundo especialista dos EUA
+5 junho 2026
+EUA oficializam classificação do PCC e CV como terroristas: a linha do tempo da decisão
+5 junho 2026
+Fim da escala 6x1 sai antes da eleição? As pressões a favor e contra na reta final no Congresso
+4 junho 2026
+Trump 'rompe trégua com Lula' e causa 'tempestade' no Brasil: o que disse a imprensa internacional sobre tarifas
+3 junho 2026
+Ameaças ao Pix e de novo tarifaço expõem Flávio e podem dar vitória a Lula em eleição apertada, dizem analistas
+2 junho 2026
+Lula culpa Flávio e Eduardo Bolsonaro por ameaça de novo tarifaço de Trump: 'São piores que o pai, traidores da pátria'
+2 junho 2026
+Quem é Daniel Perez, indicado por Trump para ser embaixador dos EUA no Brasil
+1 junho 2026
+Proibidos no Brasil, Polymarket e Kalshi viralizam na direita como alternativa às pesquisas eleitorais
+1 junho 2026
+Por que ONG da produtora de 'Dark Horse' é alvo de operação da Polícia Civil em São Paulo
+1 junho 2026
+Quem é Abelardo de la Espriella, candidato inspirado em Bukele e Milei que ficou na frente no 1º turno da eleição na Colômbia
+1 junho 2026
+Haddad atribui baixa popularidade de Lula a redes sociais: 'Quando você faz uma pessoa tomar detergente, você está lidando com um universo novo'
+1 junho 2026
+Eleições na Colômbia: filósofo de esquerda e advogado fã de Bukele disputarão o 2º turno
+31 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3cc/live/bdf230e0-5d57-11f1-a655-79fc8cc9f708.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ddf/live/de583220-5e07-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19d3/live/07a50590-6033-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c81/live/81b239b0-602a-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a285/live/12a57e20-635d-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3cb/live/c2f56770-5eaa-11f1-89a3-d1f559421220.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cg7267qwzx1t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg7267qwzx1t]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Pol%C3%ADtica]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a13c/live/955eb5f0-5e9b-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/45de/live/bdb434b0-6050-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee02/live/018c4250-613b-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0d47/live/75cfab30-5dd4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b849/live/7ed8f890-6107-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bed3/live/ed971510-5f2b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b1f9/live/7488d4c0-5d4f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3b5/live/b4ac1d40-5f35-11f1-b9e6-7bbc2b9cb9c1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4547/live/280db570-5def-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d169/live/0ac8f000-5a8f-11f1-b5ae-83d5964726ad.jpg.webp
+  ... and 5 more

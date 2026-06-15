@@ -1,0 +1,90 @@
+URL        : https://www.bbc.com/weather/3469058
+TITLE      : Brasília - BBC Weather
+SCRAPED    : 2026-06-11T15:04:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (201 words, 74 lines)
+MEDIA      : 2 images
+────────────────────────────────────────────────────────────
+
+Forecast - Brasília
+Day by day forecast
+Light cloud and light windsLight cloud and light windsDrizzle and light windsMisty and light windsMisty and light windsMisty and light windsMisty and light windsMisty and light windsSunny and light windsSunny and light windsLight cloud and light windsMisty and light windsSunny intervals and light windsLight cloud and light winds
+Environmental Summary
+Sunrise Sunset
+Sunrise06:35Sunset17:47UV
+Sunrise Sunset
+Sunrise06:35Sunset17:48UV
+Sunrise Sunset
+Sunrise06:36Sunset17:48UV
+Sunrise Sunset
+Sunrise06:36Sunset17:48UV
+Sunrise Sunset
+Sunrise06:36Sunset17:48UV
+Sunrise Sunset
+Sunrise06:37Sunset17:48UV
+Sunrise Sunset
+Sunrise06:37Sunset17:48UV
+Sunrise Sunset
+Sunrise06:37Sunset17:48UV
+Sunrise Sunset
+Sunrise06:37Sunset17:49UV
+Sunrise Sunset
+Sunrise06:38Sunset17:49UV
+Sunrise Sunset
+Sunrise06:38Sunset17:49UV
+Sunrise Sunset
+Sunrise06:38Sunset17:49UV
+Sunrise Sunset
+Sunrise06:38Sunset17:50UV
+Sunrise Sunset
+Sunrise06:38Sunset17:50UV
+Hour by hour forecast
+Last updated
+Last updated
+Environmental Summary
+Sunrise Sunset
+Sunrise06:35Sunset17:47UV
+Sunrise Sunset
+Sunrise06:35Sunset17:48UV
+Sunrise Sunset
+Sunrise06:36Sunset17:48UV
+Sunrise Sunset
+Sunrise06:36Sunset17:48UV
+Sunrise Sunset
+Sunrise06:36Sunset17:48UV
+Sunrise Sunset
+Sunrise06:37Sunset17:48UV
+Sunrise Sunset
+Sunrise06:37Sunset17:48UV
+Sunrise Sunset
+Sunrise06:37Sunset17:48UV
+Sunrise Sunset
+Sunrise06:37Sunset17:49UV
+Sunrise Sunset
+Sunrise06:38Sunset17:49UV
+Sunrise Sunset
+Sunrise06:38Sunset17:49UV
+Sunrise Sunset
+Sunrise06:38Sunset17:49UV
+Sunrise Sunset
+Sunrise06:38Sunset17:50UV
+Sunrise Sunset
+Sunrise06:38Sunset17:50UV
+Forecast for South and Central America
+Latest forecast for South and Central America
+- Last updated16 hours ago
+Observations for Brasilia
+Observed at, 01:00 BST Thursday 11 June
+weather type not available
+- Humidity: 74%,
+- Visibility: Very Good,
+- Pressure: 1013 millibars,
+Observation station: Brasilia (15.783° South, 47.933° West)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=unknown&x2=[responsive]&x3=[bbc_website]&x4=[en]&x8=[reverb-3.12.0-nojs]&x11=[weather_gnl]&x12=[weather]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cs_ucfr=0&cv=2.0&cj=1

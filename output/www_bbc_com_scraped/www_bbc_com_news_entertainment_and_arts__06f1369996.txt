@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/news/entertainment_and_arts
+TITLE      : Entertainment &amp; Arts | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:37:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (755 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Entertainment & ArtsOlivia Rodrigo sings about heartbreak but she's already chosen her wedding songThe pop star discusses the difficulty of writing happy songs, and her Glastonbury anxiety attack.11 hrs agoCultureAnger over Epstein and Andrew fuels festival of 'female anarchy'Dozens of female playwrights unite to express their "seismic rage" in an ambitious theatrical event.11 hrs agoCultureTeacher abandons holiday to duet with Ed SheeranLianne Kaye says performing with the singer was "honestly unbelievable".5 hrs agoEnglandModel who alleges Kanye West choked her tells BBC she felt 'suffocated and scared'West claims the encounter on a music video set was part of a "provocative theatrical performance".1 day agoCultureLacey Turner confirmed as first Strictly contestantThe actress is best known for her role as Stacey Slater on EastEnders, the BBC One soap she joined in 2004.20 hrs agoCultureBBC cancels Doctor Who Christmas special and Russell T Davies announces exitThe BBC said the decision was made "after careful consideration" and had "not been taken lightly".22 hrs agoCultureFrench singer Patrick Bruel under formal investigation for rapeBruel was released from custody under judicial supervision while an examining magistrate looks more deeply into the case.2 hrs agoEuropeTony Livesey steps back from 5 Live after allegations against David SullivanThe presenter worked as editor-in-chief at Sullivan's Sport newspapers before joining the BBC.From bands to bags to beer bins - everything you need to know ahead of Download festivalDonington Park is gearing up to host the UK's biggest festival of rock and metal music.Ariana Grande and Ethan Slater split after three yearsThe pair met on the set of the first Wicked movie, for which Grande received an Oscar nomination.Sir Mick Jagger performs impromptu pub gigThe Rolling Stone frontman was spotted at the Half Moon in St Clements.'I stepped into lead role with a few hours of prep'Teacher Craig Mather says he had never seen the play or met the cast before taking to the stage.Features & analysisYour middle-aged friend starts dating your daughter - drama explores what happens nextThe new drama centres on Alice discovering best friend Steve is dating her 26-year-old daughter.Rumours and speculation as fans forecast date of Taylor Swift's weddingSwifties worldwide are looking for clues about the superstar's nuptials to American football star Travis Kelce.'Traitor' - Elmo in hot water with New Yorkers over Knicks NBA finalsThe Sesame Street character, whose fictional home is in New York, was called a traitor after not fully backing the city's basketball team.I wanted to quit Eurovision twice - then won it, says Bangaranga singer DaraThe Bulgarian singer says her historic victory in Vienna came close to never happening.From Nescafe to Ted Lasso: Anthony Head's life in pictures Anthony Head, who first came to public attention for his role in 1980s Nescafe ads, has died at the age of 72. Latest updates32 mins agoHow Cape Fear's Max Cady became an iconic villainA new TV take on the classic thriller is dominated once again by its monstrous antagonist, here played by Javier Bardem. Here's why he's such an unforgettably terrifying figure.32 mins ago5 hrs agoPetty, jealous or insecure? Olivia Rodrigo on songwritingSpeaking to the BBC, global superstar Olivia Rodrigo says songwriting lets you explore sides of yourself you 'wouldn't want to show in light of day'.5 hrs ago11 hrs agoOlivia Rodrigo sings about heartbreak but she's already chosen her wedding songThe pop star discusses the difficulty of writing happy songs, and her Glastonbury anxiety attack.11 hrs ago11 hrs agoAnger over Epstein and Andrew fuels festival of 'female anarchy'Dozens of female playwrights unite to express their "seismic rage" in an ambitious theatrical event.11 hrs ago17 hrs agoJill Scott's charity challenge passes through North WestFormer Lioness and Everton star Jill Scott ran 38 miles, from Liverpool to Manchester, for day three of her Comic and Sport Relief challenge.17 hrs ago20 hrs agoLacey Turner confirmed as first Strictly contestantThe actress is best known for her role as Stacey Slater on EastEnders, the BBC One soap she joined in 2004.20 hrs ago22 hrs agoBBC cancels Doctor Who Christmas special and Russell T Davies announces exitThe BBC said the decision was made "after careful consideration" and had "not been taken lightly".22 hrs ago23 hrs agoThe woman who hid on a ship to report on D-DayUS journalist Martha Gellhorn tricked officers so that she could write firsthand dispatches from Normandy in June 1944. In 1991, she told the BBC about her daring subterfuge.23 hrs ago1 day agoModel who alleges Kanye West choked her tells BBC she felt 'suffocated and scared'West claims the encounter on a music video set was part of a "provocative theatrical performance".1 day ago12345...12
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fef6/live/53834750-6101-11f1-ae0d-afcc10479766.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7056/live/79871190-63ed-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/53ac/live/545bf810-6346-11f1-81a3-11c500fa26e7.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4d2d/live/6d2890b0-64d6-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a5fd/live/13787380-64e7-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8aa9/live/5582f350-64f0-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/abed/live/9a04c6a0-5da4-11f1-baa9-1f66f2ed2a5f.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr67j6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/45c4/live/b6815ad0-6409-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/df6d/live/60e6cf50-5e5b-11f1-a8d1-c3a6936cb189.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2d5a/live/8a6e3910-61aa-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvr4k.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/798a/live/4336f250-2cb2-11ef-af93-b7f65a764945.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/83c3/live/f6c5e530-6566-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d23/live/1fc5f370-64b9-11f1-bedc-d9888df33c20.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6e69/live/3bfc0cc0-612e-11f1-83c8-eb17c0ff297e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9d2b/live/c16cd7e0-64da-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/614e/live/fe532290-64b7-11f1-bedc-d9888df33c20.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/22ed/live/336c83c0-5f2e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

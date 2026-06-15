@@ -1,0 +1,69 @@
+URL        : https://www.bbc.com/portuguese/articles/c78q22qg546o
+TITLE      : O que a SpaceX espera ao estrear na bolsa de valores — e como ela pode fazer de Elon Musk o primeiro trilionário - BBC News Brasil
+SCRAPED    : 2026-06-11T15:37:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (824 words, 34 lines)
+MEDIA      : 29 images
+────────────────────────────────────────────────────────────
+
+O que a SpaceX espera ao estrear na bolsa de valores — e como ela pode fazer de Elon Musk o primeiro trilionário
+- Author, Kali Hays
+- Role, Repórter de tecnologia da BBC News
+- Published
+- Tempo de leitura: 5 min
+A SpaceX, empresa aeroespacial de Elon Musk, divulgou um preço sugerido por ação antes de sua oferta pública inicial (IPO, na sigla em inglês). Caso saia pelo valor estimado, seria a maior IPO da história.
+Em um documento que detalha os planos para a operação, a SpaceX informou que cada ação deve sair por US$ 135 (cerca de R$ 686), elevando o valor de mercado da empresa para cerca de US$ 1,75 trilhão, ou aproximadamente R$ 8,9 trilhões.
+Anunciar um preço estimado com tanta antecedência é algo incomum, e o valor representa um aumento expressivo em relação à avaliação de mercado anterior da empresa, de US$ 1,25 trilhão (R$ 6,4 trilhões), feita no início deste ano.
+A divulgação não significa que as ações serão vendidas pelo preço proposto, já que isso será decidido pelos compradores. O valor pode subir ou cair.
+A SpaceX fabrica foguetes, oferece um serviço de internet via satélite chamado Starlink e também é dona da empresa de inteligência artificial xAI.
+Em geral, as empresas só divulgam o preço das ações no dia anterior ao início das negociações na bolsa de valores.
+A SpaceX deve começar a ser negociada na bolsa Nasdaq em 12 de junho, o que faz da sua estimativa de preço uma das mais antecipadas, se não a mais antecipada, da história do mercado de ações.
+A empresa pretende captar US$ 75 bilhões (R$ 381 bilhões), o que seria um recorde para um IPO. O atual recorde pertence à gigante do petróleo saudita Saudi Aramco, que captou US$ 25,6 bilhões em 2019.
+Se as ações da empresa forem vendidas pelo preço estimado de US$ 135 ou acima desse valor, a SpaceX se tornará imediatamente uma das empresas mais valiosas do mundo.
+Com isso, Elon Musk, que controla mais de 80% da SpaceX por meio de suas próprias ações na companhia, poderia se tornar trilionário.
+Mas esse resultado não é garantido.
+Segundo dados da Dealogic, empresa de pesquisa sobre mercados de capitais, em quase metade das companhias que abriram capital nos últimos 30 anos, o valor caiu em relação ao da estreia.
+"Não há dúvida de que a avaliação é incrivelmente alta", disse Samuel Kerr, diretor de pesquisa de mercados de capitais da Mergermarket.
+Ele observou que a relação entre o preço da SpaceX e suas vendas é maior do que a de qualquer outra grande empresa do grupo que os investidores chamam de "Mag 7" — Alphabet, Amazon, Apple, Meta, Nvidia, Microsoft e Tesla, outra empresa de Musk.
+"Mas a SpaceX está sendo avaliada com base em receitas e lucros futuros, e não no presente, e alguns investidores podem estar dispostos a ignorar isso", acrescentou Kerr.
+Em 2025, a Space Exploration Technologies, nome oficial da SpaceX, teve receita de US$ 18,6 bilhões, mas registrou prejuízo líquido de US$ 4,9 bilhões.
+Nos três primeiros meses deste ano, as vendas somaram US$ 4,7 bilhões, mas a empresa teve prejuízo líquido de US$ 4,3 bilhões.
+Segundo o balanço da empresa, a SpaceX possui US$ 102 bilhões ativos, como foguetes e outros equipamentos, mas também US$ 60,5 bilhões em dívidas.
+Além da exploração espacial, a empresa investe pesado em inteligência artificial (IA), redes sociais, serviços de internet via satélite e centros de dados.
+No início deste ano, a SpaceX comprou a xAI, outra empresa de Musk, conhecida por seu chatbot Grok.
+A xAI começou como parte do X, antigo Twitter, e usava o acesso aos textos e informações em tempo real da plataforma para treinar sua inteligência artificial.
+Há anos, Musk defende que desenvolver infraestrutura no espaço é a melhor forma de garantir os recursos necessários para sustentar o funcionamento da IA, já que há escassez de terra disponível no planeta.
+Ele já apresentou planos para lançar satélites de IA e, no futuro, construir centros de dados em órbita.
+"A SpaceX já foi uma empresa simples. Era uma empresa de lançamentos, depois também provedora de internet por satélite, e agora é uma empresa de redes sociais e um laboratório de IA", disse Laurence Pevsner, sócio da empresa de capital de risco Lux Capital, à BBC.
+"O laboratório de IA é o que realmente está elevando a avaliação, e acho que essa é uma aposta arriscada para os acionistas", acrescentou.
+O movimento da SpaceX ocorre no momento em que outras gigantes da tecnologia buscam captar mais recursos para financiar seus investimentos em IA.
+No início desta semana, a empresa de IA Anthropic revelou seus planos para uma oferta pública de ações ainda neste ano, enquanto a Alphabet, dona do Google, anunciou que pretende captar US$ 80 bilhões para investir em IA.
+A OpenAI também avalia abrir capital ainda este ano, de acordo com a imprensa.
+Reportagem adicional de Osmond Chia.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5001/live/a6369a80-5fe2-11f1-a292-23ac7fbac375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8745/live/b8a8f710-650c-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/269c/live/5754b970-55c3-11f1-99e4-4d92e48ba181.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/7d25/live/910a68b0-5945-11f1-89a3-d1f559421220.jpg.webp
+  ... and 9 more

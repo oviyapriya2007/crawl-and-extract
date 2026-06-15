@@ -1,0 +1,12 @@
+URL        : https://www.bbc.com/polska/send/u203797512
+TITLE      : Contact BBC News Polska
+SCRAPED    : 2026-06-11T15:15:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (38 words, 3 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Contact BBC News Polska
+Twoje opinie, komentarze i sugestie są zawsze mile widziane. Użyj poniższego formularza, aby wysłać nam wiadomość. Staramy się odpowiedzieć tak szybko, jak to możliwe.
+Jeśli chcesz złożyć skargę, skorzystaj z naszej strony poświęconej skargom.

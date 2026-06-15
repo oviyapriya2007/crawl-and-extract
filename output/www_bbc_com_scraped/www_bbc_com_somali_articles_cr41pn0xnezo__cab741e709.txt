@@ -1,0 +1,26 @@
+URL        : https://www.bbc.com/somali/articles/cr41pn0xnezo
+TITLE      : Soomaali ku sugan caasimadda Iiraan oo ka warramaya xaqiiqda taalla gudaha dalkaas - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (144 words, 7 lines)
+MEDIA      : 5 images
+────────────────────────────────────────────────────────────
+
+Soomaali ku sugan caasimadda Iiraan oo ka warramaya xaqiiqda taalla gudaha dalkaas
+Dalka Iiraan waxaa tan iyo dabayaaqadii bishi Febraayo ka socday duqaymo ay wadeen Israa'iil iyo Maraykanka.
+Iiraan dhankeeda waxay gantaalo ku garaacday dalalka khaliijka ee Maraykanku ku leeyahay saldhigyada Milateri.
+Waxaa aad u yar xogta laga helayo gudaha dalka oo ay ka jireen kacdoonno dadweyne ka hor duqaymaha, kuwaasoo ay ku dhinteen tobanaan kun oo qof.
+Waxaa intaa dheer in dalka ay soo martay xannibaad dhaqaale iyo mid ganacsi oo ay reer galbeedku saareen, taasoo saamayn ku yeelatay dhaqaalaha Iiraan.
+Haddaba waa sidee xaaladda ka taagan gudaha dalkaas, gaar ahaan magaalada Tehran. Waxaan la hadalnay mid ka mid Soomaali aan badnayn oo weli dalkaas ku nool.
+Ninkaas oo waraysi gaar siiyey BBC ayaan magaciisa qarinay sababo amnigiisa ku saabsan, wuxuuna nooga warramay sida ay tahay nolosha magaalada Tehran xiligan ay dagaalladu jiraan.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ba0c/live/0e19acc0-2067-11f1-a6b7-772cff6a12f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f6c5/live/f28520c0-2066-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.cr41pn0xnezo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acr41pn0xnezo]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Soomaali%2520ku%2520sugan%2520caasimadda%2520Iiraan%2520oo%2520ka%2520warramaya%2520xaqiiqda%2520taalla%2520gudaha%2520dalkaas]&amp;x11=[2026-04-16T06%3A49%3A58.065Z]&amp;x12=[2026-04-16T06%3A49%3A58.065Z]&amp;x13=[Iran]&amp;x14=[511accd7-6ee6-4dfb-8e2b-b236be8cb14c]&amp;x17=[Iran]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d01f/live/e098e100-21c7-11f1-b297-95b0a0a8331e.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/mundo/topics/c06gq9v4xp3t
+TITLE      : Economía - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (587 words, 94 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Página actual,
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Página actual,
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Economía
+Cómo gana la FIFA miles de millones de dólares con cada Mundial y por qué las entradas son cada vez más importantes para sus ingresos
+10 junio 2026
+Por qué Henry Ford creó la semana laboral de 5 días hace 100 años y cómo la medida impactó al mundo
+6 junio 2026
+Por qué a India le interesa contar con Venezuela como proveedor clave de petróleo
+4 junio 2026
+La revolución de los flamencos: las masivas protestas en Albania contra el resort que quieren construir Ivanka Trump y Jared Kushner
+4 junio 2026
+Qué supone para Cuba la retirada de las principales multinacionales hoteleras que operaban en el país
+4 junio 2026
+Las razones de Meliá, Iberostar y Blue Diamond, las mayores cadenas hoteleras de Cuba, para cesar operaciones en la isla "con efecto inmediato"
+3 junio 2026
+La polémica por los exorbitantes precios del transporte público para llegar a los estadios del Mundial 2026 en EE.UU.
+2 junio 2026
+La ofensiva de China contra las "cocinas fantasma" que acaparan las aplicaciones de comida a domicilio
+2 junio 2026
+5 gráficos que muestran la Colombia que heredará el próximo presidente
+1 junio 2026
+Donald y Doris Fisher, la pareja que no pudo encontrar un talle de jeans y terminó creando el gigante de la moda Gap
+30 mayo 2026
+Lo que el precio de una sola taza de café dice sobre la agitación económica actual
+30 mayo 2026
+Quiénes fueron los herederos de Marilyn Monroe y cuánto dinero ganaron con los derechos de la imagen de la icónica actriz
+29 mayo 2026
+Por qué a Venezuela le falta energía pese a su riqueza petrolera y cómo eso limita su recuperación económica
+27 mayo 2026
+Las paradisíacas playas para turistas en el Caribe a las que los locales no pueden acceder
+27 mayo 2026
+Por qué ha causado tanta polémica la presentación del primer auto eléctrico de Ferrari
+26 mayo 2026
+Cómo Chile se convirtió en el "shopping" de cada vez más compradores argentinos
+26 mayo 2026
+Por qué llegó a su fin el gasto de cientos de miles de millones de dólares de Arabia Saudita en ideas futuristas y extravagantes
+25 mayo 2026
+Cómo la familia Andic construyó el imperio de la moda Mango y qué poder tiene Jonathan, el heredero acusado de la muerte de su padre
+23 mayo 2026
+"Vendí a mi hija de 5 años para que recibiera tratamiento médico": las familias que se enfrentan a decisiones imposibles en Afganistán
+23 mayo 2026
+El director ejecutivo de un banco pide disculpas tras describir a sus trabajadores como "capital humano de menor valor"
+22 mayo 2026
+Gaesa, el imperio empresarial de la élite secreta de Cuba que maneja miles de millones de dólares
+22 mayo 2026
+"Gasolina basura" y otros 3 motivos que explican las crecientes protestas en Bolivia que el gobierno atribuye a Evo Morales y su entorno
+19 mayo 2026
+Imputan en España al expresidente Zapatero por presuntamente liderar una trama de corrupción con vínculos con Venezuela
+19 mayo 2026
+La preocupación de los propietarios de hoteles en EE.UU. ante la poca cantidad de reservas antes del inicio del Mundial 2026
+18 mayo 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd91/live/33fe7860-560b-11f1-a198-53e60cb35f25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2747/live/f717f340-5b96-11f1-aabb-c99c4270115d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1024/live/6d38ee70-5c51-11f1-998d-a9332a228e20.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ed6/live/81ee1b60-5841-11f1-9fcc-95002e18ab8a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78fd/live/4e5530e0-5e95-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cc6/live/dc499430-52d4-11f1-a650-a94a8fc7de38.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf6e/live/80be6f60-4a27-11f1-bfb3-af42b3144659.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c22/live/7e1d7f70-6436-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/411f/live/70ee1220-5549-11f1-bdf3-a1cfc8f36fb3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82bc/live/570c4ee0-55fc-11f1-9773-43c89bcb1e91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc2a/live/65db6600-6055-11f1-9e88-654a746d9a45.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e193/live/e3914bf0-5f3d-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8877/live/2e8269f0-5458-11f1-bc99-1d37de959855.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/87af/live/1290f0f0-5394-11f1-82e5-bb1c743931bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b09a/live/27a91db0-6054-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76e2/live/d082b8f0-52cc-11f1-b4b8-8bc40cabb834.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e53a/live/e26c5150-5fa8-11f1-af92-19e0296632ef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ef0/live/b82bdc50-5ec0-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5af/live/b3c68b40-4efa-11f1-85df-7fe19d922bf1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ad8/live/3a258860-28a1-11f1-ad4b-057060695e9a.jpg.webp
+  ... and 5 more

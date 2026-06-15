@@ -1,0 +1,66 @@
+URL        : https://www.bbc.com/mundo/popular/read
+TITLE      : Lecturas más populares - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (231 words, 51 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Lecturas más populares
+1
+Estados Unidos e Irán intercambian ataques en Medio Oriente por segundo día consecutivo
+2
+"Un escenario apocalíptico": el brutal ataque con cuchillo a un hombre que desató violentas protestas en Belfast
+3
+"Han hecho lo que han querido con nosotros porque somos pobres": el pueblo de Perú al que el Vaticano pidió perdón de rodillas por el despojo de tierras atribuido al Sodalicio
+4
+Cómo es vivir en los 5 países más seguros del mundo
+5
+"Como un episodio sin gracia de Expedientes Secretos X": la dura crítica de la BBC de "El día de la revelación", la nueva película de Steven Spielberg
+6
+El Mundial "más caro y más politizado": 4 claves del conflictivo megatorneo en Norteamérica
+7
+Bill Gates dice que Epstein intentó utilizar sus relaciones extramaritales para presionarlo, pero que no lo permitió
+8
+Cómo una mujer de 34 años me engañó al hacerse pasar por una adolescente de 12 con autismo
+9
+Matan a 5 policías en Michoacán en vísperas de la inauguración del Mundial en México
+10
+El piloto de Air Canada que voló durante 17 años sin la licencia adecuada
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.popular.read.page&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[list-datadriven]&amp;x8=[simorgh-nojs]&amp;x9=[Lecturas%2520m%C3%A1s%2520populares]&amp;x11=[2026-06-11T08%3A57%3A00Z]&amp;x12=[2026-06-11T09%3A12%3A00Z]

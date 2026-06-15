@@ -1,0 +1,34 @@
+URL        : https://quotes.toscrape.com/tag/contentment/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:40:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (43 words, 25 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+contentment
+“Good friends, good books, and a sleepy conscience: this is the ideal life.”
+by
+Mark Twain
+(about)
+Tags:
+books
+contentment
+friends
+friendship
+life
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/travel/tags/food-drink
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:50:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (333 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Food & Drink20 hrs agoThe Queer Eye chef still dreams about these meals"One of the best bites I've ever had in my life": celebrity chef Antoni Porowski's favourite meals from around the world and why he always looks for a grandma when he travels.20 hrs ago8 days agoWinners: World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.8 days ago1 Jun 2026The 14-course dinner redefining Zambian cuisineFine dining in Zambia has long meant replicating European techniques. But chef Sungani Phiri's new home restaurant is boldly elevating Zambia's ingredients – and its culinary profile.1 Jun 202627 May 2026Sri Lanka's roadside ritual of generosityRooted in Buddhist teachings, Sri Lanka's roadside dansal offer free food and drinks to strangers – and this year, the tradition feels especially relevant.27 May 202617 May 2026The sacred art of Korean food pairingsThere's an art to enjoying the sweet, spicy, savoury and fermented flavours of Korean cuisine. Here's a cheat sheet to the iconic ingredient pairings that Koreans always obey.17 May 202616 May 2026Six places that show England at its summer bestFrom remote islands and wild moors to slow canals and starry skies, these six destinations encapsulate all that’s best about England in summer.16 May 202615 May 2026José Andrés's top tips for enjoying tapasThe Michelin-starred chef helped bring tapas culture to the US, but there's nothing like enjoying them in Spain. Here are his tips for enjoying the beloved shared plates.15 May 202611 May 2026On the hunt for China's most famous green teaLongjing is one of China's most revered teas. But as its traditional production has dwindled, one of the best ways to taste the real thing is to head to the hills where it's harvested.11 May 20268 Apr 2026How to not embarrass yourself in a British pubA British pub may look informal but it runs on strict rules, from invisible queues to round-buying, tipping and last orders.8 Apr 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nphm98.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk5jsz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl53jg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnd2q0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nbz1j1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqqmv1.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nn9vpg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl703l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nl1tr1.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

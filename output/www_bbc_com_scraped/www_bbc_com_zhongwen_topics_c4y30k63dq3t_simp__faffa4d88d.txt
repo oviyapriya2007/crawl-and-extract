@@ -1,0 +1,114 @@
+URL        : https://www.bbc.com/zhongwen/topics/c4y30k63dq3t/simp
+TITLE      : 言论自由 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (89 words, 79 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+言论自由
+富察刑满出狱仍受“附加刑”限制出境，返台存变数
+2026年6月9日
+中国禁止访台新西兰议员入境 我们都知道甚么
+2026年6月5日
+中国“八九”民运37周年：在传承和记忆断层间挣扎的“六四二代”
+2026年6月4日
+未来“正被推入黑暗”：从缅甸到委内瑞拉，民间如何抵抗官方网络封锁
+2026年5月22日
+香港后国安法时代：当大学不再是“保护伞”，夹缝中的学生还能做什么？
+2026年5月5日
+艺术受审——雕塑家高兟被捕，凸显中国审查制度的新极端
+2026年4月20日
+“香港故事”展馆重开：淡化港英历史不提“六四”，六年改造重树叙事
+2026年4月2日
+国安审查下，飞到台湾看电影的香港人
+2026年3月5日
+黎智英国安法案件：黎智英判囚20年，苹果员工判囚6年9个月至10年
+2026年2月9日
+从德黑兰停尸房影片核查伊朗示威者死亡数和镇压手段
+2026年1月21日
+“快审快杀”：谁是面临处决的伊朗人索尔坦尼
+2026年1月15日
+伊朗示威死亡人数据报已超2500 特朗普宣称“援助要来了”
+2026年1月14日
+伊朗大规模抗议持续 首都德黑兰等地民众上街
+2026年1月9日
+20:04
+视频,
+“不枉此生的新闻岁月”：《苹果日报》前记者谈黎智英
+, 节目全长 20,04
+2025年12月15日
+多媒體直播回顧：黎智英勾結外國勢力案今日裁決：三罪罪名全數成立
+印尼总统去看中国阅兵了 国内的“娘子军”接力抗议
+2025年9月4日
+黎智英案完成结案陈词 一年多审判走向尾声
+2025年8月28日
+台湾“大罢免”第二轮投票：实时开票结果
+2025年8月23日
+专家点评台湾“大罢免”二轮投票与核三公投结果——直播回放
+2025年8月23日
+梁振英“警告”法轮功学员 芬兰外交部：不接受恐吓行为
+2025年8月22日
+多媒體直播回顧：黎智英勾結外國勢力案結案陳詞
+“八炯”纳粹言行争议：台湾政治圈为何频触国际红线？
+2025年8月8日
+台湾“大罢免”首轮投票：实时开票结果
+2025年7月26日
+台灣「大罷免」首輪失敗：25人全部留任 國民黨籲賴清德道歉
+Page
+1
+的
+5
+1
+2
+3
+4
+5
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa1a/live/e71a27a0-60c9-11f1-9097-edbd0b377c29.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7084/live/37f25080-7dc2-11f0-83cc-c5da98c419b8.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8cd7/live/44423830-79b4-11f0-a34f-318be3fb0481.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0a5/live/aa00e360-d963-11f0-b67b-690eb873de1b.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.c4y30k63dq3t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac4y30k63dq3t]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9387/live/54a5ba00-8033-11f0-a34f-318be3fb0481.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5312/live/d2315560-3bf9-11f1-808b-d530aa7a4025.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/158f/live/da628f30-d987-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d37f/live/b61c7650-5807-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cda8/live/a1f3af30-8892-11f0-aed1-db23423f7cc8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fcb4/live/86667b00-4df7-11f1-aa1a-0d2841b91bc2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f809/live/504f2720-2df8-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47da/live/1039dc70-f13a-11f0-bac6-01fa62f5abf0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/acd0/live/cdd4fbd0-0561-11f1-bd64-b79162ccc1a6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba84/live/10a0b090-f166-11f0-a422-4ba8a094a8fa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b1f/live/05718cd0-10ec-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/134a/live/e02cf810-f0ac-11f0-b546-d96774f73259.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a88d/live/c54e4180-7f40-11f0-ab3e-bd52082cd0ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e2bb/live/bf90dca0-ecd0-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f83c/live/4e2f51a0-6a2a-11f0-8dbd-f3d32ebd3327.jpg.webp
+  ... and 5 more

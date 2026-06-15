@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0m39j03/watch
+TITLE      : Kokiriko: Japan's oldest folk song and dance
+SCRAPED    : 2026-06-11T15:12:49
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (53 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Kokiriko: Japan's oldest folk song and dance
+Passed down through generations in the Gokayama region, Kokiriko is a performance that prays for bountiful harvests and honours the cycle of life.
+Passed down through generations in the Gokayama region, Kokiriko is a performance that prays for bountiful harvests and honours the cycle of life.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p03znwgr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk4vbm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m4mjmh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hpt4nh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fykjbk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jnv367.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kkgc2f.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m261km.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k74g51.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gjyz23.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kvbp6b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0knthx5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0f3bd42.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,107 @@
+URL        : https://www.bbc.com/sport/video
+TITLE      : Sport Video - BBC Sport
+SCRAPED    : 2026-06-11T15:14:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (315 words, 72 lines)
+MEDIA      : 46 images
+────────────────────────────────────────────────────────────
+
+Sport Video
+'We're excited to move forward' - Edwards' last interview at Wolves Video, 00:01:51
+In his last interview as Wolves head coach, Rob Edwards told BBC Sport he's looking forward to a "fresh start" with the club over the summer, following their relegation from the Premier League.
+- Attribution
+- Posted21 minutes ago
+- Attribution
+- Posted4 hours ago
+- Attribution
+- Posted12 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted19 hours ago
+Premier League video
+- Attribution
+- Posted21 minutes ago
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+- Attribution
+- Posted24 May
+When Blue Peter highlighted 'rising star' Charlotte Edwards. Video, 00:01:28
+Before leading England into the T20 World Cup as head coach this summer, BBC Sport looks back at when Charlotte Edwards appeared on Blue Peter as a 17-year-old, heading into her first World Cup in India in 1997.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+Man City beat Chelsea after brilliant Semenyo goal. Video, 00:08:38
+Antoine Semenyo's brilliantly-improvised backheel is enough to give Manchester City a 1-0 win over Chelsea in the FA Cup final, as Pep Guardiola's side complete a domestic cup double at Wembley.
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted26 April
+- Attribution
+- Posted26 April
+- Attribution
+- Posted25 April
+- Attribution
+- Posted25 April
+- Attribution
+- Posted25 April
+- Attribution
+- Posted5 April
+- Attribution
+- Posted5 April
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e232/live/6d2d4730-40dd-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d25b/live/d65041d0-626c-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/aac1/live/c135e960-5152-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cdfb/live/29b81410-514c-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4f77/live/4f20a990-656c-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3afb/live/3d0115f0-59b5-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/43a4/live/8bfc4be0-6296-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5bf3/live/11ce4e50-5151-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/753b/live/3b5f3230-64ec-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d339/live/91b38760-312c-11f1-b297-95b0a0a8331e.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e734/live/6bc29ec0-59b7-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ce8/live/85274620-6562-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5ad6/live/edb774a0-5151-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/63c7/live/023261e0-6563-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a5f9/live/77467d40-6275-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/61bc/live/b4de33f0-5799-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  ... and 26 more

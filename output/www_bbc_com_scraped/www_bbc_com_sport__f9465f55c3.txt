@@ -1,0 +1,189 @@
+URL        : https://www.bbc.com/sport
+TITLE      : BBC Sport - Scores, Fixtures, News - Live Sport
+SCRAPED    : 2026-06-11T15:29:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (628 words, 154 lines)
+MEDIA      : 77 images
+────────────────────────────────────────────────────────────
+
+BBC Sport
+Wolves sack Edwards after seven months
+Wolves sack head coach Rob Edwards just seven months after appointing him.
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted3 hours ago
+- Attribution
+- Posted2 hours ago
+- Attribution
+- Posted9 hours ago
+- Attribution
+- Posted2 hours ago
+- Attribution
+- Posted14 hours ago
+- Attribution
+- Posted11 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted47 minutes ago
+- Attribution
+- Posted4 hours ago
+- Attribution
+- Posted4 hours ago
+- Attribution
+- Posted12 hours ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted1 day ago
+More sports news
+Arsenal in hunt for Williams - Thursday's gossip
+Arsenal in the hunt for Nico Williams, Juventus open talks with Aston Villa over deal for Emiliano Martinez, Paris St-Germain chase Bayern Munich's Michael Olise.
+- Attribution
+- Posted11 hours ago
+- Attribution
+- Posted4 hours ago
+- Attribution
+- Posted3 hours ago
+- Attribution
+- Posted3 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted12 hours ago
+My Sport
+Follow the sports that matter to you
+Also in sport
+Weekly sports quiz: Which club has the most players at the World Cup?
+How much attention have you paid to what's happened in the world of sport over the past seven days?
+- Posted1 hour ago
+- Attribution
+- Posted21 minutes ago
+- Attribution
+- Posted3 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted20 hours ago
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted19 hours ago
+A shock group-stage exit? T20 World Cup team guide
+Predictions, players to watch and who will win? BBC Test Match Special's Alex Hartley shares her team-by-team guide to the Women's T20 World Cup.
+- Attribution
+- Posted22 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted22 hours ago
+- Attribution
+- Posted22 hours ago
+More video
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted2 days ago
+Only from the BBC
+- Attribution
+- Posted6 September 2025
+- Attribution
+- Posted7 June 2025
+- Attribution
+- Posted19 July 2025
+- Attribution
+- Posted28 January 2025
+- Attribution
+- Posted27 July 2024
+Insight: Must-read sports stories
+- Posted3 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted2 June
+- Attribution
+- Posted27 May
+- Attribution
+- Posted29 May
+- Attribution
+- Posted19 May
+More to explore
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted2 days ago
+Our latest podcasts
+Football Daily. World Cup 2026 Preview. Audio, 62 minutes
+Mark Chapman, Rachel Corsie, Steph Houghton and Chris Sutton preview the World Cup.
+- AttributionBBC Radio 5 Live
+- Available for 29 days
+More than the Score. World Cup 2026: South Africa prepare to face co-hosts Mexico. Audio, 23 minutes
+- AttributionBBC World Service
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+- AttributionBBC Radio 5 Live
+- Available for over a year
+Football Extra newsletter
+All the latest news, insights and gossip from the Premier League, in your inbox every weekday.
+Things you need to know
+- Attribution
+- Attribution
+- Posted24 February 2025
+- Posted3 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9cc3/live/c9d69a80-6497-11f1-be08-b92a9faa6c3f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/240b/live/5fc61230-649f-11f1-9c89-85486d952f7c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6857/live/f06b8110-6429-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1B21/production/_129254960_microsoftteams-image.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f667/live/ab84fe60-6568-11f1-a1f9-afd6f3de9cfa.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cd26/live/6ec9c120-6524-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/83d2/live/a1dffd70-630a-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e326/live/892b0c90-631c-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e08d/live/51c98ee0-5aaa-11f1-b277-cd187c78657d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/40f2/live/c60beaf0-5451-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1725/live/eadce3c0-64e1-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lz125l.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f164/live/b66c3830-4bc9-11ef-b2d2-cdb23d5d7c5b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3224/live/a36d5270-64f2-11f1-bd2c-31771051a1f5.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6622/live/29bcdb70-8a8d-11f0-9cf6-cbf3e73ce2b9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ebc8/live/d8077f00-64ee-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b85d/live/b37af670-63fa-11f1-a0df-153d41dd474d.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9ed2/live/9981af90-64d9-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/678a/live/d13c3cd0-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae2b/live/886ca3d0-64b7-11f1-bedc-d9888df33c20.jpg
+  ... and 57 more

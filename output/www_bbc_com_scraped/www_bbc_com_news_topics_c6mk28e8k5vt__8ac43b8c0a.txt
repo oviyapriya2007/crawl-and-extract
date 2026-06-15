@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c6mk28e8k5vt
+TITLE      : Barcelona - BBC News
+SCRAPED    : 2026-06-11T15:49:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (304 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Barcelona5 hrs agoHow much did the Messi-Ronaldo rivalry drive them both?Focusing on two iconic celebrations, we look at how much the rivalry between Lionel Messi and Cristiano Ronaldo drove them both.5 hrs ago12 hrs agoFireworks illuminate Barcelona's Sagrada Família during Pope visitPope Leo XIV says Barcelona's iconic Sagrada Família is a masterpiece of "stones, colours and light" during his visit to Spain.12 hrs ago15 hrs agoRashford future uncertain as Barca deal deadline loomsMan Utd are yet to be told whether Barcelona intend to sign England international Marcus Rashford for £26m before 15 June deadline following his loan spell.15 hrs ago2 days ago'Rashford's a dead cert' – Rooney, Walcott & Defoe on England's wide optionsWayne Rooney, Theo Walcott, Jermain Defoe, Kae Kurd and Kelly Somers assess England's wide options for the World Cup. 2 days ago2 days ago'Rashford's a dead cert' – Rooney, Walcott & Defoe on England's wide optionsWayne Rooney, Theo Walcott, Jermain Defoe, Kae Kurd and Kelly Somers assess England's wide options ahead of the World Cup. 2 days ago4 days agoMeet the Swiss teen Barcelona signed via InstagramBBC Sport NI looks at the rise of Swiss teenager Sydney Schertenleib, who Barcelona approached to sign for the club via an Instagram direct message.4 days ago7 days agoA higher ceiling than Messi? What next for Lamine Yamal?Lamine Yamal is a key figure in Spain's World Cup squad, but why is the 18-year-old quick to dismiss Messi comparisons?7 days ago3 Jun 2026Rivals: Messi v Ronaldo - watch the trailerThe story of how Lionel Messi v Cristiano Ronaldo became the rivalry that transformed football and defined a generation.3 Jun 202630 May 2026Barcelona move a dream for Gordon 'since he was three'Anthony Gordon is unveiled as a Barcelona player after joining the La Liga champions from Newcastle United in a deal worth more than £69.3m.30 May 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bdb2/live/b6786430-5b84-11f1-bcbb-431c39a62187.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/12e9/live/40d39080-64d3-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0872/live/dd0d5810-5b95-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/131c/live/56c9b6a0-655d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fb34/live/186473c0-5cd2-11f1-ab92-b770a8572752.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/43a4/live/8bfc4be0-6296-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ca19/live/6ef7e270-6426-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cdb5/live/f3c31490-60c8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6857/live/f06b8110-6429-11f1-8e1d-bbbb1017d210.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

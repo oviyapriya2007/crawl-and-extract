@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/art
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:12:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (237 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Art5 hrs ago'Cult' Wes Anderson film prop goes on displayArtist Michael Taylor talks about the "stroke of luck" behind the celebrated Boy with Apple.5 hrs ago19 hrs agoArt collection worth over £200m to be auctionedThe Lewis Collection is on display at Sotheby's before it goes to auction on 24 June.19 hrs ago24 hrs ago'Nostalgic' display unveiled at shopping centreThe artwork represents Beatrix Potter's story The Tailor of Gloucester.24 hrs ago1 day agoTroggs singer Reg Presley remembered in pub muralThe late star, best known for hit 'Wild Thing', used to visit the pub and nearby crop circles.1 day ago1 day agoFreud's painting of woman could fetch up to £35mSue Tilley, from St Leonards, was the model for Lucien Freud's Sleeping by the Lion Carpet. 1 day ago2 days agoTown's art installation chosen by publicThe Tidal Triplets was one of 11 art proposals for Barnstaple as part of a £3m creative boost.2 days ago2 days agoEngineering marvels of the world's tallest churchAntoni Gaudí was known as "God's architect", and the centuries-old arch design he drew on for Barcelona's Sagrada Família helps it soar higher than any other church in the world.2 days ago4 days agoReturned artefact unveiled by Australian sleuthThe 17th Century wooden panel is back home in Flamstead after being stolen three decades ago.4 days ago4 days agoRoyal audience for radiographers' Spider-Man maskAbigail Williamson and Eve Tomlinson paint masks for their young patients during their breaks.4 days ago...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dc2c/live/0f3a7cb0-64dc-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a97b/live/beea23c0-635d-11f1-8b15-6100cfbc3083.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ffc2/live/5ec69610-63fb-11f1-aa5c-5fd45cb1088c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5aa3/live/c1c9a680-642d-11f1-b8f6-610bb0606470.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqv7st.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b2ff/live/d3a50d50-61cf-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1a1f/live/aebb2380-60d0-11f1-b808-9f0a293e0062.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0cfa/live/b94ca200-64c8-11f1-be64-d7903260be26.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7162/live/298387c0-60bc-11f1-b682-cf91850925ea.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

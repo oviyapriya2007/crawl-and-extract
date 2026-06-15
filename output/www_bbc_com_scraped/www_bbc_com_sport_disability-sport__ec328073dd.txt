@@ -1,0 +1,104 @@
+URL        : https://www.bbc.com/sport/disability-sport
+TITLE      : Disability Sport - Latest News &amp; Updates - BBC Sport
+SCRAPED    : 2026-06-11T15:45:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (285 words, 69 lines)
+MEDIA      : 38 images
+────────────────────────────────────────────────────────────
+
+Disability Sport
+McGarry out of Commonwealths after sepsis battle
+Paralympian Liam McGarry has ruled himself out of this summer's Commonwealth Games in Glasgow after battling sepsis.
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted4 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted2 June
+- Attribution
+- Posted29 May
+- Attribution
+- Posted2 June
+- Attribution
+- Posted24 May
+- Attribution
+- Posted22 May
+Bush overcomes 'sleepless nights' to win Euro gold
+Matt Bush says he will continue to rise to the challenges he faces in Para-taekwondo after winning European gold for Great Britain two months after the birth of his second child.
+- Attribution
+- Posted16 May
+- Attribution
+- Posted16 May
+- Attribution
+- Posted26 April
+- Attribution
+- Posted26 April
+- Attribution
+- Posted22 August 2024
+- Attribution
+- Posted27 August 2024
+- Attribution
+- Posted21 August 2024
+- Attribution
+- Posted12 August 2024
+- Attribution
+- Posted2 April 2024
+Watch and listen
+Motherhood gives Firth new perspective on swimming. Video, 00:01:32
+Six-time Paralympic champion Bethany Firth tells BBC Sport NI that motherhood has given her a fresh perspective on swimming as she prepares to compete in the World Para Swimming Championships in Singapore.
+- Attribution
+- Posted16 September 2025
+- Attribution
+- Posted10 September 2025
+- Attribution
+- Posted26 April 2025
+- Attribution
+- Posted1 July 2024
+- Attribution
+- Posted27 June 2024
+- Attribution
+- Posted18 April 2024
+- Attribution
+- Posted19 February 2024
+- Attribution
+- Posted31 August 2016
+- AttributionBBC Sounds
+- AttributionBBC Radio 5 Live
+- Posted7 September 2016
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480xn/p0jkdwzg.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0472h1q.jpg
+  https://ichef.bbci.co.uk/images/ic/480xn/p0jh6vcd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/584c/live/f4378d30-462d-11f1-91f6-f741affb2314.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8ea1/live/897b6c50-5e83-11f1-84f9-415a7794a502.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9e50/live/975546b0-6339-11f1-a885-99c52761b7b0.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c41/live/79a74de0-88ae-11f0-b391-6936825093bd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/66cc/live/6b1c6af0-60ce-11f1-b808-9f0a293e0062.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4919/live/5a59bbf0-4152-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1A6F/production/_133176760_p0hrk1gz.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0f3e/live/60fad8f0-560a-11f1-a198-53e60cb35f25.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/41f5/live/d1ae8590-61b0-11f1-bd2b-bf85d34aede9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b62b/live/dff26250-6045-11f1-8640-4d9d14baae43.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1168/live/acf953d0-4156-11f1-bd52-e755d604ece4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d469/live/fcad6250-6108-11f1-9134-bfd933b9750c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0781/live/fc0e0130-66fd-11ef-b970-9f202720b57a.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0h55mwr.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/968b/live/5f03ec40-5e60-11f1-89a3-d1f559421220.png
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/32f8/live/f44c1150-e13b-11ee-860f-4b0b053e4cd0.png
+  ... and 18 more

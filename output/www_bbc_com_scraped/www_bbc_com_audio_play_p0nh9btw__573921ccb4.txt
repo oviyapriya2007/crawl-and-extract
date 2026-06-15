@@ -1,0 +1,26 @@
+URL        : https://www.bbc.com/audio/play/p0nh9btw
+TITLE      : BBC Audio | The Wayne Rooney Show | UNTOLD: Walcott &amp; Defoe’s 2006 World Cup Fallout
+SCRAPED    : 2026-06-11T15:26:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (110 words, 8 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The Wayne Rooney Show
+The Wayne Rooney Show
+UNTOLD: Walcott & Defoe’s 2006 World Cup Fallout
+38 minutes
+Available for over a year
+Theo Walcott and Jermaine Defoe join Wayne Rooney to revisit one of England's most controversial World Cup decisions.
+Did England get it right by taking a 17-year-old Walcott to the 2006 World Cup? Was Defoe unlucky to be sent home after travelling with the squad? And what really went wrong with Sven’s and Capello’s teams?
+The trio relive the highs, heartbreaks and untold stories from England's World Cup campaigns, before giving their verdict on Thomas Tuchel's current squad and England's chances of finally going all the way.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lxths6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

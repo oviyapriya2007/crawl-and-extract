@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/sport/football/teams/england/scores-fixtures
+TITLE      : England - Scores &amp; Fixtures - Football - BBC Sport
+SCRAPED    : 2026-06-11T15:45:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (63 words, 10 lines)
+MEDIA      : 4 images
+────────────────────────────────────────────────────────────
+
+Wednesday 17th June
+FIFA World Cup - Group L
+- England versus Croatia kick off 21:00England21:00playsCroatia
+Tuesday 23rd June
+FIFA World Cup - Group L
+- England versus Ghana kick off 21:00England21:00playsGhana
+Saturday 27th June
+FIFA World Cup - Group L
+- Panama versus England kick off 22:00Panama22:00playsEngland
+All times are UK and subject to change. BBC is not responsible for any changes.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/croatia.3bea7ae714.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/england.59b13579db.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/ghana.04e9ecf65f.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/panama.b1c1d066d2.svg

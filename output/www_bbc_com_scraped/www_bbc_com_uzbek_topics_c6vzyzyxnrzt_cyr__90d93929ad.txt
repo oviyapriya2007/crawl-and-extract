@@ -1,0 +1,131 @@
+URL        : https://www.bbc.com/uzbek/topics/c6vzyzyxnrzt/cyr
+TITLE      : АҚШ - BBC News O'zbek
+SCRAPED    : 2026-06-11T14:48:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (332 words, 96 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+O'zbek
+Саҳифага ўтиш
+O‘zb
+Бош саҳифа
+Бўлимлар
+Бош саҳифа
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+Ўзбекистон
+Минтақа
+Дунё
+Спорт
+Илм-Фан
+Технология
+АҚШ
+2:12
+Видео,
+Tinchlik tugadimi?
+, Давомийлиги 2,12
+8 июн 2026
+Яқин Шарқда яна кескинлик: Эрон ва Исроил яна бир-бирига ҳужум қилмоқда - (Видео)
+8 июн 2026
+2:01
+Видео,
+Isroil Livan shifoxonasiga hujum qildi
+, Давомийлиги 2,01
+3 июн 2026
+Яқин Шарқда янги зарбалар. Тинчлик келишуви хавф остидами? - (Видео)
+3 июн 2026
+АҚШ Эрон радарларини урганини, Эрон эса жавоб қайтарганини айтди
+1 июн 2026
+Янгиликлар: АҚШ Эронни яна урди. Видео
+26 май 2026
+Уруш тезда тугайдими - АҚШ ва Эрон қандай ишора беришмоқда? Янгиланди
+25 май 2026
+Россияпарастлар Ўзбек, Қозоқ ва Қирғиз арбобларидан хафами?
+25 май 2026
+Янгиликлар: Оқ уй яқинида ўт очилди, Махфий хизмат гумонланувчини отиб ўлдирди – нималар маълум?
+24 май 2026
+0:43
+Видео,
+Toshkent: Terma jamoa jahon chempionatiga kuzatilmoqda
+, Давомийлиги 0,43
+22 май 2026
+Эрон: Трампни ҳужумдан Форс Кўрфази давлатлари қайтардими?
+19 май 2026
+1:32
+Видео,
+AQSh-Xitoy muzokaralari: Eron diqqat markazida
+, Давомийлиги 1,32
+15 май 2026
+0:32
+Видео,
+Tramp Xitoyda nima yedi?
+, Давомийлиги 0,32
+15 май 2026
+Эрон уруши ортидан кимлар бойимоқда ва катта фойда кўрмоқда?
+15 май 2026
+Пекинда тантанали қабул, лекин музокаралар осон кечмайди
+14 май 2026
+Ўзбекистонлик Эпштейн қурбони АҚШ қонун вакилларига гувоҳлик берди
+14 май 2026
+АҚШ президентининг Хитойга тарихий ташрифидан нимани кутиш мумкин? - (Видео)
+13 май 2026
+Пекинда ҳал қилувчи учрашув: Трамп Хитой билан муросага кела оладими?
+12 май 2026
+Эрон АҚШга жавоб қайтарди, Трамп қабул қилолмаяпти. Нега?
+11 май 2026
+"Узр сўрамайман!" Юлдуз Усмонованинг АҚШдаги концерти яна бекор қилинди - видео
+6 май 2026
+АҚШ энди Эронни жиловлашда БМТдан ёрдам сўрамоқчи
+6 май 2026
+АҚШ - Эрон сўнги янгиликлар: Сулҳ бузилишими ёки Трампнинг яна бир лойиҳаси?
+4 май 2026
+Эронни ҳозир аслида кимлар бошқармоқда?
+3 май 2026
+Трампнинг янги нишони Германиями? АҚШ президенти Канцлер Мерц билан даҳанаки жангга кирди
+1 май 2026
+саҳифа
+1
+...нинг
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Кейингиси
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b41c/live/b99a7280-55e3-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/db72/live/b2e25ae0-5da2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/785b/live/b4384d30-582c-11f1-8df1-478734c7d1a9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35c6/live/e7c7bbd0-6331-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c59/live/ca5c0eb0-492e-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/03c2/live/7cbaec30-5040-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ce3/live/b238cdf0-15e4-11f1-b7f0-993273cb922a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3bc/live/0b32ac80-3fef-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4541/live/1654d0b0-6340-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5a93/live/85ed6a80-5054-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d92b/live/326d7830-5065-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ade/live/c74650b0-4eb4-11f1-a4e8-2309d38aa073.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a817/live/fec30310-571c-11f1-83cc-573d6bc3aa6b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d33/live/0f2859d0-47c8-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/26a6/live/298e0590-5899-11f1-a1da-d1d49c6758a7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94c3/live/d9ee52c0-583d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3887/live/d3e53a10-536a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7cd9/live/a0d101c0-491c-11f1-bd52-e755d604ece4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=96&amp;p=uzbek.topics.c6vzyzyxnrzt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac6vzyzyxnrzt]&amp;x2=[responsive]&amp;x3=[news-uzbek]&amp;x4=[uz-cyrl]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D0%90%D2%9A%D0%A8]
+  ... and 5 more

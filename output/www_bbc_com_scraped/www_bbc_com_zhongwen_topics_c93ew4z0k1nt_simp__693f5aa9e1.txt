@@ -1,0 +1,123 @@
+URL        : https://www.bbc.com/zhongwen/topics/c93ew4z0k1nt/simp
+TITLE      : 伊朗 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (98 words, 88 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+伊朗
+伊朗与美国难以维持停火的四大原因
+2 小时前
+分析：特朗普与内塔尼亚胡想重塑中东，但可能导致长久危机
+2026年6月10日
+美国军方称已袭击伊朗 回应直升机在霍尔木兹海峡遭击落
+2026年6月9日
+美伊在波斯湾地区互相打击，停火协议再受考验
+2026年6月7日
+世界杯：伊朗称多名代表团成员遭美国拒发签证
+2026年6月7日
+霍尔木兹海峡封锁数月后 那些被困海上的船只和海员
+2026年6月3日
+停火谈判陷入僵局，美伊再次发动新一轮袭击
+2026年6月3日
+分析：特朗普需要结束这场战争，但伊朗不会退让
+2026年6月2日
+美国和伊朗是接近和平，还是正在滑向战争深渊？
+2026年5月29日
+伊朗谴责美国最新军事打击严重违反停火协议
+2026年5月27日
+7:18
+视频,
+突破防火长城：中国、伊朗、缅甸、委内瑞拉民间如何抵抗网络封锁？
+, 节目全长 7,18
+2026年5月26日
+伊朗战争下，环球货币谁胜谁败？
+2026年5月26日
+特朗普指示谈判代表“不要急于与伊朗达成协议” 油价大幅下跌
+2026年5月25日
+未来“正被推入黑暗”：从缅甸到委内瑞拉，民间如何抵抗官方网络封锁
+2026年5月22日
+特朗普称因波斯湾国家请求，取消对伊朗新一波攻击
+2026年5月19日
+“这可能是你最后一次听到我的声音”：战争以来伊朗政治处决激增
+2026年5月18日
+“海上浮动军火库”船只据报遭伊朗扣押
+2026年5月15日
+7:55
+视频,
+特朗普访华焦点分析：美中希望从“习特会”赢得什么？
+, 节目全长 7,55
+2026年5月12日
+特朗普称伊朗终战提案“完全不可接受”，油价再度上涨
+2026年5月11日
+美国伊朗可能达成终战协议 油价股市作出快速反应
+2026年5月7日
+伊朗外长访华晤王毅，北京呼吁“尽快”重开霍尔木兹海峡
+2026年5月6日
+分析：霍尔木兹海峡的对峙，加剧了再次滑向全面战争的风险
+2026年5月6日
+特朗普的霍尔木兹海峡“自由计划”会如何保护船只通行
+2026年5月5日
+伊朗称美国已回应最新的和平提案
+2026年5月4日
+Page
+1
+的
+13
+1
+2
+3
+4
+5
+6
+7
+13
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78b2/live/647f9100-597a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a283/live/cfeeea60-4879-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/672a/live/34dc1b50-6189-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0168/live/a60aab20-470d-11f1-8bd0-c9ca96b627c7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22e4/live/decae190-4f97-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c96/live/bd99f610-5ec8-11f1-9a1b-293f5ae3cc4e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b568/live/479e7760-498d-11f1-9cba-7526402c46eb.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b309/live/8431d0d0-6429-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bdee/live/8d3cbad0-4e00-11f1-bd52-e755d604ece4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.c93ew4z0k1nt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac93ew4z0k1nt]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E4%BC%8A%E6%9C%97]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a16c/live/d497f740-57a7-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fcb4/live/86667b00-4df7-11f1-aa1a-0d2841b91bc2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/61b4/live/4880d090-47aa-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e58e/live/67fef1b0-493d-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6404/live/84c40c90-4cad-11f1-8b87-73c96a3250ee.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b138/live/6fba9b00-5042-11f1-acce-79302838e29f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fa3/live/04d9f100-5335-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7d2/live/460834f0-5e9f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de59/live/4501e9e0-614f-11f1-89a3-d1f559421220.jpg.webp
+  ... and 5 more

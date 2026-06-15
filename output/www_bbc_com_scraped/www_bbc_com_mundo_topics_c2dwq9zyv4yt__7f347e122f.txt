@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/mundo/topics/c2dwq9zyv4yt
+TITLE      : Sociedad y Cultura - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (579 words, 94 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Página actual,
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Página actual,
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Sociedad y Cultura
+Matan a 5 policías en Michoacán en vísperas de la inauguración del Mundial en México
+7 horas
+Bill Gates dice que Epstein intentó utilizar sus relaciones extramaritales para presionarlo, pero que no lo permitió
+9 horas
+"Como un episodio sin gracia de Expedientes Secretos X": la dura crítica de la BBC de "El día de la revelación", la nueva película de Steven Spielberg
+10 junio 2026
+Cómo una mujer de 34 años me engañó al hacerse pasar por una adolescente de 12 con autismo
+10 junio 2026
+Cómo es vivir en los 5 países más seguros del mundo
+9 junio 2026
+El piloto de Air Canada que voló durante 17 años sin la licencia adecuada
+9 junio 2026
+Mundial de fútbol 2026: consulta los resultados, tabla de posiciones y el calendario de partidos de tu selección (con el horario de tu país)
+9 junio 2026
+Por qué la creciente popularidad de los banquetes masivos en Francia despierta recelos en la izquierda del país
+9 junio 2026
+"Muchos espectadores no aceptarían un James Bond negro": el actor Idris Elba pide que el agente secreto no sea "woke"
+8 junio 2026
+Problemas de visados, una histórica rivalidad con EE.UU. y traslado de la base de operaciones a México: el complicado camino de Irán al Mundial
+8 junio 2026
+"Las señoritas de Avignon", la obra más polémica de Picasso que sigue generando debate un siglo después
+7 junio 2026
+Bishkek, la moderna capital de Kirguistán que está demoliendo su imponente arquitectura soviética
+7 junio 2026
+La ciencia (y psicología) detrás de la ola, el fenómeno que el público mexicano universalizó hace 40 años
+6 junio 2026
+Qué pasó en la guerra de Biafra, el primer desastre humanitario televisado en el mundo cuyas heridas siguen abiertas
+6 junio 2026
+Marjane Satrapi falleció "de tristeza": ¿realmente se puede morir de pena por la pérdida de un ser querido?
+5 junio 2026
+Las denuncias por la falta de protección a las mujeres en Argentina tras el brutal asesinato de Agostina Vega
+5 junio 2026
+"Miraba dónde vivía y pensaba ¿cómo eso va a pasar?": el inesperado éxito de Yudi Heredia, la música cubana que conquistó a Rosalía y dirige la orquesta del Lux Tour
+5 junio 2026
+Muere apuñalado James Handy, actor de Jumanji y Top Gun: Maverick, y arrestan al hijo de su novia
+5 junio 2026
+El sherpa dado por muerto en el Everest que fue encontrado "milagrosamente" cuando descendía por el hielo a rastras
+4 junio 2026
+Cuándo comienza el Mundial 2026 y otras preguntas sobre la primera Copa del Mundo con 48 selecciones
+4 junio 2026
+La película que el famoso director Wim Wenders retirará por una escena en la que aparece en topless la actriz Nastassja Kinski con 13 años
+3 junio 2026
+La policía de Nueva York investiga videos de hombres saliendo de las alcantarillas de la ciudad
+2 junio 2026
+Las revelaciones de la nueva película sobre la enigmática supermodelo Kate Moss
+2 junio 2026
+Cómo la nueva película "Toy Story 5" muestra el "horror" de la adicción de los niños a las pantallas
+2 junio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd4b/live/a7867630-5bc8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec0b/live/89e98ae0-6109-11f1-9134-bfd933b9750c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d52/live/663bce20-653a-11f1-8930-2fc51b460c39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29f6/live/44c3ee70-64dc-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e5b/live/8a96ff00-60b3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/854b/live/6db43dd0-64f5-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b62/live/b8485870-5ed5-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c2dwq9zyv4yt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac2dwq9zyv4yt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Sociedad%2520y%2520Cultura]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a394/live/904a0a10-58f1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/26bd/live/77d2ae50-64ff-11f1-96e1-83394d865b23.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/384b/live/0121e4b0-5acd-11f1-824c-2d27d300392d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eccd/live/19fa6d20-61a0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/179d/live/5435d1a0-6105-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ba1/live/ee6da750-4e06-11f1-af71-df17d50570e5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0201/live/1197eb70-60fc-11f1-a319-33dd4bb4c954.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/254e/live/6381e030-6106-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/899b/live/328b2410-5a02-11f1-92c3-034de1425571.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a39/live/fb8e5d90-6354-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  ... and 5 more

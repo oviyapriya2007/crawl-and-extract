@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/travel/destination/china
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:50:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (48 words, 3 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The prized Chinese green tea that can cost $8,800 per kilogram
+Longjing is one of China's most revered teas. But as its traditional production has dwindled, one of the best ways to taste the real thing is to head to the hills where it's harvested.
+11 May 2026
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nk5lbl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kgfg0g.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0l5xw9f.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jkrxvx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0m16hdt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kng8j3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0m9nmq5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m683cy.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0npyph6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

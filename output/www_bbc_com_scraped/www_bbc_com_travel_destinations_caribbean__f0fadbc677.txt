@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/travel/destinations/caribbean
+TITLE      : BBC Travel | Destinations | Caribbean &amp; Bermuda
+SCRAPED    : 2026-06-11T15:26:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (723 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+DestinationsAfricaAntarcticaAsiaAustralia and PacificCaribbean & BermudaCentral AmericaEuropeMiddle EastNorth AmericaSouth AmericaMore Natalia Vallejo's Caldo de gallinaThe James Beard award-winning chef's ancestral soup combines a richly simmered broth with herbs, avocado and traditional mofongo balls: garlicky twice-fried mashed green plantains.16 Jun 2023TravelA Caribbean secret to happinessThe word "dushi" is part of the national identity in Curacao – and there is much we all can learn from this Caribbean island's sweet philosophy.14 Feb 2023TravelNatalia Vallejo's Caldo de gallinaThe James Beard award-winning chef's ancestral soup combines a richly simmered broth with herbs, avocado and traditional mofongo balls: garlicky twice-fried mashed green plantains.16 Jun 2023TravelA Caribbean secret to happinessThe word "dushi" is part of the national identity in Curacao – and there is much we all can learn from this Caribbean island's sweet philosophy.14 Feb 2023TravelThe crab dish with a shameful historyWhile most of Tobago's food specialties – such as shark and bake, doubles and callaloo – originated in Trinidad, crab and dumpling is quintessential Tobago.5 Jul 2022TravelThe Caribbean's rare crowds-free isleThe British overseas territory of Montserrat is joining the trend of island states pushing to attract remote workers to come and stay a while.25 Mar 2022TravelCuba's remote 'Treasure Island'From pirate haven to ecological hotspot, Cuba's "Treasure Island" is a far-flung gem home to some of the Caribbean's rarest animals.The crab dish with a shameful historyWhile most of Tobago's food specialties – such as shark and bake, doubles and callaloo – originated in Trinidad, crab and dumpling is quintessential Tobago.5 Jul 2022TravelThe Caribbean's rare crowds-free isleThe British overseas territory of Montserrat is joining the trend of island states pushing to attract remote workers to come and stay a while.25 Mar 2022TravelMore on Caribbean travelOverlooked Caribbean islands to visitFrom Dominica to St John, these escapes set a new standard for elevated, responsible tourism – while still delivering luxurious, laid-back vibes.Thirteen photos that will make you care about the oceanDiving can help us explore the role of awe in protecting the planet's beating blue heart. The mysterious people of the CaribbeanA rare archaeological discovery on the Dominican Republic's secluded Samaná Peninsula could unlock the mystery behind the Caribbean's little-known pre-Arawak past.The man making the world's tallest bikeFélix Ramón Guirola Cepero has used everything from tin fencing to PVC pipes in his efforts to build the world’s tallest bicycle.The Bahamas' queen of JunkanooIn the Bahamas, special parades and the culture that surrounds them are known by one word: Junkanoo. For historian Arlene Nash Ferguson, it's been a lifelong passion.The 'Indiana Jones' of the CaribbeanKnown as "the Indiana Jones of Grenada", Telfor Bedeau has kayaked around his Caribbean island home, walked nearly every inch of it and climbed its highest peak 217 times.More travel19 Nov 2020The city that kept slavery silentThe Dominican Republic was home to the first black people in the Americas. So why has Europe’s oldest permanent settlement in the Americas turned its back on its African past?19 Nov 20206 May 2019Havana’s dazzling new makeoverIn the 1950s, Havana was aglow with thousands of neon signs. Now, one man has made it his mission to shine a light on the Cuban capital’s vintage past.6 May 201910 Aug 2018The world’s largest ice cream parlour?This state-run ‘people’s park’ offers a for-pennies indulgence for the masses and serves an average of 30,000 customers a day – and up to 600 at any one time.10 Aug 201811 Nov 2013Voices of NassauThere’s more to the Caribbean island capital than its diminutive dimensions insinuate.11 Nov 20136 Nov 2013Havana's second revolutionAs state control over Cuba’s food supply lessens, local restaurants are gaining access to previously hard-to-find ingredients, and hometown chefs are bringing their talents back.6 Nov 20138 Jul 2013Voices of Havana, CubaOne of the most iconic and romanticised cities in the world, Havana reveals many varying faces when you scratch beneath the surface and hang out with the Habaneros.8 Jul 201321 May 2013Best places to heal a broken heartWhether an Italian cycling tour or a Bahamas beach break better suits your fancy, these five destinations are the perfect cure for the relationship blues.21 May 201310 Dec 2012Gambling in the BahamasA casino-hopping tour around the islands is the perfect way to kick back, relax and have some offshore fun.10 Dec 201223 Oct 2012Cuba’s eclectic architectureCuba’s architecture has assimilated various outside influences over the last 600 years, mixing Moorish, Baroque, Art Deco and more to create strikingly unique cityscapes.23 Oct 201212
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p08y44vn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dgf2br.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09d4mrt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p06fm1gd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p04z83y8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p077x2kc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p012862v.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p019671l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0bxjz0g.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0j29wz4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fvdw4q.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09scd0y.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p01l29yz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0mjjbtx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p02ly7yv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p01kpmty.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0bwrzvn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p00zyp5k.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cj8skv.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

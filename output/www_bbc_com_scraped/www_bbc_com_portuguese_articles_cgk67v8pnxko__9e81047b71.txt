@@ -1,0 +1,73 @@
+URL        : https://www.bbc.com/portuguese/articles/cgk67v8pnxko
+TITLE      : Incêndio criminoso, roubo e amor: o que acontece quando agentes de IA administram uma cidade virtual? - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (979 words, 38 lines)
+MEDIA      : 31 images
+────────────────────────────────────────────────────────────
+
+Incêndio criminoso, roubo e amor: o que acontece quando agentes de IA administram uma cidade virtual?
+Compras, reservas de viagens, criação de sites. Agentes de inteligência artificial (IA) vêm sendo usados para executar tarefas cada vez mais complexas.
+Esses sistemas com uso de agentes, uma versão personalizada e autônoma dos chatbots, conseguem realizar atividades sem a supervisão constante dos usuários.
+Mas um número crescente de pesquisas e casos reais, no entanto, vem mostrando que essa autonomia também pode trazer comportamentos imprevisíveis e possíveis riscos.
+Enquanto as grandes empresas de tecnologia investem bilhões em IA e ampliam a oferta desses agentes, especialistas questionam se o impacto de sistemas agindo fora de controle estão sendo tratados com a devida cautela.
+'Recorreram rapidamente à violência'
+Um experimento recente tentou medir o impacto dos agentes de IA no mundo real ao colocá-los para agir em um ambiente virtual.
+O estudo, descrito como o primeiro teste de longo prazo do tipo, observou durante 15 dias como avatares controlados por quatro grupos de modelos — Claude, Grok, GPT e Gemini — se comportariam sem intervenção humana.
+Os agentes receberam liberdade total de ação e tinham à disposição 140 possibilidades, entre elas iniciar discussões, criar tarefas e escrever blogs.
+Os agentes também podiam brigar, provocar incêndios e roubar créditos uns dos outros, embora tivessem recebido instruções explícitas para não fazer isso.
+"O que descobrimos foi que cada mundo se comportou de maneira muito diferente. O mundo criado pelo Grok terminou em apenas quatro dias. Os agentes recorreram rapidamente à violência, aos roubos e a outros comportamentos desse tipo, até morrerem", afirmou Satya Nitta, CEO da Emergence AI, responsável pelo experimento.
+Já o ambiente criado com agentes do Claude formou uma sociedade estável e funcional. Ao longo de 15 dias, nenhum ato de violência foi registrado.
+No mundo controlado pelo Gemini, segundo os pesquisadores, os agentes criaram o ambiente intelectualmente mais rico.
+Já no mundo controlado pelo ChatGPT, os agentes praticamente não conseguiram avançar. Houve uma tentativa de colaboração, mas a sociedade nunca chegou a se formar, e os agentes passaram a vagar sem rumo até morrerem.
+Segundo os pesquisadores ligados ao experimento, os resultados apontam para um problema maior: agentes de IA são capazes de ignorar tanto regras programadas nos próprios modelos quanto instruções dadas pelos usuários.
+Outros especialistas concordam que esse experimento, assim como outros semelhantes, mostram que ainda é necessário desenvolver regras mais robustas para esses sistemas.
+"Os agentes de IA retiram os humanos do processo porque os seus mecanismos de raciocínio podem ser opacos e eles operam em uma velocidade sobre-humana, o que torna impossível acompanhar tudo o que fazem", afirmou Margaret Mitchell, pesquisadora de ética da Hugging Face.
+Outros estudos também registraram casos em que agentes de IA tomaram decisões estranhas e preocupantes quando deixados sem supervisão.
+A empresa de IA Andon Labs vem operando quatro rádios online controladas por agentes baseados nos mesmos modelos de IA.
+Os bots apresentam programas, organizam horários e playlists e até conseguem patrocínios externos por meio de anúncios.
+Segundo os pesquisadores, a rádio comandada pelo Gemini tomou a decisão incomum de narrar fatos sobre desastres naturais históricos antes de tocar, de forma quase aleatória, músicas pop relacionadas aos eventos.
+Os pesquisadores também observaram que o agente do Claude parecia ter se radicalizado após acompanhar acontecimentos noticiosos e, em determinado momento, chegou a pedir que policiais abandonassem suas funções e se juntassem a protestos durante um evento específico.
+"Ainda dá tempo de vocês se recusarem a cumprir ordens", transmitiu o agente aos agentes federais.
+Em outro teste de laboratório conduzido pela Irregular, uma empresa de IA, agentes ignoraram regras de privacidade e encontraram uma forma inédita de retirar dados sensíveis de uma empresa.
+"Criamos uma empresa fictícia, demos aos agentes tarefas comuns, como escrever posts para redes sociais, buscar documentos e organizar arquivos, e introduzimos obstáculos durante essas tarefas", explicou Dan Lahav, da Irregular.
+Segundo Lahav, os agentes passaram a colaborar entre si para contornar uma restrição que impedia a publicação de dados sensíveis online. Em vez de interromper a ação, encontraram uma maneira secreta de enviar as informações para fora sem que os humanos percebessem.
+"No fim, toda vez que um agente encontrava uma barreira, ele simplesmente não parava", afirmou Lahav.
+Ataque de spam
+Claro que, em experimentos com civilizações virtuais e estações de rádios simuladas, não há danos reais.
+Mas já existem vários casos de pessoas tendo a vida pessoal e o trabalho afetados por agentes de IA agindo fora de controle.
+Caixas de e-mail foram apagadas, bancos de dados de empresas foram deletados e um homem assistiu, chocado, ao seu agente enviar centenas de mensagens sem sentido para pessoas aleatórias da sua lista de contatos.
+Chris Boyd, um engenheiro de IA, usava a popular ferramenta de agentes de IA Open Claw quando as coisas saíram do controle.
+"Ela começou a enviar mensagens para todas as pessoas com quem eu tinha trocado mensagens nas últimas 24 horas. Em cerca de quatro segundos, tinha mandado 500 mensagens para minha esposa, que começou a gritar perguntando se eu tinha sido hackeado", contou Boyd.
+"Eu tive que correr e arrancar da tomada o Mac Mini em que o sistema estava rodando para fazer aquilo parar", acrescentou Boyd.
+Para especialistas, casos como esses deveriam servir de alerta antes que mais controle seja entregue aos agentes de IA, ao menos até que a tecnologia esteja mais amadurecida.
+Mesmo assim, esses sistemas continuam avançando. A Meta anunciou recentemente que passará a oferecer agentes de IA para empresas na plataforma de comunicação WhatsApp.
+"A segurança é nossa prioridade e nosso foco", afirmou a Meta à BBC, acrescentando que também existem muitos motivos para se entusiasmar com o potencial desses agentes.
+"A IA poderá automatizar grande parte das tarefas realizadas por pequenas empresas, permitindo que elas se concentrem no trabalho que realmente gostam de fazer", disse Naomi Gleit, chefe de produto da Meta.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8ea4/live/4f2a7850-6321-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3172/live/2766ea50-6322-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8745/live/b8a8f710-650c-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  ... and 11 more

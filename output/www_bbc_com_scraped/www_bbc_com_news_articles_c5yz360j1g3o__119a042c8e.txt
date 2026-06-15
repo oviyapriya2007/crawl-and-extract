@@ -1,0 +1,32 @@
+URL        : https://www.bbc.com/news/articles/c5yz360j1g3o
+TITLE      : Aurigny flight forced into emergency landing at Southampton
+SCRAPED    : 2026-06-11T13:51:57
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (125 words, 8 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Aurigny flight forced into emergency landing
+A flight from Guernsey to Manchester was forced to make an emergency landing when the plane's windscreen cracked.
+Aurigny said flight GR678 diverted to Southampton on Sunday and the crew had followed safety procedures to carry out an emergency landing as a precaution.
+In a statement, Aurigny said: "In line with standard operating procedures, the flight crew carried out a precautionary emergency landing. Passengers and crew are safe and well."
+Aurigny said it arranged coach travel to allow passengers to reach Manchester and explained that it would use a different aircraft for the return service to Guernsey.
+Follow BBC Guernsey on X and Facebook and Instagram. Send your story ideas to channel.islands@bbc.co.uk.
+More on this story
+Related internet links
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/321a/live/44e5ee00-626e-11f1-803e-eb6c61688af4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b819/live/22847b50-6305-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a980/live/fd75d660-64c1-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f947/live/4e173600-6502-11f1-96e1-83394d865b23.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/466e/live/7b736340-64d4-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/707e/live/40263020-64ec-11f1-b1db-af71d47507d6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

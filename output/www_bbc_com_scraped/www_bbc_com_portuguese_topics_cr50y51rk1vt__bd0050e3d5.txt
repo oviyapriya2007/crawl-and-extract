@@ -1,0 +1,130 @@
+URL        : https://www.bbc.com/portuguese/topics/cr50y51rk1vt
+TITLE      : Trabalho - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (567 words, 95 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Trabalho
+O economista que acreditava que trabalharíamos apenas 15h por semana — e por que sua previsão não deu certo
+9 junho 2026
+PEC da Liberdade ou Escravidão? O que pode mudar no regime de trabalho por hora proposto por Flávio Bolsonaro para barrar fim da 6x1
+8 junho 2026
+EUA ameaçam taxar Brasil por trabalho forçado na pecuária e governo Lula diz que pode adotar reciprocidade
+3 junho 2026
+Câmara aprova fim da 6x1: o balconista de farmácia que semeou no TikTok a maior redução de jornada de trabalho desde 1988
+28 maio 2026
+Fim da escala 6x1 com transição curta 'é inviável', diz dono de pizzaria: 'Como eu faço para ter um novo chef em 60 dias?'
+28 maio 2026
+Por que o dono da Ford criou a escala de trabalho 5x2 há 100 anos — e como isso impactou o mundo
+28 maio 2026
+1:18
+Vídeo,
+Salles diz ser contra fim da escala 6x1 porque proposta 'vai acabar com a mão de obra'
+, Duration 1,18
+27 maio 2026
+Enquanto Brasil discute fim da escala 6x1, Argentina vai na contramão do mundo com reforma que retira direitos e permite jornada de até 12 horas por dia
+27 maio 2026
+Os bastidores da operação que levou a BYD à lista do trabalho escravo (e à demissão de secretário em Brasília)
+18 maio 2026
+Por que cada vez mais brasileiros estão deixando Portugal e recomeçando na Espanha
+11 maio 2026
+Brasileiros veem sonho da cidadania ser adiado após mudança na lei em Portugal
+8 maio 2026
+Influenciadora em ética de IA tem redes sociais derrubadas
+8 maio 2026
+Fim da escala 6x1 colocaria Brasil 'em linha com grande parte do mundo ocidental', diz jornal financeiro mais influente do mundo
+8 maio 2026
+O que pesquisador descobriu pedalando como entregador de apps por 6 meses: 'É terra de ninguém, risco de vida o tempo todo'
+4 maio 2026
+Novo Desenrola Brasil sai nesta segunda e terá FGTS, desconto de até 90% e bloqueio de bets: veja as regras
+2 maio 2026
+A empresa chinesa de roupas esportivas que quer desafiar Nike e Adidas
+1 maio 2026
+Fim da escala 6x1: propostas entram em fase decisiva de discussão na Câmara
+29 abril 2026
+20:03
+Áudio,
+Em áudio | As empresas de tecnologia que defendem 'escala 996', com jornadas de 12 horas, 6 dias por semana
+, Duration 20,03
+28 abril 2026
+CCJ da Câmara aprova propostas que acabam com a escala 6X1; o que acontece agora
+23 abril 2026
+'Humilhação e constrangimento': o que diz ex-funcionária brasileira que acusa empresa de MrBeast de assédio
+23 abril 2026
+11:45
+Áudio,
+Em áudio | 6 conselhos de especialistas sobre como falar com a IA para obter as melhores respostas
+, Duration 11,45
+21 abril 2026
+'Estou em modo sobrevivência': por que ter trabalho na Argentina não é seguro contra pobreza
+18 abril 2026
+Fim da jornada 6x1: o que diz quem é a favor - e quem é contra
+15 abril 2026
+O que prevê projeto para fim da escala 6x1 que governo Lula mandou para o Congresso
+14 abril 2026
+Página
+1
+de
+29
+1
+2
+3
+4
+5
+6
+7
+29
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7d25/live/910a68b0-5945-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c005/live/c39c8eb0-4555-11f1-a4b0-8306ec2ff5e9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/775f/live/bbeccc40-592b-11f1-ac5a-ebb7f5c63280.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/056b/live/ed5291e0-4aba-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6484/live/57879ba0-63ed-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/453a/live/04a2fbb0-38cc-11f1-879d-1b2f5c3919b8.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee02/live/018c4250-613b-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3ed/live/883980a0-435f-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a32e/live/757fc7d0-4288-11f1-a471-c10dae172fed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3469/live/9f331540-42f2-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9b1/live/6b23fcc0-5912-11f1-af23-bb32e1c95452.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/885a/live/2273ef20-4e41-11f1-ae62-ab9d6bf96137.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/31df/live/1712f980-3f02-11f1-8f22-b3ee8e7863f3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e91/live/37698730-4a83-11f1-b3ae-5beb242361cf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/421c/live/b705d870-5a16-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3d9c/live/39069aa0-5ac4-11f1-9795-7731afabd29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be69/live/0404cf90-2d4a-11f1-8ac7-a101b1a2933c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/38eb/live/eb19bf30-3f51-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8835/live/c2164c80-4aea-11f1-95d5-c35bb50319f8.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f19/live/e44554e0-3d6b-11f1-ac78-2112837ce2aa.jpg.webp
+  ... and 5 more

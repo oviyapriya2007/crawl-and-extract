@@ -1,0 +1,73 @@
+URL        : https://www.bbc.com/turkce
+TITLE      : Haberler - BBC News Türkçe
+SCRAPED    : 2026-06-11T15:28:38
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (641 words, 38 lines)
+MEDIA      : 69 images
+────────────────────────────────────────────────────────────
+
+BBC News, Türkçe - Ana sayfa
+Manşet haber
+CHP'de Parti Meclisi toplantısı öncesi Özgür Özel ekibinden 28 istifa
+Cumhuriyet Halk Partisi'nde mutlak butlan kararı sonrası bugün toplanacak olan Parti Meclisi (PM) toplantısı öncesi Özgür Özel kanadı istifa hamlesi yaptı. Toplantıya iki saat kala, Özgür Özel'e destek veren 28 üye, olağanüstü kurultayı zorlamak için Parti Meclisi üyeliğinden istifa etti.
+Kenan Doğulu ve Beren Saat dahil 22 kişi gözaltında
+Ünlülere yönelik yürütülen son uyuşturucu soruşturmasında şarkıcı Kenan Doğulu, aranjör Ozan Doğulu ve oyuncu Beren Saat dahil 22 kişi gözaltına alındı.
+İran ile ABD arasında ateşkes neden sürdürülemiyor? Öne çıkan dört neden
+ABD ve İran arasında Nisan ayı başında varılan ateşkes, karşılıklı yeni saldırılarla bir kez daha sekteye uğradı. Ateşkesin sürdürülmesinin önündeki dört engeli ele aldık.
+ABD'nin yeni saldırıları sonrası İran Hürmüz Boğazı'nı kapattığını duyurdu
+ABD Başkanı Donald Trump'ın İran'a yönelik "sert bir saldırı" yapacaklarını söylemesinin ardından ABD ordusu İran'daki bazı hedeflere saldırı başlattıklarını açıkladı. İran ordusu ise Hürmüz Boğazı'nı tüm gemi geçişlerine kapattıklarını duyurdu.
+Dünya Kupası'nı kazanmak: Tarihten şaşırtıcı dersler
+Veriler, önceki şampiyon olmanın kötü bir işaret ve yabancı teknik direktörün büyük bir risk olduğunu gösteriyor.
+Diğer haberler
+Kamuoyu CHP'deki son gelişmelere ve 'yeni parti' seçeneğine nasıl bakıyor?
+Türkiye, Ankara Bölge Adliye Mahkemesi 21 Mayıs'ta aldığı mutlak butlan kararı sonrası üç haftadır ana muhalefet partisi CHP'de yaşananları konuşuyor. BBC Türkçe'ye konuşan araştırma şirketi temsilcileri ise mutlak butlan kararının parti seçmeninde büyük oranda rahatsızlık yarattığını söylüyor. Ankara'dan Fundanur Öztürk'ün haberi.
+Trump 'başkan olduğu sürece' Türkiye-İsrail çatışması beklemediğini söyledi
+Dışişleri Bakanlığı, Cumhurbaşkanı Recep Tayyip Erdoğan'a yönelik ifadelerinden dolayı İsrail Başbakanı Binyamin Netanyahu'yu kınadı. ABD Başkanı Donald Trump ise kendi başkanlığı süresince bir çatışma beklemediğini dile getirdi.
+İBB davasında tutuklu Pınar Türker'in 'çıplak arama' iddiası için soruşturma çağrısı
+İstanbul Büyükşehir Belediyesi'nde (İBB) yolsuzluk iddiasıyla açılan ve görevden alınan Ekrem İmamoğlu dahil 68 kişinin tutuklu yargılandığı davada 9 Haziran'da ifade veren Medya AŞ Genel Müdürü Pınar Türker, emniyette kendisine çıplak arama yapıldığını söyledi. Çağdaş Hukukçular Derneği soruşturma çağrısı yaptı.
+Çin otomotiv devi BYD, Türkiye'de bir milyar dolar yatırım planını askıya aldı
+Dünyanın en büyük otomotiv şirketlerinden Çinli BYD, Türkiye'de fabrika kurma planlarını Avrupa'daki üretime odaklanmak için askıya aldığını ve Türkiye'deki yatırım takviminin belirsiz olduğunu açıkladı.
+Trump ve Netanyahu'nun Ortadoğu'yu şekillendirme hedefi, kalıcı krizle mi sonuçlanıyor?
+Donald Trump ve Binyamin Netanyahu, İran'a karşı elde edilecek bir zaferin Orta Doğu'yu yeniden şekillendireceğine inanıyordu. Bölge yeniden şekilleniyor. Ancak bekledikleri şekilde değil. Kıdemli BBC Muhabiri Jeremy Bowen'ın analizi.
+2026 Dünya Kupası: Üç ülke, 16 stadyum
+Dünya Kupası'nın oynanacağı 16 stadyumun tüm özellikleri.
+Seçtiklerimiz
+Anthropic'in yapay zeka modeli Mythos 'Hürmüz'den bile tehlikeli olabilir'
+Şirketin toplumu erişimine sunulamayacak kadar güçlü olduğunu açıkladığı bir yapay zeka modeli olan Mythos, ilk tanıtımdan aylar sonra kullanıma açıldı.
+LGS: Sınavdan önceki gün ve gece için tavsiyeler neler?
+Bir milyondan fazla öğrencinin katılacağı, 13 Haziran Cumartesi günü düzenlenecek olan Liselere Geçiş Sistemi (LGS) kapsamındaki merkezi sınav için geri sayım sürüyor. Uzmanlar, sınav öncesinde zihinsel hazırlığın en az akademik hazırlık kadar önemli olduğunu vurguluyor.
+Hicaz Demiryolu: İkinci Abdülhamid'in yarım kalan 'rüyası' bir asır sonra tamamlanabilecek mi?
+Hicaz Demiryolu'nun yeniden canlandırması konusunda Suriye ve Ürdün ile imzalanan anlaşmanın ardından Suudi Arabistan ile de mutabakat anlaşması yapıldı. İkinci Abdülhamid'in "rüyam" diye tarif ettiği proje neden yüz yıl önce tamamlanamamıştı? Günümüzde tamamlanması ne anlama geliyor?
+Arnavutluk'ta Trump ailesiyle bağlantılı turizm projesine protesto: 'Ivanka ülkene dön!'
+Arnavutluk, Sazan Adası ile koruma altındaki bir sahil şeridini kapsayan 1,6 milyar dolarlık lüks tatil köyü planı nedeniyle protestolarla karşı karşıya. Ivanka Trump ve eşi Jared Kushner'in desteklediği plana çevre grupları karşı çıkıyor. Hükümet, projenin yatırım ve istihdam getireceğini savunurken, sürecin şeffaflıktan yoksun olduğu ve çevre koruma kurallarını ihlal riski taşıdığı eleştirileri yapılıyor.
+Kozmetik takıntısı: Kız çocukları cilt bakımı çıkmazına nasıl düşürülüyor?
+Sosyal medyanın körüklemesiyle, çocukları hedefleyen cilt bakımı pazarı hızla büyüyor. Uzmanlar bunun kız çocuklar üzerindeki uzun vadeli etkisine dair uyarılar yapıyor.
+BBC Türkçe artık WhatsApp'ta
+BBC Türkçe'nin Türkiye ve dünyadaki gelişmelerle ilgili haberleri artık telefonunuzda
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/2a5d/live/678ae420-60ec-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/84ff/live/cdea6c60-6397-11f1-9a50-9bf172ba3e9e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/662f/live/f2248220-54c7-11f1-8a97-e70ca3d48211.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/c2f0/live/f1d32dc0-12ee-11ef-b9d8-4f52aebe147d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c8d/live/df307ea0-6537-11f1-b68b-dfb7f0fb6767.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ccf9/live/53425520-64cf-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/55ec/live/a27b85e0-60b4-11f1-9b5a-5531746793c9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9925/live/58768fb0-5f30-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/e5e7/live/25142190-2a07-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0456/live/9f64c560-37f6-11f1-a445-59df4d41808f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/759a/live/ef242590-171d-11f1-b787-dd8097b9508d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79bb/live/a8740ca0-63ee-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fc5/live/3d532800-6341-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5001/live/a6369a80-5fe2-11f1-a292-23ac7fbac375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5573/live/d4fbbd60-59b0-11f1-b129-29bd05ec26aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/982d/live/b48a9e60-64ce-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c88/live/dfcb59f0-6485-11f1-bf58-cdc9a548af15.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/a43c/live/43acc5d0-2a07-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e249/live/3be163c0-63ea-11f1-bb83-f9b0320ac35b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e867/live/c7860930-6336-11f1-8546-8f19e4fe30f4.jpg.webp
+  ... and 49 more

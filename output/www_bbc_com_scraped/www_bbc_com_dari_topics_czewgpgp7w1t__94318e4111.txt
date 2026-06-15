@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/dari/topics/czewgpgp7w1t
+TITLE      : البانیا - BBC News دری
+SCRAPED    : 2026-06-11T15:44:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (57 words, 25 lines)
+MEDIA      : 2 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+دری
+مشاهده محتوا
+صفحه اول
+ببینید
+بشنوید
+صفحه ها
+صفحه اول
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+البانیا
+«ایوانکا، به کشورت برگرد!»؛ چرا مردم آلبانیا با ساخت یک مجتمع گردشگری لوکس مرتبط با دختر و داماد ترامپ مخالفند
+۲ ساعت پیش
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=142&amp;p=dari.topics.czewgpgp7w1t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Aczewgpgp7w1t]&amp;x2=[responsive]&amp;x3=[news-dari]&amp;x4=[prs]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%A7%D9%84%D8%A8%D8%A7%D9%86%DB%8C%D8%A7]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d6d/live/9c086e60-64c1-11f1-9b08-612928847eea.jpg.webp

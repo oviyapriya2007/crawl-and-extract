@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/arabic/topics/c404vr23x4dt
+TITLE      : مدونة بي بي سي للتفاعل الرقمي: الشائع والمثير للجدل عبر مواقع التواصل الاجتماعي - BBC News عربي
+SCRAPED    : 2026-06-11T15:33:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (44 words, 3 lines)
+MEDIA      : 26 images
+────────────────────────────────────────────────────────────
+
+مدونة بي بي سي للتفاعل الرقمي
+هذه المدونة تعرض مقالات تحاول التثبت من صحة وحقيقة أخبار رائجة أثارت جدلاً بين مستخدمي مواقع التواصل الاجتماعي العرب.
+هذه المدونة تعرض مقالات تحاول التثبت من صحة وحقيقة أخبار رائجة أثارت جدلاً بين مستخدمي مواقع التواصل الاجتماعي العرب.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76db/live/e5dbc630-4eec-11f1-b640-47713d08220e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c559/live/765ce6c0-22de-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb6b/live/3ac819f0-5da7-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5038/live/a56b8f00-4d2e-11f1-a2b1-9f4096205c97.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b05/live/6ccec2b0-3cdb-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dab2/live/2bbc6030-5ddc-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6b0/live/a3d9b410-6169-11f1-b8ce-b1cbe8c5fbc3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90ba/live/2daa2cb0-5cfb-11f1-b214-e766cd2606c4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58a4/live/fdbcb3c0-5826-11f1-8df1-478734c7d1a9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cac2/live/d6d3f000-496e-11f1-b2fc-834a194ec883.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/659a/live/03bbcb60-2d18-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/850a/live/b64270a0-31c2-11f1-974c-b10fb48f7e20.png.webp
+  https://ichef.bbci.co.uk/ace/standard/128/cpsprodpb/5774/live/14710ec0-6c5f-11ed-94b2-efbc7109d3dd.png
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d90/live/2297bf70-3d59-11f1-a7f7-c90fc0a93ea1.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.c404vr23x4dt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404vr23x4dt]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%85%D8%AF%D9%88%D9%86%D8%A9%2520%D8%A8%D9%8A%2520%D8%A8%D9%8A%2520%D8%B3%D9%8A%2520%D9%84%D9%84%D8%AA%D9%81%D8%A7%D8%B9%D9%84%2520%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7664/live/f17edae0-64ef-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/143e/live/afe5d810-508e-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4009/live/646eb630-23c6-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a0a/live/01161e10-1e36-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c986/live/5dbf8950-2942-11f1-a7a2-d14032155d9d.jpg.webp
+  ... and 6 more

@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/mundo/topics/cdr5613yzwqt
+TITLE      : Estados Unidos - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (584 words, 94 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Página actual,
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+Página actual,
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Estados Unidos
+Estados Unidos e Irán intercambian ataques en Medio Oriente por segundo día consecutivo
+1 hora
+El Mundial "más caro y más politizado": 4 claves del conflictivo megatorneo en Norteamérica
+6 horas
+Bill Gates dice que Epstein intentó utilizar sus relaciones extramaritales para presionarlo, pero que no lo permitió
+9 horas
+"Me encanta la inflación": Trump asegura que no le preocupa el alza de precios del 4,2% en EE.UU., la cifra más alta en 3 años
+10 junio 2026
+"Vamos a golpearles con fuerza de nuevo": Trump amenaza a Teherán después de que EE.UU. e Irán intercambiaran nuevos ataques
+10 junio 2026
+"Prometo que arbitraré en la próxima Copa del Mundo": el referí somalí al que se le negó la entrada a EE.UU. es recibido como un héroe en su país
+10 junio 2026
+Trump y Netanyahu querían reconfigurar Medio Oriente, pero el riesgo ahora es una crisis permanente
+10 junio 2026
+Abuchean a Trump en Nueva York durante un partido de las Finales de la NBA
+9 junio 2026
+Cambios en 10 segundos y otras 6 normas nuevas que se aplicarán en el Mundial 2026
+9 junio 2026
+Mundial de fútbol 2026: consulta los resultados, tabla de posiciones y el calendario de partidos de tu selección (con el horario de tu país)
+9 junio 2026
+"El Mundial no es para nosotros, es para ellos": el enfado de los fans a los que no conceden visas para ir a EE.UU. a ver el torneo
+8 junio 2026
+Muere apuñalado James Handy, actor de Jumanji y Top Gun: Maverick, y arrestan al hijo de su novia
+5 junio 2026
+Por qué a India le interesa contar con Venezuela como proveedor clave de petróleo
+4 junio 2026
+Cómo el Mundial de fútbol expone la tensa relación que mantienen los 3 países vecinos de Norteamérica
+4 junio 2026
+Qué supone para Cuba la retirada de las principales multinacionales hoteleras que operaban en el país
+4 junio 2026
+Cuándo comienza el Mundial 2026 y otras preguntas sobre la primera Copa del Mundo con 48 selecciones
+4 junio 2026
+"Estás completamente loco": la tensa llamada telefónica entre Trump y Netanyahu que complica las conversaciones con Irán
+3 junio 2026
+Los miles de marineros estresados y exhaustos tras más de 3 meses atrapados por el bloqueo del estrecho de Ormuz
+3 junio 2026
+Al menos un muerto y decenas de heridos en un ataque con drones de Irán contra el aeropuerto de Kuwait
+3 junio 2026
+Por qué Venezuela llegó a tener uranio altamente enriquecido y cómo fue la reciente operación secreta para entregárselo a EE.UU.
+3 junio 2026
+Las razones de Meliá, Iberostar y Blue Diamond, las mayores cadenas hoteleras de Cuba, para cesar operaciones en la isla "con efecto inmediato"
+3 junio 2026
+La policía de Nueva York investiga videos de hombres saliendo de las alcantarillas de la ciudad
+2 junio 2026
+La polémica por los exorbitantes precios del transporte público para llegar a los estadios del Mundial 2026 en EE.UU.
+2 junio 2026
+Trump asegura que Israel y Hezbolá han aceptado un alto el fuego parcial, aunque continúan los enfrentamientos en el sur de Líbano
+2 junio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/127b/live/d754c2e0-64c4-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19b3/live/828ab740-5f99-11f1-9327-116d48c78d42.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29f6/live/44c3ee70-64dc-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1bbd/live/729d0bb0-64e1-11f1-bac9-d90357f227c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b09a/live/27a91db0-6054-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33d5/live/efac3be0-5e9b-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3d8/live/1c753b30-5dfd-11f1-9fb6-d5bc09c65e12.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e5b/live/8a96ff00-60b3-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ee3/live/19d6fc10-6410-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/854b/live/6db43dd0-64f5-11f1-96e1-83394d865b23.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cdr5613yzwqt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acdr5613yzwqt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Estados%2520Unidos]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e53a/live/e26c5150-5fa8-11f1-af92-19e0296632ef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9732/live/de722290-6053-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b62/live/b8485870-5ed5-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2010/live/c1f712d0-5ec1-11f1-b588-45cc931ea6f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86d1/live/baf29970-63ce-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/faed/live/92d54560-6350-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f8cd/live/f42dfd80-64bc-11f1-8f51-b550443b533b.jpg.webp
+  ... and 5 more

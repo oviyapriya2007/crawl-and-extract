@@ -1,0 +1,22 @@
+URL        : https://www.bbc.com/weather/warnings/floods
+TITLE      : Flood warnings - BBC Weather
+SCRAPED    : 2026-06-11T15:04:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (119 words, 13 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+UK Flood Warnings
+Warning services for areas at risk of flooding are provided for England, Wales and Scotland. BBC Weather works closely with its partners to raise awareness of weather events affecting Northern Ireland. Specific flood warnings, however, are not currently issued for Northern Ireland.
+Flood warnings key
+Flooding possible - Be prepared
+Flooding expected - Act now
+Flooding severe - Danger to life
+Provided by The Environment Agency, external
+No flood warnings are currently in force for England
+Provided by Scottish Environment Protection Agency, external
+No flood warnings are currently in force for Scotland
+Provided by Natural Resources Wales, external
+No flood warnings are currently in force for Wales
+Flood warnings are not currently issued for Northern Ireland

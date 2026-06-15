@@ -1,0 +1,80 @@
+URL        : https://www.bbc.com/polska/topics/c62v61zrp4gt
+TITLE      : Fitness - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (235 words, 49 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Fitness
+Czy podnoszenie ciężarów może wydłużyć nam życie?
+10 czerwca 2026
+Nowy doustny lek może pomóc utrzymać wagę po odstawieniu zastrzyków na otyłość
+13 maja 2026
+Chińskie 'więzienia dla otyłych': ważenie dwa razy dziennie, intensywne ćwiczenia i zakaz podjadania
+28 kwietnia 2026
+Pięć tradycji wellness, które warto zapożyczyć z innych krajów
+6 kwietnia 2026
+Hollywood chudnie: powrót trendu 'heroin chic'?
+19 marca 2026
+Biohacking: czy można 'zhakować' swoje ciało, by żyć dłużej?
+26 lutego 2026
+Nie lubisz siłowni? Dlaczego warto spróbować 'przekąsek ruchowych'
+7 lutego 2026
+'Na jeden start wydałam 2000 funtów': Dlaczego pokolenie Z kocha wyścigi Hyrox?
+4 lutego 2026
+Pięć sprawdzonych ćwiczeń, dzięki którym poczujesz się wspaniale
+3 stycznia 2026
+Czy „wypad na bąka" po jedzeniu służy zdrowiu?
+29 listopada 2025
+'Nie chcę przestać' : Coraz więcej osób sięga po leki na odchudzanie, by szybko uzyskać idealną sylwetkę
+29 października 2025
+Jak 20 minut spędzonych w naturze może poprawić Twoje zdrowie
+14 października 2025
+Siedzenie prosto to nie jedyny sekret prawidłowej postawy – oto trzy dodatkowe wskazówki
+11 września 2025
+Przerywany post: korzyści czy ryzyko? Badanie rodzi pytania dotyczące zdrowia serca
+3 września 2025
+Od popcornu Kardashianek po naleśniki – czy warto jeść produkty wysokobiałkowe?
+16 sierpnia 2025
+Czego 'super-staruszkowie' mogą nas nauczyć o zdrowym starzeniu się
+24 lipca 2025
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f281/live/dd2a3110-3e58-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8b3/live/55c5d990-4d53-11f1-a556-3191549e7ed9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c8d7/live/bd1afc30-f216-11f0-8f9d-7304521a922a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3e4/live/0d9af2d0-0c0e-11f1-ad4b-755d3b02c9a5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/96d2/live/d53686c0-f84f-11ef-b5bf-275f2ed479cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2270/live/5249c950-818b-11f0-83cc-c5da98c419b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c1f/live/98c0f990-2825-11f0-9714-bf834d19adae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1103/live/f1c37090-f868-11f0-9796-05e6aeca39b2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfa1/live/aaf4fca0-a387-11f0-a56f-0b1b78ebdf89.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.c62v61zrp4gt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac62v61zrp4gt]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Fitness]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d19e/live/1f7fa8a0-6642-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b8d6/live/dfbfa550-2c0a-11f1-b5a6-011ae525765c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3314/live/18652080-affe-11f0-af36-791af27228b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b33/live/c5ef64e0-7d0e-11f0-affd-3db3a18ad929.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f21/live/44e06190-2369-11f1-a48c-abe9601b2bbf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/768b/live/a4b0c320-c6ea-11f0-b222-8b5ed945ab17.jpg.webp

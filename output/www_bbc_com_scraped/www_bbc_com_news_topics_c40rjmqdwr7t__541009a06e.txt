@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c40rjmqdwr7t
+TITLE      : Television - BBC News
+SCRAPED    : 2026-06-11T15:17:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (273 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Television12 mins agoHow Cape Fear's Max Cady became an iconic villainA new TV take on the classic thriller is dominated once again by its monstrous antagonist, here played by Javier Bardem. Here's why he's such an unforgettably terrifying figure.12 mins ago18 hrs ago'Interior Design Masters made me more confident'Sophie Newlands from Stoke-on-Trent finished as runner-up in the BBC One show.18 hrs ago19 hrs agoLacey Turner confirmed as first Strictly contestantThe actress is best known for her role as Stacey Slater on EastEnders, the BBC One soap she joined in 2004.19 hrs ago22 hrs agoBBC cancels Doctor Who Christmas special and Russell T Davies announces exitThe BBC said the decision was made "after careful consideration" and had "not been taken lightly".22 hrs ago2 days agoTony Livesey steps back from 5 Live after allegations against David SullivanThe presenter worked as editor-in-chief at Sullivan's Sport newspapers before joining the BBC.2 days ago4 days agoOnly Fools fans can relive classic seaside tripA new tour inspired by the 1989 Only Fools and Horses special lets fans follow the Trotters' trip to Margate.4 days ago4 days agoLove Island's cracking on! So what is it actually like in the villa?BBC News NI speaks to former Love Islander Matthew MacNabb as series 13 cracks on.4 days ago4 days agoPolice officer turned Love Island US contestant faces hometown backlashSean Reifel's joined the cast of the popular reality series less than a year after he joined his hometown's police force.4 days ago5 days agoTributes to Buffy and Ted Lasso star Anthony Head after death aged 72The British actor, who also appeared in Merlin and Little Britain, died of complications from pneumonia.5 days ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/82a9/live/f3266d30-6009-11f1-88e1-8920f3bb90a6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cd6a/live/a76f6440-5fc4-11f1-8be5-635840c64ff3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c281/live/ef650110-6109-11f1-9134-bfd933b9750c.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4d2d/live/6d2890b0-64d6-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/45c4/live/b6815ad0-6409-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/614e/live/fe532290-64b7-11f1-bedc-d9888df33c20.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr67j6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e3c5/live/4b65eb70-3caf-11f1-9692-3781d6f45a37.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e251/live/cbb38bb0-6014-11f1-8599-9bb939e0da6c.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

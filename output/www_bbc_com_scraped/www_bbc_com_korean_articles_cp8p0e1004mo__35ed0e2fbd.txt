@@ -1,0 +1,34 @@
+URL        : https://www.bbc.com/korean/articles/cp8p0e1004mo
+TITLE      : 6.3 지방선거: 출구조사 결과 본 시민들의 반응은? - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (122 words, 11 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+6.3 지방선거: 출구조사 결과 본 시민들의 반응은?
+6.3 지방선거: 출구조사 결과 본 시민들의 반응은?
+게재 시간
+6.3 지방선거 투표가 종료된 6시, 민주당 압승을 예측하는 방송 3사 출구조사 결과가 발표됐다.
+더불어민주당이 우위를 차지한 단체장 지역구는 11곳, 국민의힘 우세 지역은 1곳. 경합은 4곳이었다.
+서울역에서 출구 조사 방송을 본 시민들은 ‘대체로 예상한 결과’라는 반응이었다.
+시민들은 더불어민주당의 압승은 이재명 정부의 일하는 모습이 국민의 마음을 얻었고, 안정적인 국정을 바라는 표심이 반영된 결과라고 봤다.
+반면 초라한 성적표를 받아 든 국민의힘에 대해서는 현재 상태로는 ‘회생이 불가하다’는 이야기까지 나왔다.
+윤석열 전 대통령의 계엄 이후 진정한 사과의 자세를 보이지 않은 모습도 표심이 등 돌린 원인이라는 지적도 나왔다.
+시민들은 이번 지방선거 결과가 거대 의석을 지닌 더불어민주당의 독주로 이어져서는 안 된다는 쓴소리도 아끼지 않았다.
+6.3 지방선거 출구조사 결과에 대한 시민들의 다양한 생각을 들어봤다.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.articles.cp8p0e1004mo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acp8p0e1004mo]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[6.3%2520%EC%A7%80%EB%B0%A9%EC%84%A0%EA%B1%B0%3A%2520%EC%B6%9C%EA%B5%AC%EC%A1%B0%EC%82%AC%2520%EA%B2%B0%EA%B3%BC%2520%EB%B3%B8%2520%EC%8B%9C%EB%AF%BC%EB%93%A4%EC%9D%98%2520%EB%B0%98%EC%9D%91%EC%9D%80%3F]&amp;x11=[2026-06-03T15%3A29%3A19.704Z]&amp;x12=[2026-06-03T15%3A29%3A19.704Z]&amp;x13=[South%2BKorea~Politics~2026%2BSouth%2BKorean%2Blocal%2Belections]&amp;x14=[68f68d12-c2d9-4173-9ed3-178363e46344~75612fa6-147c-4a43-97fa-fcf70d9cced3~c5a7f404-37ae-40d6-aa81-e5b3200e8fbb]&amp;x17=[South%2BKorea~Politics~2026%2BSouth%2BKorean%2Blocal%2Belections]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0193/live/117a7180-5fc1-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e7c8/live/bfcf35f0-5e62-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a798/live/e5f035a0-5f60-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05af/live/aaabdc10-5678-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7756/live/fbf752c0-614a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4f3d/live/a2497780-5f42-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0c3b/live/c4cb0600-5f53-11f1-b658-099eb92ce9d6.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

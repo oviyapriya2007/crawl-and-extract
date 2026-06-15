@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/c4ldl8zxrp8t
+TITLE      : Catholicism - BBC News
+SCRAPED    : 2026-06-11T15:49:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (278 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Catholicism12 hrs agoFireworks illuminate Barcelona's Sagrada Família during Pope visitPope Leo XIV says Barcelona's iconic Sagrada Família is a masterpiece of "stones, colours and light" during his visit to Spain.12 hrs ago14 May 2026Catholic Church site in Edinburgh to be sold after nearly 200 yearsThe Gillis Centre Complex in Edinburgh will be sold by the Archdiocese of St Andrews & Edinburgh in September. 14 May 20261 May 2026Israeli police arrest man after nun attacked in JerusalemThe French nun was pushed over and kicked in the apparently unprovoked assault, amid a rise in harassment of Christians in the city by Jewish extremists.1 May 202623 Apr 2026Pope Leo criticises Equatorial Guinea prisons as he winds up Africa tourThe Pope gives a frank and passionate speech, the likes of which have characterised his tour of Africa.23 Apr 202614 Apr 2026Americans react to Trump's feud with Pope LeoTrump posted a lengthy message on Truth Social criticising Pope Leo XIV, and posted, then deleted, an image of himself appearing as a Christ-like figure.14 Apr 202624 Mar 2026Irish priest who founded Boys Town on path to sainthoodAn Irish-born priest who inspired an Oscar-winning film takes significant step towards sainthood.24 Mar 20263 Mar 2026The abandoned house in a busy town centre with a 'grisly' historyIt is where Wales' last Catholic martyr secretly preached before being hung, drawn and quartered. 3 Mar 202614 Feb 2026Church must learn from abuse victims, says new Catholic ArchbishopArchbishop Richard Moth was speaking to a 2,000-strong congregation during his installation at Westminster Cathedral.14 Feb 20266 Feb 2026'People in Yorkshire should know Mary Ward's name'A petition to have Yorkshire nun Mary Ward made a saint has more than 10,000 signatures.6 Feb 202612345...33
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4067/live/ec3e8390-26fc-11f1-8882-999738731502.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f9dc/live/4abcd840-3e72-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e065/live/0a522500-4eec-11f1-b640-47713d08220e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2998/live/73158de0-16ff-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3384/live/de42eb00-09c9-11f1-89b1-95c4533ad96e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/131c/live/56c9b6a0-655d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/666e/live/345820b0-01c2-11f1-9921-b31487791c6e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9dd8/live/d2e496e0-455c-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3227/live/ab6c97e0-3817-11f1-8606-05fe34b06e1b.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

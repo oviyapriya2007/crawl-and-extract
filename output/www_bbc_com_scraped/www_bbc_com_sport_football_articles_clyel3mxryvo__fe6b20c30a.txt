@@ -1,0 +1,62 @@
+URL        : https://www.bbc.com/sport/football/articles/clyel3mxryvo
+TITLE      : World Cup 2026: Jude Bellingham has fight to start for England - Thomas Tuchel - BBC Sport
+SCRAPED    : 2026-06-11T15:45:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (485 words, 27 lines)
+MEDIA      : 36 images
+────────────────────────────────────────────────────────────
+
+Bellingham has fight to start for England - Tuchel
+- Published
+Thomas Tuchel says Jude Bellingham has a fight on his hands to feature in England's starting line-up at the World Cup because he has "14 or 15 potential starters" in his squad.
+The Real Madrid midfielder has only started four times since the German took over as England boss in January 2025, with a further three appearances off the bench.
+Tuchel has instead preferred Aston Villa's Morgan Rogers, who has featured in 12 of his 13 matches in charge and was the only player involved in each of England's eight World Cup qualifying matches.
+When asked if Bellingham has a fight on his hands to be in the starting XI, Tuchel told reporters: "Yes, he has.
+"He is one of the starters, he knows he is one of the starters, but we have 14 or 15 potential starters.
+"These roles can always change, but at the moment I think there are 14 or 15 proper starters and Jude is one of them."
+Rashford 'dead cert to start for me' - Walcott
+- Published2 days ago
+Rice to be England's vice-captain at World Cup
+- Published3 days ago
+Who am I? Guess World Cup star No 1
+- Published3 days ago
+Bellingham missed just 29 minutes of England's Euro 2024 campaign, starting all seven matches, but his fortunes have changed under Gareth Southgate's replacement.
+The 22-year-old missed two qualifying matches last September because of a shoulder injury but was overlooked for October's international camp, including a qualifier against Latvia.
+He returned to the squad in November but was forced to miss friendlies in March with a persistent hamstring issue.
+His relationship with Tuchel has frequently come under scrutiny, with the manager describing Bellingham's on-field behaviour during last June's defeat by Senegal as "repulsive" – a remark Tuchel later apologised for.
+In November, Tuchel said he would "review" Bellingham's behaviour following his reaction to being substituted during a qualifier against Albania.
+However, he was impressed with Bellingham's performance in Saturday's World Cup warm-up match against New Zealand in Tampa, believing he has hit a "sweet spot" heading into the tournament.
+Bellingham took the captain's armband after coming on at half-time in the 1-0 win.
+"You can see Jude has for sure the decisiveness and bite," Tuchel said. "This is his key characteristic, but you can see that he comes from an injury and is full of energy and happy to be back on the pitch.
+"He had his break, unfortunately, in a decisive part of the season, the Champions League season and campaign for the championship in Spain, so this was very unfortunate for Real Madrid and for him personally.
+"But you can see now that he is actually in a sweet spot. He comes back, he's fresh, he wants to play and he's in top shape."
+Related topics
+- Published4 days ago
+- Published1 April
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/d530/live/49ba3640-5524-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/c36f/live/630dabe0-5524-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nrb53k.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/4552/live/7b117000-5524-11f1-b682-cf91850925ea.jpg
+  ... and 16 more

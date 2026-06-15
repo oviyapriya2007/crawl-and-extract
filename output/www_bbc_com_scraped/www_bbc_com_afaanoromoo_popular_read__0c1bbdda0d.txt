@@ -1,0 +1,60 @@
+URL        : https://www.bbc.com/afaanoromoo/popular/read
+TITLE      : Jajjaboo - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (150 words, 45 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Fuula kan ammaa,
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Fuula kan ammaa,
+Jajjaboo
+Jajjaboo
+1
+KALLATTIIN
+Ameerikaa fi Iraan haleellaa walirratti eegalan guyyaa lammaffaaf itti fufan
+2
+Haati warraa Artist Haacaaluu Hundeessaa waa'ee badhaasa 'Hachalu Award' baranaa maal jette?
+3
+Waancaa Addunyaa moo'achuu: Taateewwan dinqisiisoo galmee seenaarraa
+4
+Iraan buufatawwan waraanaa US biyyoota Galoo Galaanaa keessa jiran haleelte
+5
+'Duraanis araara labsaan ture, hamman lubbuun jiruttis araarattin amana'- Yaayyaa Bashir
+6
+Yunivarsitiin Itoophiyaa sadarkaa akka addunyaatti bahe keessa eessa jira?
+Yeroo dhuma kan haaromfame: 18 Amajjii 2026
+7
+Waraanamoo araara? Wantota afur mootummaafi TPLF gidduutti uumamuu malan
+8
+Baajanni manni maree ministeerotaa barana dhiyeesse waa'ee diinagdee Itoophiyaa maal akeeka?
+9
+Icciitiin imala pirezidaantiin Chaayinaa gara Kooriyaa Kaabaatti taasisan duuba jiru maali?
+10
+Murteessitootni Afrikaa Waancaa Addunyaa 2026 akka taphachiisan filaman eenyu fa'i?
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.popular.read.page&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[list-datadriven]&amp;x8=[simorgh-nojs]&amp;x9=[Jajjaboo]&amp;x11=[2026-06-11T07%3A34%3A00Z]&amp;x12=[2026-06-11T09%3A34%3A00Z]

@@ -1,0 +1,61 @@
+URL        : https://www.bbc.com/vietnamese/articles/c142mjjj7l6o
+TITLE      : VinFast nói gì về thông tin bị bang Bắc Carolina khởi kiện? - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:55:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (798 words, 21 lines)
+MEDIA      : 22 images, 3 iframes
+────────────────────────────────────────────────────────────
+
+VinFast bị bang Bắc Carolina kiện: hai bên nói gì?
+Bang Bắc Carolina của Mỹ đã đệ đơn kiện hãng xe điện VinFast tại Tòa án Thượng thẩm hạt Wake với cáo buộc công ty không thực hiện các cam kết xây dựng nhà máy xe điện và pin tại bang này, theo tuyên bố của Tổng chưởng lý Jeff Jackson.
+Trong tuyên bố được đăng trên website chính thức của Văn phòng Tổng chưởng lý Bắc Carolina vào hôm thứ Năm 21/5 (giờ địa phương), VinFast bị cáo buộc đã ngừng triển khai việc xây dựng tại khu đất dự án trong hơn một năm qua.
+Kế hoạch xây dựng nhà máy tại Bắc Carolina được VinFast công bố vào tháng 3/2022 với bản ghi nhớ giữa công ty và chính quyền.
+Lúc bấy giờ, Tổng thống Mỹ Joe Biden đã hoan nghênh kế hoạch đầu tư của VinFast. Ông viết trên trang Facebook vào cuối tháng 3/2022: "Hôm nay, VinFast thông báo sẽ xây dựng một nhà máy sản xuất xe điện và pin tại bang Bắc Carolina – khoản đầu tư 4 tỷ USD, tạo ra hơn 7.000 việc làm. Đây là ví dụ mới nhất cho thấy chiến lược kinh tế của tôi đang phát huy hiệu quả."
+Vào tháng 2/2023, VinFast đã được cấp phép xây dựng nhà máy tại Bắc Carolina với cam kết tạo ra 7.500 việc làm.
+Đến ngày 28/7/2023, VinFast đã làm lễ động thổ nhà máy tại hạt Chatham, bang Bắc Carolina.
+VinFast ban đầu dự tính hoàn thành xây dựng nhà máy vào tháng 7/2024, nhưng sau đó đã dời thời điểm đưa nhà máy vào vận hành tới năm 2025, rồi tiếp tục dời sang năm 2028.
+Tới tháng 3/2026, VinFast thông báo dự kiến nối lại việc xây dựng nhà máy "4 tỷ USD" trong năm nay.
+Nguyên nhân khiến dự án nhà máy tại Mỹ bị trì hoãn nhiều lần được đánh giá là do những thách thức về tài chính và thị trường.
+Chính quyền kiện gì và VinFast phản hồi ra sao?
+Hiện đơn kiện của bang Bắc Carolina đã được nộp tại Tòa án Thượng thẩm hạt Wake.
+"VinFast đã vi phạm các thỏa thuận với bang, và việc tiếp tục không có hành động nào từ phía VinFast gần như chắc chắn sẽ dẫn tới các vi phạm tiếp theo trong thời gian tới," tuyên bố của Văn phòng Tổng chưởng lý Bắc Carolina nêu rõ.
+Chính quyền bang này cũng đang yêu cầu thu hồi lại khu đất dự án.
+Tuyên bố cho biết bang Bắc Carolina đang thực hiện quyền được nêu trong hợp đồng để lấy lại tài sản nhằm bảo vệ tiền thuế của người dân, sau khi VinFast không đáp ứng các nghĩa vụ quan trọng trong dự án.
+"VinFast đã đồng ý xây dựng nhà máy và tạo việc làm cho người dân Bắc Carolina – nhưng họ đã không làm được cả hai," ông Jackson nói. "Khi Bắc Carolina ký một thỏa thuận, chúng tôi luôn có cơ chế bảo vệ người nộp thuế. VinFast đã vi phạm thỏa thuận, vì vậy chúng tôi đang sử dụng cơ chế đó để tìm một dự án khác cho khu đất này nhằm tạo việc làm."
+Thống đốc bang Josh Stein cho biết hành động pháp lý này nhằm "bảo vệ người nộp thuế và đưa khu đất quy mô lớn tại hạt Chatham trở lại thị trường để phục vụ các công việc sản xuất có thu nhập tốt trong tương lai."
+Liên quan tới kế hoạch nối lại việc xây dựng nhà máy nói trên của VinFast, hãng tin Bloomberg dẫn lời ông Michael Smith, Giám đốc Trung tâm Phát triển Kinh tế hạt Chatham, cho biết kế hoạch mới chỉ dự kiến có khoảng 1.400 lao động, thấp hơn khoảng 80% so với cam kết ban đầu.
+Trong email trả lời đề nghị bình luận từ BBC News Tiếng Việt vào ngày 22/5, đại diện VinFast cho biết mới chỉ nắm thông tin liên quan thông qua truyền thông đại chúng và hiện chưa nhận được bất kỳ văn bản chính thức nào từ chính quyền bang Bắc Carolina.
+Đại diện VinFast nói: "Chúng tôi sẽ xem xét và phản hồi chính thức sau khi nhận được đầy đủ các tài liệu liên quan từ phía bang.
+"Trong thời gian vừa qua, những thay đổi về chính sách cho ngành xe điện tại Mỹ đã ảnh hưởng đến tiến độ dự án, khiến chúng tôi cần thêm thời gian để đánh giá các điều kiện triển khai phù hợp. Hiện các hợp đồng với nhà thầu đã được VinFast ký kết và sẽ sớm được triển khai xây dựng theo kế hoạch."
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7ea/live/5a9a0a20-421f-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7eea/live/c5071280-4455-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/80dc/live/f924dfb0-49ce-11f1-bd52-e755d604ece4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f29/live/375c6e30-4f6d-11f1-b797-599076ff87aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3ccd/live/9b58c0b0-64b1-11f1-8546-8f19e4fe30f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/29c7/live/e0ed31c0-6492-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f925/live/789976c0-3499-11f1-85da-8fef9056c9e2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0330/live/6b802040-52a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1abb/live/814606f0-5e54-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/88da/live/fbe36820-59a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c3c0/live/5420af90-49e6-11f1-9921-0be54b6c608a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e066/live/d74d7be0-559a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fcd2/live/254b5f90-64de-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/496a/live/45b37f60-64ac-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7702/live/116e8440-4ea2-11f1-92a2-156bc6ac560f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3f35/live/cc2ec030-54d1-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0a8e/live/4463d8f0-59ab-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1bf1/live/7dbbff70-58ba-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 2 more
+
+[IFRAMES]
+  https://cm.g.doubleclick.net/partnerpixels?gdpr=0&amp;gpp=DBABLA~BVQqAAAAAgA.QA&amp;gpp_sid=7&amp;url=https%3A%2F%2Fwww.bbc.com%2Fvietnamese%2Farticles%2Fc142mjjj7l6o
+  https://61bab3cfb6d806b341ab3bdeac643d76.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html
+  https://edigitalsurvey.com/l.php?id=INS-vt29-666188954&amp;v=7291&amp;x=1080&amp;y=600&amp;d=24&amp;c=null&amp;ck=1&amp;p=%2Fvietnamese%2Farticles%2Fc142mjjj7l6o&amp;fu=https%3A%2F%2Fwww.bbc.com%2Fvietnamese%2Farticles%2Fc142mjjj7l6o&amp;xdm=edr&amp;xdm_o=https%3A%2F%2Fwww.bbc.com&amp;xdm_c=edr0

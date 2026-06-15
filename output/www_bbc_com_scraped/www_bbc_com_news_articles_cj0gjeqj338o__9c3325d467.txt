@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/news/articles/cj0gjeqj338o
+TITLE      : Interior Design Masters' Sophie Newlands says show "made me more confident"
+SCRAPED    : 2026-06-11T15:17:47
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (358 words, 16 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'Interior Design Masters made me more confident'
+"You naturally lose that confidence as you get older and it's definitely ignited something in me."
+Sophie Newlands, who runs Shag Interior in Cannock, has just finished as the runner-up on the BBC One reality competition series, Interior Design Masters.
+The show features 10 amateur designers who compete for the chance to win a commercial contract.
+Newlands, from Stoke-on-Trent, said the competition had been a "whirlwind" and that she had gained a lot of experience from the process.
+"To put myself out there the way that I did, I've gained so much confidence," she told BBC Radio Stoke.
+"And even just from the way I run my business, talk to my clients - everything has stepped up a level since that experience, so for me it's changed everything.
+"It's not just made me a better designer, it's made me a better business owner."
+Newlands made it all the way through to the final, where she was up against fellow competitor Lia Gold, who were both given the task of redesigning and decorating a holiday cottage inside the grounds of Longleat Safari Park.
+In the moment of finding out she had come second, Newlands said: "It was a real mix - because I genuinely was so thrilled for Lia, we got really close and then had a really good friendship so I genuinely was so proud of her and so happy for her.
+"But at the same time there is that crushing disappointment. But I was also proud of myself."
+But the interior designer, who described her style as "rock & roll maximalist", noticed how the process was impacting her business before it had even aired on TV.
+"From when we finished filming my business really picked up, which is mad because it hadn't even come out yet," she said.
+"Which I think is a direct result of that confidence. I've just been super busy."
+She is now pivoting the style of her business to be more aligned with her personal style, and said she was excited for the future.
+Follow BBC Stoke & Staffordshire on BBC Sounds, Facebook, X and Instagram.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4d2d/live/6d2890b0-64d6-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr67j6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/45c4/live/b6815ad0-6409-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/614e/live/fe532290-64b7-11f1-bedc-d9888df33c20.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d14b/live/0d7ae550-3cae-11f1-8659-276ea07eb2ce.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e3c5/live/4b65eb70-3caf-11f1-9692-3781d6f45a37.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/82a9/live/f3266d30-6009-11f1-88e1-8920f3bb90a6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

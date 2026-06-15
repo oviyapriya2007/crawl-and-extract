@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/videos/cvgz1mv78myo
+TITLE      : Why does DR Congo keep facing disease outbreaks?
+SCRAPED    : 2026-06-11T15:51:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (97 words, 6 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Why does Ebola keep on occurring in DR Congo?
+For years, DR Congo has made headlines for deadly disease outbreaks, from Ebola to mpox and even mysterious illnesses that doctors have struggled to identify.
+Ebola itself was first discovered in what is now DR Congo in 1976, and the country is now facing its 17th outbreak of the virus.
+So why does DR Congo keep facing disease outbreaks?
+Experts say it comes down to a mix of factors linked to the country.
+The BBC's Emery Makumeno in DR Congo explains why it remains especially vulnerable to outbreaks.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bda5/live/b1c7c660-e7b2-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e4ec/live/c39b85b0-384e-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2ebf/live/fd9ee560-49ea-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba61/live/08c7e630-f310-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2c6b/live/c4212690-b0ed-11f0-b2a1-6f537f66f9aa.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c22/live/a5543680-97c0-11f0-858a-a904eacbef23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c84b/live/dfe77650-f2eb-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e06f/live/67365f80-dcea-11f0-aae2-2191c0e48a3b.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d75/live/16d8e430-aab9-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ca92/live/8d8641f0-d425-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ebaf/live/66a69cc0-02b4-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a71/live/d9d3b7d0-2174-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/000c/live/00b3bf80-42e5-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/40b5/live/ddd28080-4944-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/123c/live/d1b29f50-b63d-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dcad/live/db10a680-ab45-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/65e8/live/5319f670-b0f2-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8402/live/70e38a20-f249-11f0-b385-5f48925de19a.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

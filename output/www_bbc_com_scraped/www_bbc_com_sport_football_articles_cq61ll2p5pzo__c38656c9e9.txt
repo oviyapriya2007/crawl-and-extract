@@ -1,0 +1,70 @@
+URL        : https://www.bbc.com/sport/football/articles/cq61ll2p5pzo
+TITLE      : World Cup 2026: England boss Thomas Tuchel says Bukayo Saka's fitness is being carefully managed - BBC Sport
+SCRAPED    : 2026-06-11T15:45:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (800 words, 35 lines)
+MEDIA      : 37 images
+────────────────────────────────────────────────────────────
+
+England taking care of Saka before World Cup - Tuchel
+- Published
+Thomas Tuchel says Bukayo Saka needs to be carefully steered back to full fitness as England head into a World Cup where they must "dare to dream".
+History is against 1966 winners England, head coach Tuchel pointed out.
+But his view is that "a bit of luck", plus sharp focus and self-belief, could make his team serious trophy challengers if they come through the early rounds.
+Having his most important players available may be key, and Saka ranks highly among that contingent.
+The Arsenal winger missed part of the climax to the domestic season because of an Achilles injury, though he did return in time for the club's run-in as they won the Premier League title.
+Tuchel said Saka, who has scored 14 goals in 48 appearances for the Three Lions, still requires careful attention before the tournament - which has raised some concerns given he is a key player.
+"We still have to take a little bit of care for Bukayo [Saka] who had an injury in March and carried it through the club campaign," Tuchel told a news conference.
+"He made himself available at the end of the season and did so brilliantly, but he was managed in between matches. That continues a bit at the moment - we are building him up.
+"We just came from training and everyone was involved including Bukayo."
+Tuchel said he must assess Saka and the rest of his England squad before deciding who starts the final warm-up match against Costa Rica on Wednesday (21:00 BST).
+Having made 11 changes at half-time in Saturday's 1-0 win against New Zealand, Tuchel will give some players a longer run-out to build their fitness before the tournament opener with Croatia on 17 June.
+John Stones is among the players who could benefit from more game time having played a peripheral role at Manchester City last season.
+"Of course [Stones can start]. Everyone can start - everyone is fit and ready and John is one of them," said Tuchel.
+"Before this, we have two more matches to play and hopefully we take the next step. Hopefully we all stay healthy and have the full availability for Croatia.
+"No-one needs a break. Everyone is available which is very good news. No [injury] complaints after the first match.
+"[We've had] one day of recovery and two good training sessions. We are ready to give it a push tomorrow - meaning more than 45 minutes.
+"Players will play 60, maybe 70 minutes. We will make this decision in the afternoon."
+'Challengers, not favourites'
+Tuchel insisted that England are not the favourites to lift the World Cup at the end of July.
+England have reached two European Championship finals in succession and been tipped to go deep into the tournament in North America.
+"If you get to two Euros finals, and reach semi-finals and quarter-finals of the World Cup, then you are there - then you can win it," the 52-year-old German said.
+"Then maybe it just takes a bit of luck or whatever. I strongly believe we are there, but I also believe we are not the favourites because of the history.
+"We see ourselves as competitors and challengers. We want to go all the way but I don't think we are the heavy favourites."
+Tuchel continued: "Maybe it's the wrong comparison, but if you go to Wimbledon and haven't won it for 60 years, you're not the favourites - but you can win it, of course. That's what we want to do.
+"We know what it takes, and it also requires a calm mindset and focus on our steps. If we want to reach the top of the mountain, we need to start the journey step by step. Otherwise, we'll get distracted.
+"I have belief. We all have belief and a dream. But it comes with hard work, responsibility, commitment and discipline - and sometimes disappointment. That's all part of it. But we dare to dream, and that's important."
+Meanwhile, Tuchel has expressed his gratitude to the Football Association (FA) for allowing him to focus on the football despite the growing number of political issues that have engulfed the build-up to the tournament.
+Fifa has confirmed that Somali referee Omar Abdulkadir Artan will not take part in this summer's World Cup after he was denied entry into the USA on Monday.
+There have also been a series of visa issues connected to participants Iran in recent days.
+"I'm grateful to the FA for letting me separate [politics and football] and talk about football and just talk about football because we need to be focused," added Tuchel.
+"We can't be distracted. It's hard enough to be focused without being distracted."
+- Published4 days ago
+- Published1 April
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/d530/live/49ba3640-5524-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/c36f/live/630dabe0-5524-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nrb53k.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/4552/live/7b117000-5524-11f1-b682-cf91850925ea.jpg
+  ... and 17 more

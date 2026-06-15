@@ -1,0 +1,60 @@
+URL        : https://www.bbc.com/portuguese/popular/read
+TITLE      : Mais clicadas - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (216 words, 45 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Mais clicadas
+1
+Com Anitta e Shakira, como serão as três cerimônias de abertura da Copa — e os detalhes dos jogos do maior Mundial da história
+2
+'Prisioneira dentro da própria casa': como casas de britânicos estão sendo tomadas por criminosos e usadas por traficantes
+3
+'Desserviço ao feminismo': criadora da Lei Maria da Penha critica 'perdão' à mãe de Henry Borel
+4
+Copa do Mundo 2026: confira a tabela de jogos, resultados e classificação
+5
+A onda de protestos violentos na Irlanda do Norte após homem estrangeiro ser acusado de ataque com faca
+6
+Diabetes tipo 5: a nova categoria da doença, que divide cientistas e médicos
+7
+O economista que acreditava que trabalharíamos apenas 15h por semana — e por que sua previsão não deu certo
+8
+De Pelé à 'Mão de Deus': a história do Azteca, o único estádio a sediar três Copas do Mundo
+9
+Por que classificar PCC e CV como terroristas pode fortalecer facções, segundo especialista dos EUA
+10
+EUA e Irã trocam ataques pelo 2º dia seguido em meio a frágil cessar-fogo
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.popular.read.page&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[list-datadriven]&amp;x8=[simorgh-nojs]&amp;x9=[Mais%2520clicadas]&amp;x11=[2026-06-11T09%3A16%3A00Z]&amp;x12=[2026-06-11T09%3A31%3A00Z]

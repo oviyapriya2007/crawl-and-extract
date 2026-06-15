@@ -1,0 +1,88 @@
+URL        : https://www.bbc.com/dari/topics/c4g5r3r52zet
+TITLE      : فرهنگ - BBC News دری
+SCRAPED    : 2026-06-11T15:44:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (288 words, 57 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+دری
+مشاهده محتوا
+صفحه فعلی,
+صفحه اول
+ببینید
+بشنوید
+صفحه ها
+صفحه اول
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+صفحه فعلی,
+فرهنگ
+راستیآزمایی
+فرهنگ
+حمام تاریخی یهودیان هرات؛ حکومت طالبان میگوید فروختنی نیست
+۳ جون ۲۰۲۶
+چرا محدودیتهای ادعایی بر شیعیان در افغانستان واکنش برانگیز شده است؟
+۲ جون ۲۰۲۶
+عید در خانه و دور از خانه؛ افغانها درباره تجلیل از عید چه میگویند؟
+۲۷ می ۲۰۲۶
+تجلیل از ۱۰۰ سالگی دیوید اتنبرو؛ ده مستند برتر او که باید دید
+۹ می ۲۰۲۶
+چرا تاریخ اکران فلم جدید سلمان خان درباره «نبرد گالوان» به تعویق افتاده؟
+۱۸ اپریل ۲۰۲۶
+بازگشت به قلم و کاغذ؛ مکاتب سویدن آموزش دیجیتال را کاهش میدهند
+۱۸ اپریل ۲۰۲۶
+از تئاتر و سینما در افغانستان تا قصابی در امریکا؛ مردی که مهاجرت هنرش را از او گرفت
+۳۱ مارچ ۲۰۲۶
+برندگان عکاسی جهانی سونی ۲۰۲۶: از روباه گرفتار در طوفان برف تا آتشفشانشناس پابرهنه
+۱۹ فبروری ۲۰۲۶
+سال اسپ آتش در چین چیست؟ چهار نکتهای که باید بدانید
+۱۷ فبروری ۲۰۲۶
+کارگردان و بازیگر فلم عاشقانه «مردا ره قول اس» رویای اسکار دارد
+۱۴ فبروری ۲۰۲۶
+افتتاح جشنواره فلم برلین با اثری از کارگردان زن افغان؛ «گامی مهم برای سینمای افغانستان»
+۱۳ فبروری ۲۰۲۶
+عمر کوتاه سینما؛ وقتی در کابل پتلون کرایه میکردند که فلم ببینند
+۱۰ فبروری ۲۰۲۶
+تاریخ شگفتانگیز سرمه؛ ماده آرایشی که ملکه مصر باستان از آن استفاده میکرد
+۲۷ جنوری ۲۰۲۶
+امام علی رحمان: مسجد زیاد ساختیم، بس است، نوبت دانش آموختن رسیده است
+۱۹ دسامبر ۲۰۲۵
+سمنک پزی به عنوان میراث فرهنگی تاجیکستان در یونسکو ثبت شد
+۱۲ دسامبر ۲۰۲۵
+از سمرقند تا روم باستان؛ نقشهها چگونه جهان را بازتعریف کردند؟
+۱۶ نوامبر ۲۰۲۵
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed70/live/6ce24a60-0d6a-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/364e/live/35069160-bee0-11f0-9887-cf2146e0a498.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8b1/live/aeb9caa0-5d04-11f1-9dbd-c1cee1747804.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82d9/live/d78d1130-f166-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/07ae/live/85835210-55ba-11f1-b056-a558b41349e8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/61af/live/2254fa90-0826-11f1-9972-d3f265c101c6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/642f/live/5c67ec00-08ea-11f1-9972-d3f265c101c6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7b2/live/2974e800-d723-11f0-a892-01d657345866.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/60a2/live/7bfa1c10-cadc-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc1d/live/64dedeb0-59e0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8fb0/live/59d9de60-01a8-11f1-b6ab-2307e83ecd56.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/223a/live/a3e70f30-2c2f-11f1-b8c9-f5058c0aec9a.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=142&amp;p=dari.topics.c4g5r3r52zet.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac4g5r3r52zet]&amp;x2=[responsive]&amp;x3=[news-dari]&amp;x4=[prs]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%81%D8%B1%D9%87%D9%86%DA%AF]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/206c/live/2a24f9e0-f53a-11f0-83a1-67b25bff093d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f58e/live/626f35e0-3a31-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f2b8/live/95806410-36a1-11f1-b2fb-538d90d10f11.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b42e/live/73080040-dcde-11f0-b67b-690eb873de1b.jpg.webp

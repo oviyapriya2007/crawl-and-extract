@@ -1,0 +1,45 @@
+URL        : https://www.bbc.com/afaanoromoo/live/cj3p1rk7p3rt
+TITLE      : Tarkaanfii waraanaa haaraa Tiraamp Iraan irratti fudhachuu danda'urratti humni waraanaa ibsa kennuufiif - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (357 words, 14 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+Barreeffamni kun qabiyyee [social_media-site]n dhiyaatan qaba. Tarii 'cookies' fi teknolojiiwwan biraa fayyadamuu waan danda'aniif, osoo tokkoonsaa gadi hin buufamiin dura hayyama keessan gaafanna. Osoo hin simatin dura Google YouTubeimaammata cookies fi imaammata mateenyaa dubbisuu barbaadda ta'a. Qabiyyee kana ilaaluuf 'waliigaluun itti fufi' filadhu.
+Hirmaattonni Tehran keessatti argaman kun alaabaa Iraan fi suuraa Hogganaa Olaanaa ammaa fi nama isa dura ture Ali Khameni kan dhuma baatii Gurraandhala keessa haleellaa Ameerikaa fi Israa’el raawwataniin ajjeefamaniin qabachuun hiriira kana gaggeessan.
+Hiriira kana irratti qondaaltonni hedduun kan hirmaatan yoo ta’u, Ministirri Haqaa Iraan Amin Huseen Raahimii dabalatee, Ameerikaa fi Israa’el hojii waraanaa akka dhaabsisanii fi marii keessatti haal-duree biyyi isaanii dhiyeessite akka fudhatan gaafataniiru.
+"Waraanni keenya dandeettii nu tiksuu hin qabu, akkamiin gara manaa galla?" jetti haati ijoollee lamaa BBC'tti dubbatte. Warra ishee dubbiftee kan deebite dubartiin tun magaalaa Baamaakoo seenuu hin dandeenye.
+Ishee fi kuun daandii guddicha magaalaa tana geessu Bamako-Kéniéba jedhamurratti danqamanii jiru. Karaan kun erga cufamee guyyaa tokko guutera.
+Roobii loltoonni garee Jama'at Nusrat al-Islam wal-Muslimin (JNIM) jedhaman "namni tokkollee gara kamittuu deemuun hin heyyamamuuf" jechuun akeekkachiisanii turan
+Bara darbe, gareen hidhattootaa kun daddabarsa boba'aa ugguruun, hanqinaa fi qaalayiinsa gatii boba'aa hordofsiisee ture. Amma magaalaa bahuu fi seenuu akka hin dandeenye karaa cufan.
+US waraana Iraan irratti doolaara bil. 25 baasuu erga ibsitee booda doonii waraanaa Baha Giddugalaa keessaa baasaa jirti
+Ameerikaan doonii waraanaa guddichaa fi meeshaalee waraanaa haleellaa gurguddaa raawwatan walitti qabdee Baha Giddugaleessaa keessaa baasuuf akka jirtu ibsite.
+Aanga'aan US akka miidiyaa BBC waliin hariiroo uumuun hojjetu CBS jedhamutti himetti dooniin guddichi USS Gerald R.Ford jedhamu gara US deebifamuuf jira.
+Dooniin kun dooniiwwan gurguddoo US sadan Baha Giddugaleessaa keessatti waraanarra turan keessaati.
+Seera tumtoonni US maallaqni federaalaa waraana Iraan irratti bahuu hin malle jechuun bulchiinsa Tiraamp kan qeeqan yoo ta'u, Piit Heegseet waliin gaaffiif kan dhiyaatan Ministiira Ittisaatti itti gaafatamaa kutaa maallaqaa kan ta'nJuuls Harist ammoo waraana Iraanirratti hanga ammaa US dolaara biliyeena 25 baasuu ibsan.
+Baasiin kun hedduunsaa dhukaatuwwaniifi meeshaalee bakka buusuuf ykn suphuuf kan oole ta'uus ibsan. Garuummoo hangi baasii dhiyaate kun guutuu akka hin taanefi qoratamee kan dhiyaatu ta'uus akeekan.
+Iraanifi US marii gochuuf waliigaltee dhukaasa dhaaburra gahanis waraanichi garuu guutummaan hin dhumne.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/d5d1353b-79d8-4482-aa97-b67fe4b5d4e0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/f6d8e0a6-f217-4c0f-824d-7d57aa2e6336.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/3255bd7c-1f04-4d5f-a9d6-bd3d3f24aaed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/dc0d0fb0-cf29-4398-85e4-4c7108fb1fd2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/0966315a-6617-419c-9d12-3080b5e126da.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/02c01705-c3f4-44a5-b103-273d9edb46f4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/bf2fbd31-ad6c-4cdc-9d69-18d20945b341.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/433a6b29-07b7-412b-8767-b9e5a837b43a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/f44f54bc-5dfc-4584-bdf0-98265683f450.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/1dbac97c-a8af-4b99-a310-82479883b365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/93b0/live/37e16a70-449d-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/2b1117e7-957b-41ea-916b-c0303d5565ab.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=live_coverage.cj3p1rk7p3rt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acj3p1rk7p3rt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[live-coverage]&amp;x8=[simorgh-nojs]&amp;x9=[Tarkaanfii%2520waraanaa%2520haaraa%2520Tiraamp%2520Iraan%2520irratti%2520fudhachuu%2520danda&#x27;urratti%2520humni%2520waraanaa%2520ibsa%2520kennuufiif]&amp;x11=[2026-04-30T04%3A35%3A00.000Z]&amp;x12=[2026-04-30T17%3A53%3A27.000Z]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/77457e90-7807-4cb0-a142-d32efd3613cc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/dc28ce4e-bf43-4194-8776-474790d4469f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/4698fd80-d492-4675-9289-b7115132027e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/vivo/live/images/2026/4/30/cb4d1b9f-96ea-4cdc-b867-de96c292c549.jpg.webp

@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/arabic/articles/c77yxnr0demo
+TITLE      : كأس العالم 2026: لاعبو المونديال يواجهون تحدي السفر الطويل والمناطق الزمنية المختلفة - BBC News عربي
+SCRAPED    : 2026-06-11T15:33:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (69 words, 5 lines)
+MEDIA      : 8 images
+────────────────────────────────────────────────────────────
+
+لاعبو كأس العالم يواجهون تحدي السفر الطويل والمناطق الزمنية المختلفة
+لاعبو كأس العالم يواجهون تحدي السفر الطويل والمناطق الزمنية المختلفة
+Published
+تقام مباريات كأس العالم لكرة القدم 2026 عبر ثلاث دول وعشرات المدن، ما يعني أن المنتخبات والجماهير سيضطرون إلى السفر لمسافات طويلة والتنقل بين مناطق زمنية مختلفة خلال البطولة.
+يرى مختصون أن اضطراب التوقيت، أو ما يعرف بـ Jet Lag، قد يصبح عاملاً مؤثراً في استعداد اللاعبين وأدائهم.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e46/live/a60b2aa0-64f9-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/193b/live/49288570-64fa-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0cd4/live/a614c130-6280-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f125/live/9a779030-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd43/live/94afdc10-617f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f96/live/2fe897d0-64fa-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.articles.c77yxnr0demo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac77yxnr0demo]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%83%D8%A3%D8%B3%2520%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%25202026%3A%2520%D9%84%D8%A7%D8%B9%D8%A8%D9%88%2520%D8%A7%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84%2520%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86%2520%D8%AA%D8%AD%D8%AF%D9%8A%2520%D8%A7%D9%84%D8%B3%D9%81%D8%B1%2520%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84%2520%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82%2520%D8%A7%D9%84%D8%B2%D9%85%D9%86%D9%8A%D8%A9%2520%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D9%84%D9%81%D8%A9]&amp;x11=[2026-06-08T09%3A41%3A59.877Z]&amp;x12=[2026-06-08T09%3A41%3A59.877Z]&amp;x13=[Mexico~Canada~Fifa~United%2BStates~Health~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[3deb0e53-87ed-4c7d-97c8-d53b5ab50359~4bc7e064-44b5-4f17-870c-8bf927f0c9bd~82660f42-77a5-414f-a7a7-586b1c3b7d79~82857f8e-8134-462a-bb32-b7b14f4eab75~c4794229-7f87-43ce-ac0a-6cfcd6d3cef2~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Mexico~Canada~Fifa~United%2BStates~Health~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

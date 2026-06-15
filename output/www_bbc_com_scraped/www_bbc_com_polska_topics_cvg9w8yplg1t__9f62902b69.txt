@@ -1,0 +1,115 @@
+URL        : https://www.bbc.com/polska/topics/cvg9w8yplg1t
+TITLE      : Świat - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (370 words, 80 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Polish
+Przejdź do treści
+Strona bieżąca,
+Strona główna
+Sekcje
+Strona główna
+Polska
+Wielka Brytania
+Świat
+Zdrowie
+Kultura
+Polska
+Wielka Brytania
+Strona bieżąca,
+Świat
+Zdrowie
+Kultura
+Świat
+Dwunastu policjantów rannych i 16 aresztowań podczas drugiej nocy zamieszek w Irlandii Północnej
+6 minut temu
+Jak Korea Północna wzbogaciła się dzięki Rosji
+2 godziny temu
+Rodzina apeluje o pomoc w znalezieniu polskiego dawcy komórek macierzystych przed kolejną transfuzją
+3 godziny temu
+Zełenski pod presją, by zakończyć spór z Polską o nazwanie jednostki wojskowej na cześć UPA
+10 czerwca 2026
+Rząd Francji pod presją po morderstwie 11-letniej Lyhanny
+10 czerwca 2026
+'Ivanka do domu!': jak plan budowy kurortu powiązany z rodziną Trumpa wywołał protesty w Albanii
+10 czerwca 2026
+Rząd Armenii o proeuropejskim kursie wygrywa wybory mimo presji ze strony Rosji
+9 czerwca 2026
+Hiszpania notuje rekordową liczbę turystów: podróżni omijają Bliski Wschód
+9 czerwca 2026
+Francja: jak „wielkie bankiety" oburzyły skrajną lewicę
+9 czerwca 2026
+Plotki i spekulacje: fani próbują przewidzieć datę ślubu Taylor Swift
+8 czerwca 2026
+Rosyjskie forum gospodarcze w cieniu ataków dronów na Petersburg
+8 czerwca 2026
+Izrael odpowiada nalotami po irańskim ataku rakietowym na północy kraju
+8 czerwca 2026
+Armenia: wybory pod znakiem rosyjskiej presji na prozachodni rząd
+7 czerwca 2026
+Putin: spotkanie z Zełenskim w sprawie zakończenia wojny „nie ma sensu"
+6 czerwca 2026
+Zełenski proponuje Putinowi bezpośrednie rozmowy w otwartym liście
+5 czerwca 2026
+Służby wywiadowcze pięciu państw ostrzegają przed chińskimi ofertami pracy online
+4 czerwca 2026
+Dlaczego Kim Dzong Un nigdy nie wspomina o matce?
+4 czerwca 2026
+USA i Iran kontynuują wymianę ognia. Kuwejt informuje o ataku irańskich dronów na lotnisko
+3 czerwca 2026
+Putin pozostaje nieugięty wobec Ukrainy, ale czy w Rosji zmienia się debata o wojnie?
+3 czerwca 2026
+Zmasowany rosyjski atak na miasta w całej Ukrainie. Zginęło co najmniej 18 osób
+2 czerwca 2026
+Kierowcy ryzykujący życiem na najniebezpieczniejszych trasach Ukrainy
+2 czerwca 2026
+Decyzja Zełenskiego o uhonorowaniu UPA wywołuje krytykę w Polsce
+1 czerwca 2026
+Jak mój brat przeszedł drogę od liberalnego aktora z Hollywood do 'mesjasza' manosfery
+1 czerwca 2026
+Setna rocznica urodzin Marilyn Monroe: dlaczego jej śmierć wciąż owiana jest tajemnicą
+31 maja 2026
+Strona
+1
+z
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Następna
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9df/live/46511960-5f92-11f1-b682-cf91850925ea.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.topics.cvg9w8yplg1t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acvg9w8yplg1t]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%C5%9Awiat]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d5a/live/8a6e3910-61aa-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7499/live/6a7fd000-5f11-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c87/live/4b521ae0-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bbd8/live/0fc580a0-5fe4-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a989/live/17510080-5d99-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/353c/live/d82787d0-6185-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc83/live/77e7c420-64d7-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1555/live/457bb460-5e47-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f5a/live/ef7255b0-6305-11f1-bf6e-993155c552d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5020/live/310dfe20-5037-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e190/live/427889f0-5dac-11f1-8132-9508271dd882.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cdd6/live/a5e633b0-60aa-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2043/live/875c77e0-64ad-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/27c6/live/0abaeac0-655a-11f1-8ee9-c5adb8299401.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a6e/live/d52d0df0-6100-11f1-ae0d-afcc10479766.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/59f4/live/aa950a10-623c-11f1-89a3-d1f559421220.jpg.webp
+  ... and 5 more

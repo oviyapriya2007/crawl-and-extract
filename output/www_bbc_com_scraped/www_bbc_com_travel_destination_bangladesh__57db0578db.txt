@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/travel/destination/bangladesh
+TITLE      : BBC
+SCRAPED    : 2026-06-11T14:50:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (279 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Bangladesh8 days ago10 winning pictures from the World Food Photography Awards 2026From a Soviet-era sanatorium to a floating market in Bangladesh, this year's World Food Photography Awards capture the many ways food shapes daily life around the world.8 days ago9 Oct 2024A rare look at Bangladesh's devoted 'god-makers'Durga Puja, one of the biggest annual Hindu festivals, starts on 9 October and idol-makers across Bangladesh have been working round the clock.9 Oct 202417 Jun 2022The street food with a cult followingCombining two of Bangladesh's greatest loves – rice and spice – jhal muri is a pungent snack prepared with drama by street-side vendors with cult followings.17 Jun 202225 Feb 2022An archipelago of killer catsEach year, approximately 30 people are killed by tigers in the Sundarbans - so why do locals revere rather than fear these killer cats?25 Feb 202225 Feb 2022World's most dangerous waterwaysBangladesh has some of the most dangerous waterways on Earth, but locals still swear by the historic paddlewheel steamers built nearly a century ago.25 Feb 202223 Feb 2021A nation submerged under endless waterIn Bangladesh, natural disasters seem to be the only constant. Living with such unpredictability means that resilience and adaptability have become the nation's default settings.23 Feb 20214 Jul 2013Independence days around the worldWhile the US celebrates with hot dogs and fireworks, freedom festivities can take many forms.4 Jul 201323 Jul 2012Bangladesh’s surfing surpriseCox’s Bazar may not have the surf of Hawaii or the beach culture of Australia, but it is an intriguingly offbeat proposition for the truly adventurous surfer.23 Jul 201223 Feb 2012Bangladesh’s lesser-known charmsFor those who want more than the must-see highlights, off-the-beaten-track ideas include floating rice markets and wild elephant spotting.23 Feb 201212
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p04rg0kv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cdyx3y.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p037lvx9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p097fywz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p00wdszw.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p014hbcn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p01c5rlv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jwb3mm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0npyph6.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

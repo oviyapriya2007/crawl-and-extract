@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/c404v5gr5gkt
+TITLE      : Sociedad - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (558 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Sociedad
+Cómo es vivir en los 5 países más seguros del mundo
+9 junio 2026
+El piloto de Air Canada que voló durante 17 años sin la licencia adecuada
+9 junio 2026
+Cosmeticorexia: cómo las niñas están cayendo en la peligrosa obsesión de tener una piel perfecta
+9 junio 2026
+Comiendo chocolate y masticando hielo: el guía dado por muerto en el Everest relató a la BBC cómo sobrevivió 6 días en la montaña más alta del mundo
+6 junio 2026
+"Pasé de llorar con su hija, a verlo llegar arrastrándose": el emocionante relato del escalador que perdió al guía que sobrevivió durante 6 días en el Everest
+5 junio 2026
+Por qué Marilyn Monroe es quizás el ícono más incomprendido y cómo llegó a significar tanto para mí
+1 junio 2026
+Las incógnitas que aún rodean la muerte de Marilyn Monroe 100 años después de su nacimiento
+31 mayo 2026
+Cómo estar apenas 20 minutos en contacto con la naturaleza puede mejorar tu salud
+31 mayo 2026
+Quiénes fueron los herederos de Marilyn Monroe y cuánto dinero ganaron con los derechos de la imagen de la icónica actriz
+29 mayo 2026
+100 años de Marilyn Monroe: su estrecha relación con México y otros 3 hechos de la vida de la icónica actriz que quizás no conocías
+28 mayo 2026
+Quién es Christopher Olah, el pionero de la IA y cofundador de Anthropic clave en la encíclica de León XIV sobre las amenazas de esa tecnología
+27 mayo 2026
+Kristil fue asesinada por su acosador: ¿podrían haberla salvado las compañías de redes sociales?
+25 mayo 2026
+Cómo es Bután, el remoto reino del Himalaya que ahora se abre al mundo
+24 mayo 2026
+Los "Olímpicos de los esteroides": los controvertidos Juegos en los que los deportistas podrán tomar sustancias dopantes
+22 mayo 2026
+"Dios fue nuestro Cupido": la historia de amor de dos jóvenes que iban a ser monjas y acabaron casándose
+22 mayo 2026
+"Salía de mi casa pensando en que podía encontrarme con una feminista que me iba a atacar": la historia de un joven que escapó de la machosfera
+21 mayo 2026
+Los sorprendentes beneficios que tiene masticar bien los alimentos (además de para tu digestión)
+21 mayo 2026
+"Cuando dos personas estamos escuchando la misma canción, nuestros corazones y nuestra actividad cerebral se sincronizan"
+20 mayo 2026
+"A los 19 años los jóvenes empiezan a desarrollar una especie de rayos X en la mirada que puede ser durísima"
+19 mayo 2026
+Cómo 5 minutos de ejercicio al día pueden mejorar y alargar nuestras vidas
+19 mayo 2026
+Mi madre me tuvo secuestrado durante 6 años, pero ahora estoy listo para volver a verla
+13 mayo 2026
+3 formas entretenidas de retrasar el envejecimiento de nuestro cerebro
+12 mayo 2026
+Anna Jarvis, la mujer que inventó el Día de la Madre y se arrepintió
+10 mayo 2026
+La increíble historia de las dominicanas Cassandra y Julia, quienes descubrieron que eran hermanas luego de trabajar juntas en un bar
+9 mayo 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2747/live/f717f340-5b96-11f1-aabb-c99c4270115d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f15/live/4ab234a0-60c6-11f1-80e9-dd3de3da8ef3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8aec/live/f992d870-52fd-11f1-a419-39ffd2a6cbf1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/55f8/live/6e09edc0-3e7b-11f1-9c42-b7262844482d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c08d/live/501b69c0-5504-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfa1/live/aaf4fca0-a387-11f0-a56f-0b1b78ebdf89.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ccf/live/c778a860-4e11-11f1-bd2e-5b25b00aa23c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/761c/live/422c92b0-552e-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/07eb/live/7e683680-5d03-11f1-9dbd-c1cee1747804.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eeeb/live/cd501a00-640c-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6080/live/fb3642b0-5583-11f1-a1fd-83cea328b179.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a930/live/4b6d05e0-486c-11f1-804a-9d85b054b34f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d738/live/4e7c57f0-5581-11f1-90c6-8f1050a3fec2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09df/live/858de680-4ec1-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8c/live/870cecc0-4ebe-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a67c/live/a95f0c20-5488-11f1-9e5e-41ceb78553de.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c404v5gr5gkt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404v5gr5gkt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Sociedad]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b52c/live/167b5960-56e8-11f1-9a8a-7f19b8da2fdb.jpg.webp
+  ... and 5 more

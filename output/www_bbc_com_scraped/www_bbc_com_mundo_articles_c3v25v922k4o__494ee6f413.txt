@@ -1,0 +1,605 @@
+URL        : https://www.bbc.com/mundo/articles/c3v25v922k4o
+TITLE      : Mundial de fútbol 2026: consulta los resultados, tabla de posiciones y el calendario de partidos de tu selección (con el horario de tu país) - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:16
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (2838 words, 578 lines)
+MEDIA      : 13 images
+────────────────────────────────────────────────────────────
+
+Mundial de fútbol 2026: consulta los resultados, tabla de posiciones y el calendario de partidos de tu selección (con el horario de tu país)
+- Autor, Redacción BBC News Mundo
+- Fecha de publicación
+- Tiempo de lectura: 2 min
+La 23ª edición del Mundial de Fútbol se celebrará por primera vez entre tres países: Estados Unidos, México y Canadá, entre el 11 de junio y el 19 de julio.
+Y lo hará con un número récord de 48 selecciones, convirtiendo el torneo de 2026 en el más grande de la historia.
+En este calendario interactivo podrás revisar las fechas, horarios, resultados, tablas de posiciones de los grupos y las llaves de las fase eliminatoria de los 104 partidos del certamen.
+Copa Mundial FIFA 2026
+Fase eliminatoria
+-
+Fase de 32
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Estadio Los Ángeles)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Monterrey)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+-
+Octavos de final
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+-
+Cuartos de final
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+-
+Semifinales
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+-
+Tercer puesto
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+-
+Final
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Fase de grupos
+- J - Jugados
+- G - Ganados
+- P - Perdidos
+- E - Empatados
+- DG - Diferencia de goles
+- Pts - Puntos
+-
+-
+Grupo A
+Grupo A País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos México 0 0 0 0 0 0 Sudáfrica 0 0 0 0 0 0 Corea del Sur 0 0 0 0 0 0 Chequia 0 0 0 0 0 0 -
+México NaN-NaN Sudáfrica(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Corea del Sur NaN-NaN Chequia(Penaltis)NaN-NaN(Penaltis)(Estadio Guadalajara)
+-
+Chequia NaN-NaN Sudáfrica(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+México NaN-NaN Corea del Sur(Penaltis)NaN-NaN(Penaltis)(Estadio Guadalajara)
+-
+Chequia NaN-NaN México(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Sudáfrica NaN-NaN Corea del Sur(Penaltis)NaN-NaN(Penaltis)(Estadio Monterrey)
+-
+-
+Grupo B
+Grupo B País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Canadá 0 0 0 0 0 0 Bosnia-Herzegovina 0 0 0 0 0 0 Qatar 0 0 0 0 0 0 Suiza 0 0 0 0 0 0 -
+Canadá NaN-NaN Bosnia-Herzegovina(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Qatar NaN-NaN Suiza(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Suiza NaN-NaN Bosnia-Herzegovina(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Canadá NaN-NaN Qatar(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+Bosnia-Herzegovina NaN-NaN Qatar(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Suiza NaN-NaN Canadá(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+-
+-
+-
+Grupo C
+Grupo C País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Brasil 0 0 0 0 0 0 Marruecos 0 0 0 0 0 0 Haití 0 0 0 0 0 0 Escocia 0 0 0 0 0 0 -
+Brasil NaN-NaN Marruecos(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Haití NaN-NaN Escocia(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Escocia NaN-NaN Marruecos(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Brasil NaN-NaN Haití(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Marruecos NaN-NaN Haití(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Escocia NaN-NaN Brasil(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+-
+Grupo D
+Grupo D País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos EE.UU. 0 0 0 0 0 0 Paraguay 0 0 0 0 0 0 Australia 0 0 0 0 0 0 Turquía 0 0 0 0 0 0 -
+EE.UU. NaN-NaN Paraguay(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Australia NaN-NaN Turquía(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+EE.UU. NaN-NaN Australia(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Turquía NaN-NaN Paraguay(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Paraguay NaN-NaN Australia(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Turquía NaN-NaN EE.UU.(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+-
+-
+-
+Grupo E
+Grupo E País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Alemania 0 0 0 0 0 0 Curazao 0 0 0 0 0 0 Costa de Marfil 0 0 0 0 0 0 Ecuador 0 0 0 0 0 0 -
+Alemania NaN-NaN Curazao(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Costa de Marfil NaN-NaN Ecuador(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Alemania NaN-NaN Costa de Marfil(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Ecuador NaN-NaN Curazao(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+Curazao NaN-NaN Costa de Marfil(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Ecuador NaN-NaN Alemania(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+-
+Grupo F
+Grupo F País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Países Bajos 0 0 0 0 0 0 Japón 0 0 0 0 0 0 Suecia 0 0 0 0 0 0 Túnez 0 0 0 0 0 0 -
+Países Bajos NaN-NaN Japón(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Suecia NaN-NaN Túnez(Penaltis)NaN-NaN(Penaltis)(Estadio Monterrey)
+-
+Países Bajos NaN-NaN Suecia(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Túnez NaN-NaN Japón(Penaltis)NaN-NaN(Penaltis)(Estadio Monterrey)
+-
+Japón NaN-NaN Suecia(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Túnez NaN-NaN Países Bajos(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+-
+-
+-
+Grupo G
+Grupo G País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Bélgica 0 0 0 0 0 0 Egipto 0 0 0 0 0 0 Irán 0 0 0 0 0 0 Nueva Zelanda 0 0 0 0 0 0 -
+Bélgica NaN-NaN Egipto(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Irán NaN-NaN Nueva Zelanda(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Bélgica NaN-NaN Irán(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Nueva Zelanda NaN-NaN Egipto(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+Egipto NaN-NaN Irán(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Nueva Zelanda NaN-NaN Bélgica(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+-
+Grupo H
+Grupo H País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos España 0 0 0 0 0 0 Cabo Verde 0 0 0 0 0 0 Arabia Saudita 0 0 0 0 0 0 Uruguay 0 0 0 0 0 0 -
+España NaN-NaN Cabo Verde(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Arabia Saudita NaN-NaN Uruguay(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+España NaN-NaN Arabia Saudita(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Uruguay NaN-NaN Cabo Verde(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+Cabo Verde NaN-NaN Arabia Saudita(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Uruguay NaN-NaN España(Penaltis)NaN-NaN(Penaltis)(Estadio Guadalajara)
+-
+-
+-
+-
+Grupo I
+Grupo I País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Francia 0 0 0 0 0 0 Senegal 0 0 0 0 0 0 Irak 0 0 0 0 0 0 Noruega 0 0 0 0 0 0 -
+Francia NaN-NaN Senegal(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Irak NaN-NaN Noruega(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Francia NaN-NaN Irak(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Noruega NaN-NaN Senegal(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Noruega NaN-NaN Francia(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Senegal NaN-NaN Irak(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+-
+Grupo J
+Grupo J País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Argentina 0 0 0 0 0 0 Argelia 0 0 0 0 0 0 Austria 0 0 0 0 0 0 Jordania 0 0 0 0 0 0 -
+Argentina NaN-NaN Argelia(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+Austria NaN-NaN Jordania(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Argentina NaN-NaN Austria(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Jordania NaN-NaN Argelia(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Argelia NaN-NaN Austria(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+Jordania NaN-NaN Argentina(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+-
+-
+-
+Grupo K
+Grupo K País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Portugal 0 0 0 0 0 0 RD Congo 0 0 0 0 0 0 Uzbekistán 0 0 0 0 0 0 Colombia 0 0 0 0 0 0 -
+Portugal NaN-NaN RD Congo(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Uzbekistán NaN-NaN Colombia(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Portugal NaN-NaN Uzbekistán(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Colombia NaN-NaN RD Congo(Penaltis)NaN-NaN(Penaltis)(Estadio Guadalajara)
+-
+Colombia NaN-NaN Portugal(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+RD Congo NaN-NaN Uzbekistán(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+-
+Grupo L
+Grupo L País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Inglaterra 0 0 0 0 0 0 Croacia 0 0 0 0 0 0 Ghana 0 0 0 0 0 0 Panamá 0 0 0 0 0 0 -
+Inglaterra NaN-NaN Croacia(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Ghana NaN-NaN Panamá(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Inglaterra NaN-NaN Ghana(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Panamá NaN-NaN Croacia(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Croacia NaN-NaN Ghana(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Panamá NaN-NaN Inglaterra(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+-
+La BBC no se hace responsable de ningún cambio en los horarios de los partidos
+Copa Mundial FIFA 2026
+Fase eliminatoria
+-
+Fase de 32
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Monterrey)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+-
+Octavos de final
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+-
+Cuartos de final
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+-
+Semifinales
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+-
+Tercer puesto
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+-
+Final
+-
+Por confirmar NaN-NaN Por confirmar(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Fase de grupos
+- J - Jugados
+- G - Ganados
+- P - Perdidos
+- E - Empatados
+- DG - Diferencia de goles
+- Pts - Puntos
+-
+-
+Grupo A
+Grupo A País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos México 0 0 0 0 0 0 Sudáfrica 0 0 0 0 0 0 Corea del Sur 0 0 0 0 0 0 Chequia 0 0 0 0 0 0 -
+México NaN-NaN Sudáfrica(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Corea del Sur NaN-NaN Chequia(Penaltis)NaN-NaN(Penaltis)(Estadio Guadalajara)
+-
+Chequia NaN-NaN Sudáfrica(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+México NaN-NaN Corea del Sur(Penaltis)NaN-NaN(Penaltis)(Estadio Guadalajara)
+-
+Chequia NaN-NaN México(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Sudáfrica NaN-NaN Corea del Sur(Penaltis)NaN-NaN(Penaltis)(Estadio Monterrey)
+-
+-
+Grupo B
+Grupo B País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Canadá 0 0 0 0 0 0 Bosnia-Herzegovina 0 0 0 0 0 0 Qatar 0 0 0 0 0 0 Suiza 0 0 0 0 0 0 -
+Canadá NaN-NaN Bosnia-Herzegovina(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Qatar NaN-NaN Suiza(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Suiza NaN-NaN Bosnia-Herzegovina(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Canadá NaN-NaN Qatar(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+Bosnia-Herzegovina NaN-NaN Qatar(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Suiza NaN-NaN Canadá(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+-
+-
+-
+Grupo C
+Grupo C País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Brasil 0 0 0 0 0 0 Marruecos 0 0 0 0 0 0 Haití 0 0 0 0 0 0 Escocia 0 0 0 0 0 0 -
+Brasil NaN-NaN Marruecos(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Haití NaN-NaN Escocia(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Escocia NaN-NaN Marruecos(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Brasil NaN-NaN Haití(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Marruecos NaN-NaN Haití(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Escocia NaN-NaN Brasil(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+-
+Grupo D
+Grupo D País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos EE.UU. 0 0 0 0 0 0 Paraguay 0 0 0 0 0 0 Australia 0 0 0 0 0 0 Turquía 0 0 0 0 0 0 -
+EE.UU. NaN-NaN Paraguay(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Australia NaN-NaN Turquía(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+EE.UU. NaN-NaN Australia(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Turquía NaN-NaN Paraguay(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Paraguay NaN-NaN Australia(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Turquía NaN-NaN EE.UU.(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+-
+-
+-
+Grupo E
+Grupo E País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Alemania 0 0 0 0 0 0 Curazao 0 0 0 0 0 0 Costa de Marfil 0 0 0 0 0 0 Ecuador 0 0 0 0 0 0 -
+Alemania NaN-NaN Curazao(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Costa de Marfil NaN-NaN Ecuador(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Alemania NaN-NaN Costa de Marfil(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Ecuador NaN-NaN Curazao(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+Curazao NaN-NaN Costa de Marfil(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Ecuador NaN-NaN Alemania(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+-
+Grupo F
+Grupo F País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Países Bajos 0 0 0 0 0 0 Japón 0 0 0 0 0 0 Suecia 0 0 0 0 0 0 Túnez 0 0 0 0 0 0 -
+Países Bajos NaN-NaN Japón(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Suecia NaN-NaN Túnez(Penaltis)NaN-NaN(Penaltis)(Estadio Monterrey)
+-
+Países Bajos NaN-NaN Suecia(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Túnez NaN-NaN Japón(Penaltis)NaN-NaN(Penaltis)(Estadio Monterrey)
+-
+Japón NaN-NaN Suecia(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Túnez NaN-NaN Países Bajos(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+-
+-
+-
+Grupo G
+Grupo G País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Bélgica 0 0 0 0 0 0 Egipto 0 0 0 0 0 0 Irán 0 0 0 0 0 0 Nueva Zelanda 0 0 0 0 0 0 -
+Bélgica NaN-NaN Egipto(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Irán NaN-NaN Nueva Zelanda(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Bélgica NaN-NaN Irán(Penaltis)NaN-NaN(Penaltis)(Estadio Los Ángeles)
+-
+Nueva Zelanda NaN-NaN Egipto(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+Egipto NaN-NaN Irán(Penaltis)NaN-NaN(Penaltis)(Estadio Seattle)
+-
+Nueva Zelanda NaN-NaN Bélgica(Penaltis)NaN-NaN(Penaltis)(Estadio Vancouver)
+-
+-
+Grupo H
+Grupo H País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos España 0 0 0 0 0 0 Cabo Verde 0 0 0 0 0 0 Arabia Saudita 0 0 0 0 0 0 Uruguay 0 0 0 0 0 0 -
+España NaN-NaN Cabo Verde(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Arabia Saudita NaN-NaN Uruguay(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+España NaN-NaN Arabia Saudita(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+Uruguay NaN-NaN Cabo Verde(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+Cabo Verde NaN-NaN Arabia Saudita(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Uruguay NaN-NaN España(Penaltis)NaN-NaN(Penaltis)(Estadio Guadalajara)
+-
+-
+-
+-
+Grupo I
+Grupo I País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Francia 0 0 0 0 0 0 Senegal 0 0 0 0 0 0 Irak 0 0 0 0 0 0 Noruega 0 0 0 0 0 0 -
+Francia NaN-NaN Senegal(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Irak NaN-NaN Noruega(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Francia NaN-NaN Irak(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Noruega NaN-NaN Senegal(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+Noruega NaN-NaN Francia(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Senegal NaN-NaN Irak(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+-
+Grupo J
+Grupo J País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Argentina 0 0 0 0 0 0 Argelia 0 0 0 0 0 0 Austria 0 0 0 0 0 0 Jordania 0 0 0 0 0 0 -
+Argentina NaN-NaN Argelia(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+Austria NaN-NaN Jordania(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Argentina NaN-NaN Austria(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Jordania NaN-NaN Argelia(Penaltis)NaN-NaN(Penaltis)(Estadio San Francisco)
+-
+Argelia NaN-NaN Austria(Penaltis)NaN-NaN(Penaltis)(Estadio Kansas City)
+-
+Jordania NaN-NaN Argentina(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+-
+-
+-
+Grupo K
+Grupo K País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Portugal 0 0 0 0 0 0 RD Congo 0 0 0 0 0 0 Uzbekistán 0 0 0 0 0 0 Colombia 0 0 0 0 0 0 -
+Portugal NaN-NaN RD Congo(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Uzbekistán NaN-NaN Colombia(Penaltis)NaN-NaN(Penaltis)(Estadio Azteca CDMX)
+-
+Portugal NaN-NaN Uzbekistán(Penaltis)NaN-NaN(Penaltis)(Estadio Houston)
+-
+Colombia NaN-NaN RD Congo(Penaltis)NaN-NaN(Penaltis)(Estadio Guadalajara)
+-
+Colombia NaN-NaN Portugal(Penaltis)NaN-NaN(Penaltis)(Estadio Miami)
+-
+RD Congo NaN-NaN Uzbekistán(Penaltis)NaN-NaN(Penaltis)(Estadio Atlanta)
+-
+-
+Grupo L
+Grupo L País J Jugados G Ganados P Perdidos E Empatados DG Diferencia de goles Pts Puntos Inglaterra 0 0 0 0 0 0 Croacia 0 0 0 0 0 0 Ghana 0 0 0 0 0 0 Panamá 0 0 0 0 0 0 -
+Inglaterra NaN-NaN Croacia(Penaltis)NaN-NaN(Penaltis)(Estadio Dallas)
+-
+Ghana NaN-NaN Panamá(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Inglaterra NaN-NaN Ghana(Penaltis)NaN-NaN(Penaltis)(Estadio Boston)
+-
+Panamá NaN-NaN Croacia(Penaltis)NaN-NaN(Penaltis)(Estadio Toronto)
+-
+Croacia NaN-NaN Ghana(Penaltis)NaN-NaN(Penaltis)(Estadio Filadelfia)
+-
+Panamá NaN-NaN Inglaterra(Penaltis)NaN-NaN(Penaltis)(Estadio Nueva York/Nueva Jersey)
+-
+-
+La BBC no se hace responsable de ningún cambio en los horarios de los partidos
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.c3v25v922k4o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac3v25v922k4o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Mundial%2520de%2520f%C3%BAtbol%25202026%3A%2520consulta%2520los%2520resultados%2C%2520tabla%2520de%2520posiciones%2520y%2520el%2520calendario%2520de%2520partidos%2520de%2520tu%2520selecci%C3%B3n%2520(con%2520el%2520horario%2520de%2520tu%2520pa%C3%ADs)]&amp;x11=[2026-05-18T10%3A28%3A50.448Z]&amp;x12=[2026-06-09T10%3A50%3A55.285Z]&amp;x13=[Mexico~Sport~Canada~Culture~United%2BStates~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[3deb0e53-87ed-4c7d-97c8-d53b5ab50359~4063f80f-cccc-44c8-9449-5ca44e4c8592~4bc7e064-44b5-4f17-870c-8bf927f0c9bd~6a73afa3-ea6b-45c1-80bb-49060b99f864~82857f8e-8134-462a-bb32-b7b14f4eab75~ba6e1118-f874-054e-b159-b797c16e9250~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Mexico~Sport~Canada~Culture~United%2BStates~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4a97/live/7a0a35f0-2ed4-11f1-ade2-21c4f89d0ea3.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fed1/live/6401a5e0-4d2e-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4836/live/56e86bf0-4d24-11f1-894d-1b54d8c2d924.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fe89/live/ddafb630-64e3-11f1-a518-0d9b8b5d7f8d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1840/live/09c0cff0-4a56-11f1-b278-4dfa9ef2c19e.jpg.webp

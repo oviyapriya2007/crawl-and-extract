@@ -1,0 +1,186 @@
+URL        : https://www.bbc.com/zhongwen/topics/cgvl47l38e1t/simp
+TITLE      : 影片 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (207 words, 151 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+目前页面,
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+目前页面,
+视频
+影片
+5:38
+视频,
+球员大脑揭秘：“心流状态”现代足球的致胜关键？
+, 节目全长 5,38
+4 小时前
+5:11
+视频,
+韩国选举“缺票”抗议延烧 票站职员重组事发经过
+, 节目全长 5,11
+2026年6月8日
+4:08
+视频,
+情谊还是筹码？习近平出访朝鲜，能否在俄朝关系中重夺主导地位？
+, 节目全长 4,08
+2026年6月8日
+3:32
+视频,
+气候变迁加剧厄尔尼诺现象 2027或成“最炎热的一年”
+, 节目全长 3,32
+2026年6月3日
+4:45
+视频,
+郑丽文展开访美行程：聚焦向美方释疑与2028总统大选布局
+, 节目全长 4,45
+2026年6月3日
+8:08
+视频,
+打造工程师之国？中国取消“无用”的大学学科
+, 节目全长 8,08
+2026年6月2日
+7:18
+视频,
+突破防火长城：中国、伊朗、缅甸、委内瑞拉民间如何抵抗网络封锁？
+, 节目全长 7,18
+2026年5月26日
+3:17
+视频,
+中国山西矿难至少82死 十七年来最致命事故
+, 节目全长 3,17
+2026年5月25日
+6:32
+视频,
+伊波拉、新冠至汉他病毒：为何动物传染人类引发越来越多疫情？
+, 节目全长 6,32
+2026年5月22日
+5:59
+视频,
+特朗普称不乐见“台独”，台湾民众怎么看？
+, 节目全长 5,59
+2026年5月21日
+3:59:21
+视频,
+直播回放：普京“旋风式”访华会晤习近平
+, 节目全长 3,59,21
+2026年5月20日
+4:18
+视频,
+普京晤习近平：美俄元首“前后脚访华”隐含的外交讯号
+, 节目全长 4,18
+2026年5月20日
+12:19
+视频,
+文革发动60周年：那十年，中国经历了什么？
+, 节目全长 12,19
+2026年5月19日
+8:21
+视频,
+专访台湾作家杨双子：从美食探寻台湾殖民历史
+, 节目全长 8,21
+2026年5月17日
+1:20:14
+视频,
+直播回放：特习会、参观天坛与中南海茶叙——二次特朗普访华行程全纪录
+, 节目全长 1,20,14
+2026年5月15日
+5:58
+视频,
+特朗普访华：中美元首会谈逾2小时 结束后同游天坛
+, 节目全长 5,58
+2026年5月14日
+5:03
+视频,
+特朗普访华与“特习会”：站在重庆前瞻中美元首会晤
+, 节目全长 5,03
+2026年5月13日
+5:27
+视频,
+“特习会”引发台湾“菜单焦虑” 美国会否改口“反对台独”？
+, 节目全长 5,27
+2026年5月12日
+7:55
+视频,
+特朗普访华焦点分析：美中希望从“习特会”赢得什么？
+, 节目全长 7,55
+2026年5月12日
+3:51
+视频,
+特朗普二次访华：商贸代表团能带来多大经济成果？
+, 节目全长 3,51
+2026年5月12日
+7:34
+视频,
+前线的机器人：令人不安的战争未来
+, 节目全长 7,34
+2026年5月8日
+14:44
+视频,
+“AI妄想”：为何他们深信自己“被追杀”甚至袭击枕边人？
+, 节目全长 14,44
+2026年5月6日
+2:36
+视频,
+赖清德访问史瓦帝尼：两岸角力下的外交动向
+, 节目全长 2,36
+2026年5月4日
+6:57
+视频,
+中国人在台湾讲脱口秀 “粉红中配”走进台湾喜剧圈
+, 节目全长 6,57
+2026年5月4日
+Page
+1
+的
+40
+1
+2
+3
+4
+5
+6
+7
+40
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac60/live/1edf23a0-64be-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce52/live/ea48c460-546a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f04/live/c0897b00-581c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c44b/live/b628a750-55c2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bdee/live/8d3cbad0-4e00-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc98/live/91c77b60-4eb6-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7289/live/0feae540-4390-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/93cb/live/2dacec40-504c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f36/live/a318b2f0-5350-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/721f/live/9bcb41a0-633d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc32/live/0f6c7fd0-5da2-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea8c/live/e0325f90-4dd0-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b53e/live/f045b690-54f4-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/faa7/live/72a8d270-5441-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/741d/live/de8091f0-4a90-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4c7/live/01ba06c0-58f0-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c546/live/7ab5c330-5f2f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9d1/live/8f6dc980-6326-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0621/live/c90e18b0-4ae0-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c24/live/debe2790-4dfb-11f1-bd52-e755d604ece4.jpg.webp
+  ... and 5 more

@@ -1,0 +1,61 @@
+URL        : https://www.bbc.com/mundo/articles/c04yllxd2z5o
+TITLE      : El piloto de Air Canada que voló durante 17 años sin la licencia adecuada - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (597 words, 29 lines)
+MEDIA      : 18 images
+────────────────────────────────────────────────────────────
+
+El piloto de Air Canada que voló durante 17 años sin la licencia adecuada
+- Autor, Nadine Yousif
+- Título del autor, Reportera senior, BBC News Canadá
+- Fecha de publicación
+- Tiempo de lectura: 3 min
+Según las autoridades, un expiloto de Air Canada está acusado de haber transportado a miles de pasajeros en vuelos comerciales sin la licencia adecuada durante 17 años.
+La policía informó que se descubrió que el piloto, Geoffrey Wall —un hombre de 59 años oriundo de Ontario—, había estado volando con credenciales falsificadas desde que fue ascendido a capitán en 2009.
+Ahora enfrenta varios cargos relacionados con fraude.
+Air Canada declaró que el piloto fue apartado de sus funciones de inmediato tras descubrirse los documentos falsos el año pasado.
+"La compañía notificó voluntariamente el asunto a Transport Canada", señaló la aerolínea.
+La aerolínea afirmó que la seguridad de los pasajeros nunca estuvo en riesgo, destacando que todos los pilotos se someten a una capacitación de competencias cada seis meses.
+Falsificación de documentos
+El subjefe Nick Milinovich, de la Policía Regional de Peel, informó que Wall pilotó para Air Canada durante 27 años, habiendo iniciado su carrera en 1998.
+Según la policía, el piloto habría estado falsificando sus credenciales desde 2009, momento en el que ascendió al puesto de piloto al mando, o capitán.
+Para desempeñar esa función, se les exige a los pilotos tener una licencia de piloto de transporte de línea aérea (ATPL), la cual se obtiene, en parte, aprobando una serie de exámenes escritos.
+"Es algo muy parecido a un médico autorizado para ejercer la medicina familiar que realizara cirugías cerebrales en su consultorio", señaló Milinovich.
+La policía indicó que, durante los últimos 17 años, Wall voló diferentes modelos de aviones Boeing y realizó un total de 900 vuelos nacionales e internacionales, recibiendo un salario millonario; todo, presuntamente, sin contar con las credenciales necesarias.
+Descubierto
+Las autoridades informaron que el presunto fraude se descubrió el año pasado durante una evaluación rutinaria, al detectarse irregularidades en la documentación de la licencia del piloto acusado; esto dio lugar a una investigación por parte de Transport Canada, el organismo federal de transporte del país.
+Luego, la Policía Regional de Peel —cuerpo policial que opera en el área de Toronto— inició una investigación penal contra Wall que incluyó una orden de registro y el análisis de la licencia, la cual, según la policía, resultó ser falsa.
+El 1 de junio, Wall fue acusado formalmente de siete delitos, entre ellos fraude, falsificación de documentos y posesión de una marca falsificada.
+Air Canada declaró que el piloto contaba con la formación completa y una licencia de piloto comercial válida, pero carecía de la licencia ATPL requerida para operar como capitán según la normativa canadiense.
+En su comunicado, la aerolínea añadió que "se toma este asunto con la máxima seriedad" y afirmó haber completado una auditoría de sus pilotos sin hallar otros casos de incumplimiento.
+Al preguntársele por qué el presunto fraude de Wall pasó inadvertido durante años, Milinovich señaló que los infractores pueden llegar a ser "muy hábiles" en el arte del "engaño y la artimaña".
+"No es raro que el fraude persista durante años", afirmó. "Al final, las consecuencias te alcanzan, y es entonces cuando nosotros intervenimos".
+Está previsto que Wall comparezca ante el tribunal el 29 de junio.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.c04yllxd2z5o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac04yllxd2z5o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[El%2520piloto%2520de%2520Air%2520Canada%2520que%2520vol%C3%B3%2520durante%252017%2520a%C3%B1os%2520sin%2520la%2520licencia%2520adecuada]&amp;x11=[2026-06-09T22%3A33%3A09.571Z]&amp;x12=[2026-06-09T22%3A33%3A09.571Z]&amp;x13=[Life~Canada~Culture~Air%2Btravel]&amp;x14=[0239ab33-1cfc-4f5d-babb-a8159711af3e~4bc7e064-44b5-4f17-870c-8bf927f0c9bd~6a73afa3-ea6b-45c1-80bb-49060b99f864~8ce9d18a-8023-49bb-b29a-263376b81198]&amp;x17=[Life~Canada~Culture~Air%2Btravel]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c282/live/702ad370-6442-11f1-b1db-af71d47507d6.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a673/live/76e8a2e0-6443-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c688/live/dd89def0-6444-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0456/live/9f64c560-37f6-11f1-a445-59df4d41808f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8f0b/live/75b71d60-5aa3-11f1-85f8-45bcbbbef007.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp

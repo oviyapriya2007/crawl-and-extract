@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/audio/play/p0nr7qsv
+TITLE      : BBC Audio | Jill Scott’s Coffee Club | Lionesses bound for play-offs as WSL braces for summer transfer shake up!
+SCRAPED    : 2026-06-11T15:28:46
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (359 words, 20 lines)
+MEDIA      : 1 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+BBC Women's Football Weekly
+Jill Scott’s Coffee Club
+Lionesses bound for play-offs as WSL braces for summer transfer shake up!
+10 June 2026
+48 minutes
+Available for over a year
+Ellen White, Jen Beattie and Ben Haines are together for the final time this season to react to the June international break which saw England miss out on automatic qualification for the 2027 Women's World Cup. Ellen and Jen reflect on that one crucial defeat to world champions Spain in Mallorca, which ultimately cost the Lionesses top spot in League A3, and evaluate the new European qualifying process with only four direct qualification spots at the end of the league phase.
+Scotland finished top of group B4 after back-to-back wins against Israel. Jen praises captain Caroline Weir for her performances in both games, plus we hear from Claire Emslie who has spoken to BBC Radio Scotland after being back with the national team for the first time since giving birth to her son Jamie in December.
+And with the curtain falling on the 2025/26 season, the summer transfer window is only just getting started. The team look ahead to what is set to be an unprecedented summer transfer window and the names that could shake up the WSL.
+TIMECODES
+00:06 - Ellen, Jen and Ben are together for the last time this season!
+03:30 - Reaction to England’s 4-0 defeat in Spain, which cost them automatic qualification
+12:20 - Georgia Stanway and Beth Mead post-match interviews after their 3-0 win against Ukraine.
+14:45 - Ellen and Jen evaluate the league stage of the Women's European qualifiers with only four direct qualification spots.
+22:25 - Scotland finish top of their group after two wins over Israel.
+24:30 - Just the seven goals for captain Caroline Weir during this international break!
+29:15 - Claire Emslie chats to BBC Scotland’s Brian McLauchlin after being back in a Scotland jersey for the first time since giving birth.
+34:20 - Erin Cuthbert has returned to Chelsea for "a short period of rehabilitation”.
+36:50 - A round of up Wales, Northern Ireland and Ireland’s progress.
+39:45 - WSL transfer chat including Katie McCabe to Chelsea.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lz125l.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

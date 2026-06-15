@@ -1,0 +1,112 @@
+URL        : https://www.bbc.com/vietnamese/topics/c5qvpvnyxn7t
+TITLE      : Anh quốc - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (562 words, 77 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Anh quốc
+Phụ nữ bị dụ dỗ sử dụng dịch vụ hiến tinh trùng bất hợp pháp trên mạng xã hội
+9 tháng 6 năm 2026
+Tình báo Anh: Gần nửa triệu lính Nga chết trong chiến tranh Ukraine
+29 tháng 5 năm 2026
+Ông trùm chuyển người lậu bị bắt sau khi BBC vạch trần danh tính
+20 tháng 5 năm 2026
+Hơn 200.000 người vượt biển sang Anh từ 2018: có bao nhiêu người Việt Nam?
+10 tháng 5 năm 2026
+Nhân viên nhập cư Anh bị kết tội làm việc cho tình báo Trung Quốc
+8 tháng 5 năm 2026
+Cô gái Anh tử vong trong vụ tai nạn xe máy ở Hà Giang, hiến tạng cứu 5 người Việt
+9 tháng 4 năm 2026
+Anh bắt ba thành viên băng nhóm chuyển lậu người Việt bằng thuyền nhỏ
+1 tháng 4 năm 2026
+'Giá dầu lên 150 USD/thùng sẽ gây ra suy thoái kinh tế toàn cầu'
+25 tháng 3 năm 2026
+Ông Andrew được thả, vẫn bị điều tra về nghi ngờ có sai phạm trong thi hành công vụ
+20 tháng 2 năm 2026
+Andrew Mountbatten-Windsor bị bắt giữ
+19 tháng 2 năm 2026
+Những hòn đảo bí ẩn trong cuộc tranh cãi Mỹ – Anh
+15 tháng 2 năm 2026
+'Chồng tôi ăn cắp 600.000 bảng cho mại dâm và đồ cổ' – tác dụng phụ của thuốc làm các gia đình tan nát
+14 tháng 2 năm 2026
+Thêm một nạn nhân vụ Epstein nói bị đưa đến Anh để quan hệ tình dục với ông Andrew
+1 tháng 2 năm 2026
+Những câu hỏi hóc búa dành cho NATO và EU khi Trump đe dọa Greenland
+8 tháng 1 năm 2026
+Đàn ông Việt làm nail ở Anh - thách thức định kiến?
+25 tháng 11 năm 2025
+'Cảnh sát ép cung tôi nhận tội giết người' - người đàn ông bị oan suốt 38 năm kể
+20 tháng 11 năm 2025
+BBC xin lỗi ông Trump nhưng từ chối bồi thường
+14 tháng 11 năm 2025
+Trốn từ Trung Quốc sang Anh: Nữ hoàng tiền mã hóa bị kết án tù vì 6,5 tỷ USD Bitcoin
+12 tháng 11 năm 2025
+Tổng giám đốc và giám đốc bộ phận tin tức của BBC từ chức vì vụ biên tập phim tài liệu về ông Trump
+10 tháng 11 năm 2025
+BBC phát hiện mạng lưới việc làm cho người di cư bất hợp pháp tại các siêu thị mini ở Anh
+6 tháng 11 năm 2025
+Thủ tướng Anh nêu trường hợp nhà báo BBC không thể rời Việt Nam với Tổng Bí thư Tô Lâm
+31 tháng 10 năm 2025
+Ông Tô Lâm đến Anh: chỉ dấu thân phương Tây hay điều gì khác?
+31 tháng 10 năm 2025
+Nâng cấp Đối tác Chiến lược Toàn diện Việt-Anh có gì đáng chú ý?
+30 tháng 10 năm 2025
+Việt Nam và Anh sẽ nâng cấp lên quan hệ đối tác chiến lược toàn diện khi ông Tô Lâm thăm London
+23 tháng 10 năm 2025
+Page
+1
+của
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/edc8/live/695ac3c0-0d8a-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f1f/live/983a71a0-eb0b-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81fa/live/d36cbe30-ba29-11f0-aa13-0b0479f6f42a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8dcc/live/361d3040-c46c-11f0-a55b-1113c6c4401b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/589b/live/442684e0-0835-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3630/live/354dd650-fed8-11f0-bde6-39dbeae3fac9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5dc7/live/83a0e700-b6c8-11f0-b2ff-0bc3bc6452d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca8f/live/77c37920-b8c6-11f0-b2a1-6f537f66f9aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/60f1/live/3a0137c0-6029-11f1-95b8-61705f259545.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6873/live/647aa070-b612-11f0-abfa-f17665fb2555.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4e9/live/b17e6d40-2c4e-11f1-b979-37139b7cb8c6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/535a/live/63a05d40-c0ab-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a337/live/08099510-59e3-11f1-ad45-03463f64a221.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3090/live/25c26890-09be-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb77/live/7cc0fc40-5399-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d347/live/ca959e50-b31a-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9a8/live/de3efd80-afef-11f0-aa13-0b0479f6f42a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9c1/live/321b5880-4a2e-11f1-91d3-69962f9a0625.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/997e/live/52dceb60-3331-11f1-8873-2d60fc58e0b0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9dda/live/59fa27b0-0dc9-11f1-96d8-dbf82d6fb674.jpg.webp
+  ... and 5 more

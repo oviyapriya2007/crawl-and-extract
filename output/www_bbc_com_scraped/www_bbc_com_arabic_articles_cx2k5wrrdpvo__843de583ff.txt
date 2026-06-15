@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/arabic/articles/cx2k5wrrdpvo
+TITLE      : مباراة كرة قدم أشعلت حرباً بين دولتين - BBC News عربي
+SCRAPED    : 2026-06-11T15:33:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (171 words, 7 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+مباراة كرة قدم أشعلت حرباً بين دولتين
+في عام 1969 خاضت السلفادور وهندوراس حرباً استغرقت أربعة أيام وراح ضحيتها آلاف الأرواح، ولا يزال كثيرون يتذكرون هذا النزاع باسم "حرب الكرة".
+ففي ذلك العام، وتحديداً في 27 يونيو/حزيران، كانت النتيجة التعادل بهدفين لكل منهما في ملعب أزتيكا في مكسيكو سيتي. وكانت هذه المباراة الثالثة بين الفريقين في غضون أسابيع بغية التأهل إلى كأس العالم عام 1970 في المكسيك في منافسة لم يكن لها مثيل. (اقتراح لتخفيف الجملة: في منافسة تعد واحدة من أقوى وأميز المنافسات).
+كانت هندوراس قد فازت في المباراة الأولى في تيغوسيغالبا بهدف دون رد، ولكن السلفادور فازت في المباراة الثانية، في سان سلفادور، بثلاثة أهداف دون رد.
+وشهدت المباراتان أحداث عنف. وبينما كانت المباراة الثالثة والحاسمة تدخل الدقيقة11 من الوقت الإضافي، تقدم لاعب السلفادور الشهير آنذاك موريشيو "بيبو" رودريغيز إلى منطقة جزاء هندوراس، واستقبل كرة برأسه ليحولها إلى داخل شباك الحارس جيمي فاريلا.
+انتهت المباراة بفوز السلفادور بثلاثة أهداف مقابل هدفين؛ تعانق اللاعبون وتصافحوا وغادروا الملعب. لكن في غضون ثلاثة أسابيع، اندلعت الحرب بين البلدين.
+فما الذي حدث حينها؟
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/862b/live/d549a1d0-631d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/193b/live/49288570-64fa-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e46/live/a60b2aa0-64f9-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f125/live/9a779030-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.articles.cx2k5wrrdpvo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acx2k5wrrdpvo]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%2520%D9%83%D8%B1%D8%A9%2520%D9%82%D8%AF%D9%85%2520%D8%A3%D8%B4%D8%B9%D9%84%D8%AA%2520%D8%AD%D8%B1%D8%A8%D8%A7%D9%8B%2520%D8%A8%D9%8A%D9%86%2520%D8%AF%D9%88%D9%84%D8%AA%D9%8A%D9%86]&amp;x11=[2026-06-09T11%3A33%3A14.237Z]&amp;x12=[2026-06-09T11%3A33%3A14.237Z]&amp;x13=[Mexico~Sport~Fifa~El%2BSalvador~Football~Honduras~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[3deb0e53-87ed-4c7d-97c8-d53b5ab50359~4063f80f-cccc-44c8-9449-5ca44e4c8592~82660f42-77a5-414f-a7a7-586b1c3b7d79~9ae90198-2002-4e7a-9549-cb1e7748273a~ba6e1118-f874-054e-b159-b797c16e9250~c04da848-5147-444d-b61d-ea676480f589~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Mexico~Sport~Fifa~El%2BSalvador~Football~Honduras~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd43/live/94afdc10-617f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e7cb/live/8b0f1560-6349-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f96/live/2fe897d0-64fa-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

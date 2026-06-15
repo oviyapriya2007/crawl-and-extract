@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/news/northern_ireland/northern_ireland_politics
+TITLE      : Northern Ireland Politics | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:29:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (346 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NewsN. IrelandN. Ireland PoliticsNew employment law plans are 'half-baked' - Little-PengellyThe deputy first minister says the bill has "no support among the business community".3 days agoNorthern Ireland PoliticsCivil servants who used electric vehicle chargers should repay, says SpeakerA new EV system will be introduced at Stormont with payments being required for all future charging.3 days agoNorthern Ireland Politics'I can hear every word you're saying' - woman invited to reflect on abusive language towards MLAFidelma Fearon from Minority Ethnic Support Armagh could be heard using offensive language in comments describing TUV MLA Timothy Gaston.8 days agoNorthern Ireland PoliticsParties to arrange reimbursement over free electric vehicle charging at StormontMLAs who drive electric cars are able to receive free charging at Stormont despite already being paid travel expenses, a situation critics described as "ludicrous".7 days agoNorthern Ireland PoliticsMP 'stood with the community' says DUP leader after Lockhart comes under fireOrganisers said a counter-protest in Scarva, County Down, was "racist, xenophobic, sectarian".3 days agoNorthern IrelandFeuding within Ulster Unionists 'would make an Eastenders' scriptwriter blush'In the long, inglorious history of political self-destruction the Ulster Unionist Party record takes some beating.5 days agoNorthern Ireland PoliticsUse of electric vehicle chargers suspended at StormontSix EV charging points had been installed behind Parliament Buildings for assembly members and staff.6 days agoNorthern IrelandFree electric car charging for MLAs despite travel payElectric vehicle charging points have been installed behind Parliament Buildings for assembly members and staff.Questions for Ulster Unionists over NI minimum criminal age moveA petition of concern would need at least four UUP signatures in order to pass, as backing from 25 DUP MLAs and one TUV MLA would not meet the threshold.Burrows 'completely rejects' Beattie's attack on party Burrows was speaking for the first time since Doug Beattie quit the party and launched a scathing attack.New mayors installed across Northern IrelandMost councils in Northern Ireland have elected new civic leaders to serve as first citizens for the coming year.I regret persuading 'vindictive' Burrows to join party, says BeattieDoug Beattie was speaking after he quit the Ulster Unionist Party, which he used to lead, on Sunday.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8143/live/09237c40-6104-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b77b/live/63918ee0-633b-11f1-81a3-11c500fa26e7.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/083b/live/833b3ee0-6344-11f1-81a3-11c500fa26e7.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/76c7/live/5a6a1180-5d9f-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3e6b/live/d0993200-5d9f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/49a3/live/6f99e110-5cce-11f1-a819-272152087c36.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/193d/live/e5650360-5df1-11f1-9565-ef0970da1cfe.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/27fe/live/75cadd40-5ea5-11f1-9c69-5be5e9be5821.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/62d3/live/dc0880b0-60c3-11f1-ba0c-494087e54831.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/054a/live/1176b630-631d-11f1-bb1c-fb31ab5e71d7.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

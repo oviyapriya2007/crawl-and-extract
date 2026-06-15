@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/videos/cwygeypnevxo
+TITLE      : The Christian-Muslim Nigerian couple who are fasting for Lent and Ramadan at the same time
+SCRAPED    : 2026-06-11T15:48:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (98 words, 6 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+One house, two faiths, one fasting season
+Olanrewaju Williams is a Christian and his wife, Kaosara, is a Muslim and this year they are both fasting.
+For the first time since 1993, the Muslim holy month of Ramadan and the Christian season of Lent are taking place at the same time. Both periods involve fasting, prayer and reflection.
+We spoke to the couple in Nigeria, where Christians and Muslims make up nearly equal parts of the population, about what observing these sacred periods together means for their family.
+Produced and edited by Kathy Harcombe
+Filmed by Emmanuel James
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0eb0/live/a6317ba0-1eb5-11f0-80b3-83959215671c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bda5/live/b1c7c660-e7b2-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b4bd/live/1583f460-2c3a-11f0-8f57-b7237f6a66e6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7eae/live/7f7a3c00-1f4f-11f0-b265-abe347419ae3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e4ec/live/c39b85b0-384e-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2ebf/live/fd9ee560-49ea-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba61/live/08c7e630-f310-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a72f/live/2a5b5340-d137-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c84b/live/dfe77650-f2eb-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ca92/live/8d8641f0-d425-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ebaf/live/66a69cc0-02b4-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0d0b/live/dbaa9b60-2c37-11f0-8ff1-59f5dcf8e9f5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a71/live/d9d3b7d0-2174-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ede1/live/4f58c5e0-2c02-11f0-8ff1-59f5dcf8e9f5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/83f9/live/497bf8d0-5434-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/000c/live/00b3bf80-42e5-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4af8/live/9808dbf0-b97e-11ef-aff0-072ce821b6ab.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e7c6/live/10d9a410-ca18-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3982/live/6bb3a1c0-116c-11f0-ac9f-c37d6fd89579.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

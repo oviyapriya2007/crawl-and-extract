@@ -1,0 +1,47 @@
+URL        : https://www.bbc.com/yoruba/articles/c893j348z1no
+TITLE      : Ìfẹ̀hónúhàn bẹ́ sílẹ̀ ní France lẹ́yìn tí PSG gba ife ẹ̀yẹ Champions League, èèyàn 219 farapa - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (247 words, 12 lines)
+MEDIA      : 30 images
+────────────────────────────────────────────────────────────
+
+Ìfẹ̀hónúhàn bẹ́ sílẹ̀ ní France lẹ́yìn tí PSG gba ife ẹ̀yẹ Champions League, èèyàn 219 farapa
+Apapọ eeyan 219 lo ti farapa bayii lẹyin ifẹhonuhna to bẹ silẹ ni France lẹyin ti ẹgbẹ agbabọọlu Paris Saint-Germain (PSG) gba ife ẹyẹ Champions League ti Arsenal si lulẹ lalẹ ana.
+A gbọ pe eeyan mẹjọ lo wa ni ẹsẹ kan aye ẹsẹ kan ọrun gẹgẹ bii ọrọ minisita fun ọrọ abẹle, Laurent Nuñez.
+Ẹgbẹgbẹrun ọlọpaa lo jade lati lọ pana rogbodiyan naa, eyii to di irinkerindo oju popo lọwọ.
+Marunlelaadọta lo farapa ninu awọn ọlọpaa ọhun.
+Nuñez sọ pe eeyan 780 lawọn ti fi ṣikun ọlọpaa mu bayii lori rogbodiyan naa ti 450 eeyan si ti wa ninu atimọle.
+Awọn alaṣẹ sọ pe wọn ri oku eeyan kan loju ọna ring road niluu Paris, eyii ti awọn oluwọde gbiyanju lati di lorumọju.
+Ṣaaju ni ẹgbẹrun mẹfa eeyan ti kọkọ korajọ lati ṣe iwọde ajọyọ fun PSG ni gbagede ti Eiffel Tower wa.
+Minisita fun ọrọ abẹle naa sọ pe awọn agbofinro ko ni faye idarudapọ kankan nilẹ naa.
+O ni "A jẹ orilẹede to n faye gba ki gbogbo nnkan maa lọ letoleto, ofin wa faye gba ki awọn eeyan korajọ amọ a ko ni faye gba aṣeju."
+Irufẹ iṣẹlẹ yii kan naa waye lọdun to kọja nigba ti rogbodiyan bẹ silẹ lasiko ti PSG n ṣajọyọ ife ẹyẹ ti wọn gba.
+Lọdun yii, lẹyin ti PSG jawe olubori lẹyin pẹnariti pẹlu Arsenal ni ọgọrọ eeyan yabo gbagede Champs-Élysées.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/38eb/live/217669b0-543e-11f1-be9a-315565996c62.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9b6b/live/90d4c200-3780-11f1-b29d-2189adf1713e.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.c893j348z1no.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac893j348z1no]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%C3%8Cf%E1%BA%B9%CC%80h%C3%B3n%C3%BAh%C3%A0n%2520b%E1%BA%B9%CC%81%2520s%C3%ADl%E1%BA%B9%CC%80%2520n%C3%AD%2520France%2520l%E1%BA%B9%CC%81y%C3%ACn%2520t%C3%AD%2520PSG%2520gba%2520ife%2520%E1%BA%B9%CC%80y%E1%BA%B9%2520Champions%2520League%2C%2520%C3%A8%C3%A8y%C3%A0n%2520219%2520farapa]&amp;x11=[2026-05-31T15%3A27%3A18.060Z]&amp;x12=[2026-05-31T15%3A27%3A18.060Z]&amp;x13=[Sport~France~Football~Paris%2BSaint%2BGermain]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~61ef4416-de68-49ff-9c97-e0779dafd9d2~ba6e1118-f874-054e-b159-b797c16e9250~da152cb0-5edd-4d9a-824a-c32e4ebd923b]&amp;x17=[Sport~France~Football~Paris%2BSaint%2BGermain]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  ... and 10 more

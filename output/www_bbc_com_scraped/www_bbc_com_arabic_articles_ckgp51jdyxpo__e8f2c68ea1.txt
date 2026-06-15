@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/arabic/articles/ckgp51jdyxpo
+TITLE      : جزيرة مهجورة تثير الجدل في ألبانيا، فما علاقة كوشنر وإيفانكا ترامب؟ - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:37
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (98 words, 5 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+جزيرة مهجورة تثير الجدل في ألبانيا، فما علاقة كوشنر وإيفانكا ترامب؟
+جزيرة مهجورة تثير الجدل في ألبانيا، فما علاقة كوشنر وإيفانكا ترامب؟
+Published
+مظاهرات حاشدة شهدتها ألبانيا احتجاجاً على مشاريع سياحية قد تنفذها شركة مرتبطة بجاريد كوشنر، زوج إيفانكا ترامب ابنة الرئيس الأمريكي دونالد ترامب. وتشمل هذه المشاريع تطوير جزيرة سازان وبناء منشآت سياحية في منطقة زفيرنيتش الساحلية، وسط انتقادات من نشطاء ومنظمات بيئية.
+وتصاعد الجدل بعد أن أعلن مكتب المدعي العام الخاص بمكافحة الفساد والجريمة المنظمة فتح تحقيق بشأن الأموال المستخدمة في شراء الأراضي وبيعها للمستثمرين. وبينما تدافع الحكومة عن المشروع، يواصل المحتجون المطالبة بوقفه. فما القصة؟
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e46/live/a60b2aa0-64f9-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.articles.ckgp51jdyxpo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ackgp51jdyxpo]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%2520%D9%85%D9%87%D8%AC%D9%88%D8%B1%D8%A9%2520%D8%AA%D8%AB%D9%8A%D8%B1%2520%D8%A7%D9%84%D8%AC%D8%AF%D9%84%2520%D9%81%D9%8A%2520%D8%A3%D9%84%D8%A8%D8%A7%D9%86%D9%8A%D8%A7%D8%8C%2520%D9%81%D9%85%D8%A7%2520%D8%B9%D9%84%D8%A7%D9%82%D8%A9%2520%D9%83%D9%88%D8%B4%D9%86%D8%B1%2520%D9%88%D8%A5%D9%8A%D9%81%D8%A7%D9%86%D9%83%D8%A7%2520%D8%AA%D8%B1%D8%A7%D9%85%D8%A8%D8%9F]&amp;x11=[2026-06-03T15%3A05%3A01.667Z]&amp;x12=[2026-06-03T15%3A05%3A01.667Z]&amp;x13=[Albania~Ivanka%2BTrump~United%2BStates~Jared%2BKushner]&amp;x14=[6273aaf6-317c-4191-8cdc-69a562d547b2~7734c205-db65-4c95-8543-be0653af0702~82857f8e-8134-462a-bb32-b7b14f4eab75~cf259315-2a9d-4f44-ab9c-ef1344a00ca3]&amp;x17=[Albania~Ivanka%2BTrump~United%2BStates~Jared%2BKushner]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/193b/live/49288570-64fa-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f125/live/9a779030-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/df66/live/003e1a50-eb01-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ceb8/live/ded21e20-fb90-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/42a5/live/44406240-af50-11f0-ba75-093eca1ac29b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f96/live/2fe897d0-64fa-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

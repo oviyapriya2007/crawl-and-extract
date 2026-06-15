@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/arts
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:12:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (337 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Arts8 days agoThe woman 'who beat Disney by a decade'German director Lotte Reiniger's The Adventures of Prince Achmed was released a century ago in 1926 – and now stands as the world's oldest animated feature film8 days ago23 May 202610 of the best books of 2026 so farFrom a darkly comic tale of revenge to a beautiful contemplation on friendship, here are the year's most acclaimed works of fiction so far.23 May 202621 May 2026Whistler would hate his 1871 painting's successAt first overlooked, Whistler's 1871 painting of his mother rose to fame over decades to become considered a national masterpiece, a maternal figurehead and a diverse meme.21 May 202619 May 2026'I was told I had months to live. Now I've been born again'Tracey Emin, one of Britain's most uncompromising artists, reflects on survival and a renewed urgency to create.19 May 20268 May 2026Lord of The Flies has never been more relevantWilliam Golding's story of boys descending into violence is a 20th-Century classic. Now Adolescence writer Jack Thorne is behind a new TV version speaking to a rancorous world.8 May 20267 May 2026The controversy over Picasso's most shocking workLes Demoiselles d'Avignon was met with horror, then revered. A century later, the piece was reinterpreted by US artist Henry Taylor, and Picasso's masterwork remains contentious – why?7 May 20265 May 2026The artworks that inspired eight Met Gala looksFrom Heidi Klum as a veiled Vestal virgin to singer Ciara as a gold-encrusted bust of Nefertiti, here is the art behind the fashion at the Met Gala.5 May 20265 May 2026Why Mary Bennet is the Austen heroine for todayBased on the novel The Other Bennet Sister, a new TV imagining of Mary Bennet's life has won the hearts of British viewers. Here's why this Austen character is so relatable today.5 May 202627 Apr 2026The English heiress who stole art for the IRARose Dugdale rejected her privileged background and joined the IRA. In April 1974, reported the BBC, she took part in "one of the largest art heists in history".27 Apr 2026...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njg0j0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmkxlx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvj74.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ng33c9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njqjck.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhswwh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njyrq0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm19w0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmc4fc.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

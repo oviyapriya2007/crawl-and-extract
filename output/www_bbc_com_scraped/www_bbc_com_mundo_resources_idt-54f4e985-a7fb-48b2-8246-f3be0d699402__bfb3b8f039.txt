@@ -1,0 +1,64 @@
+URL        : https://www.bbc.com/mundo/resources/idt-54f4e985-a7fb-48b2-8246-f3be0d699402
+TITLE      : "Super El Niño": los gráficos que muestran por qué puede ser el fenómeno más extremo en décadas (y cuáles serían sus efectos) - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1003 words, 34 lines)
+MEDIA      : 16 images
+────────────────────────────────────────────────────────────
+
+"Super El Niño": los gráficos que muestran por qué puede ser el fenómeno más extremo en décadas (y cuáles serían sus efectos)
+Los científicos temen que los efectos combinados de El Niño y el cambio climático provocado por el ser humano puedan alterar el clima en todo el mundo
+Una nueva fase del fenómeno meteorológico natural de El Niño podría comenzar en cuestión de semanas, según ha advertido la ONU, elevando las temperaturas en un planeta que ya está sometido a la presión del cambio climático.
+La Organización Meteorológica Mundial (OMM) afirmó que es probable que este episodio de El Niño se intensifique durante el resto de 2026, provocando fenómenos meteorológicos más extremos en gran parte del mundo.
+Varios pronósticos de agencias meteorológicas nacionales sugieren que podría convertirse en uno de los episodios más intensos jamás registrados, un posible “Super El Niño”.
+Predecir con exactitud el momento de inicio y la intensidad de El Niño puede ser complicado, y los científicos han estado observando las condiciones en una región clave del Pacífico central en busca de indicios que permitan anticipar su evolución.
+El Niño se forma cuando un cambio en los patrones de los vientos permite que las aguas más cálidas se extiendan por el océano Pacífico tropical.
+Y aunque ya se había previsto un fenómeno de El Niño, muchos científicos creen que este podría ser inusualmente intenso.
+"Estamos muy seguros de que se avecina un fenómeno de gran magnitud", afirmó el profesor Adam Scaife, responsable de predicciones mensuales y decenales de la Oficina Meteorológica de Reino Unido. "Incluso podría ser un fenómeno sin precedentes".
+Parte de la razón por la que los científicos prevén un fenómeno de El Niño intenso se encuentra en las profundidades del océano.
+Los datos de satélites, boyas y flotadores oceánicos indican que una enorme masa de agua inusualmente cálida —con temperaturas superiores a los 6 °C por encima de la media en algunos puntos— avanza lentamente hacia el este a través del Pacífico, a cientos de metros de profundidad.
+La temperatura de estas aguas "rivaliza con algunos de los fenómenos de El Niño más intensos que hemos visto", afirmó Michelle L’Heureux, científica física del Centro de Predicción Climática de la agencia científica estadounidense NOAA.
+Ese calor de las profundidades marinas suele ser un precursor del calentamiento de las aguas superficiales, que a su vez calientan el aire de la superficie, lo que contribuye a alterar los patrones meteorológicos en todo el mundo.
+"Las condiciones de El Niño echarán más leña al fuego del calentamiento global", afirmó el secretario general de la ONU, António Guterres. "Los efectos serán aún más severos, se extenderán aún más lejos y cruzarán las fronteras a una velocidad devastadora".
+No hay dos fenómenos de El Niño iguales, y pueden verse afectados diferentes lugares en distintas épocas del año.
+Pero un El Niño intenso suele provocar un clima cálido y seco en algunas zonas de Sudamérica, el Sudeste Asiático y Australia, lo que aumenta las posibilidades de sequías e incendios forestales.
+También puede debilitar el monzón indio y provocar condiciones más secas en el norte del Gran Cuerno de África, mientras que las lluvias más intensas pueden aumentar el riesgo de inundaciones en el sur de Estados Unidos.
+El Niño puede incluso aumentar las probabilidades de que los inviernos en Reino Unido tengan un comienzo suave y un final frío, aunque su relación con el clima en el noroeste de Europa no es tan fuerte.
+Los acontecimientos del pasado se han relacionado con alzas en los precios de los alimentos y con pérdidas de ingresos por valor de cientos de miles de millones o incluso billones de dólares a nivel mundial, a medida que las malas cosechas y las perturbaciones comerciales se propagan por las cadenas de suministro y las economías.
+Dado que El Niño suele alcanzar su máxima intensidad en torno a la época navideña, es imposible saber con certeza si batirá récords cuando aún quedan meses por delante.
+El Niño es muy sensible a los patrones de viento, por ejemplo, que son difíciles de predecir con mucha antelación; es "la mayor incógnita" para El Niño, según L’Heureux.
+Pero incluso si El Niño no llega a alcanzar la categoría de "Super El Niño", sus consecuencias podrían seguir siendo extremas.
+Esto se debe a que nunca antes habíamos experimentado un episodio de El Niño en un planeta que ya estuviera tan caliente como consecuencia del cambio climático provocado por la actividad humana.
+"En este momento, es muy probable que el año 2027 sea el más cálido jamás registrado [en el mundo]", afirmó Zeke Hausfather, científico climático del grupo Berkeley Earth de Estados Unidos.
+En 1998, el mundo sufrió "un fenómeno de El Niño increíblemente intenso y un año increíblemente caluroso para la época", añadió. "Si [eso] ocurriera hoy, sería un año increíblemente frío en comparación con las dos últimas décadas".
+"Esto solo sirve para demostrar el enorme impacto que los seres humanos estamos teniendo sobre el clima".
+Mapas de temperatura del mar
+Fuente de datos: ERA5 C3S/ECMWF. Las temperaturas de la superficie del mar se comparan con la media de 1991-2020.
+Gráfico de temperaturas de El Niño
+Fuente de datos: Datos históricos del Índice Oceánico Relativo de El Niño de la NOAA, hasta marzo de 2026. El Índice Oceánico Relativo de El Niño intenta eliminar la influencia del calentamiento global para mostrar únicamente las variaciones en la intensidad de El Niño y La Niña. Rango previsto para noviembre de 2026 según el dr. Zeke Hausfather. La previsión muestra la intensidad estimada de El Niño basada en seis modelos climáticos de CanSIPS, la NASA, el NCAR y el CFS. El rango representa el 50% central de las previsiones de los modelos.
+Mapa de impactos de las precipitaciones
+Fuente de datos: Lenssen, Goddard y Mason, 2020
+Gráfico de temperaturas globales
+Fuente de datos: ERA5 C3S/ECMWF, Índice Oceánico Relativo de El Niño de la NOAA, datos hasta marzo de 2026. La media preindustrial se refiere al periodo 1850-1900. La línea de tendencia de regresión es meramente indicativa.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0pts.png?v=4&amp;mobile-current
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0qpt.png?v=4&amp;mobile-current
+  https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/39c7/live/33de7680-bb3a-11f0-ba75-093eca1ac29b.png?v=4&amp;desktop-current
+  https://a1.api.bbc.co.uk/hit.xiti?&col=1&from=p&ptag=js&s=598253&p=uk::unknown&x1=[urn:bbc:vdj:page:54f4e985-a7fb-48b2-8246-f3be0d699402:es]&x2=[responsive]&x3=[bbc_website]&x4=[en]&x7=[article]&x8=[reverb-3.12.0-nojs]&x11=[WS_NEWS_LANGUAGES]&x12=[MUNDO]
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0ldz.png?v=4&amp;mobile-current
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0hvk.png?v=4&amp;mobile-current
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0rjc.png?v=4&amp;mobile-current
+  https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/13C2E/production/_121924908_gettyimages-656963214.jpg?v=4&amp;desktop-current
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0ryx.png?v=4&amp;mobile-current
+  https://news.files.bbci.co.uk/include/vjassets/branding/v2/full-width/mundo.png?v=1
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0jzs.png?v=4&amp;mobile-current
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0mw4.png?v=4&amp;mobile-current
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0g51.png?v=4&amp;mobile-current
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0s9r.png?v=4&amp;mobile-current
+  https://ichef.bbc.co.uk/images/ic/raw/p0nq0qxv.png?v=4&amp;mobile-current
+  https://ichef.bbci.co.uk/ace/ws/792/cpsprodpb/b85b/live/afae0290-4e46-11f1-ae62-ab9d6bf96137.jpg?v=4&amp;desktop-current

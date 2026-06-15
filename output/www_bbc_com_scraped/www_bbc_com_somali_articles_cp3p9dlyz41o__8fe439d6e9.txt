@@ -1,0 +1,24 @@
+URL        : https://www.bbc.com/somali/articles/cp3p9dlyz41o
+TITLE      : Waddada isku xirta Nairobi iyo Gaarisa oo rabshado u xiran maalintii labaad - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (128 words, 5 lines)
+MEDIA      : 5 images
+────────────────────────────────────────────────────────────
+
+Waddada isku xirta Nairobi iyo Gaarisa oo rabshado u xiran maalintii labaad
+Shirkadaha basaska rakaabka qaada ayaa joojiyay safarradii ay ugu kala gooshi jireen magaalooyinka Gaarisa iyo Nairobi sababo la xiriira qalalaase ka taagan Waddada isku xirta magaalooyinka Mwingi iyo Garissa.
+Shirkadaha Basaska qaarkood oo BBC la hadlay ayaa sheegay in ay naftooda iyo tan rakaabka u baqeen ka dib markii dhowr jeer lagu bartilmaameedsaday waddadaas.
+Inkastoo maamullada waqooyi bari iyo kan dawladda Kenya aysan weli ka hadlin, haddana dad xog ogaal ah ayaa sheegaya in mudaaharaadyo rabshado wata ay ka dheceen tuulooyin u dhaxeeya labada magaalo, kuwaasoo sababay in maalintii labaad ay waddadu xiran tahay.
+Isaaq Ibraahim Cusmaan oo ka mid ah maamulka shirkadda Basaska ee Riyaan ayaa Axmed Badar uga waramay sida ay xaaladu tahay .
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.cp3p9dlyz41o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acp3p9dlyz41o]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Waddada%2520isku%2520xirta%2520Nairobi%2520iyo%2520Gaarisa%2520oo%2520rabshado%2520u%2520xiran%2520maalintii%2520labaad]&amp;x11=[2026-04-29T14%3A03%3A56.479Z]&amp;x12=[2026-04-29T14%3A03%3A56.479Z]&amp;x13=[Garissa~Kenya]&amp;x14=[1db123e0-db5c-4704-b498-d261f79a0577~7d7c35fa-f724-4b36-90a0-21f71d99857d]&amp;x17=[Garissa~Kenya]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/402e/live/c7886f90-e023-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/03C8/production/_110486900_a868d8bf-9f30-47e6-87ed-3933a64ba13a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/bf62/live/c43270c0-0613-11ef-b9d8-4f52aebe147d.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

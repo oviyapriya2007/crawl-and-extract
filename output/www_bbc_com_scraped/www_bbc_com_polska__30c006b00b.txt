@@ -1,0 +1,64 @@
+URL        : https://www.bbc.com/polska
+TITLE      : Strona główna - BBC News Polska
+SCRAPED    : 2026-06-11T15:28:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (390 words, 29 lines)
+MEDIA      : 28 images
+────────────────────────────────────────────────────────────
+
+BBC News, Polish - Strona główna
+Główne wiadomości
+Jak Korea Północna wzbogaciła się dzięki Rosji
+Wzrost gospodarczy Korei Północnej jest w dużej mierze napędzany przez partnerstwo z Rosją: Pjongjang sprzedaje Moskwie broń i wysyła żołnierzy na wojnę w Ukrainie. Dynamiczny rozwój północnokoreańskiej stolicy kontrastuje z ubóstwem reszty kraju.
+Rodzina apeluje o pomoc w znalezieniu polskiego dawcy komórek macierzystych przed kolejną transfuzją
+58-letnia Lisa Semple była w ubiegłym roku leczona na białaczkę przeszczepem komórek macierzystych od 19-letniego mężczyzny.
+Idris Elba: 'Nie próbujcie robić z Jamesa Bonda postaci 'woke''
+Brytyjski aktor dodał też, że część widowni nie zaakceptowałaby czarnoskórego agenta 007.
+Zełenski pod presją, by zakończyć spór z Polską o nazwanie jednostki wojskowej na cześć UPA
+Polska grozi odebraniem prezydentowi Ukrainy odznaczenia państwowego w związku z decyzją o nadaniu jednostce wojskowej nazwy nawiązującej do kontrowersyjnych bojowników z czasów II wojny światowej.
+Rząd Francji pod presją po morderstwie 11-letniej Lyhanny
+Domniemany zabójca Lyhanny był wielokrotnie zgłaszany na policję jako przestępca seksualny. Wielu uczestników masowych protestów w całej Francji domaga się dymisji ministra sprawiedliwości Géralda Darmanina.
+BBC News Polska jest na YouTube
+Informacje i filmy dokumentalne o wydarzeniach na świecie, zdrowiu, nauce i rozrywce
+Polecane przez redakcję
+'Ivanka do domu!': jak plan budowy kurortu powiązany z rodziną Trumpa wywołał protesty w Albanii
+Od kilku dni protestujący wychodzą na ulice Tirany, stolicy Albanii, domagając się wstrzymania budowy luksusowego kurortu powiązanego z Ivanką Trump i Jaredem Kushnerem.
+UE nakazuje Meta udostępnienie WhatsApp konkurencyjnym chatbotom
+Meta przekonuje, że interwencja Komisji Europejskiej idzie za daleko. KE twierdzi, że działa w interesie konsumentów. Spór jest kolejną ilustracją napiętych relacji między europejskimi regulatorami a gigantami technologicznymi z USA.
+Czy podnoszenie ciężarów może wydłużyć nam życie?
+Według badań regularne ćwiczenia siłowe mogą znacznie zmniejszyć ryzyko przedwczesnej śmierci - zwłaszcza z powodu chorób serca, udaru mózgu i chorób neurologicznych.
+Pokrzywdzona przez Epsteina: jadłam kolację w pałacowym apartamencie Andrzeja
+To pierwszy przypadek, gdy pokrzywdzona przez zmarłego finansistę skazanego za przestępstwa seksualne publicznie opowiedziała o wspólnych wizytach w królewskich rezydencjach w Wielkiej Brytanii.
+Rząd Armenii o proeuropejskim kursie wygrywa wybory mimo presji ze strony Rosji
+Partia Kontrakt Obywatelski premiera Nikola Paszyniana zdobywa niemal 50% głosów, wyraźnie wyprzedzając pozostałych konkurentów.
+Obiektywnie. Wnikliwie. Po polsku.
+Zrozumienie wymaga spojrzenia na całość. Analiza rzucająca światło na fakty. Dziennikarstwo, któremu możesz zaufać.
+Ankieta użytkowników BBC News Polska
+Pomóż nam ulepszyć jakość strony BBC News Polska wypełniając naszą krótką ankietę
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a39/live/fb8e5d90-6354-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/2433/live/6e4b0460-2a01-11f1-b297-95b0a0a8331e.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce39/live/69c45e90-5bf8-11f1-8562-ff394aaf13b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1400/live/0cdc7700-fbb6-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc83/live/77e7c420-64d7-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b785/live/58390b40-034b-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac7vn395n0q9t]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl-PL]&amp;x7=[index-home]&amp;x8=[simorgh-nojs]&amp;x9=[Strona%2520g%C5%82%C3%B3wna%2520-%2520BBC%2520News%2520Polska]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f50e/live/f778a3a0-6417-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/80/cpsprodpb/a697/live/790a7b60-2a01-11f1-934f-036468834728.png.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/d7ae/live/e4696a50-4c4a-11f0-8c47-237c2e4015f5.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e6d/live/45d115c0-4de7-11f0-86d5-3b52b53af158.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8174/live/7c5b7ff0-4deb-11f0-8f25-e7d421518093.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c87/live/4b521ae0-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2548/live/ecb52130-4c55-11f0-ae71-69df9e8fb45a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81c6/live/787d83b0-59cf-11f1-94f3-bd26b0dff349.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f065/live/759a0710-ebd7-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5399/live/5dceca40-6066-11f1-89f7-47e36b8faab0.jpg.webp
+  ... and 8 more

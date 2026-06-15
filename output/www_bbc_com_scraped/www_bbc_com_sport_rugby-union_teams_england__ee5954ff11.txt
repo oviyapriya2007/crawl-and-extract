@@ -1,0 +1,98 @@
+URL        : https://www.bbc.com/sport/rugby-union/teams/england
+TITLE      : England Rugby Union
+SCRAPED    : 2026-06-11T15:14:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (274 words, 63 lines)
+MEDIA      : 26 images
+────────────────────────────────────────────────────────────
+
+England Rugby Union
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted22 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted28 May
+- Attribution
+- Posted27 May
+- Attribution
+- Posted26 May
+- Attribution
+- Posted22 May
+- Attribution
+- Posted19 May
+- Attribution
+- Posted19 May
+- Attribution
+- Posted18 May
+- Attribution
+- Posted18 May
+- Attribution
+- Posted18 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted17 May
+- Attribution
+- Posted17 May
+Prem play-offs: DOR special. Rugby Union Weekly. Audio, 52 minutes
+Chris chats to the four men leading their clubs in this weekend’s Prem play-offs.
+- AttributionBBC Radio 5 Live
+- Available for over a year
+Slade, semi-finals & send-offs. Rugby Union Weekly. Audio, 55 minutes
+Ugo, Ashy and Danny chat to Henry Slade and preview the Prem play-offs.
+- AttributionBBC Radio 5 Live
+- Available for over a year
+Mark McCall: End of an era. Rugby Union Weekly. Audio, 47 minutes
+Chris and Ashy head to the Saracens training base for a special pod about Mark McCall.
+- AttributionBBC Radio 5 Live
+- Available for over a year
+The Sandy Park showdown & Edwards to England? Rugby Union Weekly. Audio, 58 minutes
+Ugo, Danny & Chris preview Exeter v Sarries and debate if Shaun Edwards will join England
+- AttributionBBC Radio 5 Live
+- Available for over a year
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6e6c/live/1b8c2930-60ba-11f1-9b5a-5531746793c9.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5915/live/45919070-59e0-11f1-ad45-03463f64a221.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9e4a/live/61d73c20-64e5-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b6d1/live/fdcdcd50-64b4-11f1-a758-750f2ac1a6ce.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e8b3/live/dc0e9d20-52cb-11f1-b4b8-8bc40cabb834.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1a0b/live/660c9dd0-5220-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ed16/live/b7299f50-64e6-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6d5d/live/7b07b2b0-53c9-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0b40/live/48f9d4d0-52a5-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e90d/live/3ac9ca30-591e-11f1-8d34-d7341b720fc6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f067/live/0e016c50-636f-11f1-b400-a9a3aa116c11.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4fca/live/0491eb30-5227-11f1-ae99-5d4aac6fd341.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lwzcxx.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d139/live/7da4cbd0-5f3a-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/db01/live/4ce3a9a0-52db-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/910e/live/1b6eb3a0-55d9-11f1-8b8c-6d33e1d5abb6.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3409/live/d13deb80-5230-11f1-84e8-c9d35decabd2.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9cd6/live/5086d860-60ce-11f1-b808-9f0a293e0062.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/784d/live/a56d6b00-5395-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/228/cpsprodpb/a4bf/live/fdd548b0-df70-11f0-b67b-690eb873de1b.png
+  ... and 6 more

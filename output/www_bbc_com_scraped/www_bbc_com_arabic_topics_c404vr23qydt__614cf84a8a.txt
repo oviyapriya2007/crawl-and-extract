@@ -1,0 +1,135 @@
+URL        : https://www.bbc.com/arabic/topics/c404vr23qydt
+TITLE      : شؤون المرأة - BBC News عربي
+SCRAPED    : 2026-06-11T15:33:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (412 words, 100 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+عربي
+إذهب الى المحتوى
+رئيسية
+شاهد
+استمع
+أقسام
+رئيسية
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+شؤون المرأة
+ما الذي قد يعنيه إنجاز علمي جديد في علاج تساقط الشعر لنساء مثلي؟
+8 يونيو/ حزيران 2026
+بعد سنوات من الاختفاء القسري.. الإعلان عن مقتل أبناء رانيا العباسي يحظى بتفاعل واسع على منصات التواصل
+31 مايو/ أيار 2026
+لماذا تعيش النساء عمراً أطول من الرجال؟
+27 مايو/ أيار 2026
+فرت بسيارة أجرة قبل أن يُفرض عليها الزواج في بلد يمنع تعليم الفتيات
+26 مايو/ أيار 2026
+6:35
+فيديو,
+تحرك مصري لحجب حسابات بلوغر نشر تفاصيل زوجية خاصة في بث مباشر
+, المدة 6,35
+21 مايو/ أيار 2026
+"قد يكون هذا يوم لقائي بخالقي": الربانة التي أنقذت ركاب طائرة بأعصاب من فولاذ
+21 مايو/ أيار 2026
+رفضته فقتلها... الإعدام لقاتل مؤثرة باكستانية على تيك توك
+21 مايو/ أيار 2026
+النساء اللواتي "يزورهنّ ملاك الموت" قبل الدورة الشهرية
+20 مايو/ أيار 2026
+فاطمة بيو: السيدة الأولى في سيراليون التي هربت طفلةً من زواج قسري
+19 مايو/ أيار 2026
+أوكرانيا مركز عالمي لتأجير الأرحام.. لكن ربما ليس لوقت طويل
+8 مايو/ أيار 2026
+2:58
+فيديو,
+ما علاقة الأرجل الاصطناعية للعارضة لورين فاسر بالدورة الشهرية؟
+, المدة 2,58
+7 مايو/ أيار 2026
+6:43
+فيديو,
+أشجان المنفى بصوت سميرة براهمية
+, المدة 6,43
+5 مايو/ أيار 2026
+"سنجل حريمي ممنوع": حكم قضائي ضد فندق رفض تسكين فتاة بمفردها في مصر
+1 مايو/ أيار 2026
+حرائق المصانع في مصر: حين تتحول بيئة العمل إلى خطر قاتل
+30 أبريل/ نيسان 2026
+6:22
+فيديو,
+العبودية الحديثة في أعمال سارة شمّة
+, المدة 6,22
+29 أبريل/ نيسان 2026
+عندما يصبح الرجل أباً: كيف تعيد الأبوة تشكيل دماغ الرجال وتؤثر في سلوكهم؟
+18 أبريل/ نيسان 2026
+5:01
+فيديو,
+هل خففت إيران قيود فرض الحجاب على النساء؟
+, المدة 5,01
+17 أبريل/ نيسان 2026
+5:56
+فيديو,
+نسج بيوتِ الشَعر مع بدو الجنوب التونسي
+, المدة 5,56
+15 أبريل/ نيسان 2026
+لماذا تُعد ولادة النساء على ظهورهن أكثر شيوعاً رغم خطورتها؟
+7 أبريل/ نيسان 2026
+هل تتمكن مصر من مواجهة نزيف الولادة القيصرية؟
+3 أبريل/ نيسان 2026
+نساء كينيات ضحايا ترند: تصوير بكاميرات خفية وتعليقات مسيئة
+27 مارس/ آذار 2026
+النساء اللواتي يندمن على الوقوع في "فخ" الأمومة
+15 مارس/ آذار 2026
+لماذا رفضت المحكمة العليا في الهند إجازة الطمث للنساء؟
+14 مارس/ آذار 2026
+ما الذي يحدث مع اللاجئين السودانيين والسوريين في مصر؟
+10 مارس/ آذار 2026
+صفحة
+1
+من
+40
+1
+2
+3
+4
+5
+6
+7
+40
+التالي
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.c404vr23qydt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac404vr23qydt]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%B4%D8%A4%D9%88%D9%86%2520%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/854e/live/d20601c0-3a5b-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d382/live/0dabc360-4540-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9d5/live/d74b9470-4127-11f0-bace-e1270fc31f5e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b44/live/f6937f10-4eb3-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bdc6/live/fbba4030-43f2-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0456/live/9f64c560-37f6-11f1-a445-59df4d41808f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfd1/live/8909cad0-55e8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eecf/live/b0aa7260-632b-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a45/live/17a85230-2839-11f1-9a69-b54c6c0e1db8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e57/live/50aaaac0-4a2a-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/55c8/live/e36066f0-4ee1-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c0e0/live/b3e37650-489d-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2306/live/5b1ea9e0-43d4-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6749/live/21aebe90-3b62-11f1-8926-95b031f2fc7a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90ba/live/2daa2cb0-5cfb-11f1-b214-e766cd2606c4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3cd/live/2e868260-1f83-11f1-8d05-0313043e5830.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bfdb/live/af7408e0-1f09-11f1-87bd-bb650a6d53bc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dec9/live/8048ef60-12ff-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c73d/live/8a96bfe0-956b-11f0-84c8-99de564f0440.jpg.webp
+  ... and 5 more

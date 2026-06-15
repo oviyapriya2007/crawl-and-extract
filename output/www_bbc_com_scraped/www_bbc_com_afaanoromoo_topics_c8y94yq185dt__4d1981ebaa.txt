@@ -1,0 +1,119 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c8y94yq185dt
+TITLE      : Dubartoota - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (375 words, 84 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Fuula kan ammaa,
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Fuula kan ammaa,
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Dubartoota
+Haati warraa duraanii obboleessa bulchaa Dubaayi hidhamte jirti-Abukaatoo
+5 Waxabajjii 2026
+Shakiiraan baniinsa Waancaa Addunyaa irratti weellisuuf, garuu Waakaa.. Waakaa.. miti
+5 Waxabajjii 2026
+Ayaan Hirsii Alii: Dubartii 'falmisiistuu' Somaaliyaa baqattee Awurooppaa hanga UStti mirga dubartootaaf falmaa jirtu
+5 Waxabajjii 2026
+'Akka lammii tokkotti yoo ta'e malee fedhii dhuunfaa hinqabu' - Aadde Adaanech
+26 Caamsaa 2026
+Ijoolleen dhiiraa lama shamarree waggaa 16 gudeedan maaliif akka hin hidhamne murtaa'e?
+24 Caamsaa 2026
+Umrii malee 'jaarsatti' heerumuu hanga Giiftii Duree biyyaa tahuutti
+22 Caamsaa 2026
+Shamarreen 'qaama saalaa lamaa fi kalee tokko' qabdu waan ishee mudate ifatti dubbatte
+21 Caamsaa 2026
+Carraa ajaa'ibaa hiriyoonni waggootaaf waliin hojjataa turan obbolaa ta'anii argaman
+11 Caamsaa 2026
+Namichi Aadde Adaanach Kumsaa 'ajjeesuun bineensa nyaachise' to'atamuu poolisiin beeksise
+10 Caamsaa 2026
+Poolisiin Itoophiyaa invastara beekamtuu yakka jabaan shakkee barbaaduu eegale
+8 Caamsaa 2026
+Waa'ee du'a dubartii miidiyaa hawwaasaa irratti beekamtuu Boontuu Waaktolaa maal beekna?
+1 Caamsaa 2026
+Asseet Darajjee, Mis World Africa 2025, shaampiyoonaa dargaggootaafi Ambaasaaddara UNFPA ta'uun filatamte
+24 Ebla 2026
+Itoophiyaatti dubartii waggoota hedduuf dhukkubsataa turte keessaa cirrachi hadhooftuu 500 ol bahe
+23 Ebla 2026
+Haati warraa barnootaafi galiin yoo caalan abbootiin warraa hundi gammaduu?
+23 Ebla 2026
+Seenaa dubartoota gurraachaa qoricha adoochaa malee waldhaansi baqaqsanii hodhuu irratti gaggeeffame
+22 Ebla 2026
+'Namni kaansarii dhukkubsate biyya isaa keessatti, firoota isaa gidduutti yaalamuu qaba' - Leellisee Dhugaa
+16 Ebla 2026
+Wiigiifi hiwuumaan heeriin keemikaallii kaansarii harmaan hidhata qabu keessatti argame
+13 Ebla 2026
+Siwiidinitti namichi niitiinsaa namoota 120 waliin salqunnamtii akka raawwattu dirqisiisee seeratti dhiyaate
+11 Ebla 2026
+Dubartoonni tasumaa dugdaan ciisanii dahuu hin malle, maaliif haala kanaan dahu ree?
+11 Ebla 2026
+Barsiistuun daandiirratti kuduraafi muduraa gurguraa turan eessa gahan?
+10 Ebla 2026
+Gootattii nagaa dubartoota Musliimaafi Kiristaanaa hiriirsitee waraana dhaabde
+3 Ebla 2026
+'Ani itti heerumuu didnaan lilmoo HIV qabdu na waraane'
+1 Ebla 2026
+Dhukkubbii dubartootni yeroo laguu ittin rakkatan hir'isuuf qorannoon maal fide?
+28 Bitooteessa 2026
+Falmattuu Sabaa: Qabsooftuu jabduu achi buuteenshee dhabamee maatiin balbala eegaa hafan
+27 Bitooteessa 2026
+Page
+1
+Keessaa
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac6d/live/b0991a30-4af6-11f1-9c75-d37955007435.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a8dc/live/fd561ad0-29a4-11f1-b40f-3776659ce827.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f639/live/38fc0a10-60a8-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.c8y94yq185dt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac8y94yq185dt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Dubartoota]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d7d/live/817f6d40-6053-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/62b9/live/78b11980-2f1f-11f1-9a0b-efa65f3a7c83.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8961/live/22088430-5736-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c3b/live/5855a1f0-226e-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f6da/live/d1ae7cb0-5456-11f1-bc99-1d37de959855.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b44/live/f6937f10-4eb3-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa63/live/84301e20-2757-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6634/live/9e0a2870-3677-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1801/live/1e30e310-3fef-11f1-b7e9-5d346a313b73.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7108/live/9758f9d0-58bd-11f1-bd0e-6fec43c99efc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2ee1/live/1c81c0a0-3574-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/90b4/live/e5a6b400-3433-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c37e/live/58b364c0-3e7a-11f1-8f78-2b3776d2d1d0.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9212/live/20136200-6099-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc99/live/b7bd9690-3e05-11f1-b2ce-e98105dd5bba.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/73dc/live/0e59d270-3277-11f0-9b62-af0dc41482a6.jpg.webp
+  ... and 5 more

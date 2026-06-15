@@ -1,0 +1,35 @@
+URL        : https://www.bbc.com/audio/play/w3ct9886
+TITLE      : BBC Audio | Witness History | Picasso and the Surrealist summer
+SCRAPED    : 2026-06-11T15:27:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (323 words, 16 lines)
+MEDIA      : 2 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Witness History
+Witness History
+Picasso and the Surrealist summer
+10 June 2026
+11 minutes
+Available for over a year
+In the summer of 1937, some of the 20th Century's most famous artists, writers and photographers were holidaying in the south of France.
+They included artist Pablo Picasso, photographer Lee Miller, poet Paul Éluard and the painter Man Ray.
+The group were part of the Surrealist movement – a style of art inspired by dreams and hidden thoughts that can look strange and bizarre - and one of their most recent converts was artist Eileen Agar.
+Through a 1985 BBC interview with Eileen, digital archivist Jonathan Charlton tells the story of that summer in an episode produced by Jane Wilkinson.
+Eye-witness accounts brought to life by archive. Witness History is for those fascinated by and curious about the past. We take you to the events that have shaped our world through the eyes of the people who were there.
+For nine minutes every day, we take you back in time and all over the world, to examine wars, coups, scientific discoveries, cultural moments and much more.
+Recent episodes explore everything from how the Excel spreadsheet was developed, the creation of cartoon rabbit Miffy and how the sound barrier was broken.
+We look at the lives of some of the most famous leaders, artists, scientists and personalities in history, including: the moment Reagan and Gorbachev met in Geneva, Haitian singer Emerante de Pradines’ life and Omar Sharif’s legendary movie entrance in Lawrence of Arabia.
+You can learn all about fascinating and surprising stories, like the invention of a stent which has saved lives around the world; the birth of the G7; and the meeting of Maldives’ ministers underwater. We cover everything from World War Two and Cold War stories to Black History Month and our journeys into space.
+(Photo: Roland Penrose, Ady Fidelin, Picasso and Dora Maar, Cote d’Azur, France 1937. Credit: Lee Miller Archives)
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkz1sj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nn9m5f.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

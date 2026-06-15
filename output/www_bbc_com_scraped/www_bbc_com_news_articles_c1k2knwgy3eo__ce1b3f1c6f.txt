@@ -1,0 +1,44 @@
+URL        : https://www.bbc.com/news/articles/c1k2knwgy3eo
+TITLE      : Brandy Melville: Why is this teen fashion retailer closing its fitting rooms?
+SCRAPED    : 2026-06-11T14:56:09
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (428 words, 20 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Why is this teen fashion brand closing its fitting rooms?
+Brandy Melville, the one-size fashion retailer, is now closing all changing rooms in its stores across the US, multiple employees have confirmed.
+The move has caused an uproar on social media among the young women who frequent its stores nationwide, with one shopper calling it "devastating news".
+"How am I supposed to know if it's cute on me???!" another woman commented on TikTok.
+The brand, mostly marketed to teenage girls, has previously drawn criticism for offering a single size geared towards smaller body types, and for allegedly promoting unhealthy body image ideals.
+The BBC has contacted Brandy Melville for comment.
+The company has not issued any official statement about disassembling its changing rooms.
+But employees at Brandy Melville stores in New York City, Boston, and Austin confirmed to the BBC that they were directed to permanently shut the fitting rooms in their stores this week.
+Many shoppers who once turned to the brand for its affordable cotton basics now say they feel further alienated because of the changes.
+"Stuff fits weird sometimes," one woman said on TikTok. "I would just always try stuff on to see what I wanted, but now I can't."
+"It's literally one size per style and you can't try it on," another shopper said in a video. "There's gonna be like a trillion returns."
+A Brandy Melville employee in New York City's Greenwich Village said staff were told to make the changes with little explanation.
+Employees in Boston and Austin said the move was due to "vandalism".
+Multiple viral videos posted earlier this year show shoppers using chewing gum to stick fitting room curtains to the wall, saying the curtains would not stay full closed on their own.
+"We've had a lot of issues with gum getting stuck to the curtains," an Austin employee said, noting that sticking chewing gum to the walls of the changing room was a popular TikTok trend.
+"If you have ever stuck ur gum onto these walls, we have beef," one employee wrote alongside a video of her scraping pieces of gum off the walls during her shift.
+Another employee posted a video on Wednesday disassembling the fitting rooms at a different US location.
+Brandy Melville, established in 1980, draws both love and hate on social media.
+A 2024 HBO documentary Brandy Hellville & The Cult of Fast Fashion accused the retailer of promoting eating disorders and sexualising its young, female employees.
+The retailer has not addressed the allegations in the documentary, or the criticisms for its exclusive sizing.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnqgzd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7122/live/4cf57270-4846-11f0-ad73-b517cf483813.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f197/live/0eb93380-54dd-11f1-8a44-d3e9da00a02a.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/851b/live/b3d6e150-6045-11f1-8640-4d9d14baae43.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/092e/live/8bc5e2c0-55d6-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5aae/live/935c28c0-5a75-11f1-8954-638c887fc9b3.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

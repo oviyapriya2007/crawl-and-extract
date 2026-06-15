@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/cqywjvpr12kt
+TITLE      : Israel - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (595 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Israel
+Trump y Netanyahu querían reconfigurar Medio Oriente, pero el riesgo ahora es una crisis permanente
+10 junio 2026
+Cómo los recientes ataques de Irán contra Israel indican que Teherán se siente cada vez más fuerte
+9 junio 2026
+Irán e Israel anuncian que detendrán sus ataques tras intercambiar fuego por primera vez desde el cese el fuego en abril
+8 junio 2026
+"Estás completamente loco": la tensa llamada telefónica entre Trump y Netanyahu que complica las conversaciones con Irán
+3 junio 2026
+Los miles de marineros estresados y exhaustos tras más de 3 meses atrapados por el bloqueo del estrecho de Ormuz
+3 junio 2026
+Trump asegura que Israel y Hezbolá han aceptado un alto el fuego parcial, aunque continúan los enfrentamientos en el sur de Líbano
+2 junio 2026
+Israel toma un castillo clave en Líbano mientras aumenta su ofensiva contra Hezbolá
+31 mayo 2026
+Irán asegura que atacó una base militar de EE.UU. en respuesta a la nueva ofensiva de Washington en el sur de la nación islámica
+28 mayo 2026
+¿Cómo se convirtió el expresidente iraní Ahmadineyad en uno de los misterios más extraños de la guerra en Irán?
+27 mayo 2026
+EE.UU. ataca objetivos en el sur de Irán y Teherán lo califica de una "grave violación" del alto el fuego que "no se quedará sin respuesta"
+26 mayo 2026
+Por qué las ideas de un gran estratega de las Guerras Napoleónicas siguen vigentes para entender el actual conflicto en Irán
+24 mayo 2026
+Trump anuncia que tiene un acuerdo "prácticamente negociado" con Irán que incluiría la apertura del estrecho de Ormuz
+23 mayo 2026
+Maniatados, arrodillados y humillados: la indignación por el trato de un ministro israelí a activistas de la flotilla de Gaza interceptada
+21 mayo 2026
+El NY Times defiende su reportaje sobre los presuntos abusos sexuales a presos palestinos tras la amenaza de demanda por parte de Israel
+15 mayo 2026
+Israel aprueba una ley que permite juicios públicos y pena de muerte para los condenados por la matanza del 7 de octubre
+12 mayo 2026
+Trump asegura que el alto al fuego de EE.UU. con Irán está en "cuidados intensivos"
+11 mayo 2026
+Cómo la Guardia Revolucionaria Islámica ha reforzado su control de Irán tras los ataques de EE.UU. e Israel
+8 mayo 2026
+Más de 100 bombas en 10 minutos: la BBC reconstruye el ataque más mortífero de Israel a Líbano
+7 mayo 2026
+Trump suspende la misión de EE.UU. para asegurar el paso de buques por el estrecho de Ormuz tras lograr "grandes avances" hacia un acuerdo con Irán
+6 mayo 2026
+Qué sabemos del Proyecto Libertad con el que Trump quiere escoltar a los barcos en el estrecho de Ormuz
+4 mayo 2026
+EE.UU. anuncia que retirará a 5.000 soldados de Alemania en medio de la disputa pública entre Trump y el canciller Merz por Irán
+2 mayo 2026
+Las críticas al silencio de EE.UU. sobre la investigación del ataque a una escuela en Irán por el que murieron 110 niños
+29 abril 2026
+Cómo la fabricación de drones convirtió a Irán en un actor clave de la industria militar global
+28 abril 2026
+El canciller de Alemania afirma que Irán está "humillando" a EE.UU.
+28 abril 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/db95/live/07ef6c40-43bc-11f1-8531-e53cefdb8c39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ace7/live/b62bb1b0-45b5-11f1-9deb-9f280b02f266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3fdc/live/f03ee910-4dff-11f1-aa37-6b8846c2f74e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33d5/live/efac3be0-5e9b-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3d8/live/1c753b30-5dfd-11f1-9fb6-d5bc09c65e12.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b85b/live/486a9970-5a82-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/65aa/live/c2d74280-429a-11f1-bf83-bbb057f05fca.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/abf1/live/67a95500-5d30-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc16/live/21234ca0-589c-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cqywjvpr12kt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acqywjvpr12kt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Israel]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/452e/live/e25810a0-48ec-11f1-8251-595e1d0139f7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19b3/live/828ab740-5f99-11f1-9327-116d48c78d42.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eee5/live/ff20d820-3c0d-11f1-891c-affae8f95aa5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e939/live/8d3f3300-5049-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/27d0/live/835d4d40-4a13-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/124d/live/77014400-590b-11f1-af83-83e7141dcf5b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50ed/live/c1487670-47cf-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/619c/live/ab411af0-56eb-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a491/live/735a50d0-52d0-11f1-a138-8bc30d70ab4d.jpg.webp
+  ... and 5 more

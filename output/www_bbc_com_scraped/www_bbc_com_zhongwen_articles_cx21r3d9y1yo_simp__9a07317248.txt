@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/zhongwen/articles/cx21r3d9y1yo/simp
+TITLE      : 2026足球世界杯赛程海报 点击这里免费下载 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : minimal (15 words)
+MEDIA      : 14 images, 1 pdfs
+────────────────────────────────────────────────────────────
+
+# 2026足球世界杯赛程海报 点击这里免费下载
+
+Published
+
+阅读时间: 2 分钟
+
+想在2026世界杯期间掌握所有赛事动态，并清楚知道每一场比赛的进行时间吗？
+
+你现在可以下载一份免费的2026世界杯赛程海报，从揭幕战一路追踪到决赛。
+
+**点击此链接下载你的****赛程海报**
+
+## 每一场比赛、每一个地点！
+
+将它打印出来，随着赛事进行填写比分，并在整个赛事期间，与朋友和家人比较你的预测结果。
+
+无论你是要追踪每一场比赛，还是只关注你最喜爱的球队，2026世界杯赛程海报都是这项全球最大足球盛事的最佳伙伴。
+
+本届赛事将于墨西哥当地时间2026年6月11日下午3点（北京时间6月12日凌晨3点）开始，并于美国纽约当地时间7月19日晚上（北京时间7月20日早上）进行决赛并诞生冠军。比赛将在三个主办国——美国、墨西哥与加拿大的16个场地进行。
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee27/live/699f8ef0-60ce-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/9644/live/2ae90fa0-6016-11f1-8599-9bb939e0da6c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/20fb/live/3abb52a0-4f57-11f1-8477-5bdfd2412ea9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7bad/live/7ed71440-5297-11f1-8c0e-c17580b720ed.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f015/live/d2e52270-2c4a-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7c40/live/3eef10a0-5e52-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3879/live/fff73af0-f2cf-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.cx21r3d9y1yo.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acx21r3d9y1yo]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[2026%E8%B6%B3%E7%90%83%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E7%A8%8B%E6%B5%B7%E6%8A%A5%2520%2520%E7%82%B9%E5%87%BB%E8%BF%99%E9%87%8C%E5%85%8D%E8%B4%B9%E4%B8%8B%E8%BD%BD]&amp;x11=[2026-06-09T06%3A33%3A19.742Z]&amp;x12=[2026-06-09T06%3A33%3A19.742Z]&amp;x13=[Sport~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~ba6e1118-f874-054e-b159-b797c16e9250~de6a07ff-47ff-4551-9b71-7494a71aceac~f30c1edd-b1de-449c-a57e-1003edc03174]&amp;x17=[Sport~Football~FIFA%2BWorld%2BCup~2026%2BFIFA%2BWorld%2BCup]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/d0c8/live/56467c10-c94d-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5db9/live/8f499a10-63b2-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3a80/live/357b5b10-5e74-11f1-8b8c-6d33e1d5abb6.jpg.webp
+
+[PDFS]
+  https://downloads.bbc.co.uk/worldservice/world-cup-2026/fifa_world_cup_wallchart_chinese.pdf

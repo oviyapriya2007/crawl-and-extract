@@ -1,0 +1,129 @@
+URL        : https://www.bbc.com/mundo/topics/cpzd498zkxgt
+TITLE      : Salud - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (565 words, 94 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Página actual,
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Página actual,
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Salud
+Cómo una mujer de 34 años me engañó al hacerse pasar por una adolescente de 12 con autismo
+10 junio 2026
+Cosmeticorexia: cómo las niñas están cayendo en la peligrosa obsesión de tener una piel perfecta
+9 junio 2026
+Muere el doctor australiano que fue pionero en el tratamiento de su propio tumor cerebral
+9 junio 2026
+Cómo se activó el dispositivo cardíaco del futbolista danés Eriksen al volver a colapsar durante un partido
+9 junio 2026
+"Las mañanas y las noches ya no existen": así es la vida en uno de los lugares más húmedos y calurosos del planeta
+7 junio 2026
+Por qué Henry Ford creó la semana laboral de 5 días hace 100 años y cómo la medida impactó al mundo
+6 junio 2026
+Lo que un avance contra la caída del cabello puede significar para mujeres como yo
+6 junio 2026
+Marjane Satrapi falleció "de tristeza": ¿realmente se puede morir de pena por la pérdida de un ser querido?
+5 junio 2026
+Cómo es la primera vacuna creada con IA y por qué supone un "cambio fundamental" ante futuras pandemias
+5 junio 2026
+Diabetes tipo 5, la nueva y desconocida categoría de la enfermedad que divide a científicos y médicos
+5 junio 2026
+Qué revela sobre nuestra salud el dolor de cabeza que nos da cuando comemos helado
+3 junio 2026
+Molly amazónica, la especie de pez de los ríos de México que ha sobrevivido 100.000 años sin machos
+2 junio 2026
+"La primera innovación para partos desde los años 50": el revolucionario dispositivo creado por un mecánico argentino que se empezó a usar en Europa
+2 junio 2026
+"Había olvidado lo que se siente al estar al aire libre": cómo es la primera unidad de cuidados intensivos ubicada en una azotea y rodeada de jardines
+1 junio 2026
+Cómo estar apenas 20 minutos en contacto con la naturaleza puede mejorar tu salud
+31 mayo 2026
+¿Son los chequeos médicos de los presidentes de EE.UU. un mero ejercicio de relaciones públicas?
+30 mayo 2026
+"Es como si la muerte viniera a buscarnos cada mes": la pesadilla de vivir con el trastorno disfórico premenstrual
+30 mayo 2026
+El canadiense que se declaró culpable de vender en internet sustancias tóxicas a personas que se querían suicidar en 41 países
+29 mayo 2026
+Brooklyn Rivera, el líder indígena nicaragüense que fue detenido en 2023 y ahora está en un hospital con "ventilación mecánica"
+29 mayo 2026
+"Nos estamos quedando sin oxígeno y hay pacientes que pueden morir": la crítica situación de los hospitales en Bolivia por las protestas y bloqueos de carreteras
+29 mayo 2026
+Qué es el cortisol, qué función cumple esta hormona y por qué recomiendan bajar sus niveles
+28 mayo 2026
+El sufrimiento silencioso de los niños en Gaza que han perdido la capacidad de hablar
+28 mayo 2026
+Cómo entrenar a tu cerebro para desarrollar habilidades ignoradas que serán esenciales en la era de la IA
+26 mayo 2026
+Por qué las mujeres viven más que los hombres
+26 mayo 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fe3/live/88ddaa30-5aa8-11f1-b277-cd187c78657d.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cpzd498zkxgt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acpzd498zkxgt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Salud]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc3f/live/6dc8de20-59fb-11f1-861d-1fece425dd06.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a63/live/03d96df0-5f8b-11f1-8410-a1e9d4628253.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfd1/live/8909cad0-55e8-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d9e/live/e31e82b0-5b68-11f1-8ea9-9775e47f19f8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bc6/live/e285b9d0-5ad3-11f1-aaf0-778732b8e0fc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d374/live/b286ba40-5d8a-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2db1/live/c9bd8ed0-5913-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed01/live/2c3845a0-446f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5973/live/ff036cb0-5b28-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/753b/live/338f7360-5b70-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eeeb/live/cd501a00-640c-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94c9/live/0b6417e0-633d-11f1-81a3-11c500fa26e7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7754/live/e233ead0-5c48-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2da8/live/f0082510-60ec-11f1-acd9-7b559af29f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2de/live/74226c10-61d4-11f1-afd7-51f766d91768.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67d2/live/38648570-5b4c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9bd7/live/016e9410-59db-11f1-89a3-d1f559421220.jpg.webp
+  ... and 5 more

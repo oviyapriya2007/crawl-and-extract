@@ -1,0 +1,45 @@
+URL        : https://www.bbc.com/news/videos/c4g8pexx029o
+TITLE      : Tenerife resident calls plan 'reckless' as hantavirus ship approaches
+SCRAPED    : 2026-06-11T15:48:14
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (146 words, 7 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Tenerife resident calls docking of hantavirus ship 'reckless'
+The MV Hondius is sailing towards Spain's Canary Islands where all passengers will be evacuated, after being anchored for three days near Cape Verde.
+Three people have died either on board or after travelling on the ship after a hantavirus outbreak.
+The cruise set off from Argentina a month ago. The cruise ship will dock at Granadilla port in Tenerife, Spain's health minister Monica Garcia said on Wednesday.
+Everyone on board will undergo a medical assessment on arrival and, if fit to travel, those from abroad will be repatriated to their home countries, Garcia said.
+People in Tenerife told the BBC that they are concerned about the ship's arrival and that residents "could end up with a problem on the island".
+"I don't think it's a good idea... but people do need help", said one of the residents.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3989/live/32eaf550-5536-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d16d/live/9cfa9420-591c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d849/live/350d88e0-4a4e-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cf30/live/ac252250-696a-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/38ea/live/569278c0-5c43-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6d0b/live/c9366980-4b96-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9db9/live/dca5b460-6386-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b689/live/322e8450-7725-11f0-8071-1788c7e8ae0e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f65/live/e04aa9a0-5aa1-11f1-9626-f75d5d5577d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac86/live/ffe40420-24d6-11f0-8f57-b7237f6a66e6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d0c2/live/32b42c90-f4fc-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb95/live/6e1b76f0-5e59-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f2aa/live/41b18320-5abc-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2f0c/live/6c3abf20-521b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/326f/live/689ccd40-247b-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba5b/live/4dae4880-4fad-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/800e/live/a5f44ed0-5193-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fe23/live/50dc33e0-f52c-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c922/live/2d2698d0-4ed9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8555/live/bba59380-5d30-11f1-89a3-d1f559421220.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,74 @@
+URL        : https://www.bbc.com/news/articles/c992rvpyj99o
+TITLE      : Belfast knife attack: Disorder breaks out after man charged
+SCRAPED    : 2026-06-11T15:00:48
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (901 words, 46 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Disorder breaks out in Belfast after man charged over knife attack
+People have been forced to flee their homes in Belfast amid disorder following a knife attack.
+Houses and cars have been set on fire and all public transport has been paused in the city.
+A 30-year-old Sudanese man is due to appear in court on Wednesday charged with attempted murder following the attack in north Belfast on Monday night.
+He has also been charged with possession of an article with blade in a public place and threats to kill.
+A man in his 40s remains in hospital with serious injuries to his eyes, neck and back after the attack in Kinnaird Avenue at about 22:30 BST.
+A video widely circulated online showed a number of people, including one wielding a hurling stick, confront the apparent attacker until police officers arrived.
+The Police Service of Northern Ireland (PSNI) have called for calm as "sporadic pockets of disorder" have broken out across Northern Ireland in response to the attack.
+People gathered at a number of locations, including Londonderry, Antrim, Newtownabbey, Ballymena, Bangor and Belfast.
+Some protests passed peacefully but violence erupted in a number of areas.
+"Cars were set alight on the road, which caught fire to my house but masked men were bashing down doors," a resident in Lendrick Street, in east Belfast, told BBC News.
+A group of about 100 masked people were on Newtownards Road in east Belfast where doors were kicked in and windows were broken.
+A large number of them were teenagers, according to Ulster Unionist Party (UUP) leader Jon Burrows.
+Bins and a bus were also set on fire.
+A Translink spokesperson condemned the attack on its bus and suspended services.
+On Tuesday night, Justice Minister Naomi Long said there is no place for "masked thugs" in Northern Ireland.
+"While I recognise and understand the concerns following on from the attack in north Belfast, hate cannot be allowed to win," she added,
+Assistant Chief Constable Ryan Henderson appealed for "voices of influence within local communities to encourage peaceful protest and discourage any involvement in violence or disorder".
+The Northern Ireland Fire and Rescue Service (NIFRS) responded to 62 incidents on Tuesday evening.
+"The majority of these incidents were in the Greater Belfast Area where an additional 21 fire appliances from across Northern Ireland were required to meet demand," NIFRS said in a statement, after midnight.
+Earlier, Chief Constable Jon Boutcher said there would be an increased police presence on the streets in the coming days.
+Elsewhere, a police Land Rover was attacked on the Crumlin Road and houses and cars were on fire nearby.
+A significant emergency response remains.
+A pastor who helped people targeted in the area said members of his church "who have been with us for 20 years" were being put out of their homes "because they're black".
+"I'm angry and disappointed that this is the response of people in our community," pastor Jack McKee said.
+The PSNI and NIFRS also attended a fire at a commercial premises in Belfast's Sandy Row area.
+About 10 people in dark clothing watched on.
+Two cars were set alight at the Cloughfern roundabout in Newtownabbey and a police car was set ablaze in Portadown.
+Independent MLA Doug Beattie said he saw the police car on fire while on his way back to his constituency office.
+"Taking this out on the police or innocent members of the public is counter-productive and must be condemned," he said.
+A Turkish barber shop was also attacked in Ballyclare in County Antrim.
+Northern Ireland Secretary Hilary Benn said that "there is no justification at all for this type of destruction and thuggery".
+Earlier on Tuesday, the leaders of Northern Ireland's five main parties issued a statement to say they were "united" in their condemnation of the "horrific incident".
+After disorder broke out, First Minister Michelle O'Neill criticised what she described as "groups of masked men burning families out of their homes" as "outright thuggery".
+"The attack in north Belfast was heinous and wrong, but there are dangerous attempts to exploit that to target and attack innocent people," she added.
+Deputy First Minister Emma Little-Pengelly urged people to protest peacefully.
+"I know all are horrified about what has happened - I know so many are angry and there are those who want to register a protest," she said.
+"This is an appeal to act in an entirely peaceful way. Violence does not advance any cause, it damages it."
+Who was the alleged attacker?
+An initial statement from the PSNI on Tuesday morning said they believed the alleged attacker was Somali, but have since confirmed he is Sudanese.
+They said they recovered what they believe to be a kitchen knife at the scene.
+The Home Office said the alleged attacker was on leave to remain in the UK until 2028.
+He entered the UK in 2023 and was granted refugee status the same year.
+"The individual claims to have entered the UK via the Common Travel Area," a spokesperson said.
+The PSNI's chief constable said he understood the suspect made his way from Sudan to Paris before flying to Dublin, and then travelled by bus to Belfast on 10 February 2023 - the date on which he claimed asylum.
+The suspect was not known to police and there is no trace of him on any of the PSNI national security databases, Boutcher said.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a64/live/fca12c00-64e7-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9c58/live/bee3b4e0-643e-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6af3/live/965e6940-645a-11f1-83fb-3b679bb54871.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8cc1/live/03533ae0-6455-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a2b/live/cb031580-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b803/live/057c2ec0-64ec-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d154/live/a0c7f080-6438-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f33e/live/bbfdc0a0-64ba-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/430f/live/22d4ffd0-64c7-11f1-8f51-b550443b533b.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

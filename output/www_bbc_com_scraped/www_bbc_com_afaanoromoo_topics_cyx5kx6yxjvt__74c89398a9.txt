@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cyx5kx6yxjvt
+TITLE      : Saayinsii - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:19:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (330 words, 85 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Saayinsii
+Dubartiin tokko al-tokkotti dhiira lamaaf ulfaawuu akkamiin dandeessi?
+27 Ebla 2026
+Gabaan sagantaa TV saree ho'eera, garuu saroonni ni daawwatuu?
+26 Ebla 2026
+Daa'imman dhukkuba busaan qabaman sammuun isaanii maaliif herrega barachuu rakkate?
+25 Ebla 2026
+Guyyaatti sa'aatii meeqa teenya? Fayyaa keenyarratti dhiibbaan qabaatu maali?
+20 Ebla 2026
+Itoophiyaan 'qabeenya waraabessaa' qabdutti maalif hin fayyadamin?
+18 Ebla 2026
+Dhalli namaa nama tokko qofa waliin jaalalaan jiraachuun uumamaan ta'ee? Mala sirriidhaa?
+6 Ebla 2026
+Maaliif imimmaan buusnee boonya? Saayinsiin amala addaa kana maal jedha?
+23 Guraandhala 2026
+Samiin cuquliisa ta'ee itti fufaa?
+22 Guraandhala 2026
+Fedhii saalqunnamtii dhabuuf testostirooniin fala ta'amoo hin ta'u?
+19 Guraandhala 2026
+Summiin raachaa mormituun Puutin, Aleeksii Naavaalnii, ittiin ajjeefame maali?
+17 Guraandhala 2026
+Haalaa fi amala moo bifatu jaalala keessatti isin booji'a?
+15 Guraandhala 2026
+Salaaletti tajaajilli bilbilaa fi intarneetii guyyootaaf adda cite
+4 Guraandhala 2026
+1:52
+Viidiyoo,
+Ajab! Saawwa muka afaaniin qabattee of hooqqattu daawwadhaa
+, Turtii 1,52
+22 Amajjii 2026
+Saawwa mukaan of hooqxu saayintistoonni ajaa'iba jedhan
+21 Amajjii 2026
+Buufata hawaa haala rakkisaan mudate keessaa akkamiin ariitiin bahama?
+19 Amajjii 2026
+Hawaan teenya gaaf tokko shuntuuruu dandeessi - saayinsii
+4 Amajjii 2026
+Isparmii barataa dhibee qabu tokkoon daa'imman 200 akkamiin dhalatan?
+15 Muddee 2025
+Warri ispeermii arjooman maaliif daa'imman dhibbaan lakkaa'man godhatu?
+14 Muddee 2025
+Warri AI kalaqan beekamtii argatan, ofii eenyu fa'i?
+12 Muddee 2025
+Akkamiin kaansariin dhiigaa hin fayyine wal'aansa addaan 'fayye?'
+9 Muddee 2025
+Dubartoonni miidhaa dijitaalaa dabalaa dhufeen maaf caalaa saaxilamu? Attamiin of eeguu danda'u?
+7 Muddee 2025
+Balaqqeessi yeroo jalqabaaf Maarsii irratti argame - Saayintistoota
+29 Sadaasa 2025
+Daa'ima dhibee nama galaafaturraa wal'aansa jalqabaan fayye wal baraa
+26 Sadaasa 2025
+Barattuu PhD ganna sadii otoo hin guutiin waraqaalee qorannoo 12 maxxansiisuun, hojii kalaqaa 2tti milkoofte
+21 Sadaasa 2025
+Page
+1
+Keessaa
+15
+1
+2
+3
+4
+5
+6
+7
+15
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0609/live/62d2ff00-08d4-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5348/live/e78c6d70-01be-11f1-a8b8-bdd2c5f9bcad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0caa/live/5677ba30-3fba-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1fe2/live/e31a8020-0cfd-11f1-a5ba-235333f36ff5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a21/live/f9811870-cca6-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0c1/live/03411630-d4bd-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4bda/live/8f6c2ac0-d81c-11f0-aae2-2191c0e48a3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0bf7/live/ecd9d810-1025-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b0d7/live/25f445d0-ca77-11f0-8afb-6903ddf7a8f3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f73d/live/04b00270-3f0b-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ce4/live/f6e2c310-d6bb-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3b5/live/ee547210-e49f-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9917/live/553c7f10-d904-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d451/live/3aa7a480-2de2-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d50d/live/72e39930-0c0e-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cyx5kx6yxjvt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acyx5kx6yxjvt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Saayinsii]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a44/live/aaf5e420-3e60-11f1-8887-e93160959470.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fc2/live/a4c47040-0a98-11f1-9640-7f85e4d0c189.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f13/live/34317530-f4e5-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4067/live/44f359b0-c669-11f0-b27e-ffa53df97408.jpg.webp
+  ... and 5 more

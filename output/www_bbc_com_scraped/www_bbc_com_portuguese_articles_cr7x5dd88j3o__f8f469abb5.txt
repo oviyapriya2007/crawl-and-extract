@@ -1,0 +1,102 @@
+URL        : https://www.bbc.com/portuguese/articles/cr7x5dd88j3o
+TITLE      : O economista que acreditava que trabalharíamos apenas 15h por semana — e por que sua previsão não deu certo - BBC News Brasil
+SCRAPED    : 2026-06-11T15:37:54
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (2124 words, 67 lines)
+MEDIA      : 34 images
+────────────────────────────────────────────────────────────
+
+O economista que acreditava que trabalharíamos apenas 15h por semana — e por que sua previsão não deu certo
+- Author, Edison Veiga
+- Role, De Bled (Eslovênia) para a BBC News Brasil
+- Published
+- Tempo de leitura: 9 min
+Jornadas de trabalho de apenas três horas por dia, ou 15 horas semanais. Sociedades oito vezes melhores, economicamente, do que há 100 anos.
+Não são delírios infundados, mas sim a crença futurológica de um dos maiores economistas da história, o britânico John Maynard Keynes (1883-1945).
+Em 1930 ele publicou o ensaio Possibilidades Econômicas para Nossos Netos, um texto em que procura desconstruir o pessimismo econômico de sua época— para ele, um exagero, uma "interpretação grosseiramente errônea" da realidade.
+Diretora-adjunta do Departamento Intersindical de Estatísticas e Estudos Socioeconômicos (DIEESE), a economista Patrícia Pelatieri ressalta que se trata de um dos textos clássicos de Keynes.
+"O ensaio foi apresentado em uma conferência em 1928, foi ampliado em uma palestra apresentada em Madri, em junho de 1930, e publicado em formato literário em outubro do mesmo ano, em pleno contexto da Grande Depressão", contextualiza ela, recordando da grande crise que abalou a econômica mundial no final daquela década de 1920.
+Para o economista John Keynes, professor na Universidade de Cambridge, a crise e o desemprego das primeiras décadas do século 20 não indicavam um declínio permanente das sociedade capitalista, mas sim uma fase de transição precipitada pela rapidez das transformações tecnológicas e econômicas.
+Keynes aponta que, durante milênios, o padrão de vida da humanidade havia mudado muito pouco — e a combinação entre acumulação de capital, juros compostos e avanços científicos acabou desencadeando um crescimento sem precedentes desde a Revolução Industrial — ocorrida na Inglaterra a partir da segunda metade do século 18.
+Com base nessa tendência histórica, Keynes prevê que, em cerca de cem anos, os países mais desenvolvidos alcançariam um nível de riqueza muito superior ao de sua época.
+O progresso tecnológico permitiria produzir muito mais com muito menos trabalho humano, embora isso criasse temporariamente o chamado "desemprego tecnológico".
+No longo prazo, porém, ele acreditava que a humanidade resolveria seu principal problema histórico: a escassez econômica.
+As necessidades materiais básicas seriam amplamente satisfeitas, reduzindo a centralidade da luta pela sobrevivência.
+A parte mais original do ensaio é a reflexão sobre as consequências humanas dessa abundância. Keynes reflete sobre uma consequência imediata dessa transformação.
+Quando o trabalho deixar de ser uma necessidade vital, as pessoas enfrentarão um novo desafio: encontrar propósito para suas vidas e usar bem o tempo livre.
+Ele imagina jornadas de trabalho muito curtas, talvez de apenas quinze horas semanais, e uma sociedade menos obcecada pela acumulação de riqueza.
+Quase uma utopia.
+Nesse cenário, valores como cultura, prazer, convivência e desenvolvimento pessoal ganhariam mais importância do que o dinheiro, permitindo que os seres humanos se dedicassem à "arte de viver" em vez de apenas trabalhar para sobreviver.
+Professor na Fundação Escola de Sociologia e Política de São Paulo (FESPSP) e na Escola Superior de Propaganda e Marketing (ESPM), o sociólogo Paulo Niccoli Ramirez explica que a visão keyneseana confrontava o "dogma da economia clássica, de que quanto mais trabalho, mais riqueza". Isso porque ele percebeu o peso que a tecnologia tinha nessa equação.
+"Para ele, na contramão do aumento da produtividade seria possível reduzir a jornada de trabalho e dar mais qualidade de vida ao trabalhador", comenta Ramirez.
+O lazer não seria simplesmente a folga — também significava incremento do consumo, já que o trabalhador ganhava o "tempo do consumo", fazendo também a "economia girar", explica o sociólogo.
+"Os aguerridos fazedores de dinheiro podem levar-nos todos nós junto a eles no colo da abundância econômica", pontua Keynes.
+"Mas serão aquelas pessoas — que podem manter viva e cultivar em uma perfeição mais completa a arte da vida em si e não vender-se para os meios de vida — que poderão desfrutar a abundância quando ela vier."
+"Keynes apresenta uma visão bastante otimista sobre o futuro", define Pelatieri.
+"Para ele, a combinação entre a acumulação do capital e do progresso técnico no capitalismo permitiria um crescimento contínuo da capacidade produtiva. Os investimentos, sobretudo, no estrangeiro, mas não só, impulsionados pelos juros compostos, e os avanços científicos e tecnológicos decorrentes da Revolução Industrial haviam elevado significativamente o padrão de vida médio na Europa e nos Estados Unidos mesmo diante do crescimento da população."
+Para Keynes, explica a economista, "essas forças permitiriam produzir cada vez mais bens e serviços com menos trabalho humano".
+"No curto prazo, isso poderia gerar, o que ele destaca como desemprego tecnológico, ou seja, resultado de descobertas que economizam trabalho em ritmo superior à criação de novas ocupações. No longo prazo, porém, a sociedade poderia manter ou até ampliar seu padrão de vida trabalhando muito menos horas", explica Pelatieri.
+"A aposta de Keynes era que, uma vez resolvido o problema econômico fundamental, que é a luta pela subsistência, a humanidade teria de enfrentar a velha questão: como utilizar o tempo livre conquistado pelo avanço da produtividade. Considerando que ao longo de tantos séculos, fomos treinados a lutar e não a gozar, Keynes descreve este ponto como um problema permanente da raça humana, como vamos lidar com o tempo livre. Ou seja, quanto maior a nossa capacidade produtiva se multiplicasse, precisaríamos de apenas uma fração do tempo de trabalho anterior para garantir o mesmo nível de subsistência, como comida, moradia e roupas", detalha Pelatieri.
+"O resto do tempo seria convertido em lazer."
+Foi nesse contexto que ele estimou as tais 15h semanais. Para o economista britânico, isso seria o suficiente para manter a sociedade em funcionamento e, ao mesmo tempo, garantir trabalho a todos.
+O jurista Brasilino Santos Ramos, desembargador do trabalho aposentado e ex-integrante Conselho Superior da Justiça do Trabalho, ressalta que na época da proposição keynesiana, no panorama trabalhista predominavam jornadas extenuantes, que facilmente chegavam — e até superavam — as 10h por dia.
+"Foi nesse cenário que Keynes formulou uma das previsões mais conhecidas da história da economia. Defensor da economia de mercado e da propriedade privada, ele acreditava que o capitalismo poderia ser preservado e aperfeiçoado por meio da atuação do Estado na correção de crises, na promoção do emprego e na redução das instabilidades econômicas", diz o especialista em legislações do trabalho.
+A escola Keynes
+"Antes de examinar as ideias de John Maynard Keynes sobre tecnologia, produtividade e redução da jornada de trabalho, é importante compreender sua trajetória intelectual e social", comenta Ramos.
+"Oriundo da alta classe média intelectual britânica e formado nos mais prestigiados centros acadêmicos de sua época, Keynes dedicou-se a estudar os efeitos das crises econômicas, do desemprego e da desigualdade. Defensor da economia de mercado, mas também da intervenção estatal para corrigir suas falhas, tornou-se um dos economistas mais influentes do século 20 e formulou reflexões que permanecem atuais diante dos desafios impostos pela automação e pela inteligência artificial."
+Membro do Partido Liberal, Keynes foi um dos principais pensadores a teorizar a respeito da macroeconomia.
+Suas ideias também mudaram a maneira como as políticas econômicas passaram a ser instituídas pelos governos em boa parte do mundo — o que faz com que ele seja comumente listado entre as pessoas mais influentes do século 20.
+A principal inovação de seu pensamento econômico está em refutar a ideia econômica neoclássica de que o livre-mercado ofereceria automaticamente empregos aos trabalhadores desde que estes demonstrassem flexibilidade quanto aos salários.
+Para ele, o Estado precisa ser intervencionista, com medidas fiscais e monetárias que busquem evitar ou atenuar efeitos de recessão, depressão e booms econômicos. No cerne da escola keynesiana, este modelo de pensamento criado por ele, o Estado é visto como agente de controle econômico — em busca do pleno emprego.
+Em sua concepção, o problema do livre-mercado é que o "espírito animal" dos empresários precisa ser domado, regulado. O antigo Partido Liberal britânico ao qual Keynes era filiado defendia o liberalismo social, com ênfase na construção de um estado de bem-estar social.
+Por que deu errado?
+Mas se é nítido que o mundo experimentou avanços econômicos notáveis, principalmente com aparatos tecnológicos que vão da robotização das indústrias à consolidação da inteligência artificial, por que as jornadas de 3h diárias previstas por Keynes não estão nem sequer no horizonte?
+O cientista político Christian Lohbauer, integrante de grupo de pesquisa da Universidade de São Paulo (USP) comenta que Keynes acertou "no aumento da produtividade" com a intensificação das tecnologias. A questão, segundo ele, é que ele não previu como o consumo também aumentou exponencialmente.
+"As pessoas querem ter mais lazer e continuam consumindo", explica. "Querem mais acesso a bens e serviços. Para isso, precisam de mais horas de trabalho."
+"A conta não fechou por isso", sintetiza Lohbauer.
+Para a fórmula keyneseana dar certo, Lohbauer argumenta que seria preciso que as pessoas quisessem "ter uma casa menor", "usar menos o carro", "comer menos fora", "fazer menos viagens por ano". E não é o que acontece — tanto entre os que efetivamente podem fazer isso quanto para a imensa maioria que apenas têm esses privilégios como objeto de desejo.
+Pelatieri lembra que o próprio pensador britânico dividia entre dois tipos as necessidades humanas. De um lado estavam as básicas, necessárias à sobrevivência. De outro, as relativas, aquelas atreladas ao desejo de status e de reconhecimento social. Na perspectiva keynesiana, as do primeiro grupo seriam rapidamente supridas.
+"O que ele não contava foi a capacidade do capitalismo de criar necessidades, ou seja, as necessidades básicas foram alteradas ao longo do tempo, como a necessidade de celulares, internet, serviços digitais entre outros, passaram a ser percebidos como essenciais para a vida cotidiana", comenta Pelatieri.
+Ela lembra também que embora a produtividade global tenha crescido "de forma expressiva", os ganhos "gerados por esse avanço não foram distribuídos de maneira homogênea".
+"Uma parcela significativa dos benefícios do progresso técnico foi apropriada na forma de lucros e rendimentos de capital", pontua.
+A economista ilustra com o dado de que, em 2024, foram criados 204 novos bilionários — quase um por semana.
+No fim das contas, "muitos trabalhadores continuaram dependentes de jornadas extensas para sustentar seu padrão de vida, mesmo que modesto", diz Pelatieri.
+"Além disso, a decisão das empresas sobre utilizar toda a tecnologia disponível está diretamente condicionada à avaliação de custos: se será mais vantajoso investir em inovação tecnológica ou manter a dependência da mão de obra existente", afirma a economista.
+"Em outras palavras, Keynes subestimou os conflitos em torno da distribuição dos ganhos de produtividade", acrescenta ela.
+"O trabalho repetitivo foi superado pela automação. Prometia-se a ideia de que seria possível reduzir as jornadas de trabalho, mas o que veio foi a perda dos direitos trabalhistas", diz Ramirez. Para o sociólogo, seria contraditório aumentar a riqueza com menores jornadas.
+"Não há capitalismo sem exploração da força de trabalho", diz ele.
+Pelatieri concorda que, "do ponto de vista do raciocínio de Keynes" era de se esperar que com os avanços das novas tecnologias a humanidade ganhasse jornadas menores de trabalho.
+"O problema, entretanto, não está na tecnologia em si, mas na forma como seus benefícios são distribuídos. A questão central é quem se apropria dos ganhos gerados pelo aumento da produtividade. Em vez de se converter automaticamente em mais tempo livre, o avanço tecnológico muitas vezes resulta em maior concentração de renda ou novas formas de intensificação do trabalho", diz ela.
+"As tecnologias digitais, por exemplo, ampliaram as possibilidades de monitoramento, controle e disponibilidade permanente dos trabalhadores."
+"Mais do que uma previsão econômica, o ensaio era uma reflexão sobre as consequências sociais, culturais e morais da abundância. Keynes imaginava uma sociedade em que os indivíduos pudessem dedicar mais tempo à educação, à cultura, ao convívio social e ao desenvolvimento pessoal", analisa Ramos.
+"Sua mensagem central era que o progresso econômico poderia libertar a humanidade da luta permanente pela sobrevivência material, deslocando o desafio humano para a busca de propósito e realização além do trabalho e da acumulação de riqueza."
+Ramos pontua que, se a produtividade realmente cresceu de forma extraordinária nas últimas décadas, "o que não se confirmou foi a conversão desses ganhos em uma drástica redução da jornada de trabalho."
+"Entre as razões para isso estão o surgimento de novos padrões de consumo, o desejo permanente de ampliar renda e patrimônio, o aumento das desigualdades na distribuição dos ganhos de produtividade, a expansão do setor de serviços e do trabalho intelectual e a intensificação da competição econômica global", afirma Ramos.
+"Keynes também não previu a força da cultura consumista estimulada pela publicidade e pelo crédito, a crescente financeirização da economia nem o papel do trabalho como elemento de identidade, status social e realização pessoal. Tampouco antecipou que parcela significativa dos ganhos de produtividade seria apropriada de forma concentrada por grandes empresas e grupos econômicos, em vez de ser convertida em redução generalizada da jornada."
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/baf8/live/22357110-63ee-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/56be/live/ae738000-63ed-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c068/live/99f9d790-63ee-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/185D5/production/_112979799_1_schumpeter.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/584a/live/dc1e9880-5585-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8745/live/b8a8f710-650c-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  ... and 14 more

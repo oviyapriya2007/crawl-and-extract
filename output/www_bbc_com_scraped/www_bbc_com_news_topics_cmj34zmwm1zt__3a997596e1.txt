@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cmj34zmwm1zt
+TITLE      : Climate - BBC News
+SCRAPED    : 2026-06-11T15:37:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (251 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Climate19 mins agoWhat are UV levels and how can you protect yourself?Some UV exposure is essential for our wellbeing, but too much is damaging and can cause skin cancer. 19 mins ago6 hrs agoFour days of extreme rain killed 7% of world's rarest orangutans, study saysClimate change-induced weather events are pushing orangutan populations to extinction, says a study.6 hrs ago2 days agoWhat is El Niño and why could it mean record temperatures?Global temperatures are expected to rise in the coming months as El Niño begins.2 days ago2 days agoScotland's greenhouse gas emissions fall slightly as progress slowsThe amount of planet-warming gases produced in 2024 fell by 1% compared to the previous year.2 days ago2 days ago'Value of trees' in council's healthy spaces planThe authority wants a more consistent approach to trees and woodlands with more protections.2 days ago2 days agoUK's last outstanding coal mine plan rejectedPlans to dig for 85,000 tonnes of coal at Glan Lash mine near Llandybie have been refused. 2 days ago6 days agoMangrove forests are healing after decades of human destructionSwampy mangrove forests are staging a surprise comeback - which is good news for coastal communities and the climate.6 days ago7 days agoFailing sea defences 'disaster' for nature reserveAn internationally important nature reserve in Hampshire is under threat from failing flood defences.7 days ago7 days agoCostly fuel pushes more Indians to buy electric cars but challenges remain High fuel prices are strengthening the case for EV adoption in the world's third largest auto market. 7 days ago...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/145c/live/90921d20-6024-11f1-95e8-2f6b295436fc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/32c0/live/896ef580-63ef-11f1-97a1-1f201aaa0cb9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a66b/live/640a5760-63f6-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cda3/live/a670dfc0-6545-11f1-a7c3-3f1baf1de75b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a8a0/live/1f4e29c0-58e4-11f1-aa85-913b08133db5.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c5b3/live/cdfa5e50-5fdb-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1c72/live/5c089970-63f9-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2701/live/93f27230-5e8f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/aeb0/live/d520e7b0-60fa-11f1-a727-c142e0d3837a.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

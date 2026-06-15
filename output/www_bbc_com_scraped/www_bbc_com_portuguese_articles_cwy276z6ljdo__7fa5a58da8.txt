@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/portuguese/articles/cwy276z6ljdo
+TITLE      : Feriado de Corpus Christi: qual a origem da data religiosa e como ela é celebrada no Brasil? - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:21
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (446 words, 15 lines)
+MEDIA      : 29 images
+────────────────────────────────────────────────────────────
+
+Qual a origem do feriado de Corpus Christi e como a data é celebrada no Brasil?
+Corpus Christi significa em latim corpo de Cristo. É uma data móvel celebrada pela Igreja Católica sempre 60 dias depois do domingo de Páscoa ou na quinta-feira seguinte ao domingo da Santíssima Trindade. Na tradição católica, esta quinta-feira é considerada o dia no qual Jesus Cristo instituiu o sacramento da eucaristia.
+De acordo com a Conferência Nacional dos Bispos do Brasil (CNBB), no Corpus Christi se celebra a "presença real de Jesus Cristo no pão e no vinho".
+Neste ano, ela cai nesta quinta-feira, (4/6). Não é um feriado nacional, mas ponto facultativo em diversas cidades e feriado municipal em outras.
+Desde quando a data é celebrada?
+A festa foi instituída pelo papa Urbano 4º, no dia 8 de setembro de 1264 - ele publicou uma bula papal sobre o tema, chamada de "Transiturus", instituindo a data e concedendo indulgências às pessoas que fossem à missa neste dia.
+Segundo alguns biógrafos, o papa medieval incumbiu o filósofo e teólogo italiano São Tomás de Aquino (1255-1274) de redigir um rito ("ofício") para a celebração da data.
+Urbano, porém, morreu poucos anos após instituir a festa, em outubro do mesmo ano - o que acabou retardando a adoção das celebrações. A comemoração de Corpus Christi só "pegaria" para valer décadas depois, quando a data foi reafirmada pelo Concílio de Vienne, em 1311.
+Uma forma tradicional de celebrar é com uma procissão em alusão à caminhada do "povo de Deus" em busca da Terra Prometida.
+Em Portugal, o dia é chamado também de Corpo de Deus, e é comemorado às vezes com procissões pelas ruas - que também acontecem em algumas cidades do Brasil. Em algumas cidades brasileiras, há o costume de adornar as ruas com "tapetes" feitos de serragem colorida e outros materiais.
+É feriado ou ponto facultativo?
+Muitos brasileiros usam a data de Corpus Christi como um dia para viajar ou descansar.
+Mas, por não ser feriado nacional, na maioria das cidades os empregadores não têm obrigação de liberar os funcionários. Cada empresa decide se vai ou não paralisar os serviços por um dia.
+A regra é outra em cidades que aprovaram leis tornando Corpus Christi um feriado municipal. Para a alegria de quem se programa todo ano para tirar o dia de folga, muitos municípios optaram por isso. É o caso, por exemplo, do Rio de Janeiro (RJ), São Paulo (SP), Maceió (AL) e Vitória (ES).
+No Distrito Federal, por outro lado, esta quinta-feira será dia de ponto facultativo. E "emendar" a sexta-feira para viabilizar uma viagem ou um descanso mais longo depende, também, da boa vontade de cada empresa.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2fce/live/8a44c820-5dc5-11f1-ae8d-59e8183471b2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/80d9/live/5306d320-5dc6-11f1-8f26-6789fbd8337d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/4821/live/a5d1ecd0-64e6-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/269c/live/5754b970-55c3-11f1-99e4-4d92e48ba181.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3848/live/88350730-554f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a857/live/ab962cb0-5e26-11f1-8fc0-bf318edac38a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  ... and 9 more

@@ -1,0 +1,34 @@
+URL        : https://www.bbc.com/news/scotland/scotland_politics
+TITLE      : Scotland Politics | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:26:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (500 words, 1 lines)
+MEDIA      : 16 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+NewsScotlandScotland PoliticsScotland's councils face budget shortfalls. How bad is it in your area?The Accounts Commission has warned local authorities that their funding plans are not keeping pace with rising costs.4 hrs agoScotland PoliticsArbroath and Broughty Ferry: A tale of two high streetsThe fortunes of both high streets will be one of the big topics to be considered by the constituency's new MP, following next week's election. 5 hrs agoTayside & Central ScotlandScotland's greenhouse gas emissions fall slightly as progress slowsThe amount of planet-warming gases produced in 2024 fell by 1% compared to the previous year.2 days agoScotland PoliticsVoting for committee conveners opens, FMQs and ministerial statementJohn Swinney faces questions from backbench MSPs during First Minister's Questions.No reprimand for Scottish Secretary over meeting with Mandelson firmSir Keir Starmer says the Scottish secretary "acted appropriately" despite an "administrative oversight". 20 hrs agoScotland Politics'Not just offshore jobs': The issues facing voters in Aberdeen SouthVoters head to the polls on 18 June as seven candidates stand in Aberdeen South. 1 day agoScotlandMobile phones to be banned in all Edinburgh secondary schoolsFrom August, pupils will have to put their devices in magnetically sealed pouches throughout the school day, including during breaks and lunchtime.2 days agoEdinburgh, Fife & EastScotland has more disabled MSPs than ever but challenges remainAbout 24% of the Scottish population identify as disabled, while only 7% of MSPs do - an increase on the previous parliamentary term.Minister would consider 'knife amnesty' after teenagers guilty of murdersNeil Gray said the government was committed to a "preventative" approach, following the murders of Kayden Moy and John McNab.Sturgeon looked 'broken' in Murrell interview, says YousafThe former first minister said his predecessor was a "person of integrity" and that he believes she had no knowledge of her estranged husband's crimes.Weight-loss jab Wegovy to be offered on NHS in ScotlandThe drug works as an appetite suppressant by mimicking a hormone that makes people feel fuller, which can help them lose weight.Thanksgiving service held for former Deputy First Minister Lord WallacePoliticians joined family and friends of the former Scottish Liberal Democrat leader at Dunblane Cathedral.Features and analysisWhy is there a row about the SNP's £667,000 independence fund?The party is facing a fresh police complaint about cash raised for a campaign on the country's constitutional future.Will Aberdeen's energy future decide the by-election?The forthcoming poll in the north-east is a reflection of a local and national debate about Scotland's energy future.How former SNP chief executive Peter Murrell spent the £400,000 he embezzledBBC Scotland News has collated all of the goods bought by ex-SNP chief executive Peter Murrell in his £400,000 embezzlement. What we now know about how Peter Murrell hid his embezzlementFor the first time we hear how Peter Murrell, the estranged husband of Nicola Sturgeon, used SNP funds to illicitly purchase more than 1,000 itemsIn pictures: Motorhome and wine coaster among items embezzled by MurrellPeter Murrell appeared at the High Court in Edinburgh on Tuesday when details of the way he tried to cover up his crimes were read out.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0129/live/90bf5620-60bd-11f1-bca0-e975c953fcd1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4b7f/live/9c1a1bd0-5dd5-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6159/live/ae59aac0-630e-11f1-b905-f1e56b8ebe4d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0cb5/live/d0827250-6258-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bbbb/live/a3ca6340-6194-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260602-053447-e5aadd404d-web-3.8.0-2/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d56b/live/1b1d8810-5e79-11f1-929d-ad528af5a4c7.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2b9d/live/cf211970-60eb-11f1-b134-8f27f5ee11a8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fae6/live/11114a90-5e70-11f1-9bb7-93b44936b5cf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/154e/live/146f4f40-6008-11f1-88e1-8920f3bb90a6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f07b/live/2c8c2c10-5ec8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2d7e/live/de2e1230-e25a-11ef-9895-2b17c6c3968e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d08b/live/336de010-64d0-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fcb7/live/b486fb60-2d98-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4266/live/c9387400-64be-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1c40/live/254ad300-c951-11f0-a892-01d657345866.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

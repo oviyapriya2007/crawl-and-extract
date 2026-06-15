@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/reel/video/p0jnbll0/watch
+TITLE      : Uncovering the sunken relics of an ancient city
+SCRAPED    : 2026-06-11T14:59:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (67 words, 2 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Uncovering the sunken relics of an ancient city
+From the 8th century BCE, travelling Greeks in search of opportunity founded hundreds of colonies around the Mediterranean and the Black Sea. One of the earliest and most prosperous was Apollonia Pontica, now the town of Sozopol in Bulgaria. Bettany Hughes joins underwater archaeologists as they search for traces of the ancient port in the waters of Sozopol's harbour.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jpqw9h.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0d9lqs7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kpwd6m.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g03lxy.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0dtmny3.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p09xtrlk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g54gxf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0b6b7p8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jphzd0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0cp84kk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0b5vzjh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0bbc0f6.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

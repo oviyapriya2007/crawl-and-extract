@@ -1,0 +1,168 @@
+URL        : https://www.bbc.com/search\
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:37:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (403 words, 142 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Skip to content
+British Broadcasting Corporation
+Register
+Sign In
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+Home
+News
+US & Canada
+UK
+UK Politics
+England
+N. Ireland
+N. Ireland Politics
+Scotland
+Scotland Politics
+Wales
+Wales Politics
+Africa
+Asia
+China
+India
+Australia
+Europe
+Latin America
+Middle East
+In Pictures
+BBC InDepth
+BBC Verify
+Football 2026
+Business
+World of Business
+Technology of Business
+NYSE Opening Bell
+Technology
+Artificial Intelligence
+Intelligence Revolution
+AI v the Mind
+Tech Now
+Health
+Culture
+Film & TV
+Music
+Art & Design
+Style
+Books
+Entertainment News
+Arts
+Arts in Motion
+Travel
+Destinations
+Africa
+Antarctica
+Asia
+Australia and Pacific
+Caribbean & Bermuda
+Central America
+Europe
+Middle East
+North America
+South America
+World’s Table
+Culture & Experiences
+Adventures
+The SpeciaList
+Earth
+Science
+Natural Wonders
+Climate Solutions
+Sustainable Business
+Green Living
+Sport
+Audio
+Podcast Categories
+Radio
+Audio FAQs
+Video
+BBC Maestro
+Discover the World
+Live
+Live News
+Live Sport
+Site search
+Home
+News
+Sport
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Audio
+Video
+Live
+Weather
+Newsletters
+Site search
+An architect who redefined football - why Guardiola stands apart
+Pep Guardiola undoubtedly belongs among football's greatest managers, but Spanish football expert Guillem Balague explores why he stands apart.
+24 May 2026
+The games that defined Guardiola's Premier League titles
+BBC Sport looks back at the defining moments of Pep Guardiola's six Premier League titles, as he prepares to leave Manchester City after 10 trophy-laden years.
+22 May 2026
+Eleven players who defined Guardiola's Man City era
+BBC Sport takes a look at 11 players who had their careers shaped by Pep Guardiola during his 10 season as at Manchester City.
+22 May 2026
+Has last-gasp Celtic penalty undermined Hearts' hopes?
+As the curtain falls on an incredible Scottish Premiership season, Celtic and Hearts go head-to-head on Saturday with the title on the line.
+15 May 2026
+How controversial VAR calls have defined two title battles
+England and Scotland have experienced two highly controversial VAR decisions in a matter of days which could help to decide who ends the season as champions.
+14 May 2026
+10 memorable goals that defined 2018 World Cup
+12 May 2026
+10 memorable goals that defined 2014 World Cup
+12 May 2026
+10 memorable goals that defined 2010 World Cup
+12 May 2026
+10 memorable goals that defined 2006 World Cup
+12 May 2026
+1
+2
+3
+4
+5
+...
+29
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e0b2/live/d9f05960-4ddb-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac33/live/c687ec40-53a2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3961/live/5392f5c0-4ddc-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/406f/live/1b46e190-4ddc-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/593a/live/95aa5260-4ddb-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/786e/live/bb432660-53a7-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/36cf/live/6a05e4f0-5464-11f1-90bc-1d92dab59cbe.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/858d/live/29161ac0-4fb7-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/84d5/live/34d6b540-4f8f-11f1-9ab5-d7f2c647b333.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

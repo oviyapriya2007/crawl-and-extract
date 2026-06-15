@@ -1,0 +1,29 @@
+URL        : https://www.bbc.com/travel/destinations
+TITLE      : BBC Travel | Destinations
+SCRAPED    : 2026-06-11T15:28:27
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (343 words, 1 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+DestinationsAfricaAntarcticaAsiaAustralia and PacificCaribbean & BermudaCentral AmericaEuropeMiddle EastNorth AmericaSouth AmericaMore More travellers are choosing painful, extreme adventures. What's the appeal?Forget relaxing on holiday - more travellers are opting for physically punishing adventures in some of the world’s toughest places.AntarcticaThe ethics of visiting the ends of the EarthAs polar tourism surges, experts warn of its environmental impact. From transport choices to local food, here's how to visit responsibly while protecting fragile ecosystems.AsiaHoliday divers are helping save sharks in JapanPadi's new citizen-science diving programme is turning holidaymakers into ocean researchers as warming seas put reefs, sharks and rays under mounting pressure.Australia & PacificThe world's five safest countries for 2026There are now more active conflicts than at any point since World War Two. Residents in Iceland, New Zealand and elsewhere explain the qualities that make their nations so peaceful.Caribbean & BermudaSeven real places that inspired Agatha Christie's most famous mysteriesFrom Devon and London to the Nile and Petra, Agatha Christie's travels shaped some of the world's most famous mysteries – and travellers can still follow her trail today.Central AmericaThe end of the passive wellness retreatThe new generation of hotel spas is selling treatments that promise better sleep, lower stress and longer, healthier lives.EuropeQueer Eye's chef on his favourite meals from around the worldCelebrity chef Antoni Porowski dishes on "one of the best bites I've ever had in my life" and shares why he always looks for a grandma when he travels. Middle EastHow the Iran war is affecting global travelAs the conflict quickly escalates, here's what travellers in the Middle East and those considering a trip there need to know.North AmericaHow an enslaved, shipwrecked African became the US's first great explorerNearly 500 years ago, a Moroccan man travelled thousands of miles from Florida to the Pacific Coast, becoming the first known outsider to see the American West.South AmericaA 1,400km bike ride along the 'End of the World' in PatagoniaWild, rugged and breathtakingly beautiful, Patagonia is one of the most stunning places on Earth – and the best way to appreciate this wild frontier is on a bike.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/raw/p0nqsmtq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm4rbn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nqqmpn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnlqc9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnfdw2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0ky6mrv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq026s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nqys8p.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n4crwp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n7fm2p.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

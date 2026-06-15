@@ -1,0 +1,63 @@
+URL        : https://www.bbc.com/news/articles/cdrprn63zpzo
+TITLE      : Romantasy book club helping rural Suffolk readers connect
+SCRAPED    : 2026-06-11T15:18:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (723 words, 35 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Romantasy book club helping rural readers connect
+Getting lost in the world of dragons, faeries and demons is not the only benefit to being part of a new romantasy book club, according to avid readers.
+The genre - combining romance with fantasy - has boomed in popularity in recent years, largely thanks to the #BookTok trend on the social media platform TikTok.
+While fans connected online over their love of authors like Sarah J Maas and Rebecca Yarros, some Suffolk readers have started to meet in person.
+Lauren Emms, 27, from Bacton, set up The Bury Romance and Romantasy Book Club, and attendees said it had helped them meet new friends in rural areas.
+She has always been into reading, and said she was "the kid that sat in the corner at parties and read their book".
+Last September, she set up a book-themed Instagram account, known as a Bookstagram, which helped her meet people locally.
+Inspired by this, she decided to launch her own book club specifically for romance and romantasy books.
+"I thought, 'Why not do it?'," she told the BBC.
+"So I spent about a month emailing loads of different venues like cafes and things like that."
+She got talking to Whiting's Bar in Bury St Edmunds, who were more than willing to host the club once a month and even create bookish cocktails.
+"I decided that would be a really good venue, and then created an Instagram page for the book club, and it just blew up," she continued.
+"Within two days, it had over 150 people following."
+The group meets once a month, and it is completely free.
+Members pick a book to read for each session before discussing it. The most recent was Blood Bound, a romantasy involving witches and dragon riders.
+The group's creator said in a rural county like Suffolk, the club has helped many attendees meet new people.
+"I did notice on the first book club, one of the girls was really shy, very quiet," she said.
+"She did text me beforehand and said she was a bit nervous because it's out of her comfort zone, but she still came. By the end of the night, she was really having a laugh with all of us and really talking.
+"I thought that was really good, and I think the girls... they've all made friendships with each other already, and we've only been going for three months.
+"To see how we were on the first night, being strangers to now being really good friends, I just think it's lovely."
+Belinda Hart, 50, from Bury St Edmunds, is part of the club and got into reading as an adult.
+She discovered the club on Instagram and attended the first meetup.
+"I was quite nervous about going, especially going on my own... but I'm so glad I did it," she said.
+"They're such a lovely bunch with such nice varied ages as well."
+She added: "I probably am the oldest one, but I don't feel it. There doesn't feel like a huge divide in the ages, it's just a lovely balance and a lovely bunch of people."
+She felt it was important for people to get out following the Covid-19 pandemic, which "really affected a lot of people's social anxiety".
+"Being able to go somewhere and actually meet people, even if it is only once a month, I think that's something quite major, especially if you've got that common interest," she added.
+Holly Spivey, 35, also from Bury St Edmunds, attends the group events.
+"One day [Lauren] pitched me the idea of starting a book club specifically for romance/romantasy, and I thought it was a fantastic idea," she explained.
+"Combining Lauren's creative flair and social media presence, I knew it would be a hit."
+She said the club had become a "fantastic way to meet new people", especially for her as a single mother.
+"I'm in a demographic that can find themselves in a monotonous, stressful and sometimes lonely situation, where mental health can really suffer," she continued.
+"Clubs like this not only break up the day-to-day with relationships made in the club but connect you to like-minded people and help support our town's local businesses."
+Do you have a story suggestion for Suffolk? Contact us below.
+Follow Suffolk news on BBC Sounds, Facebook, Instagram and X.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1fc2/live/dc4c23f0-5e53-11f1-a8d1-c3a6936cb189.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5a43/live/707655e0-60d5-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a730/live/8c492360-60d5-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/259e/live/95d9eb50-5e99-11f1-be30-5d712cf191bd.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0d23/live/e4b5da70-5dab-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0c60/live/ac5a5de0-60d5-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/19da/live/1982e6f0-5b70-11f1-a914-b7de1b16af02.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8bdb/live/56e9a7d0-60d5-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a3f6/live/5f5bc8e0-60d4-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b52f/live/ad4cc490-6440-11f1-b2d1-a5b179e0f0d4.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

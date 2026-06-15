@@ -1,0 +1,110 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cz74k76zqpnt
+TITLE      : Yunaayitid Isteet - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (308 words, 75 lines)
+MEDIA      : 23 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Yunaayitid Isteet
+KALLATTIIN
+,
+Ameerikaa fi Iraan haleellaa walirratti eegalan guyyaa lammaffaaf itti fufan
+Iraan buufatawwan waraanaa US biyyoota Galoo Galaanaa keessa jiran haleelte
+Murteessitootni Afrikaa Waancaa Addunyaa 2026 akka taphachiisan filaman eenyu fa'i?
+10 Waxabajjii 2026
+Dirooniin galaanarraa garee balallii helikoptera waraanaa Ameerikaa kuftee baraarte
+9 Waxabajjii 2026
+Iraan haleellaa dhaabdus Israa'el Libaanos haleellaan jiraattonni magaalaa keessaa baqataa jiru
+Israa'el fi Iraan wal-haleelunsaanii Iraan wal-tajjii mariirratti cimtee akka baatu taasisaa?
+9 Waxabajjii 2026
+US qabeenya Iraan biyyoota Galoo Galaanaa haleellaan miidhaman dandamachiisuuf oolchuufi
+7 Waxabajjii 2026
+Hegseet guyyaa yaadannoo D Day irratti 'weerara' godaantotaatiin awurooppaa qeeqe
+7 Waxabajjii 2026
+Gareen Biyyaalessaa Iraan viizaa US argate
+6 Waxabajjii 2026
+US fi Iraan Galoo Galaanaa keessatti walitti dhukaasan
+6 Waxabajjii 2026
+Yeroo ammaa meeshaaleen nukilaraa Iraan eessa jiru?
+6 Waxabajjii 2026
+Waancaa Addunyaa 2026 waan beekuu qabdan
+5 Waxabajjii 2026
+Ayaan Hirsii Alii: Dubartii 'falmisiistuu' Somaaliyaa baqattee Awurooppaa hanga UStti mirga dubartootaaf falmaa jirtu
+5 Waxabajjii 2026
+Iraan akkuma US waliin waliigalteerra geesseen qabeenyishee qabamee ture walakkaan akka gadhiifamuuf gaafatte
+Hogganaan Kooriyaa Kaabaa Kiim Joong Uun waa'ee haadhasaa maaliif dhoksa?
+4 Waxabajjii 2026
+Tiraamp waraana Israa'el fi Hizboollaa irratti Neetaaniyaahuu arrabse
+US buufatashee viizaa Afrikaa heddu cufte, kan Finfinnee garuu itti fufa
+2 Waxabajjii 2026
+Waancaa Addunyaa 2026: Ramaddii, sagantaa taphaafi qabxii kallattiin
+1 Waxabajjii 2026
+Tiraamp maaliif Turkiin 'Waliigaltee Abrhaam'tti akka makamtuuf dhiibbaa gochaa jiraa?
+1 Waxabajjii 2026
+Haala fayyaa Tiraamp ilaalchisee, waanti hakima isaarraa dhaga'ame maali?
+31 Caamsaa 2026
+US, UK fi Awustiraaliyaan diroonii bishaan jala deemu hojjechuufi
+31 Caamsaa 2026
+US guddina humna waraanaa Chaayinaan yaadda'uun biyyoonni Eeshiyaa humnasaanii cimsachuun akka dura dhaabbatan gaafatte
+30 Caamsaa 2026
+Page
+1
+Keessaa
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a958/live/5de4cd60-598e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/487e/live/d637c8e0-624d-11f1-85ff-59ce551447b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f448/live/e4c93e20-609a-11f1-a625-459074d61b7b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d7d/live/817f6d40-6053-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/edc6/live/9cca0e40-6551-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1dc1/live/d9aca660-63e4-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0891/live/b13d4110-5c1b-11f1-92d1-ab2daf594570.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f24/live/90151b70-5f54-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30a3/live/f1b1f320-615d-11f1-bfda-c9f8eddb7197.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05ad/live/e36320c0-6403-11f1-aa5c-5fd45cb1088c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/32e3/live/f907bb10-60d5-11f1-a287-e3696ffd679c.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebdf/live/c889b160-6395-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc2d/live/72a2db60-5c0a-11f1-a104-f375fca6a93e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ed0/live/7f68ba70-5e5f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12e8/live/a8042ac0-6033-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba77/live/147a86a0-6178-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1510/live/48f184b0-63ee-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3674/live/81f68240-52cf-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82e7/live/c3681e00-61ed-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/960f/live/f7c137d0-5f55-11f1-8b8c-6d33e1d5abb6.png.webp
+  ... and 3 more

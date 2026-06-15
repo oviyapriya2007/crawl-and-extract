@@ -1,0 +1,23 @@
+URL        : https://www.bbc.com/urdu/bbc_urdu_tv/tv_programmes/w13xtwg6
+TITLE      : جہاں نما - سوڈانی پناہ گزین کا شہری پر قاتلانہ حملہ، بیلفاسٹ میں نسلی اقلیتوں کے خلاف پرتششد مظاہرے - BBC News اردو - BBC News اردو
+SCRAPED    : 2026-06-11T13:55:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (59 words, 2 lines)
+MEDIA      : 7 images
+────────────────────────────────────────────────────────────
+
+جہاں نما, 10 جون 2026
+جہاں نما, سوڈانی پناہ گزین کا شہری پر قاتلانہ حملہ، بیلفاسٹ میں نسلی اقلیتوں کے خلاف پرتششد مظاہرےپولیس کے مطابق ایک سوڈانی شہری پر اقدامِ قتل کا مقدمہ درج کر لیا گیا ہے۔ بی بی سی اردو کا جہاں نما عالمی خبروں کے لیے۔ پیر سے جمعہ شام آٹھ بجے ہماری ویب سائٹ پر
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/768x432/p0nq3k9f.jpg
+  https://ichef.bbci.co.uk/images/ic/768x432/p0nqzptb.jpg
+  https://ichef.bbci.co.uk/images/ic/768x432/p0nqbj2d.jpg
+  https://ichef.bbci.co.uk/images/ic/768x432/p0nqtkrc.jpg
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=95&amp;p=urdu.bbc_urdu_tv.tv_programmes.w13xtwg6.page&amp;x1=[urn%3Abbc%3Apips%3Aw13xtwg6]&amp;x2=[responsive]&amp;x3=[news-urdu]&amp;x4=[ur]&amp;x7=[player-episode]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%AC%DB%81%D8%A7%DA%BA%2520%D9%86%D9%85%D8%A7%2520-%2520BBC%2520News%2520%D8%A7%D8%B1%D8%AF%D9%88]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/images/ic/$recipe/p0nr5l46.jpg

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/yoruba/articles/c74dpy4p11lo
+TITLE      : Aṣọ kan ló kù lọ́rùn àwọn òbí mi nítorí ẹ̀kọ́ mi, ètò ẹ̀yáwókàwé NELFUND ló kó mi yọ láti kẹ́kọ̀ọ́ jáde – Oladepo Gbenga akẹ́kọ̀ọ́ tó mókè jùlọ ní fásitì LAUTECH - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (152 words, 7 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+Aṣọ kan ló kù lọ́rùn àwọn òbí mi nítorí ẹ̀kọ́ mi, ètò ẹ̀yáwókàwé NELFUND ló kó mi yọ láti kẹ́kọ̀ọ́ jáde – Oladepo Gbenga akẹ́kọ̀ọ́ tó mókè jùlọ ní fásitì LAUTECH
+Published
+Ìye àkókó tí a fi kà á: Ìṣẹ́jú 1
+Ilu Ifẹ Ọdan ni ipinlẹ Ọṣun ni Ọladapọ Caleb Olugbenga ti jade, oun si ni akẹkọọ to pegede julọ ni fasiti imọ ẹrọ LAUTECH ti ṣẹ fa.
+Gẹgẹbi o ṣe sọ, o ni ẹbi oun ko ni ina, omi, koda wọn ko ni mohunmaworan pẹlu. O ni abẹla ati atupa loun atawọn ẹbi oun fi n kawe.
+O fi kun un pe gbogbo ohun ini awọn obi oun ni wọn gbe ta tan lati ran ẹgbọ̀n oun, oun ati aburo oun lọ si ileẹkọ.
+Gbenga wa dupẹ lọwọ ijọba fun anfani eto ẹyawokawe NELFUND ti wọn gbe kalẹ eyi to ni o fun oun ni anfani lati pari ẹkọ fasiti oun.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/b469/live/d9616380-5b47-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.c74dpy4p11lo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac74dpy4p11lo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[A%E1%B9%A3%E1%BB%8D%2520kan%2520l%C3%B3%2520k%C3%B9%2520l%E1%BB%8D%CC%81r%C3%B9n%2520%C3%A0w%E1%BB%8Dn%2520%C3%B2b%C3%AD%2520mi%2520n%C3%ADtor%C3%AD%2520%E1%BA%B9%CC%80k%E1%BB%8D%CC%81%2520mi%2C%2520%C3%A8t%C3%B2%2520%E1%BA%B9%CC%80y%C3%A1w%C3%B3k%C3%A0w%C3%A9%2520NELFUND%2520l%C3%B3%2520k%C3%B3%2520mi%2520y%E1%BB%8D%2520l%C3%A1ti%2520k%E1%BA%B9%CC%81k%E1%BB%8D%CC%80%E1%BB%8D%CC%81%2520j%C3%A1de%2520%E2%80%93%2520Oladepo%2520Gbenga%2520ak%E1%BA%B9%CC%81k%E1%BB%8D%CC%80%E1%BB%8D%CC%81%2520t%C3%B3%2520m%C3%B3k%C3%A8%2520j%C3%B9l%E1%BB%8D%2520n%C3%AD%2520f%C3%A1sit%C3%AC%2520LAUTECH]&amp;x11=[2026-06-02T10%3A19%3A57.445Z]&amp;x12=[2026-06-02T10%3A19%3A57.445Z]&amp;x13=[Nigeria~Education~University%2Blecturer~Young%2Bpeople]&amp;x14=[3d5d5e30-dd50-4041-96d5-c970b20005b9~6942cb29-9d3f-4c9c-9806-0a0578c286d6~77a70b51-d1db-4fea-8d8b-3b1b40749049~f6ec89fd-3823-498e-a888-572e96f791b2]&amp;x17=[Nigeria~Education~University%2Blecturer~Young%2Bpeople]
+  https://ichef.bbci.co.uk/images/ic/512xn/p0npm4dg.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1d0c/live/35249d90-5f3a-11f1-89a3-d1f559421220.png.webp
+  ... and 4 more

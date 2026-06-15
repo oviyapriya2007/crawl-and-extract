@@ -1,0 +1,36 @@
+URL        : https://www.bbc.com/business/technology-of-business
+TITLE      : Technology of Business | Latest News &amp; Updates | BBC News
+SCRAPED    : 2026-06-11T15:25:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (636 words, 1 lines)
+MEDIA      : 18 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Technology of BusinessCould humanoid robots be heading for the battlefield?Armed forces are experimenting with humanoid robots, but battlefield deployment is some way off.2 days agoTechnologyThe ancient trick making food waste useful and tastyInstead of throwing away byproducts of food processing, fermentation is making them valuable.6 days agoLove factually: Dating start-ups promise to cut the cheatsFrustration with fake dating profiles has spurred new dating services with different approaches.22 May 2026Robo-top: The machines that could make your next t-shirtMost clothes are made in Asia, but new machines could bring some of that work back to the West.19 May 2026How 'confused' AI rollout hurts firms and baffles staffSome firms are putting pressure on staff to use AI, but have not thought through their AI rollout.2 Jun 2026Humanoid robots 'the future' of car making, says BMWBMW is introducing humanoid robots to a car plant in Europe, building on similar projects in the US.29 May 2026TechnologyThe rise of the fruit that tastes like custardCustard apple plants are prized for their hardiness but exporting their delicate fruit is difficult.27 May 2026AsiaInside the secretive and lucrative world of orchid breedingIt can take a decade to bring a new orchid to market, so breeders keep their hi-tech processes secret.Not so dusty: How tech is changing woodworkingWoodworking shops have been transformed by tech to make tools safer and more precise.How sunburn inspired a new way to store energyMolecules that can capture heat could be a useful technology to decarbonise heating. Robots move in as waste firms struggle to find staffHumanoid robots are being added to the automation of waste sorting.Will AI lead to more accurate opinion polls?It's cheaper and faster to collect people's opinions using AI, but will it make polls more accurate?Why Spotify has no button to filter out AI musicMusic streamer Deezer allows users to filter out AI music, so why does Spotify not offer the same?From scientist to silk farmer: India's silk industry renewalSilk production is an increasingly high-tech business in India. The 'dumb machine' promising a clean energy breakthroughA stellarator is difficult to build, but could it be the best way to make fusion energy work?Could a digital twin make you into a 'superworker'?Firms say digital twins make staff more productive, but are they a potential legal minefield?Quantum computing: A tech race Europe could win?With some promising computing companies in the field, could Europe be a leader in quantum tech?Latest updates2 days agoCould humanoid robots be heading for the battlefield?Armed forces are experimenting with humanoid robots, but battlefield deployment is some way off.2 days ago6 days agoThe ancient trick making food waste useful and tastyInstead of throwing away byproducts of food processing, fermentation is making them valuable.6 days ago2 Jun 2026How 'confused' AI rollout hurts firms and baffles staffSome firms are putting pressure on staff to use AI, but have not thought through their AI rollout.2 Jun 202629 May 2026Humanoid robots 'the future' of car making, says BMWBMW is introducing humanoid robots to a car plant in Europe, building on similar projects in the US.29 May 202627 May 2026The rise of the fruit that tastes like custardCustard apple plants are prized for their hardiness but exporting their delicate fruit is difficult.27 May 202622 May 2026Love factually: Dating start-ups promise to cut the cheatsFrustration with fake dating profiles has spurred new dating services with different approaches.22 May 202619 May 2026Robo-top: The machines that could make your next t-shirtMost clothes are made in Asia, but new machines could bring some of that work back to the West.19 May 202615 May 2026Inside the secretive and lucrative world of orchid breedingIt can take a decade to bring a new orchid to market, so breeders keep their hi-tech processes secret.15 May 202612 May 2026Not so dusty: How tech is changing woodworkingWoodworking shops have been transformed by tech to make tools safer and more precise.12 May 202612345...12
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7c2f/live/48e23e10-4dd7-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c642/live/2ac2db00-4d33-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6e61/live/8661ed20-5297-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b721/live/63993a20-502e-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dc3f/live/5e7df0a0-3e25-11f1-8ba5-cfdd8d3337ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bbbc/live/df090600-42f4-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c23c/live/e999b7d0-2e9b-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3190/live/90f2c990-4ac1-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3cdc/live/60502c90-2c32-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a7fa/live/645fc940-3726-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8ebd/live/fd224ab0-3d5a-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b7c7/live/85925530-5033-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e2f1/live/e7462a50-4de9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5d78/live/f2f74de0-5387-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4c7a/live/1e242b70-23ac-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0598/live/28297400-326f-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a1a6/live/ce922de0-3e23-11f1-ac78-2112837ce2aa.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,123 @@
+URL        : https://www.bbc.com/mundo/topics/c7zp524z6jdt
+TITLE      : Raúl Castro - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (608 words, 88 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Raúl Castro
+Qué supone para Cuba la retirada de las principales multinacionales hoteleras que operaban en el país
+4 junio 2026
+Gaesa, el imperio empresarial de la élite secreta de Cuba que maneja miles de millones de dólares
+22 mayo 2026
+Marco Rubio afirma que Cuba es una amenaza para EE.UU. y ve poco probable un acuerdo diplomático
+22 mayo 2026
+¿Habrá una invasión de EE.UU.?: 3 posibles desenlaces de la crisis en Cuba tras la acusación penal contra Raúl Castro
+22 mayo 2026
+6:47
+Video,
+De qué acusa EE.UU. a Raúl Castro en Cuba y cómo su caso se compara con el de Maduro en Venezuela
+, Duración 6,47
+21 mayo 2026
+China y Rusia dicen que EE.UU. debe detener sus amenazas contra Cuba tras la imputación de Raúl Castro por asesinato
+21 mayo 2026
+Raúl Castro, el último gran símbolo de la Revolución cubana en el punto de mira de Estados Unidos
+21 mayo 2026
+Qué cargos presentó EE.UU. contra Raúl Castro por el derribo de dos avionetas en 1996
+20 mayo 2026
+Cómo se compara la imputación de Raúl Castro en EE.UU. con la estrategia que llevó a la captura de Maduro en Venezuela
+20 mayo 2026
+Díaz-Canel acusa a EE.UU. de imputar a Raúl Castro para justificar un ataque militar a Cuba
+20 mayo 2026
+El derribo de dos avionetas de Hermanos al Rescate por el que EE.UU. acusa de asesinato a Raúl Castro 30 años después
+20 mayo 2026
+Así te lo contamos: el Departamento de Justicia de EE.UU. presenta 4 cargos de asesinato contra Raúl Castro por el derribo de dos avionetas en 1996
+Díaz-Canel asegura que un ataque de EE.UU. en Cuba provocaría "un baño de sangre de consecuencias incalculables"
+18 mayo 2026
+EE.UU. prepara una acusación contra el exdirigente cubano Raúl Castro por el derribo de dos avionetas en 1996, según medios estadounidenses
+15 mayo 2026
+Cómo nació la histórica rivalidad entre EE.UU. y Cuba
+15 marzo 2026
+Quién es Raúl G. Rodríguez Castro "El Cangrejo", el nieto de Raúl Castro que emerge como interlocutor de Cuba con EE.UU.
+13 marzo 2026
+"Que las mujeres podamos competir en boxeo podría cambiar la forma de pensar machista en Cuba"
+3 enero 2023
+Muere el general Luis Alberto Rodríguez López-Calleja, uno de los militares más poderosos de Cuba que dirigía la corporación que controla la economía de la isla
+1 julio 2022
+"Me han dado como única salida el exilio o 7 años de prisión": Cuba lleva a juicio a dos de sus principales líderes opositores a 10 meses de las mayores protestas contra el gobierno
+30 mayo 2022
+"Los cambios en Cuba son indetenibles, no importa lo que pase en los próximos días": Yunior García, el artista que desafía el gobierno con una inédita convocatoria de protesta
+18 noviembre 2021
+"Sale Castro, queda el castrismo": 3 reacciones de la disidencia cubana al cambio de mando en el Partido Comunista de la isla
+19 abril 2021
+Díaz-Canel asume el liderazgo del Partido Comunista de Cuba pero seguirá consultando "las decisiones estratégicas" con Raúl Castro
+19 abril 2021
+Quién es Miguel Díaz-Canel, el "discípulo predilecto" de Raúl Castro llamado a dirigir Cuba en un momento crítico
+19 abril 2021
+De la sombra de Fidel al poder absoluto en Cuba: las imágenes de la larga trayectoria política de Raúl Castro que ahora termina
+18 abril 2021
+Página
+1
+de
+2
+1
+2
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c3d/live/dc634240-553b-11f1-a125-a1007a98f90d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b381/live/79a64bb0-547e-11f1-9e5e-41ceb78553de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7399/live/04ee7920-5553-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17AD2/production/_118087969_gettyimages-1196903974.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0526/live/88dfd5f0-547a-11f1-9e5e-41ceb78553de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ad8/live/3a258860-28a1-11f1-ad4b-057060695e9a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/15a1/live/5f1dfc80-52f2-11f1-93ce-6b7334a653b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10D6B/production/_118117986_continuidad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/230E/production/_121547980_gettyimages-1236528700.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e53a/live/e26c5150-5fa8-11f1-af92-19e0296632ef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d7de/live/854adb70-5492-11f1-8c10-850f8a6f43c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17F81/production/_128177189_boxingtraining.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.c7zp524z6jdt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac7zp524z6jdt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ra%C3%BAl%2520Castro]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2DDC/production/_124904711_huelga.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/290b/live/d0add7e0-554e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cdc1/live/696e4b60-1e57-11f1-be1b-3f7622e5cadb.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5ea/live/b0037110-5492-11f1-8c10-850f8a6f43c3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4778/production/_118069281_gettyimages-535026944.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9926/live/9610f5e0-506c-11f1-b25f-935f2b5ef09e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/61F0/production/_125727052_whatsappimage2022-07-01at1.48.37pm.jpg.webp
+  ... and 5 more

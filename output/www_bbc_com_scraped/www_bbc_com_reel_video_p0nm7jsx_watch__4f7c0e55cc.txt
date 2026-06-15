@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/reel/video/p0nm7jsx/watch
+TITLE      : 'Energy security outweighing climate concerns globally'
+SCRAPED    : 2026-06-11T15:31:59
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (97 words, 3 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'Energy security outweighing climate concerns globally'
+The head of one of Nigeria's biggest energy companies has told the BBC that the Strait of Hormuz crisis has accelerated the move away from renewables towards hydrocarbons as countries 'realise that energy security is a lot more important now than cleaning up the planet.'
+Speaking to Zeinab Badawi, Wale Tinubu, Group Chief Executive of oil producer Oando, also said that the Iran conflict has significantly increased the demand for West African oil and gas, as an alternative to supplies from the Middle East, and presented an important opportunity for Africa.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq0tlh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp5v8.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l6j5d3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nfwccv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l3wqpr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npfb2v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lbrqjc.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ld3jmz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l2hksz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nn5shl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

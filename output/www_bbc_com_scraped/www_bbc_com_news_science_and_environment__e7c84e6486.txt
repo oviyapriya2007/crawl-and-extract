@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/science_and_environment
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:37:16
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (263 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Science & Environment3 days agoRare footage captured of Great White shark in Mediterranean SeaA volunteer diver has described shaking as he filmed his encounter with an endangered Great White shark between Tunisia and Sicily.3 days ago31 May 2026'Killer fungus' could be good news for habitats decimated by invasive moss A newly discovered species raises hope that some native British habitats could be restored.31 May 202622 May 2026Nearly 30 illegal waste 'super sites' revealed in new government watchlistThe list, published by the Environment Agency on Friday, includes 28 so-called "super sites" that contain more than 20,000 tonnes of waste.22 May 202621 May 2026SpaceX files for stock market debut that could make Elon Musk a trillionaireMusk's rocket-maker and satellite internet provider will trade under the ticker SPCX21 May 202619 May 2026Europe's oldest science park could be redevelopedCambridge Science Park submits plans which could create 20,000 jobs and new public spaces.19 May 202616 May 2026Stamp-sized sensor could make planes saferThe 3cm (1.2 inch) long sensor, created by University of Surrey scientists, detects ice build up.16 May 202613 May 2026White-tailed eagles to be released in Exmoor despite farmer warnings Some farmers fear the reintroduction of the UK's biggest bird of prey will threaten their livestock.13 May 202610 May 2026Why are these beaches so rich in fossils?New and exciting fossils emerge into the light of day on the Isle of Wight and the Jurassic Coast.10 May 202629 Apr 2026£20m mystery gift buys London Zoo new hospital where you can watch vets workVisitors will be able to watch live veterinary procedures inside a state-of-the-art new animal hospital.29 Apr 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1f7a/live/1f798f00-4fae-11f1-b2ff-f5e2d2fddf7e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2e80/live/6e235920-5aca-11f1-824c-2d27d300392d.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d05c/live/4e8b8710-4934-11f1-a36a-6bbcbd5b2296.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/506c/live/b30cebe0-6309-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5e7d/live/87dd6360-52b4-11f1-8340-4151f348d713.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ea1b/live/be429110-55d3-11f1-9a5f-8f70d4bfa4fc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7da9/live/42e47c80-4e95-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a257/live/e755c9b0-5497-11f1-b691-3398bf815b45.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7db5/live/847cb040-431e-11f1-ac78-2112837ce2aa.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

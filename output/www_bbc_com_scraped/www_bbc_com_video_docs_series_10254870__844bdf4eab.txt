@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/video/docs/series/10254870
+TITLE      : Civilizations: Rise and Fall | BBC Documentaries
+SCRAPED    : 2026-06-11T14:56:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (73 words, 7 lines)
+MEDIA      : 4 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+2025TV-PG
+They were the greatest civilizations in history. Each believed they would live on forever. But each suffered a devastating decline. From the Ancient Egyptians and the mighty Roman Empire to the samurai of Japan and the Aztec Kings, expert testimony and dramatic reconstruction unpicks why these great empires collapsed, using the treasures they left behind to unlock the secrets of their demise.
+Contributors
+Executive Producer:
+Alexander Leith
+Series Production Company
+BBC Studios
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480xn/p0mjhxhw.png.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0mv187y.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0mf3zpq.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

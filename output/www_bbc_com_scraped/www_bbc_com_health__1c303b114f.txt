@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/health
+TITLE      : BBC Health | Nutrition, Exercise, Relationships, Sleep, Longevity
+SCRAPED    : 2026-06-11T15:27:44
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (44 words, 3 lines)
+MEDIA      : 49 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Aspirin can reduce the risk of cancer - and we're starting to understand why
+The 4,000-year-old drug, most commonly used to treat pain, prevents certain tumours from forming and spreading across the body – findings that are already changing health policies.
+21 Apr 2026
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm37qr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nntkmk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nnxb6l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lvlgtc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/453e/live/62573ec0-2340-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nhrmly.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/94c9/live/0b6417e0-633d-11f1-81a3-11c500fa26e7.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nly7ch.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1920x1080/p0jzlwc0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqclrj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nh9j4l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nms0y0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nkz2j3.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0kk4vck.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lc5958.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ldpb7v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mn7wyn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m8bplx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hngpjs.jpg.webp
+  ... and 29 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

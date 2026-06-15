@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/vietnamese/topics/cz74k40w2nxt
+TITLE      : Béo phì - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:55:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (68 words, 21 lines)
+MEDIA      : 3 images, 2 iframes
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Quảng cáo
+Béo phì
+Bên trong các 'nhà tù cho người mập' ở Trung Quốc
+1 tháng 6 năm 2026
+Hơn nửa tỷ người trưởng thành ở Trung Quốc thừa cân
+24 tháng 12 năm 2020
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.cz74k40w2nxt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acz74k40w2nxt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[B%C3%A9o%2520ph%C3%AC]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/E013/production/_116236375_gettyimages-1125011306-1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f281/live/dd2a3110-3e58-11f1-bd52-e755d604ece4.png.webp
+
+[IFRAMES]
+  https://cm.g.doubleclick.net/partnerpixels?gdpr=0&amp;gpp=DBABLA~BVQqAAAAAgA.QA&amp;gpp_sid=7&amp;url=https%3A%2F%2Fwww.bbc.com%2Fvietnamese%2Ftopics%2Fcz74k40w2nxt
+  https://edigitalsurvey.com/l.php?id=INS-vt29-666188954&amp;v=7291&amp;x=1080&amp;y=600&amp;d=24&amp;c=null&amp;ck=1&amp;p=%2Fvietnamese%2Ftopics%2Fcz74k40w2nxt&amp;fu=https%3A%2F%2Fwww.bbc.com%2Fvietnamese%2Ftopics%2Fcz74k40w2nxt&amp;xdm=edr&amp;xdm_o=https%3A%2F%2Fwww.bbc.com&amp;xdm_c=edr0

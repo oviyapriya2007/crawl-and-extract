@@ -1,0 +1,118 @@
+URL        : https://www.bbc.com/vietnamese/topics/c1gdqd7gz6pt
+TITLE      : Lịch sử - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:55:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (552 words, 83 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Lịch sử
+Chiến tranh Việt Nam và dòng chảy nhạc đỏ-nhạc vàng
+30 tháng 4 năm 2026
+Những lãnh thổ Mỹ mua trong suốt lịch sử để hình thành một cường quốc như ngày nay
+16 tháng 2 năm 2026
+10:13
+Video,
+Việt Nam – Venezuela: huynh đệ cánh tả và vụ thua lỗ dự án dầu khí tỷ đô
+, Thời lượng 10,13
+29 tháng 1 năm 2026
+6:00
+Video,
+Đảng Cộng sản Việt Nam có quyền lực như thế nào?
+, Thời lượng 6,00
+18 tháng 1 năm 2026
+Dỡ bỏ trước, thông báo sau - tranh cãi xoay quanh biệt thự chú Hỏa
+18 tháng 11 năm 2025
+ADN của Hitler nên được đem ra nghiên cứu – hay không nên động tới?
+16 tháng 11 năm 2025
+'James Garfield đã có thể là một người phi thường': Vụ ám sát bi thảm tổng thống Hoa Kỳ bị lãng quên
+10 tháng 11 năm 2025
+Việt Nam 1954: Giữa 'Chiếm lĩnh' và 'Giải phóng', ký ức về một cuộc tiếp quản
+27 tháng 10 năm 2025
+Chiến đấu cùng Quân lực Việt Nam Cộng hòa năm 1972
+14 tháng 10 năm 2025
+Tiếng vọng ký ức và khủng hoảng từ Champa đến Việt Nam
+6 tháng 10 năm 2025
+Phát hiện lâu đài hoàng gia 'bị lãng quên' trên một hòn đảo ở Scotland
+21 tháng 9 năm 2025
+50 năm kết thúc chiến tranh: Việt Nam, một lịch sử khác?
+15 tháng 9 năm 2025
+BBC tiết lộ mạng lưới những kẻ gửi thư rác kiếm lời từ hình ảnh AI về thảm sát Holocaust
+4 tháng 9 năm 2025
+50 năm kết thúc chiến tranh: Di sản kiều hối tại Việt Nam
+1 tháng 9 năm 2025
+Liên Xô theo dõi Hoa Kỳ với tác phẩm 'Con ngựa thành Troy'
+28 tháng 8 năm 2025
+Đảo Đông Cực và câu chuyện thật về hành động anh hùng bị lãng quên trong Thế chiến II
+23 tháng 8 năm 2025
+50 năm kết thúc chiến tranh: Người Công giáo trong thời chiến tranh ở Việt Nam
+6 tháng 8 năm 2025
+Chính quyền Trump công bố tư liệu vụ ám sát Martin Luther King Jr.
+22 tháng 7 năm 2025
+50 năm kết thúc chiến tranh: Di sản Võ Thị Sáu dưới ánh sáng tư liệu mới
+21 tháng 7 năm 2025
+Hàng trăm trẻ em Ireland đã bị chôn trong ngôi mộ tập thể bí mật ra sao?
+15 tháng 7 năm 2025
+50 năm kết thúc chiến tranh: Cuộc tranh luận chưa dứt giữa Phan Châu Trinh và Hồ Chí Minh
+18 tháng 6 năm 2025
+Những lý do ông Nick Út có thể không phải tác giả bức Em bé Napalm
+19 tháng 5 năm 2025
+Thảm sát Mỹ Lai và bộ ảnh góp phần thay đổi cục diện Chiến tranh Việt Nam
+1 tháng 5 năm 2025
+50 năm kết thúc chiến tranh: Nhìn lại cuộc chiến từ trong nguồn tư liệu Đảng
+1 tháng 5 năm 2025
+Page
+1
+của
+10
+1
+2
+3
+4
+5
+6
+7
+10
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02eb/live/8910eca0-4456-11f1-a7a8-7700d8602feb.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe3b/live/1be1ffa0-bd4e-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89df/live/c54f9ce0-7f47-11f0-ab3e-bd52082cd0ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0050/live/28239a20-c17d-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e2dc/live/c809fdb0-3463-11f0-8519-3b5a01ebe413.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c6e/live/63fee2d0-930a-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fdb1/live/43834160-fc3f-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/05b4/live/0369aac0-a252-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78d8/live/14c2cd50-2652-11f0-b26b-ab62c890638b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b23c/live/bf4abcf0-2590-11f0-8c66-ebf25fc2cfef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b250/live/c9bd4370-4a92-11f0-84b6-6bf0f66205f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3d0f/live/a589c270-5fba-11f0-a40e-a1af2950b220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f1b9/live/f96a6010-8400-11f0-9cf6-cbf3e73ce2b9.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b1ba/live/882d1f80-7264-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c279/live/454d3230-6671-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ae3/live/50c70db0-fd0d-11f0-a8b8-bdd2c5f9bcad.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb40/live/f3137020-a89b-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ccdc/live/6483c160-65f3-11f0-8dbd-f3d32ebd3327.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0fa0/live/906dfe80-8687-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fdac/live/af6df000-c454-11f0-8669-5560f5c90fbe.jpg.webp
+  ... and 5 more

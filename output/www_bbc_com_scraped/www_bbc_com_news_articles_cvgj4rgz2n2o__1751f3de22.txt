@@ -1,0 +1,41 @@
+URL        : https://www.bbc.com/news/articles/cvgj4rgz2n2o
+TITLE      : Coupang: South Korea fines e-commerce giant $400m over massive data breach
+SCRAPED    : 2026-06-11T15:31:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (411 words, 17 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Korea fines e-commerce giant $400m over data breach affecting millions
+South Korea has hit online retail giant Coupang with a record fine of more than $400m (£299m) over a massive data breach that exposed the data of more than 30 million customers last year.
+The fine is the largest ever issued by Seoul's Personal Information Protection Commission (PIPC) for a data breach.
+The leak exposed the names, contact and delivery details and order histories of some customers of Coupang, South Korea's largest e-commerce platform often described as its equivalent of Amazon.
+Coupang told the BBC it "deeply regrets the concern caused" and that it will strengthen its security measures, but added that it planned to challenge the PIPC decision.
+The number of accounts affected by the incident represents more than half of South Korea's population of around 50 million people.
+The PIPC on Wednesday announced a 423.6bn won fine over the personal data breach, and an additional 201bn won for the non-consensual collection of information.
+The commission found that a lack of safeguards, including poor management of authentication signing keys and access controls, had resulted in the personal data of around 37.5 million users being exposed.
+Coupang said that its explanations and measures to prevent further harm from the data breach "were not sufficiently reflected" in the commission's decision.
+"Upon receiving the official resolution from the PIPC, we expect that the facts will be clearly established through legal procedures," said Coupang.
+The decision follows a months-long probe into Coupang after allegations of the data leak surfaced in November.
+The company is based in the US, but the majority of its revenue comes from South Korea.
+Coupang told the BBC at the time that it was alerted to a breach involving 4,500 customer accounts in November and immediately reported it to the authorities.
+But the company said that later checks found that nearly 34 million customer accounts - all in South Korea - were likely exposed. It added that the breach is believed to have begun as early as June through a server based abroad.
+Following the breach, Coupang's boss Park Dae-jun resigned from his role, apologising for the incident. The platform's chief administrative officer Harold Rogers was appointed interim CEO.
+South Korean firms faced a series of high-profile cyber-security incidents last year despite the country's reputation for tight data privacy standards.
+Its largest mobile operator SK Telecom was fined nearly $100m over a data breach involving more than 20 million subscribers.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/83f4/live/77ad04a0-6551-11f1-9f23-df180e53bbc9.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6ffd/live/d06346e0-63df-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6bb3/live/91727410-63df-11f1-b2bc-dd7ef48348fc.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/75b7/live/cd203ae0-64d1-11f1-b7c0-7f8add30666b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/46f0/live/769089f0-6355-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f96a/live/727c08b0-643d-11f1-a936-d75187a800c2.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

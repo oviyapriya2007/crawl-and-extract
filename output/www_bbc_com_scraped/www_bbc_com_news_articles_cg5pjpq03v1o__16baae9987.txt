@@ -1,0 +1,37 @@
+URL        : https://www.bbc.com/news/articles/cg5pjpq03v1o
+TITLE      : The Big Malarkey children's reading festival returns to Hull
+SCRAPED    : 2026-06-11T15:18:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (228 words, 13 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Children's reading festival returns to city
+A children's literature festival is returning to Hull for its ninth year.
+The Big Malarkey Festival will see authors, artists, dancers, musicians and theatre companies fill East Park during its main event on 20 and 21 June.
+As part of this year's 'It's a Mystery' theme, children will be able to solve puzzles, don disguises and explore some of Hull's best mysteries.
+Councillor Jackie Dad said: "It is a festival not just about reading, but about ideas, imagination, creativity and performance."
+The Big Malarkey was established during Hull's year as UK City of Culture 2017.
+This year's festival will kick off with the James Reckitt Reading Conference on 15 June, followed by a week of school activities.
+Also taking place is the James Reckitt Hull Children's Book Awards, where children aged 7 to 11 will meet authors and choose their favourite book in a live vote.
+During the main event at the weekend, the Hook-a-Book stall will return with free books for everyone to take home.
+Tickets can be bought online or at all branches of Hull Libraries.
+Children must be accompanied by an adult.
+Listen to highlights from Hull and East Yorkshire on BBC Sounds, watch the latest episode of Look North.
+Download the BBC News app from the App Store for iPhone and iPad or Google Play for Android devices
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/32af/live/a6f41d50-64f4-11f1-96e1-83394d865b23.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7d35/live/decab000-64cb-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/60eb/live/fa5851a0-64e0-11f1-bac9-d90357f227c3.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/543b/live/9f8afcf0-415f-11f0-b6e6-4ddb91039da1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bb6d/live/c5a70450-64c8-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1fc2/live/dc4c23f0-5e53-11f1-a8d1-c3a6936cb189.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

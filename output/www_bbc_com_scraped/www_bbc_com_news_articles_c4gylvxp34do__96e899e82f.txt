@@ -1,0 +1,33 @@
+URL        : https://www.bbc.com/news/articles/c4gylvxp34do
+TITLE      : Stockton gaming arcade approved for old legal office
+SCRAPED    : 2026-06-11T15:51:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (206 words, 9 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Gaming arcade approved for old legal office
+A former solicitor's office is set to become a computer gaming arcade.
+Plans have been approved to change the property in Stockton into Arcade Time Machine, a centre of retro and modern games and machines.
+One person had objected under the mistaken belief it would be a gambling or betting shop, but planning officers at Stockton Council said it would actually be a "family-friendly leisure gaming arcade".
+The High Street building stopped operating as an office in September 2025. The arcade would be open daily from 10:00 to 22:00.
+The council's report on the proposal said it would "provide a range of retro and modern gaming experiences, including arcade machines, gaming consoles, and PC gaming stations" over two floors, the Local Democracy Reporting Service said.
+Officers said the plan submitted by Jonathan Gouder would offer "diversification" to the town centre while also being able to "sit comfortably" in its location.
+It would "introduce an active town centre use" while bringing a long-term vacant unit back into use and supporting footfall throughout the day and early evening", officers concluded.
+We used AI to help edit this article, and a BBC journalist checked it before publication. More on this AI pilot.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6056/live/502f8810-6328-11f1-b31a-bb3d090df46a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b035/live/1bafd320-6241-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f7dc/live/e50392d0-5ffc-11f1-89a3-d1f559421220.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f454/live/c47bafa0-6297-11f1-a636-b14d1813ab56.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f590/live/03c52e90-64ad-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/080a/live/b328a3c0-64d6-11f1-aa53-952ce05f4e6c.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

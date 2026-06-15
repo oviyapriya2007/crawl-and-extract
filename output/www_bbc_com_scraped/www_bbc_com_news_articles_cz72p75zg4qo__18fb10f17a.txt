@@ -1,0 +1,90 @@
+URL        : https://www.bbc.com/news/articles/cz72p75zg4qo
+TITLE      : What is Ebola, how does it spread and why is DR Congo outbreak an 'emergency'?
+SCRAPED    : 2026-06-11T15:50:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1432 words, 61 lines)
+MEDIA      : 12 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+What is Ebola and why is stopping the latest outbreak so difficult?
+An Ebola outbreak in the Democratic Republic of Congo has been declared a public health emergency of international concern, by the World Health Organization (WHO).
+The latest outbreak is challenging because it involves a rare species of Ebola for which there is no vaccine, and the epicentre is in an area affected by conflict.
+What is Ebola and what are the symptoms?
+Ebola is a rare but deadly disease caused by a virus.
+Ebola viruses normally infect animals, typically fruit bats, but outbreaks among humans can sometimes start when people eat or handle infected animals.
+It takes two to 21 days for symptoms to appear. They come on suddenly and start like the flu or malaria, with fever, headache and tiredness.
+As the disease progresses, vomiting and diarrhoea develop and it can lead to organ failure. Some, but not all, patients develop internal and external bleeding.
+The virus spreads from one person to another by contact with infected bodily fluids such as blood or vomit.
+Ebola outbreaks used to be small and contained to remote rural areas. However, urbanisation is pushing larger populations closer to these natural reservoirs of Ebola and increasing the risk of transmission.
+Why is this Ebola outbreak different and is there a vaccine?
+This outbreak is caused by the rare Bundibugyo species of Ebola, which had not been seen for over a decade.
+Named after a district in Uganda where it was first detected, Bundibugyo has only caused two previous outbreaks - in 2007 and 2012.
+One study showed that it killed about a third of those infected, far less than the more common Zaire (66.6%) and Sudan (48.5%) species.
+Initial blood tests for Ebola in the affected areas were negative as they were designed to identify the more common species of the disease.
+There is no approved vaccine for Bundibugyo, but experimental ones are in development. It is possible that a vaccine for the Zaire species may offer some protection.
+There are also no drugs that target Bundibugyo, making it harder to treat. The WHO has recommended the evaluation - under strict protocols - of the experimental anti-viral drug obeldesivir, developed during Covid, to see if it is effective in stopping those who have been in contact with Ebola patients from getting sick.
+A further complication is that the outbreak is taking place in a conflict zone, with a quarter of million people displaced from their homes and people moving across porous borders into neighbouring countries.
+Trish Newport, from medical charity Doctors Without Borders, who is heavily involved in efforts to tackle the outbreak, told the BBC World Service that territory constantly changed hands between different armed groups, making it difficult for emergency response teams to simply drive to Ebola hot-spots.
+She pointed out that a further problem was bad roads, with a 90km (56-mile) journey from Bunia city to Mongbwalu, one of two gold-mining towns where the majority of cases have been reported, taking more than three hours.
+However, the WHO's declaration of a public health emergency of international concern does not mean we are in the early stages of a Covid-style pandemic. The risk Ebola poses outside Central and East Africa is minimal.
+How did the current Ebola outbreak start?
+The first known case was a nurse who developed symptoms on 24 April, which means the virus had been spreading undetected for weeks.
+The nurse died in Bunia, the capital of eastern DR Congo's Ituri province, according to Congolese Health Minister Samuel Roger Kamba.
+The victim's body was repatriated to Mongbwalu.
+Kamba said one of the reasons the virus spread so quickly was the number of people exposed to the body during the funeral ceremony.
+Africa's public health agency, the Africa Centres for Disease Control and Prevention (Africa CDC), told the BBC World Service that funerals were a particular concern, as they also helped spread the disease during previous outbreaks.
+Africa CDC director Dr Jean Kaseya said public health information campaigns were "providing information on how to handle funerals" and the importance of basic hygiene and sanitation, as well as providing protection measures for health workers.
+Kamba said there had been delays in reporting Ebola cases because infected communities believed the disease to be "witchcraft" or a "mystical illness", resulting in people seeking treatment from prayer centres and witchdoctors rather than hospitals.
+How many Ebola cases have been reported and where are they?
+WHO chief Tedros Adhanom Ghebreyesus said he was "deeply concerned about the scale and speed of the epidemic".
+On 4 June, Africa CDC said there had been 381 confirmed cases and 62 confirmed deaths from the virus in DR Congo. These figures are lower than those mentioned in earlier reports as they had reflected suspected cases, many of whom later tested negative. The death toll includes five health workers who the Congolese health ministry has described as "courageous".
+Six people have also recovered from Ebola so far, including four nurses whose discharge from hospital was celebrated at a special ceremony.
+Ituri province is the epicentre of this outbreak.
+Officials in neighbouring Uganda have so far confirmed one death from Ebola - an individual who travelled to the capital city, Kampala, from DR Congo. The authorities there have also confirmed 16 cases with two people discharged from hospital.
+American doctor Peter Stafford tested positive after treating patients at Nyankunde Hospital in Bunia, where he has worked since 2023.
+The US Centers for Disease Control and Prevention (CDC) said he had been evacuated to Germany for treatment.
+Cases have also been confirmed in North Kivu (19) and South Kivu (3), provinces partly controlled by the rebel AFC-M23 alliance. These discoveries signalled the outbreak's spread from its epicentre in Ituri.
+What is being done in DR Congo to tackle the current Ebola outbreak?
+The Congolese government has established a laboratory in Mongbwalu, one of the centres of the outbreak in Ituri, which can test blood samples for the Bundibugyo species of Ebola. Results can now be delivered within 24 hours, removing earlier delays.
+Surveillance systems, contact tracing and the treatment infrastructure, with dedicated centres in several affected towns, have also been expanded, according to the health minister.
+The WHO has dedicated $3.9m (£2.9m) to tackling the outbreak, while Africa CDC has announced a $319m budget. South African President Cyril Ramaphosa has pledged an initial $5m to support the agency's plan.
+A toll-free number, 151, has been provided for reporting symptoms and people are being reminded to:
+- avoid contact with bodies of people who died with symptoms, or with dead animals
+- not eat raw meat, as undercooked food may transmit the virus
+- practise social distancing.
+How have the rebels responded to the latest Ebola outbreak?
+The AFC-M23 group says it is creating an Ebola response team to prevent the spread of the disease in the areas it controls.
+On 17 May, spokesman Lawrence Kanyuka said the group had "immediately activated" response mechanisms in conjunction with health services and local medical facilities.
+Neither the government nor the rebels have explicitly said whether they are prepared to work together to tackle the outbreak.
+However, a case in Goma, North Kivu's provincial capital, was confirmed by a state-run body, the INRB.
+Caitlin Brady, the country director for the Danish Refugee Council, was in Goma to prepare her organisation's response. She said she had been informed by the rebels that they were using contact tracing and all appropriate measures to contain the virus.
+She told the BBC World Service's Newsday programme that "a lot of the health officials and healthcare workers stayed and continued working" after rebels seized the city, meaning "the capacity to respond has remained".
+What are Rwanda and other neighbouring countries doing about the Ebola outbreak?
+Rwanda has closed its borders with DR Congo, while Uganda has temporarily suspended flights, buses and all other public transport crossing the border with DR Congo.
+Authorities in Uganda have told people to avoid hugging and shaking hands.
+President Yoweri Museveni also postponed the Martyrs' Day pilgrimage, a Christian holiday held on 3 June each year, which usually draws thousands of Congolese nationals to join festivities.
+Several other African countries are tightening border screenings and bolstering health facilities.
+Africa CDC has warned that other countries on the continent - namely Angola, Burundi, the Central African Republic, Ethiopia, Kenya, Rwanda, South Sudan, Tanzania and Zambia - are at risk from an outbreak.
+Go to BBCAfrica.com for more news from the African continent.
+Follow us on Twitter @BBCAfrica, on Facebook at BBC Africa or on Instagram at bbcafrica
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a19/live/7c722dc0-089d-11ef-b9d8-4f52aebe147d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2390/live/7cb1e7d0-6502-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d49f/live/4d102e40-64aa-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ecb7/live/6e071dd0-63fa-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/981b/live/e01e5ea0-60e5-11f1-89a3-d1f559421220.png.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/960d/live/540eca50-535f-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9cfe/live/b0822230-537a-11f1-a9c1-691d150de147.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f0ae/live/13f65a30-60c2-11f1-8eb8-b52d96f4bfea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4780/live/7e53fff0-640e-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b1ca/live/c564de30-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0125/live/aee34d80-60e7-11f1-89a3-d1f559421220.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

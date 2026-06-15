@@ -1,0 +1,71 @@
+URL        : https://www.bbc.com/dari/topics/cx25l4ly1j7t
+TITLE      : سلامت زنان - BBC News دری
+SCRAPED    : 2026-06-11T15:44:20
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (189 words, 45 lines)
+MEDIA      : 12 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+دری
+مشاهده محتوا
+صفحه اول
+ببینید
+بشنوید
+صفحه ها
+صفحه اول
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+سلامت زنان
+یک بوتل شراب، یک مستری و یک ترفند ساده؛ راز اختراع ابزار کمک به زایمان
+۶ جون ۲۰۲۶
+بارداری دوم بهطور «منحصربهفرد» مغز زنان را تغییر میدهد
+۲۴ فبروری ۲۰۲۶
+اندازه سینهها چه تاثیری بر صحت زنان دارد؟
+۱۲ فبروری ۲۰۲۶
+یائسگی میتواند علایمی مانند آلزایمر در زنان ایجاد کند
+۲۷ جنوری ۲۰۲۶
+چرا زنان بیشتری به «اتاقهای خشم» میروند؟
+۲۲ جنوری ۲۰۲۶
+برنامه جهانی غذا: برخی خانوادههای افغان دخترانشان را برای ازدواج زودهنگام میفروشند تا غذا تهیه کنند
+۱۷ جنوری ۲۰۲۶
+چرا زنان «نسل زد» تخمکهایشان را منجمد میکنند؟
+۹ جنوری ۲۰۲۶
+«دوست صمیمیام قول داد که فرزندم را به دنیا بیاورد و حالا من مادر شدهام»
+۲۸ نوامبر ۲۰۲۵
+آیا فرزندآوری میتواند عمر مادران را کوتاه کند؟
+۲۰ نوامبر ۲۰۲۵
+دردسر «نسخههای رمزی» در افغانستان؛ کمپیوتری شدن نسخهها چقدر ممکن است؟
+۲۰ نوامبر ۲۰۲۵
+حکومت ایالت کارناتاکای هند: زنان میتوانند در دوران قاعدگی یک روز مرخصی با معاش بگیرند
+۱۶ نوامبر ۲۰۲۵
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b37d/live/fba9ee10-074d-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4238/live/147686a0-c546-11f0-bf7b-db7c049674ab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2594/live/eada9130-f2cf-11f0-80cd-e77eaadcaecf.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=142&amp;p=dari.topics.cx25l4ly1j7t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acx25l4ly1j7t]&amp;x2=[responsive]&amp;x3=[news-dari]&amp;x4=[prs]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%B3%D9%84%D8%A7%D9%85%D8%AA%2520%D8%B2%D9%86%D8%A7%D9%86]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c594/live/b4384410-10d9-11f1-801d-ed3cff6bf876.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8561/live/d94eae10-f5ea-11f0-aa63-9f26721d0c22.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ce1/live/a67ef1c0-fb53-11f0-a47f-d352a7d9988a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fefb/live/a255a070-cb9d-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d0e/live/dd465ff0-e0b3-11f0-902d-59ae24c9d070.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a5ed/live/1f21a490-c2d0-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1847/live/4d8ddb70-5f54-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/060c/live/45e33480-c493-11f0-808b-61cc5800bdec.jpg.webp

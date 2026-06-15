@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/reel/video/p0m4mg2j/watch
+TITLE      : Washi: The Japanese paper crafted to last 1,000 years
+SCRAPED    : 2026-06-11T15:12:33
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (70 words, 2 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Washi: The Japanese paper crafted to last 1,000 years
+Japan's washi paper has been crafted by hand for over 1,500 years and is prized for its beauty, strength, and distinct natural textures. If kept correctly, some varieties can last more than a thousand years. Ancient documents made with washi are proof of its remarkable longevity. BBC presenter Paul Carter visited Echizen to learn about the art of washing paper making.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g4djcc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p03znwgr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jnv367.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk4vbm.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0f3bd42.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m39rjz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jm0qcs.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hpt4nh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0knthx5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kn01lg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

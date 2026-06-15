@@ -1,0 +1,119 @@
+URL        : https://www.bbc.com/sport/formula1/articles/c6214mp9nv9o
+TITLE      : Why were so many caught out for pit-lane speeding at Monaco? F1 Q&amp;A - BBC Sport
+SCRAPED    : 2026-06-11T15:46:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (2052 words, 84 lines)
+MEDIA      : 33 images
+────────────────────────────────────────────────────────────
+
+Why were so many caught out for pit-lane speeding at Monaco? F1 Q&A
+- Published
+Mercedes' Kimi Antonelli cruised to his fifth successive win in a chaotic Monaco Grand Prix, which featured crashes and a red flag.
+Ferrari's Lewis Hamilton finished second and Red Bull's Isack Hadjar completed the podium.
+Charles Leclerc's race ended early after a crash in the final corner during a restart, as his team-mate Hamilton moved into second in the drivers' championship.
+BBC F1 correspondent Andrew Benson answers your latest questions after Monaco.
+Why were so many cars caught out in the pit lane for speeding at Monaco? Was the software to blame? - John
+Five drivers were penalised for exceeding the 60km/h pit-lane speeding limit in Monaco on Sunday - Ferrari's Lewis Hamilton, Mercedes' George Russell, McLaren's Oscar Piastri and Alpine's Pierre Gasly and Franco Colapinto.
+That is an unusually large number, and of itself it implied something odd was going on.
+That impression only increased when the margins were published. All five drivers exceeded the limit by just 0.1km/h - though Gasly also went 0.4km/h over on one of his two offences.
+It seems this was caused by a combination of the layout of the pit lane and the way the limit is measured.
+At both entry and exit, there are white lines defining the fast lane of the pit lane, but there is also room to cut across these a little - and given F1 is all about exploiting fine margins, many drivers were doing so.
+At the same time, the pit-lane limit is not measured by a speed gun, but by a series of timing loops and the on-car transponders.
+As speed is a measure of distance divided by time, this opens the door to drivers going over the limit if they can find a way to shorten the distance, even if they were technically on or under the limit at all times.
+This appears to be what has happened here.
+Mercedes - for one - had instructed their drivers to go wide on the pit-lane entry to avoid this risk. But Russell obviously managed to trigger the limit anyway.
+The issue was discussed between the teams and governing body the FIA all weekend.
+All the drivers were adamant they had not exceeded the limit.
+As Hamilton put it: "I wasn't speeding. It's just the way the pit lane is. I've done this pit lane for years.
+"It's not like I came in and didn't press the button or something like that. Pit-lane limiter is on immediately. And I think it's just the line that you take, which is the same line we've all taken for years, where you come in, you kind of cut part of the white line.
+"I was shocked to hear that I was speeding because I wasn't actually above the speed.
+"It's all about, I think, the distance and something that we really need to look into because I heard lots of people got that today and they probably weren't really speeding. And having to do a stop-and-go, sort of stop and wait for five, 10 seconds, whatever people got, it destroys you on a track so short as well, your chances. So I'm thankful that it didn't impede me too much."
+As it happens, Hamilton and Ferrari managed to find a way to negate his penalty around the safety-car period.
+But Piastri suffered a little in terms of position, Gasly lost a podium place, and Russell saw a potential third place converted to no points at all after Mercedes messed up in his safety-car period pit stop and didn't serve the penalty in the right way.
+After Alpine requested a right of review for the speeding infractions, can you explain what this is, how it works, and does it only apply to Pierre Gasly's race or could other drivers benefit from this? - Kevin
+A right of review is essentially a laborious/fancy way of saying an appeal.
+It's used because certain penalties - such as pit-lane speeding - are not subject to appeal. So teams have to use a different mechanism in the rules if they consider the penalty unfair.
+A right of review request is successful only in extremely rare circumstances.
+That's because one of its stipulations is it requires a team to submit to the FIA evidence that was not available at the time the penalty was incurred.
+There are two complicating factors with that.
+One is that it's quite rare for there to actually be new evidence. But even if there is something that could be argued to be new evidence, the FIA often finds a way to say that whatever the team puts forward as such is not that at all.
+Sometimes this is more credible an argument than others.
+Cynics - and there are plenty of those in F1 - often say that's because the FIA does not like to admit it is wrong.
+Whatever the reason, it underlines why it's so difficult to win such a case.
+In this situation, in theory any verdict applies only to Gasly, so even if Alpine won, only his race result would change.
+But of course that would open the door to other teams to complain about what happened, and their result. Which - those cynics would say - is all the more reason for the FIA to reject it.
+Antonelli-Russell contrast could hardly be more stark
+- Published3 days ago
+Monaco great for Hamilton but no fairytale for Leclerc - driver ratings
+- Published3 days ago
+Having started strongly, what has happened to George Russell's performance this season? Is it simply down to a long run of bad luck or is he and/or his team making mistakes? - Michael
+George Russell's admission after qualifying that he has been struggling to maximise the Mercedes car all season felt like a seminal moment in the championship fight.
+Russell pointed to driving style, saying Antonelli had struggled in last year's car and now he was struggling in this one.
+Until then, Russell had looked for external reasons to explain his difficult start to the season.
+There have, indeed, been many.
+He suffered a gearbox problem and then a front-wing issue in qualifying in China, which may well have denied him pole.
+The safety-car timing in Japan handed the victory to Antonelli, and vaulted him ahead of Russell.
+It's a bit of a stretch, however, to claim Russell would have won in Japan without that, because McLaren's Oscar Piastri led the first stint, and stopped in the same window as Russell before the safety car, and Russell didn't pass the Australian all race.
+And in Canada, Russell was leading when his MGU-K failed to cause his retirement.
+At the same time, the reason Russell's admission felt important is the impression for some time is that he has been struggling to keep up.
+In China, Antonelli had the same front-wing issue as Russell on his final run - albeit his session was not disrupted in other ways, as Russell's was - and still claimed pole.
+And after both dropped behind the Ferraris at the start, Antonelli's race-craft was much more decisive in passing them.
+In Japan, Antonelli was on pole, and dropped back only because of a poor start. And such was his pace on medium tyres in the first stint of the race that Mercedes felt he was on target to run longer and claim the lead anyway, even without the safety car.
+In Miami, there was no argument, Antonelli was simply faster. And although Russell took pole for the sprint and grand prix in Canada, won the sprint and was leading the grand prix when he broke down, Antonelli was all over him in both races and looked faster. The destiny of the win in Montreal was far from certain when Russell retired.
+In a way, Russell's decision to finally admit he is struggling might be a good thing.
+Last year, Lando Norris was in a similar position at McLaren. Having beaten Piastri convincingly in 2024, and so entered 2025 as favourite, Norris struggled with the characteristics of the car in the early part of the season.
+Sounds familiar, doesn't it?
+With assiduous work from Norris himself, and also from the team - both technically in terms of making changes to the car, but also psychologically in helping Norris get on top of his situation mentally - he bounced back and won the title.
+Russell is in a difficult place, 68 points behind Antonelli, but it is far from unrecoverable.
+As he put it on Sunday: "I want to get racing now. The season has been disjointed. I still very much believe in myself and know what I can do. I think we're not even 30% of the way through, but there's a lot of points down the drain.
+"When I look at things objectively, if things were balanced out a little bit more, I still think it would have been very, very close. He's doing an amazing job, but I think I'd have at least two more victories to my name.
+"I still very much believe in myself. I still believe we're going to be fighting for race wins for the end of this year."
+Why did Charles Leclerc re-sign with Ferrari? Surely he has noticed Ferrari kills most drivers' careers? - Cassia
+The sense of this question is on the minds of many in F1 in the context of Charles Leclerc's contract renewal at Ferrari.
+He is in his eighth season at Maranello and has won just eight races. And his low conversation ratio from 27 poles is almost entirely down to team failings rather than driver.
+No wonder, then, that the overriding question given Leclerc's commitment to the team is: is he wasting his career there?
+After all, Ferrari have not won a drivers' championship since 2007, or a constructors' since 2008, and it's not as if they've lacked for drivers - Fernando Alonso, Sebastian Vettel, Leclerc and now Lewis Hamilton have all failed to win a title at Ferrari.
+Clearly, the issue is the team.
+Leclerc, though, refuses to believe they can't change that situation.
+"I love the team," he said in Monaco. "That's pretty obvious from the outside. It's been eight years with the Formula 1 team, 10 years with Ferrari as a whole. They've been one of the first people to believe in me and to help me to get to where I am today, and I believe in the project most of all.
+"I think with Fred [Vasseur] we have a very good relationship, and I strongly believe that he is the person that will be able to bring Ferrari back to the top. It's been a good start to the season, obviously not as good as what we would want, because we want to target the world championship, but there's been a lot of innovation on the car.
+"We know where we are lacking and that's probably more the engine side. We've got a plan coming up and hopefully it will help us to get back to where we want to be.
+"But why? It's because I love this team and because I believe in the project, and for these two reasons, yeah, that's why we continue together."
+He was asked in Monaco whether he would finish his career at Ferrari. He pointed out that he was only 28 - "still young" - and had plenty of time ahead of him in F1
+"At the moment this is what feels right for me and this is where I want to put all my focus, in trying to win with the team I love, that believed in me, that gave me the chance to be where I am today," he said. "That's what felt right for me.
+"And then for the future we'll see. Obviously, I don't know what will life look like in five or six or seven or 10 years' time, but it's not the moment either to think about it."
+Antonelli wins Monaco from Hamilton after dramatic ending
+- Published3 days ago
+Antonelli-Russell contrast could hardly be more stark
+- Published3 days ago
+Hamilton 'feels like I'm reminding people who I am'
+- Published3 days ago
+Get in touch
+Send us your question for F1 correspondent Andrew Benson
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/06e2/live/950b2ab0-62ac-11f1-987e-0790276df2d9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad96/live/b5073f10-64e7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e5/live/38fcf5c0-641c-11f1-b1db-af71d47507d6.png
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ef9/live/38d18170-64f7-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bfad/live/eb1ee0b0-64df-11f1-8546-8f19e4fe30f4.jpg
+  ... and 13 more

@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/news/articles/c1d2w1r4q5xo
+TITLE      : North Northants bus route change for new electric buses
+SCRAPED    : 2026-06-11T15:32:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (346 words, 16 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Route change for 10 new electric buses
+Ten new double‑decker electric buses are expected to be approved by a council, but they will not operate on the routes originally proposed.
+North Northamptonshire Council announced in September that eight eco-friendly vehicles would be introduced on Stagecoach services 17, 18 and 19. The authority has since revised its plans.
+It now said the electric vehicles would be in operation on the X46 and X47 routes, after it secured £1.2m from the Department for Transport and completed upgrades at Stagecoach's Northampton depot.
+The authority said it had not forgotten about the previous routes, and were "strong contenders" for electrification once investment in Kettering depot had been made.
+'Significant impact'
+The council had previously said the new buses would run on services serving Kettering, Hanwood Park, Rothwell and Desborough, with extensions to Corby and Market Harborough.
+The new routes will cover Northampton, Weston Favell, Earls Barton, Wellingborough, Irchester, Rushden, Higham Ferrers, Stanwick and Raunds and could be operational by next summer.
+Reform UK councillor Chris McGiffen, executive member for highways and travel, said: "Due to a change in the timeline around the infrastructure required, we are looking at adjusting the focus of this scheme.
+"The new proposals would see electric buses used on routes that make up 20% of bus journeys in North Northamptonshire, which means the scheme would still have a significant impact for residents and passengers.
+"But that doesn't mean we have forgotten about the previously agreed route, and it is anticipated that the Kettering to Desborough route would be a strong contender for electrification by the time Stagecoach are able to invest in the Kettering depot."
+The rest of the funding for the project would come from Stagecoach.
+Mark Whitelocks, Stagecoach's Midlands managing director, said electric buses would "help us to deliver improvement to our services for our customers sooner".
+The decision is set to be finalised at an executive council meeting on Tuesday, 9 June.
+Do you have a story suggestion for Northamptonshire? Contact us below.
+Follow Northamptonshire news on BBC Sounds, Facebook, Instagram and X.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6b91/live/fde74d30-640e-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d69e/live/029206f0-64c7-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/519f/live/c2834d00-c320-11f0-b6aa-5154cec25b8c.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8a2a/live/138be0d0-e560-11ef-a319-fb4e7360c4ec.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2201/live/db6a2230-5e70-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/543b/live/9f8afcf0-415f-11f0-b6e6-4ddb91039da1.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

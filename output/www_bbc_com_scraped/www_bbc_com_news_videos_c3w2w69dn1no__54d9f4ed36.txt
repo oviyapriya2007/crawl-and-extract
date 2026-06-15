@@ -1,0 +1,58 @@
+URL        : https://www.bbc.com/news/videos/c3w2w69dn1no
+TITLE      : Beattie vs Burrows: What is going on in the UUP?
+SCRAPED    : 2026-06-11T15:01:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (309 words, 20 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Read more here.
+Northern Ireland's deputy first minister says registration is necessary to receive official updates.
+The North Antrim assembly member Jon Burrows is in the running to become the next leader of the Ulster Unionist Party.
+Stormont's finance minister published his spending proposals on Tuesday for 2026 to 2029/30.
+Stormont departments now know what their funding could look like for the next three years under a plan proposed by the finance minister.
+Mike Nesbitt had held the post since August 2024 and it was his second stint in the role.
+Robin Swann MP said hundreds of people have contacted him about problems with the courier
+Paul Givan responds to criticism after visiting a school in Israel.
+Conservative leader Kemi Badenoch has mistakenly said Northern Ireland "voted to leave" the European Union.
+Steve Aiken asked Nuala McAllister to apologise after she called him "patronising", but she refused.
+The Northern Ireland Executive needs to "throw everything we have" at tackling hate crime to ensure people feel welcome and included, First Minister Michelle O'Neill says.
+Gordon Lyons has rejected claims of a failure of political leadership on the issue.
+There have been a number of attacks on homes in a mixed housing scheme in north Belfast.
+Hilary Benn said that a government's first responsibility is to protect the nation.
+More than 20 Stormont politicians have spoke to BBC News NI about the threats, physical attacks, and social media abuse they have received.
+The first and deputy first ministers react to the Chancellor's Spring Statement.
+Emma Little-Pengelly pays tribute to the last surviving member of "The Few" - John "Paddy" Hemingway.
+The first minister was speaking at the Northern Ireland Assembly.
+Members of the deaf community were in the gallery as the minister introduced the Sign Language Bill.
+BBC News NI asks residents in Dundonald whether assembly members should be paid more.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e1ff/live/b23b8970-165a-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/77ca/live/34459720-ec9a-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f146/live/74ed3c60-2338-11ef-baa7-25d483663b8e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a52a/live/dce00ff0-50f4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2291/live/96ad7a60-88f2-11f0-9cf6-cbf3e73ce2b9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c107/live/e87fe960-f84a-11ef-8c03-7dfdbeeb2526.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/00e2/live/7b4fbd00-55de-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/73bf/live/730bec80-0b17-11f0-97d3-37df2b293ed1.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e82c/live/88a2b130-ee2c-11ef-a819-277e390a7a08.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ecff/live/021cb300-e3d1-11ef-a319-fb4e7360c4ec.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e225/live/7bcaf0d0-5f3c-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7909/live/d1e537c0-3bcd-11f0-b0d7-71720076f013.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c8bc/live/1ed32f10-63f5-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9516/live/d9df8330-da9d-11f0-a8dc-93c15fe68710.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1921/live/d042b740-0b39-11f0-b234-07dc7691c360.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9a23/live/705b1a70-9fae-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a2b/live/cb031580-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dc29/live/d40af940-647b-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1ec0/live/59bf8590-5b6e-11f1-a914-b7de1b16af02.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

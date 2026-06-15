@@ -1,0 +1,24 @@
+URL        : https://www.bbc.com/urdu/articles/crkpggg54x4o
+TITLE      : ’کبھی میں کبھی تم کے بعد لگا جیسے سب میری ناکامی کا انتظار کر رہے ہوں‘: فہد مصطفیٰ - BBC News اردو
+SCRAPED    : 2026-06-11T14:47:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (109 words, 4 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+’کبھی میں کبھی تم کے بعد لگا جیسے سب میری ناکامی کا انتظار کر رہے ہوں‘
+’کبھی میں کبھی تم کے بعد لگا جیسے سب میری ناکامی کا انتظار کر رہے ہوں‘
+وقت اشاعت
+پاکستانی اداکار اور میزبان فہد مصطفیٰ کی فلم 'زومبیڈ' عید کے موقع پر ریلیز کی گئی ہے۔ بی بی سی سے گفتگو کرتے ہوئے فہد مصطفیٰ نے کہا کہ انڈسٹری میں عموماً لوگوں کا رویہ اُن کے ساتھ اچھا رہا ہے، تاہم 'کبھی میں کبھی تم' کے بعد اُنھیں لگا جیسے سب اُن کی ناکامی کا انتظار کر رہے ہوں۔ مزید کیا کہا؟ جانیے اس انٹرویو میں۔ رپورٹ: براق شبیر فلمنگ اور ایڈیٹنگ: محمد نبیل
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13ee/live/aef64dd0-655c-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba2a/live/d2662ce0-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4dac/live/cd0d2c10-64a5-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=95&amp;p=urdu.articles.crkpggg54x4o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acrkpggg54x4o]&amp;x2=[responsive]&amp;x3=[news-urdu]&amp;x4=[ur]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[%E2%80%99%DA%A9%D8%A8%DA%BE%DB%8C%2520%D9%85%DB%8C%DA%BA%2520%DA%A9%D8%A8%DA%BE%DB%8C%2520%D8%AA%D9%85%2520%DA%A9%DB%92%2520%D8%A8%D8%B9%D8%AF%2520%2520%D9%84%DA%AF%D8%A7%2520%D8%AC%DB%8C%D8%B3%DB%92%2520%D8%B3%D8%A8%2520%D9%85%DB%8C%D8%B1%DB%8C%2520%D9%86%D8%A7%DA%A9%D8%A7%D9%85%DB%8C%2520%DA%A9%D8%A7%2520%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1%2520%DA%A9%D8%B1%2520%D8%B1%DB%81%DB%92%2520%DB%81%D9%88%DA%BA%E2%80%98%3A%2520%D9%81%DB%81%D8%AF%2520%D9%85%D8%B5%D8%B7%D9%81%DB%8C%D9%B0]&amp;x11=[2026-06-04T10%3A31%3A33.816Z]&amp;x12=[2026-06-04T10%3A31%3A33.816Z]&amp;x13=[Film~Art~Pakistan]&amp;x14=[2611f753-ece7-47ea-9782-f912bc1e4088~37dcc888-51a7-4470-82d8-8ef2b811d482~cd832879-ac76-4842-8c33-be2be67e53b8]&amp;x17=[Film~Art~Pakistan]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/effb/live/d8a97c80-640b-11f1-a17d-bf3062638caa.png.webp

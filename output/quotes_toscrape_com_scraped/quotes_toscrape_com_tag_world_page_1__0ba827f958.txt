@@ -1,0 +1,33 @@
+URL        : https://quotes.toscrape.com/tag/world/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (50 words, 24 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+world
+“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”
+by
+Albert Einstein
+(about)
+Tags:
+change
+deep-thoughts
+thinking
+world
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

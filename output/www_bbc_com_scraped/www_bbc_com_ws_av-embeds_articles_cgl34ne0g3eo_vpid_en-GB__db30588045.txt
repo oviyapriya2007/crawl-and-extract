@@ -1,0 +1,19 @@
+URL        : https://www.bbc.com/ws/av-embeds/articles/cgl34ne0g3eo/{vpid}/en-GB/\
+TITLE      : World Cup 2026: Pele, Maradona, Messi, Ronaldo - ranking the biggest World Cup legends
+SCRAPED    : 2026-06-11T14:52:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (33 words, 4 lines)
+MEDIA      : 1 images
+────────────────────────────────────────────────────────────
+
+Contains some strong language.
+To play this content, please enable JavaScript, or try a different browser
+Contains some strong language. Play video, "Kevin Bridges: In Search of the Beautiful Game", Duration 59,00
+59:00
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/512xn/p0npy37b.jpg.webp

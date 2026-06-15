@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/zhongwen/articles/c07y93jm020o/simp
+TITLE      : 印度洋海底发现大面积鲸墓地，可追溯至500多万年前 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:25
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (31 words, 18 lines)
+MEDIA      : 18 images
+────────────────────────────────────────────────────────────
+
+印度洋海底发现大面积鲸墓地，可追溯至500多万年前
+- Author, 丹·塞尔斯（Dan Sales）
+- Published
+- 阅读时间: 2 分钟
+在印度洋东南部发现了一个长约1200公里（745英里）的巨大鲸墓地。
+该地点位于海底深约7公里（4英里）处，属于迪亚曼蒂纳（Diamantina）断裂带，这是一片由海底山脊与海沟构成的区域。
+然而，真正让科学界高度兴奋的是这些遗骸的年代——其中一些可追溯至530万年前。
+根据《自然》（Nature）杂志报导，这座海底墓地是由来自中国、意大利和新西兰的研究团队发现，当中充满了各种生物与物种，其中一些“可能是科学界尚未发现的新物种”。
+中国科学院的研究人员彭晓彤表示：“发现如此规模的墓地完全出乎意料。”
+“其分布范围、深度以及年代跨度，都远远超出我们的想像。”
+在对该地点进行的32次下潜探测中，研究人员从485个鲸化石地点以及正在分解的鲸落（鲸类死亡后沉入海底，在数年甚至数十年兼，持续为深海生物提供丰富营养的特殊生态系统）中采集样本，并发现了大量珍贵遗骸，包括一具已灭绝鲸类的骨骼。
+其中一种名为本加拉翼手喙鲸（Pterocetus benguelae）的鲸类，其年代约为530万年，来自墓地中发现的化石头骨。
+此外，一具长五米的南极小须鲸尸体是此次发现中体积最大的样本。
+研究团队还发现了一种新物种，并以该地点命名为“迪亚曼蒂纳翼喙鲸”（Pterocetus diamantinae）。
+水母、蠕虫和甲壳类生物等，都是栖息在这片广大鲸尸区域中的生物群落成员。
+“彭与其同事所发现的这个巨大化石墓地，确实是极为独特的发现。”卡尔弗特海洋博物馆（Calvert Marine Museum）的史蒂芬·J·戈弗雷（Stephen J. Godfrey）在《自然》期刊中写道。
+“尽管该地点难以进入，但很可能还蕴藏着更多令人兴奋的发现，并且无疑会促使未来在类似环境中展开更多的潜水探测。”
+“彭晓彤和同事们的论文让我想起了一部史诗电影系列首部作品的预告片。我期待未来还会出现更多这样的‘巨作’。”
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.articles.c07y93jm020o.simp.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac07y93jm020o]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%E5%8D%B0%E5%BA%A6%E6%B4%8B%E6%B5%B7%E5%BA%95%E5%8F%91%E7%8E%B0%E5%A4%A7%E9%9D%A2%E7%A7%AF%E9%B2%B8%E5%A2%93%E5%9C%B0%EF%BC%8C%E5%8F%AF%E8%BF%BD%E6%BA%AF%E8%87%B3500%E5%A4%9A%E4%B8%87%E5%B9%B4%E5%89%8D]&amp;x11=[2026-06-11T05%3A29%3A24.299Z]&amp;x12=[2026-06-11T05%3A29%3A24.299Z]&amp;x13=[Whales~Science~Indian%2BOcean~Fossils~Deep%2Bdiving~Marine%2Bbiology]&amp;x14=[5cb3ef95-4ff4-4c01-ab89-b14f903d6036~67c68dea-fc94-41be-8ae1-6b899cf0562a~902d7413-280b-4a26-9602-3b11bbfc3e11~9ba5081d-8948-43b5-9a7a-49e6b376ac17~b45bbd39-a5e4-482c-a3cb-fd4edd7ec878~e4f45019-27f2-4270-ae8d-e62a339dbf01]&amp;x17=[Whales~Science~Indian%2BOcean~Fossils~Deep%2Bdiving~Marine%2Bbiology]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/3e5f/live/a6cb6e30-3aef-11f0-9a86-f7906cd4e14e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5403/live/b17f2870-52cd-11f1-b4b8-8bc40cabb834.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/82d7/live/c508f3c0-6250-11f1-85ff-59ce551447b3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1841D/production/_117575399_mediaitem117575398.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8fbf/live/345772e0-80a9-11f0-ab3e-bd52082cd0ae.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0e60/live/2d8f5a40-5830-11f1-b682-cf91850925ea.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/15701/production/_103690878_vertical.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5115/live/db707b90-6496-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5db9/live/8f499a10-63b2-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee27/live/699f8ef0-60ce-11f1-b808-9f0a293e0062.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/ecf6/live/32bc89e0-64ae-11f1-9c89-85486d952f7c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c6a0/live/9c2c4e70-5ffd-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3a80/live/357b5b10-5e74-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/8317/live/43940770-609e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/048e/live/0f83aff0-c394-11f0-bf6d-2303f4ff06b7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a3e7/live/559dbf90-64f6-11f1-96e1-83394d865b23.jpg.webp

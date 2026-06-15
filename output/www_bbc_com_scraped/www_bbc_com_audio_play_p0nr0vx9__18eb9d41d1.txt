@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/audio/play/p0nr0vx9
+TITLE      : BBC Audio | The Documentary Podcast | Introducing: The Interface - What goes on in TikTok's Farlands?
+SCRAPED    : 2026-06-11T15:26:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (446 words, 11 lines)
+MEDIA      : 2 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The Documentary Podcast
+Introducing: The Interface - What goes on in TikTok's Farlands?
+10 June 2026
+42 minutes
+Available for over a year
+The Interface is your weekly guide to the tech rewiring your week and your world. Hosted by journalists Thomas Germain, Nicky Woolf, and Karen Hao, each episode unpacks, week by week, how technology is shaping all our futures. No guests. No jargon. Just three sharp voices debating the stories that matter - whether they shook a government, broke the internet, or quietly tipped the balance of power.
+In this episode, Tom and Nicky head deep into the TikTok Farlands - the semi mythical place you supposedly reach if you scroll too far, too late, until your feed stops looking normal and starts serving up surreal, eerie and deeply unhinged videos. The name comes from Minecraft’s Far Lands, the glitched edge of the map where the world used to break apart, and TikTok users have borrowed it to describe the “end of the algorithm”: a strange zone of distorted edits, ominous warnings, weirdcore imagery and recurring figures like the now iconic fat bee playing the violin. TikTok’s Farlands have become a shorthand for what happens when doomscrolling tips into digital folklore.
+But the Farlands aren’t just a joke. Tom and Nicky ask what this trend says about internet culture now. In a platform ecosystem dominated by polish, branding and optimisation, the Farlands feel like the return of an older internet: raw, surreal, handmade and proudly bizarre. At the same time, the meme also works as a critique of doomscrolling itself — turning algorithmic exhaustion into shared mythology, and making people newly conscious of how deep into the feed they’ve wandered.
+So in this episode, we ask: is the TikTok Farlands a genuine return of weird, creative internet culture — or just another algorithmic genre?
+Also in this episode: Karen looks at how AI detection tools may be changing the way we all write. As detectors spread through schools, publishing and professional life, students, teachers and writers are increasingly shaping their prose around what software might flag - dropping stylistic quirks, sanding off rhythm, and checking their own work in advance for fear of a false accusation. Researchers say the central problem is not just whether detectors catch AI, but how they balance false positives and false negatives in high stakes settings. And with a growing parallel market of “humanizer” tools promising to make AI text sound more human - and pass detection - the result may be an arms race that leaves everyone writing in a flatter, safer and more paranoid style.
+To hear more, search The Interface wherever you get your BBC podcasts.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g0gjs2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mw6prz.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,31 @@
+URL        : https://quotes.toscrape.com/tag/be-yourself/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (43 words, 22 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+be-yourself
+“Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.”
+by
+Marilyn Monroe
+(about)
+Tags:
+be-yourself
+inspirational
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

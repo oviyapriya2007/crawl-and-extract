@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/news/articles/c621dk0xg25o
+TITLE      : 'Lost cannons' returned to ruined Assynt clan stronghold
+SCRAPED    : 2026-06-11T15:00:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (308 words, 14 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'Lost cannons' returned to ruined Highland clan stronghold
+A clan stronghold's cannons that disappeared after being taken into safekeeping more than 50 years ago have been found and returned to the north-west Highlands.
+The two guns had poked out from the ruins of Ardvreck Castle until the early 1970s when they were moved to one place then later another outside the local area.
+Historic Assynt, which looks after the 500-year-old property, said it had almost given up hope of ever seeing them again.
+It said a "generous and anonymous" benefactor had helped with their return. They have been installed in the community organisation's Old Kirk archive.
+The Big Cannon Project, set up in 2018 to develop a database of historical artillery weapons, assisted the local group.
+A Historic Assynt spokesperson said: "If we are honest, most of us believed that we would never see them again, but thanks to a generous benefactor, who very much values their anonymity, and some amazing people who helped us rehome them, we can today announce that the Ardvreck cannons are back in Assynt.
+"Huge thanks to all concerned - you know who you are and how much we appreciate it."
+Ardvreck Castle was built for the MacLeods of Assynt in 1597 on the north side of Loch Assynt, which lies within a vast area of hills and mountains.
+Its guns are believed to have been made in Sweden and are known as Finbanker cannon.
+Historic Assynt said it was possible they were at Ardvreck in 1672 when the MacLeods' rivals, the MacKenzies of Assynt, besieged the castle and took control of it.
+The castle was later abandoned and fell into ruin.
+A cannonball already in Historic Assynt's care fits the cannons' bore.
+There is a theory that the weapons may have been salvaged from a ship that wrecked near Drumbeg in Sutherland.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8378/live/44454c60-1189-11f1-89e5-1f2745badd52.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bc3c/live/d8c2a9a0-63e6-11f1-a3a0-bfd230095adb.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/916e/live/1790fb20-f61c-11f0-9215-6946c5ffd40e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b787/live/a1a5fc10-4168-11f1-8a25-27287a9e092d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5625/live/0bb5c7f0-0ce6-11f1-9829-df4a8e2d9f77.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ba20/live/666ed870-63ef-11f1-97a1-1f201aaa0cb9.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6e10/live/2a792950-2c2d-11f1-b8c9-f5058c0aec9a.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

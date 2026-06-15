@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/news/articles/czde5lj4qljo
+TITLE      : 'Iconic' Australian BBQ chain goes out of business after almost 50 years
+SCRAPED    : 2026-06-11T15:13:00
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (307 words, 13 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+'Iconic' Australian BBQ chain goes out of business after almost 50 years
+Australian retailer Barbeques Galore has gone out of business after attempts to revive the struggling chain failed, leaving about 500 workers without jobs.
+Founded in 1977 by Max Mason, the chain - selling BBQs and outdoor furniture - went into voluntary administration in February. A rescue deal was in the works but this week, the company said those efforts had met a dead end.
+From next week, 62 company-owned stores will start closing down with "transitional arrangements" for 27 franchisee-owned stores. All staff will be paid their entitlements, the company said.
+With its bright red logo, the chain's collapse has been described by analysts as a "tragic final chapter" for an "iconic" brand.
+In a statement, the company said receivers had hoped to avoid winding up or liquidating the brand and proposed negotiating a deal with landlords and suppliers to "reestablish acceptable commercial trade terms moving forward".
+But in recent weeks, those talks had not led to any deals, the company said, and the chain would be wound up, with assets to be sold from 16 June.
+"Importantly, all employee entitlements and benefits... will be paid in full," the company said.
+It added that gift vouchers can still be used in stores until the end of June but on the condition that the customer spends AU$2 for every $1 of the voucher.
+For example, to redeem a $50 voucher, a customer must spend $100 themselves on a total purchase of $150.
+Analyst Roger Montgomery said Australia's economic climate made it hard for a struggling business such as Barbeques Galore to be saved.
+"This is a tragic final chapter for an iconic Australian retail brand," he told the Australian Broadcasting Corporation.
+"If you can't sell barbecues to Aussies, who can you sell them to?" he asked.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e698/live/f5bbf290-63e2-11f1-a3a0-bfd230095adb.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/506f/live/1d372a80-6472-11f1-a7ee-45f1eea2366f.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4804/live/9b3b1360-0b08-11f1-b8d0-21adbc414b0b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e921/live/097d1100-6501-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/625a/live/71c60c10-6472-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9212/live/fc3e91f0-9939-11f0-869a-3fa4ad43e8ee.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8351/live/77446c20-64bf-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

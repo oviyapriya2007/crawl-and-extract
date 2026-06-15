@@ -1,0 +1,59 @@
+URL        : https://www.bbc.com/travel/article/20241231-travel-in-2025-longer-trips-to-fewer-places
+TITLE      : The biggest travel trend for 2025? Staying away longer
+SCRAPED    : 2026-06-11T15:04:04
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (937 words, 18 lines)
+MEDIA      : 24 images, 1 iframes, 1 pdfs
+────────────────────────────────────────────────────────────
+
+The biggest travel trend for 2025? Staying away longer
+With TikTok tips to turn two days of annual leave into a five-day holiday and workers sneaking in meetings on the road, travellers are making their trips count – by making them last.
+In August 2024, the director of a viral tourism advert for Oslo told the BBC he'd always prefer sitting at someone's kitchen table drinking milk to pit-stopping at tourist traps. This was, after all, the summer that tourism came back, and arguably the summer that tourism went too far, with bad traveller behaviour and troubling overtourism hitting many popular destinations. While the urge to get away doesn't seem to be dwindling, industry experts say travellers in 2025 are plotting longer stays and finding ways to stretch their time away from home and work to be as long as possible and further immerse themselves in a single destination.
+According to Skift Research's 2025 Travel Outlook report, travel companies are anticipating a 24% rise in the number of trips people are planning for the year ahead compared to 2024. Globally, long leisure trips stand out as the most popular type of travel ahead of weekend getaways and road trips, with Skift's report calling 2025 "the year of long getaways". This is particularly true in China, India and Germany. In the US, one quarter of respondents said they expect to take a long international or cross-continental vacation this year, though slightly more expect to take shorter trips.
+"Travellers are over the frenzy of taking photos in wildly packed tourist sites or iconic hotels just to say they've been there," explained Julia Carter, founder of luxury travel company Craft Travel. "Instead, they now increasingly recognise that when it comes to travel, a destination only really comes alive when you slow things down."
+That slowdown is stretching to an average trip duration close to two weeks for luxury travellers, according to the Luxury Travel Report by Zicasso, another high end travel-planning company. Founder and CEO Brian Tan told the BBC, "[We've] noted a continued increase in average length of travel to 13.5 days, as well as more travellers preferring a single-destination personalised journey, where they can explore a culture more deeply, instead of multi-country trips." The trip duration increase has been a slow one (it's only up from 13.4 days average in 2024), but the report adds that 76.2% of respondents prefer single-country trips for 2025, which Zicasso has qualified as a "trend toward depth over breadth in travel experiences".
+If seeking out a quiet café or a photogenic overlook between meetings counts as depth, Skift's report also hails an increase in "blended travel", trips that include both work and leisure, which are occasionally referred to by the mush-mouth portmanteau of "bleisure".
+By far the most respondents in India plan to travel this way (92%) then China (84%). Next on the list for work-and-play travel comes Germany (79% of respondents there aim to blend in 2025), followed by the US and the UK (both at 72%).
+As for travel in general, the top global destinations on US travellers' bucket list this year, according to Skift, include England, Japan, Paris, Italy and Mexico. UK residents hope to visit Dubai, Paris, Italy, Spain and the US.
+One way they may create time for longer trips to those shores is through the viral trend of "PTO [Paid Time Off] hacking". Strategic holiday planning to tack paid time off on days that surround federal holidays has surged in popularity on TikTok, where videos explain the best days to travel in 2025 to maximise trip length. Doing so allows travellers to extend their time off, a trick that's particularly useful in countries like the US, where the average full-time worker is allotted 11 days of paid vacation per year. One such TikTok went viral in late-2023, and copycats are a mainstay of the app heading into this year's travel-planning season, with search-friendly articles following suit. Travel & Leisure shares how to turn those 11 days into 44 travel days, and Forbes helps workers with 15 days of annual leave spend 55 days away.
+"Many [people] are looking at when the public holidays are, and then taking their vacations around those holidays, such as Labor Day," says Paul Charles, CEO of The PC Agency, a PR and travel trade marketing consultancy. "Airlines are also offering better deals if you travel internationally around public holiday dates, encouraging Americans to travel overseas and not just within the US [during these times]." This chimes with another trend in Zicasso's report: an increase in travellers favouring shoulder seasons in 2025, spring (perhaps including the four-day week of Memorial Day) and autumn as opposed to prior years' summer peak.
+More like this:
+• How a viral ad campaign is teaching us to 'life-see', not sightsee
+• Six trailblazing travel firms making the world a better place
+• Eight of the world's most extraordinary tiny hotel rooms
+One such traveller, Colombia-born Carolina Santos, who owns a wellness business in the US, treasures the long trips she's taken in Nepal and India. "Longer trips give me the time to truly immerse myself in the culture, to have deeper conversations with locals about their lives, customs and traditions," she tells the BBC. "It allows me to explore at a slower pace, without the rush or a fixed itinerary. The days unfold naturally, revealing the authentic rhythm of daily life in the places I visit."
+--
+If you liked this story, sign up for The Essential List newsletter – a handpicked selection of features, videos and can't-miss news, delivered to your inbox twice a week.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480xn/p0kfzsns.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr9z8n.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3qxh.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0kfzspc.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npvkdd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  ... and 4 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html
+
+[PDFS]
+  https://www.zicasso.com/assets/2025-Zicasso-Travel-Trends-Report.pdf

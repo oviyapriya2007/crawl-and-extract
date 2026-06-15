@@ -1,0 +1,56 @@
+URL        : https://www.bbc.com/polska/articles/cvglxn701jmo
+TITLE      : UE: Meta musi zapewnić dostęp do WhatsApp zewnętrznym chatbotom - BBC News Polska
+SCRAPED    : 2026-06-11T15:15:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (420 words, 25 lines)
+MEDIA      : 17 images
+────────────────────────────────────────────────────────────
+
+UE nakazuje Meta udostępnienie WhatsApp konkurencyjnym chatbotom
+- Autor, Tom Singleton
+- Stanowisko, Reporter ds. technologii
+- Data publikacji
+- Czas czytania: 3 min
+Unia Europejska nakazała firmie Meta bezpłatne udostępnienie WhatsApp asystentom sztucznej inteligencji (AI) operowanym przez konkurencyjnych dostawców.
+Komisja Europejska orzekła, że Meta musi zagwarantować dostęp do czasu zakończenia przez KE postępowania antymonopolowego wobec firmy. Postępowanie dotyczy decyzji Meta o zablokowaniu funkcjonalności dla zewnętrznych dostawców sztucznej inteligencji.
+Według KE interwencja jest konieczna, by zapobiec „poważnej i nieodwracalnej szkodzie dla konkurencji na tym rosnącym rynku." Komisja stwierdziła też, że dotychczasowe działania Meta wydają się naruszać unijne przepisy antymonopolowe.
+W odpowiedzi Meta oskarżyła Komisję o „nadmierną ingerencję regulacyjną" i zapowiedziała, że złoży odwołanie.
+KE informuje, że dochodzenie w sprawie działań Mety rozpoczęło się w grudniu 2025 - po tym, jak firma zablokowała dostęp do interfejsu API WhatsApp for Business dla konkurencyjnych chatbotów ogólnego przeznaczenia.
+Według Komisji wydaje się to nadużyciem dominującej pozycji Mety na rynkach europejskich.
+W ramach środka tymczasowego KE dała firmie pięć dni roboczych na przywrócenie zewnętrznym chatbotom dostępu do interfejsu na wcześniejszych zasadach.
+„Na szybko zmieniających się rynkach konkurencja może zniknąć na długo przed podjęciem ostatecznej decyzji" przez organy regulacyjne - przekonuje Teresa Ribera, wiceprzewodnicząca KE ds. czystej, sprawiedliwej i konkurencyjnej transformacji.
+„Dlatego te tymczasowe środki będą obowiązywać przez cały czas trwania dochodzenia," mówi Ribera.
+Dodaje, że decyzja KE „zapewnia obywatelom w całej Europie swobodę wyboru asystentów AI, z których chcą korzystać w aplikacji WhatsApp, bez narzucania im gotowych rozwiązań".
+Komisja stwierdziła, że w razie odmowy przywrócenia dostępu firmie Meta grozi grzywna w wysokości do 10% całkowitego obrotu.
+Meta przekonuje, że posunięcie KE umożliwi darmowy dostęp do WhatsApp już i tak niezwykle wartościowym dostawcom AI.
+„Komisja Europejska zdecydowała, że OpenAI i niektóre z największych firm na świecie mogą korzystać z płatnego produktu WhatsApp Business za darmo," czytamy w oświadczeniu firmy.
+„To nadmierna ingerencja regulacyjna subsydiowana przez wiele europejskich firm. Złożymy odwołanie".
+Spór między Metą a KE to najnowsza ilustracja napiętych relacji między europejskimi regulatorami a gigantami technologicznymi z USA.
+W ubiegłym roku Meta ostrzegała, że wskutek unijnych przepisów europejscy użytkownicy będą mieć „gorsze doświadczenia" z jej produktami.
+Kilka dni wcześniej UE ukarała Metę grzywną - jedną z wielu nałożonych na firmy technologiczne, które Bruksela oskarża o próby wykorzystania rynkowej dominacji. KE przekonuje, że działa w interesie konsumentów.
+Spór ma też wymiar polityczny: administracja Donalda Trumpa oskarża UE i inne jurysdykcje o niesprawiedliwe ataki na koncerny z USA.
+Tekst został napisany i sprawdzony przez dziennikarzy BBC. Przy tłumaczeniu użyto narzędzi AI, w ramach projektu pilotażowego.
+Edycja: Joanna Kozłowska
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e643/live/004fd0c0-5b53-11f1-a62b-2f41c7c3a318.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e66f/live/d236b1a0-5abb-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/929f/live/26ff9df0-57a6-11f1-9a13-456ad0ca259e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b4a6/live/7769c2a0-5451-11f1-bc99-1d37de959855.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/c1d2/live/52785130-4e90-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/64ac/live/93cea510-45fa-11f1-a5b5-93c2713a2739.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dd4d/live/992a5b50-494f-11f1-bd44-e578c5bd51ff.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3c87/live/4b521ae0-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/5762/live/f7b81710-3a69-11f1-88e7-17b97289f7a3.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.cvglxn701jmo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acvglxn701jmo]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[UE%3A%2520Meta%2520musi%2520zapewni%C4%87%2520dost%C4%99p%2520do%2520WhatsApp%2520zewn%C4%99trznym%2520chatbotom]&amp;x11=[2026-06-10T07%3A13%3A47.655Z]&amp;x12=[2026-06-10T07%3A13%3A47.655Z]&amp;x13=[Technology~Meta~European%2BCommission~European%2BUnion~Law%2Band%2Border]&amp;x14=[31684f19-84d6-41f6-b033-7ae08098572a~91a49307-809e-48c4-bf11-e70d7a490977~9983b28f-b17e-4cc7-bf38-d68606569f5c~9a18805c-fb88-40ba-9763-bcc121d5d55c~d94f45db-bb47-4e7b-b1a2-5bc3e6afd0aa]&amp;x17=[Technology~Meta~European%2BCommission~European%2BUnion~Law%2Band%2Border]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp

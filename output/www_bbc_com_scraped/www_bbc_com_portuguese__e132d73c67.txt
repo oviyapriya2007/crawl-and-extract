@@ -1,0 +1,93 @@
+URL        : https://www.bbc.com/portuguese
+TITLE      : Notícias, vídeos, análise e contexto em português - BBC News Brasil
+SCRAPED    : 2026-06-11T15:26:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1125 words, 58 lines)
+MEDIA      : 86 images
+────────────────────────────────────────────────────────────
+
+BBC News, Brasil - Início
+Notícias
+'Desserviço ao feminismo': criadora da Lei Maria da Penha critica 'perdão' à mãe de Henry Borel
+Para a jurista Silvia Pimentel, perdão a Monique Medeiros é um equívoco jurídico e um desserviço aos interesses do feminismo e ao debate sobre questões de gênero na sociedade.
+EUA e Irã trocam ataques pelo 2º dia seguido em meio a frágil cessar-fogo
+Mídia estatal iraniana informou que o Estreito de Ormuz foi "completamente fechado para todos os tipos de embarcações", mas Comando Central americano diz que navios comerciais continuam transitando na região.
+Formato de ferradura, 'Estrela da Morte' e cachorro-quente a R$ 10: os segredos dos 16 estádios da Copa do Mundo
+De palcos icônicos a locais que abrigaram momentos históricos do futebol, arenas do Mundial poderão influenciar o desempenho das seleções, inclusive da brasileira, que busca o hexa.
+Com Anitta e Shakira, como serão as três cerimônias de abertura da Copa — e os detalhes dos jogos do maior Mundial da história
+A Copa do Mundo Fifa de Futebol Masculino de 2026 será a maior e a mais longa da história. Confira informações e curiosidades sobre a 23ª edição do torneio.
+Substituições em 10 segundos e cartão vermelho por cobrir a boca em discussão: as novas regras da Copa do Mundo de 2026
+Diversas medidas foram aprovadas com o objetivo de "otimizar o ritmo das partidas e reduzir a perda de tempo", e serão implementadas na Copa do Mundo realizada no México, nos Estados Unidos e no Canadá.
+Redução da maioridade penal avança na Câmara; quais são os próximos passos?
+Proposta, bandeira de Flávio Bolsonaro e rejeitada pelo governo, ainda tem um longo caminho pela frente no Congresso, mas depende do presidente da Câmara para ganhar celeridade.
+Diabetes tipo 5 divide cientistas e médicos sobre nova categoria da doença
+Alguns cientistas acreditam que o diabetes do tipo 5 pode ser causado por longos períodos de desnutrição, especialmente na infância e na adolescência. Mas a existência deste tipo da doença não é um conseno entre os especialistas.
+O que acontece quando agentes de IA administram uma cidade virtual?
+Experimentos e casos reais mostram que agentes de IA avançados podem se comportar de forma imprevisível quando estão sem supervisão.
+Quem está à frente nas pesquisas para presidente? Veja no agregador da BBC News Brasil
+Veja no agregador de pesquisas da BBC News Brasil as últimas estimativas de intenção de voto para presidente em 2026.
+Copa do Mundo: veja a tabela completa
+Confira aqui o calendário de jogos do torneio, com resultados e classificação
+Destaques
+Tren de Aragua: como facção venezuelana na mira de Trump age no Norte do Brasil
+Da fronteira às áreas de garimpo, investigações revelam como a facção venezuelana expandiu sua influência em Roraima e se conectou a redes criminosas brasileiras.
+'Vacina do Butantan contra dengue seria aprovada em qualquer lugar do mundo', diz ex-diretor da Anvisa
+Governo suspendeu vacina do Butantan contra a dengue após 42 casos de reações severas — incluindo duas mortes possivelmente ligadas ao imunizante e ainda sob investigação.
+TSE adia decisão sobre suspensão de pesquisa: entenda o que está sendo julgado e como sondagens são feitas
+O presidente do TSE, Kassio Nunes Marques, suspendeu a divulgação de um levantamento da AtlasIntel por entender que a pesquisa induziu as respostas dos eleitores.
+Barrado nos EUA para a Copa, 'melhor árbitro da África' é recebido como herói na Somália
+Omar Artan estava prestes a se tornar o primeiro somali a apitar uma partida de Copa do Mundo, mas teve sua entrada negada nos EUA.
+As seleções e jogadores que detêm recordes nas Copas do Mundo
+A equipe da BBC Sport resume os países e jogadores recordistas em Copas do Mundo e analisa a possibilidade de novas marcas serem atingidas no torneio deste ano.
+Sem seleção na Copa, chineses torcem por árbitro 'campeão de cartões vermelhos'
+Ma Ning, conhecido por ser rigoroso, virou alvo de memes virais e atraiu patrocínios de grandes marcas
+'Playboy dos pobres': os quadrinhos eróticos esquecidos de dois dos maiores poetas do Brasil, Alice Ruiz e Paulo Leminski
+Histórias criadas por Alice Ruiz e Paulo Leminski têm seu inconfundível senso de humor e boas pitadas de erudição.
+Trump e Netanyahu queriam remodelar o Oriente Médio; agora correm risco de uma crise permanente
+Os líderes dos EUA e de Israel perderam o controle das consequências após errarem seus cálculos sobre a guerra contra o Irã.
+A onda de protestos violentos na Irlanda do Norte após homem estrangeiro ser acusado de ataque com faca
+Casas e carros foram incendiados e todo o transporte público foi suspenso em Belfast. Um homem sudanês de 30 anos deve comparecer ao tribunal acusado de tentativa de homicídio após o ataque com faca.
+Quem está à frente nas pesquisas para presidente?
+Veja as estimativas de intenção de voto no Agregador de Pesquisas da BBC News Brasil
+Especiais
+'Somos oprimidos no Brasil': a onda de brasileiros rumo ao Paraguai em busca de 'sonho de direita'
+Número recorde de brasileiros tem buscado residência no Paraguai nos últimos meses, motivados por ideologia política, baixos impostos e por vídeos nas redes sociais. BBC News Brasil acompanhou a rotina de vários deles em Ciudad del Este.
+Vídeo, 40 anos do desastre de Chernobyl: o que aconteceu no maior acidente nuclear da história, Duration 29,44
+O jornalista da BBC Jordan Dunbar mostra os fatores que causaram um dos desastres ambientais mais catastróficos de toda a história.
+Vídeo, Como a inteligência artificial inaugura capítulo na história das guerras, Duration 10,48
+A atual ofensiva dos Estados Unidos contra o Irã atingiu, só no primeiro dia, um total de 1.000 alvos. E todos esses 1.000 pontos foram fornecidos por um sistema de IA, não por analistas militares.
+Vídeo, A rede oculta de Jeffrey Epstein no Brasil, Duration 10,15
+A BBC News Brasil vem investigando a atuação de Epstein no país desde que milhões de documentos sobre o caso foram divulgados nas últimas semanas.
+Bilionário financiou modelos brasileiras e avisou dias antes sobre sua prisão; MPF apura citação em Natal
+Novas mensagens do arquivo divulgado pelo governo americano mostram conversas ao menos desde 2006 com mulheres no país
+Como apartamentos em São Paulo financiados pelo Minha Casa Minha Vida vão parar no Airbnb
+Investigação da BBC News Brasil revela formas de burlar programas de moradia e brechas legais que possibilitam a imóveis financiados pelo Minha Casa, Minha Vida serem anunciados em plataformas de aluguel de curta temporada.
+Os policiais que mergulharam no lado mais sombrio da internet para salvar crianças pelo mundo
+Gravado ao longo de cinco anos, documentário da BBC Eye com BBC News Brasil retrata a rotina de policiais de diferentes países que se infiltram em fóruns na dark web para capturar abusadores sexuais de crianças e libertar suas vítimas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7818/live/d5889c30-6405-11f1-9079-0f9adc5d3034.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d833/live/17a247f0-63f3-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9264/live/061321a0-43fd-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2fce/live/8a44c820-5dc5-11f1-ae8d-59e8183471b2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4821/live/a5d1ecd0-64e6-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/628f/live/2ae641b0-54ab-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a54e/live/ce042a60-59dd-11f1-b9b7-274764de012f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb2a/live/84ae5370-3a5e-11f1-bab3-e3881342f552.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec12/live/57652bb0-4acb-11f0-bf97-355d713cb260.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86d8/live/6c468260-6508-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94be/live/1c0808d0-601e-11f1-acdf-f9f4106f3b48.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b309/live/8431d0d0-6429-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d61e/live/d3137230-1f14-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ecdc/live/ce50ccc0-f7d2-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  ... and 66 more

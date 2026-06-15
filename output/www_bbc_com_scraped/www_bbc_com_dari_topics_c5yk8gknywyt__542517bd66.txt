@@ -1,0 +1,71 @@
+URL        : https://www.bbc.com/dari/topics/c5yk8gknywyt
+TITLE      : فیفا - BBC News دری
+SCRAPED    : 2026-06-11T15:44:50
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (209 words, 45 lines)
+MEDIA      : 12 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+دری
+مشاهده محتوا
+صفحه اول
+ببینید
+بشنوید
+صفحه ها
+صفحه اول
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+افغانستان
+منطقه
+جهان
+جام جهانی فوتبال ۲۰۲۶
+دانش
+فرهنگ
+راستیآزمایی
+فیفا
+با ممانعت از ورود به امریکا، بهترین داور افریقا از جام جهانی بازماند
+۹ جون ۲۰۲۶
+جام جهانی فوتبال ۲۰۲۶؛ جدول و برنامه مسابقات
+۹ جون ۲۰۲۶
+مشکلات دریافت ویزای امریکا؛ هواداران جامانده: «این جام جهانی برای ما نیست»
+۹ جون ۲۰۲۶
+چه کسانی اولین و آخرین گلهای تاریخ جام جهانی را به ثمر رساندند؟
+۵ جون ۲۰۲۶
+۵ ثانیه، ۱۰ ثانیه و پوشاندن دهان؛ قوانین داوری که در جام جهانی فوتبال ۲۰۲۶ تغییر کردهاند
+۴ جون ۲۰۲۶
+بازگشت به جام جهانی بعد از ۲۴ سال؛ آیا ترکیه میتواند تاریخ را تکرار کند؟
+۱ جون ۲۰۲۶
+پادشاه مراکش ۱۸ هوادار فوتبال سنگال را «عفو» کرد؛ ماجرایی زندانی شدن این افراد چیست؟
+۲۴ می ۲۰۲۶
+فیفا به تیم ملی فوتبال زنان افغان در تبعید اجازه شرکت در بازیهای بینالمللی را داد
+۲۹ اپریل ۲۰۲۶
+فیفا: جایزه قهرمان جام جهانی فوتبال به ۵۰ میلیون دالر افزایش یافت
+۱۷ دسامبر ۲۰۲۵
+قرعهکشی جام جهانی فوتبال ۲۰۲۶؛ تیمها گروهها و رقبای خود را شناختند
+۶ دسامبر ۲۰۲۵
+آنچه باید درباره شگفتیسازان مسابقات جام جهانی ۲۰۲۶ بدانید
+۵ دسامبر ۲۰۲۵
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dffb/live/ab322e70-600d-11f1-8252-657841956bfc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bfa1/live/09d05390-5dce-11f1-ad28-eda8e494639c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a3bb/live/16330ec0-62ba-11f1-80ee-1b66e28120b6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff04/live/ff6c8bc0-5dba-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=142&amp;p=dari.topics.c5yk8gknywyt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac5yk8gknywyt]&amp;x2=[responsive]&amp;x3=[news-dari]&amp;x4=[prs]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D9%81%DB%8C%D9%81%D8%A7]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6473/live/246a2960-db4c-11f0-bbf2-4d416c468f30.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c63f/live/47ce8e30-d293-11f0-9fb5-5f3a3703a365.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2151/live/a42bf160-5766-11f1-877a-2941ddb55210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ac9/live/418f2160-cebf-11f0-b464-7718d124af65.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6076/live/19ead560-6414-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8156/live/d4739ea0-43d8-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da15/live/22e0c010-644d-11f1-8e1d-bbbb1017d210.jpg.webp

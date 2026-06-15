@@ -1,0 +1,119 @@
+URL        : https://www.bbc.com/korean/topics/c7zp51g7325t
+TITLE      : 과학 - BBC News 코리아
+SCRAPED    : 2026-06-11T15:36:12
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (304 words, 84 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+코리아
+내용 보기
+뉴스
+비디오
+라디오
+다운로드
+섹션
+뉴스
+국내
+북한
+세계
+건강·과학
+문화
+국내
+북한
+세계
+건강·과학
+문화
+과학
+방화, 절도, 그리고 사랑 … AI 에이전트들이 운영하는 가상 도시에선 무슨 일이 벌어지나?
+2026년 6월 10일
+BMW, '휴머노이드 로봇은 자동차 제조 업계의 미래일 것'
+2026년 6월 2일
+머리가 얼얼해지는 '아이스크림 두통'이 알려주는 우리의 건강 상태는?
+2026년 5월 31일
+죽은 뒤 나는 어떻게 기억될까? 유산을 미리 생각해보면 좋은 이유
+2026년 5월 31일
+뼈를 닮은 내구성 좋은 인공 고관절을 위해 물리학 한계에 도전하는 과학자들
+2026년 5월 24일
+길이 27미터·몸무게 27톤…태국서 동남아 최대 공룡 확인
+2026년 5월 16일
+AI 기업들이 대중의 '두려움'을 이용하는 이유
+2026년 5월 3일
+LED 광테라피는 실제로 피부 개선에 도움이 될까?
+2026년 5월 2일
+사막을 녹지로 바꿀 수 있을까?
+2026년 4월 23일
+정말 '슈퍼 엘니뇨'가 오고 있는 걸까?
+2026년 4월 17일
+여성은 원래 누운 채 출산하지 않았다?
+2026년 4월 14일
+휴대전화 블루라이트, 수면 방해 주범 아니다
+2026년 4월 12일
+발사부터 착수까지…기자의 눈으로 본 NASA의 역사적 달 탐사
+2026년 4월 12일
+지구로 돌아온 아르테미스 2호 우주비행사들, 그 다음에는 무엇을 할까?
+2026년 4월 11일
+우리는 동물의 말을 이해하게 될 수 있을까?
+2026년 4월 10일
+스트레스가 피부에 미치는 영향과 해결 방법은?
+2026년 4월 8일
+무알코올 맥주도 일반 맥주만큼 맛있을 수 있을까?
+2026년 4월 5일
+아르테미스 2호가 보내온 '아름다운' 지구 사진
+2026년 4월 4일
+아르테미스 2, 지구 궤도에 정상 진입 … 다음 단계는?
+2026년 4월 3일
+유인 달 탐사선 발사 성공...아르테미스 2호에 대해 알려진 정보는?
+2026년 4월 2일
+0:20
+비디오,
+반세기 만에 달 향하는 인류…'아르테미스 2호' 발사 순간 감격한 기자
+, 방송 길이 0,20
+2026년 4월 2일
+개는 언제부터 인간의 친구였을까? '개 턱뼈'로 밝혀진 새로운 관계
+2026년 3월 27일
+'매우 독특한 생물학적 표본' 생리혈로 숨겨진 건강 상태를 알 수 있다?
+2026년 3월 24일
+'시작은 빅뱅... 끝은?' 우주가 종말하는 3가지 시나리오
+2026년 3월 22일
+Page
+1
+/
+18
+1
+2
+3
+4
+5
+6
+7
+18
+다음
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e40/live/a02398e0-39b4-11f1-8897-e7b75af1cf66.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1adb/live/db819500-35a3-11f1-bfb7-dfacb91b9fa4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5810/live/97ac7100-341e-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=57&amp;p=korean.topics.c7zp51g7325t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac7zp51g7325t]&amp;x2=[responsive]&amp;x3=[news-korean]&amp;x4=[ko]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%EA%B3%BC%ED%95%99]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca5e/live/23fcf660-2e53-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d92d/live/9b592d60-468a-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/955b/live/a2eb14e0-f62a-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a6c/live/455fecc0-3cce-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e68/live/3f8a56d0-18a4-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4202/live/9db7fb20-44ac-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca4a/live/ae932730-3430-11f1-a207-8b959fccb503.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/683b/live/70ab69f0-3633-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/383b/live/6c4ec320-2f7b-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/981a/live/b187c510-5cbf-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a00/live/e35f0660-ed44-11f0-8cc8-8329494b82ad.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2661/live/2f256120-1bb7-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cc4/live/28761840-2e9c-11f1-90b9-6ffcd881a7dc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b03/live/c2109ea0-4fb5-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c4df/live/f4354690-29ce-11f1-b297-95b0a0a8331e.jpg.webp
+  ... and 5 more

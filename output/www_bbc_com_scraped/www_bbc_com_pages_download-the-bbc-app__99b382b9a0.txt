@@ -1,0 +1,58 @@
+URL        : https://www.bbc.com/pages/download-the-bbc-app
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:27:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (465 words, 34 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+The BBC app is your gateway to a world of news stories, videos, and live coverage delivered by our trusted global network of journalists.
+Download the BBC app
+Click here to download the BBC app from the App Store for iPhone, iPad and iPod Touch.
+Click here to download the BBC app from Google Play for Android devices.
+If you're in the UK, you can download the BBC News app here.
+Scan the QR code below to download the BBC app
+If you are viewing this page on a laptop or tablet, use your mobile device’s camera to scan the QR code and download the app.
+If you are already on a mobile device, use the links above to download the app.
+BBC Stories
+The latest breaking news headlines, articles, and videos, including coverage of world news, UK news, elections, BBC Verify, and more. Now with more stories and videos covering business, innovation, culture, travel, Earth, and much more.
+Live Coverage
+Stay plugged into live news updates and global sports coverage through our Live section, ensuring you're always in the know. Watch the live BBC News channel 24 hours a day (Available in the USA and Australia).
+BBC Audio
+Listen to the latest episodes, news, updates & more with BBC Audio. Tune in for live coverage on BBC Radio 4 and BBC World Service. Browse the app while listening BBC podcasts like The Global Story and World of Secrets. From news, politics and culture to true crime, you’ll have full access to the latest and all past episodes in the BBC Audio archive.
+BBC Video
+Immerse yourself in a variety of captivating videos, including BBC News, BBC Sport, and engaging stories on climate, sustainability, science, health, technology, entertainment, and history.
+Breaking News Alerts
+Sign up for instant breaking news notifications delivered directly to your device, keeping you informed of critical updates as they happen.
+More features
+- Save articles, podcasts, and videos for later in app on BBC.com
+- Watch videos and listen to podcasts and radio over cellular and wifi
+- Share articles, stories, podcasts, and videos to social platforms like Facebook and WhatsApp, and send via SMS and email
+- Audio playback controls with sleep timer, live rewind, and catch up on radio
+- Increase your font size for improved readability
+- Dark mode available for a dark-background reading experience
+- Opt-in or opt-out of breaking news alerts
+Subscription available in the USA
+A paid subscription includes unlimited access to:
+- Livestream the BBC News channel
+- Watch documentaries
+- Podcasts and videos
+- News, analysis, and features
+- Acces your subscription on devices where the BBC app is available and on BBC.com
+Whether you're on the go or relaxing at home, the BBC app will help you stay informed, engaged, and connected.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480xn/p0lq4bzq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0lq4jnq.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0lq4h5l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0lq97l2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0mskt0p.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0msks82.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480xn/p0lq97z4.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

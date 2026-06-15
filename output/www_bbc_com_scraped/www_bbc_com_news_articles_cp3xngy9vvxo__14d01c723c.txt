@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/news/articles/cp3xngy9vvxo
+TITLE      : China: Police detain man after dog torture videos spark outrage
+SCRAPED    : 2026-06-11T15:27:53
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (309 words, 14 lines)
+MEDIA      : 7 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Chinese police detain man after dog torture videos spark outrage
+Chinese authorities have detained a man who has caused public outrage for torturing dogs and filming the abuse to sell the videos online.
+The man allegedly posed as a keen "adopter" of animals but ended up abusing several cats and dogs he took in.
+His actions came to light after a friend of a woman who put her puppies up for adoption shared her experience online. More than 100 protesters gathered outside the man's home in the south-western city of Chongqing early this week.
+Police have not disclosed what offence the man was being investigated for. Animal cruelty is not punishable by law in China. However, there has been growing awareness of animal welfare issues in recent years.
+The man, whose goes by the surname Li, put up an advertisement on Chinese social media platform Douyin early this month, saying he wanted to adopt dogs for free.
+He claimed that his two children "absolutely loved puppies", according to local media reports.
+On Sunday, volunteers from an animal rights group discovered one of the adopted puppies abandoned in the stairwell of Li's housing block with a broken limb, a severed tail, and a swollen head, the reports say.
+Videos posted online show more than 100 people gathered outside his home, some of them holding posters in protest.
+"Those who abuse animals are merely practising cruelty towards humans!" one of them read.
+Another said: "Stop animal abuse. We strongly call for laws against animal cruelty."
+Several clips show police officers dragging protesters away from the premises, while some protesters say they were banned from taking photographs and circulating them online.
+People have called for a severe penalty following news of the man's detention.
+"This is appalling. I'm all for severe punishment!" read a comment on the Chinese social media platform Weibo.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/54c4/live/bec37aa0-655a-11f1-b1db-af71d47507d6.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c4dd/live/90e5dc80-6484-11f1-a405-07dfe6333f53.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1954/live/d014be90-64d8-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ae97/live/1e6870f0-6556-11f1-96b7-ade3a5c64d14.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3e2a/live/44b6eb20-6555-11f1-8d7e-ad7b338182d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/93a5/live/ac2cfa10-64ab-11f1-9c89-85486d952f7c.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/news/videos/cglpkexdye1o
+TITLE      : Joy as record-breaking runner Sawe returns home
+SCRAPED    : 2026-06-11T15:51:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (47 words, 4 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Joy as record-breaking runner Sawe returns home
+Sabastian Sawe, the first man to run a marathon in under two hours, has returned home to Kenya.
+The record-breaking runner was celebrated with dancing and music at Nairobi airport.
+BBC News Africa correspondent Barbara Plett-Usher reports from the scene.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e06f/live/67365f80-dcea-11f0-aae2-2191c0e48a3b.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8402/live/70e38a20-f249-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3ea1/live/b79e27b0-4558-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/65e8/live/5319f670-b0f2-11f0-b2a1-6f537f66f9aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5017/live/8440cf40-bec5-11f0-ae46-bd64331f0fd4.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2c6b/live/c4212690-b0ed-11f0-b2a1-6f537f66f9aa.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a44a/live/d55ba170-ab79-11f0-aa13-0b0479f6f42a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e646/live/d8cfc340-a51b-11f0-92db-77261a15b9d2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ca92/live/8d8641f0-d425-11f0-8c06-f5d460985095.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/3afb/live/77edd1a0-3e56-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4e45/live/53586750-3cd1-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6b76/live/db0e7640-c183-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/45f0/live/041e3160-a5fa-11f0-b741-177e3e2c2fc7.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/5109/live/a8fb8940-f239-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ff06/live/902dfa10-dff1-11f0-b67b-690eb873de1b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/71c9/live/a2f489b0-c625-11f0-a892-01d657345866.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/df3a/live/27ff0570-4ad5-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0344/live/cc5c3540-f54c-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c84b/live/dfe77650-f2eb-11f0-b5f7-49f0357294ff.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cde0/live/70549b60-471e-11f1-bd52-e755d604ece4.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,122 @@
+URL        : https://www.bbc.com/vietnamese/topics/c75nv17pp32t
+TITLE      : Đại hội 14 - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:30
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (533 words, 87 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Đại hội 14
+'Đồng chí này là con đồng chí nào?': Câu chuyện dài trong chính trường Việt Nam
+14 tháng 4 năm 2026
+Nhiệm kỳ Quốc hội khóa 15: Sóng gió, 'bất thường' và 'phi thường'
+4 tháng 4 năm 2026
+Đảng kết thúc Hội nghị Trung ương 2: Có gì đáng chú ý?
+25 tháng 3 năm 2026
+12:04
+Video,
+Sau Đại hội 14: Bàn cờ lãnh đạo sẽ được sắp xếp ra sao?
+, Thời lượng 12,04
+13 tháng 2 năm 2026
+6:59
+Video,
+Những lần người trong gia đình cùng dự đại hội Đảng
+, Thời lượng 6,59
+3 tháng 2 năm 2026
+Phía sau việc Bộ Công an không ngừng mở rộng quyền lực
+2 tháng 2 năm 2026
+Sau Đại hội 14, Đảng sắp xếp bàn cờ nhân sự cấp cao như thế nào?
+31 tháng 1 năm 2026
+10 ủy viên Bộ Chính trị được phân công tham gia Ban Bí thư khóa 14 là ai?
+30 tháng 1 năm 2026
+Những con số từ Đại hội 14 nói lên điều gì?
+28 tháng 1 năm 2026
+Trung ương Đảng khóa 14 và những mối quan hệ đáng chú ý
+27 tháng 1 năm 2026
+Tổng Bí thư Tô Lâm: tập trung quyền lực, đẩy mạnh cải cách
+27 tháng 1 năm 2026
+Ông Phạm Minh Chính rời chính trường: phía sau những tâm sự tiếc nuối
+26 tháng 1 năm 2026
+Ông Tô Lâm tái cử: Hào hứng với cải cách, hoài nghi về tăng trưởng
+26 tháng 1 năm 2026
+7:55
+Video,
+Thủ tướng Phạm Minh Chính về hưu, di sản là gì?
+, Thời lượng 7,55
+24 tháng 1 năm 2026
+Gia tộc Nguyễn Tấn Dũng trỗi dậy khi hai con trai trúng ủy viên Trung ương
+24 tháng 1 năm 2026
+4:27
+Video,
+Nhân sự khóa 14: Ai ở lại, ai rời Bộ Chính trị?
+, Thời lượng 4,27
+24 tháng 1 năm 2026
+Ông Tập Cận Bình hoan nghênh 'tương lai chung' với Việt Nam sau khi ông Tô Lâm tái đắc cử
+24 tháng 1 năm 2026
+12:43
+Video,
+Tổng Bí thư Tô Lâm tái đắc cử: hành trình quyền lực
+, Thời lượng 12,43
+23 tháng 1 năm 2026
+Có gì đáng chú ý về những gương mặt mới trong Bộ Chính trị?
+23 tháng 1 năm 2026
+Từ bộ trưởng Công an đến tổng bí thư: Ông Tô Lâm xây dựng và củng cố quyền lực như thế nào?
+23 tháng 1 năm 2026
+Đại hội 14: Tổng Bí thư Tô Lâm nói gì sau khi đắc cử?
+Ai rời Bộ Chính trị và ai là ứng viên thay thế tiềm năng?
+22 tháng 1 năm 2026
+Danh sách Ban Chấp hành Trung ương Đảng khóa 14 có gì đáng chú ý?
+22 tháng 1 năm 2026
+Báo chí quốc tế viết về viễn cảnh ông Tô Lâm nhất thể hóa
+22 tháng 1 năm 2026
+Page
+1
+của
+4
+1
+2
+3
+4
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/edd5/live/3174f370-00fd-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/badf/live/dbfaf920-fe8c-11f0-a8b8-bdd2c5f9bcad.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50b4/live/3cc064d0-f84c-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8072/live/65b07f30-f83b-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/84b2/live/67c201f0-3192-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b34/live/53d04940-fdc1-11f0-9fd1-b16cd887f03f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/400a/live/e02dc130-f798-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1023/live/74989dc0-f8ea-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f13e/live/e39f2f50-08b1-11f1-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f23/live/61abde80-f849-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7741/live/de274550-0008-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a128/live/32234a20-2834-11f1-b297-95b0a0a8331e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7484/live/71919b60-f852-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ab15/live/c1902870-f99c-11f0-aed7-d7ee549f7919.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e28/live/3caf7f50-f764-11f0-b840-39f43255a61a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/673e/live/c16cc560-fb72-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df1c/live/15ec7d50-f7a5-11f0-b5f7-49f0357294ff.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3aab/live/0ac86050-fb43-11f0-a47f-d352a7d9988a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d86/live/de6ec540-f91b-11f0-b385-5f48925de19a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e729/live/fd90a120-faa4-11f0-b385-5f48925de19a.png.webp
+  ... and 5 more

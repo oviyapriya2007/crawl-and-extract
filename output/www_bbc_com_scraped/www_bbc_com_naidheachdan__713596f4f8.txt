@@ -1,0 +1,63 @@
+URL        : https://www.bbc.com/naidheachdan
+TITLE      : Naidheachdan - BBC Naidheachdan
+SCRAPED    : 2026-06-11T15:27:31
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (148 words, 28 lines)
+MEDIA      : 54 images
+────────────────────────────────────────────────────────────
+
+BBC Naidheachdan
+Seirbheis bheat Thiriodh a' soirbheachadh is leasachadh san amharc
+Tha muinntir Thiriodh ag ràdh gu bheil an t-seirbheis bheat coimhearsnachd aca a' soirbheachadh bho thòisich e is planaichean ann a-nise togalach ùr a stèidheachadh.
+- FoillsichteBho chionn 2 uair
+- FoillsichteBho chionn 20 mionaid
+- FoillsichteBho chionn 14 uairean
+- FoillsichteBho chionn 20 uair
+- FoillsichteBho chionn 14 uairean
+- FoillsichteBho chionn 22 uair
+Liosta Bhideo
+Sgeulachdan aithriseach
+- FoillsichteBho chionn 2 làithean
+- FoillsichteBho chionn 2 làithean
+- FoillsichteBho chionn 7 làithean
+- FoillsichteBho chionn 20 uair
+Spòrs
+Barrachd mar seo
+- AttributionBBC Sounds
+- AttributionBBC Sounds
+Cuideachd air a' BhBC
+Roghainn de na tha ri fhaighinn air iPlayer a' BhBC is air BBC Sounds
+- AttributionBBC ALBA
+- AttributioniPlayer a' BhBC
+- AttributionBBC Sounds
+- AttributioniPlayer a' BhBC
+- AttributionBBC Sounds
+An aimsir san sgìre agaibh
+Rannsaich am baile agaibh air làraich-lìn BBC Aimsir
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ffh2xt.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2d87/live/4823e5a0-60e7-11f1-92fe-5faf9b4f0321.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/899a/live/e7ccf160-64f1-11f1-a1ac-711fb29896f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e189/live/c50cb900-5f4a-11f1-ae51-c396b5163a64.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7a03/live/786993f0-6019-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/84cf/live/252fe020-5dbe-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hxzfng.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/119a/live/5b151d70-6414-11f1-9216-c3eba4acaf31.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0e72/live/53e456c0-64a9-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/8561/live/9d6ecd90-b536-11ee-beb5-e1400df560f2.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jxpxbh.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6903/live/e8089560-6331-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e756/live/219f1b30-6343-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c02/live/9e3fab80-63d6-11f1-add6-53e983221998.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nk2gn9.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4bbd/live/62a74d80-640d-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4679/live/41b90fa0-6340-11f1-81a3-11c500fa26e7.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0mjnry5.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a761/live/a4a5f630-6405-11f1-9079-0f9adc5d3034.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a343/live/6ea0d3f0-59c1-11f1-b682-cf91850925ea.jpg
+  ... and 34 more

@@ -1,0 +1,43 @@
+URL        : https://www.bbc.com/sport/football/live/c5yeyn44rejt
+TITLE      : England 3-0 Costa Rica: Declan Rice, Anthony Gordon and Ollie Watkins score in World Cup warm-up - BBC Sport
+SCRAPED    : 2026-06-11T15:45:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (214 words, 8 lines)
+MEDIA      : 36 images
+────────────────────────────────────────────────────────────
+
+England's first friendly after arriving in the United States had been little more than a glorified training session when New Zealand were beaten 1-0 in Tampa on Saturday.
+Costa Rica, in contrast, provided the perfect opposition as England stepped up to another level.
+This was exactly the sort of workout head coach Thomas Tuchel wanted as he finalises plans for the World Cup opener against Croatia.
+England faced durable opposition who were determined to give the game a competitive edge with uncompromising tackling and stubborn defence.
+And Tuchel will also have been delighted with how players who are effectively fighting for their places showed determination to make an impression.
+Gordon was lively from the first whistle, making Rice's goal and giving Costa Rica defender Shawn Johnson a torrid time. He also took responsibility for the second-half penalty that sealed victory with regular taker Harry Kane having been substituted.
+Bellingham showed the sort of world-class touches that will make it difficult for Tuchel to leave him out, while defender John Stones got another 63 minutes under his belt to put himself in contention to start against Croatia.
+Tuchel can carry out final tweaks in that private game against Miami FC before he makes selection decisions that really matter as England's World Cup gets under way.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/5ee06fd9-60f1-41cb-b19b-183a7ef09943.jpg.webp
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/serbia.cc42caaf64.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/argentina.d52dfe08e8.svg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/10/cb46d5a9-89a3-4dcf-962b-9485fb658dd2.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/128/cpsprodpb//vivo/live/images/2015/8/3/f4dd42e3-af82-4459-8fa2-d7c160924004.jpg.webp
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/iraq.056817ed68.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/pakistan.732474c31b.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/saudi-arabia.4f6eb29933.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/generic-icons/star.63d2406f0f.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/iceland.9088e773fc.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/colombia.5972e3ade1.svg
+  https://ichef.bbci.co.uk/ace/standard/854/cpsprodpb/bea2/live/e76baf00-6527-11f1-9f03-a7e8871b80a9.jpg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/senegal.17182a07cb.svg
+  https://ichef.bbci.co.uk/ace/standard/128/cpsprodpb//vivo/live/images/2024/6/13/187cd1e9-5c1a-458a-9084-88147a45337d.png.webp
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/uruguay.31b5312cff.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/england.59b13579db.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/portugal.fe97143f6c.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/placeholders/placeholder-badge.77f47c4009.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/albania.abf98e4e42.svg
+  https://static.files.bbci.co.uk/core/website/assets/static/sport/country-flags/venezuela.d44e8b2967.svg
+  ... and 16 more

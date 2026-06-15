@@ -1,0 +1,125 @@
+URL        : https://www.bbc.com/arabic/topics/clmj3d7282gt
+TITLE      : صحة وعلوم - BBC News عربي
+SCRAPED    : 2026-06-11T15:34:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (401 words, 90 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+عربي
+إذهب الى المحتوى
+الصفحة الحالية,
+رئيسية
+شاهد
+استمع
+أقسام
+رئيسية
+أخبار
+اقتصاد
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+أخبار
+اقتصاد
+الصفحة الحالية,
+صحة وعلوم
+ثقافة وفنون
+كأس العالم 2026
+تحقيقات
+صحة وعلوم
+العلاج النفسي لكبار السن، هل فات الأوان؟
+10 يونيو/ حزيران 2026
+لماذا يُعدّ إتقان "القرفصاء الآسيوية" مهماً لصحتنا؟
+10 يونيو/ حزيران 2026
+حملة بعنوان "أوقفوا قتل الألعاب" لمواجهة شركات تصنيع ألعاب الفيديو، ما قصتها؟
+9 يونيو/ حزيران 2026
+سبع حيل بسيطة تساعدك على تناول طعام صحي
+9 يونيو/ حزيران 2026
+ستارمر يمهل شركات التكنولوجيا ثلاثة أشهر لمنع تداول الصور العارية بين الأطفال
+8 يونيو/ حزيران 2026
+ما الذي قد يعنيه إنجاز علمي جديد في علاج تساقط الشعر لنساء مثلي؟
+8 يونيو/ حزيران 2026
+3:13
+فيديو,
+لاعبو كأس العالم يواجهون تحدي السفر الطويل والمناطق الزمنية المختلفة
+, المدة 3,13
+8 يونيو/ حزيران 2026
+6:07
+فيديو,
+داخل دماغ لاعب كرة القدم
+, المدة 6,07
+7 يونيو/ حزيران 2026
+كيف يمكنني تسلية طفلي في الإجازة بدون أعباء مالية إضافية؟
+7 يونيو/ حزيران 2026
+بلا ذكور منذ 100 ألف عام: السمكة التي أربكت نظرية التطوّر
+6 يونيو/ حزيران 2026
+أول لقاح على مستوى العالم يصمم بالذكاء الاصطناعي
+6 يونيو/ حزيران 2026
+هل سيتمكن البشر يوماً ما من إنجاب أطفال في الفضاء؟
+5 يونيو/ حزيران 2026
+الذكاء الاصطناعي يكشف أسرار مؤامرات ورسائل حب ووصفات طبية غامضة من العصور الوسطى
+4 يونيو/ حزيران 2026
+أحلام اليقظة: أشخاص يدمنون العيش في عالم الخيال، فماذا نعرف عن هذه الظاهرة؟
+3 يونيو/ حزيران 2026
+لماذا يعرقل نتنياهو اتفاق سلام بين الولايات المتحدة وإيران؟ - مقال في الغارديان
+3 يونيو/ حزيران 2026
+دقيقة حركة كل ساعة، هل تحمينا من مخاطر الجلوس الطويل؟
+2 يونيو/ حزيران 2026
+حرب خفية على نظام "جي بي إس" تعطل حركة الطيران، ماذا نعرف عنها؟
+1 يونيو/ حزيران 2026
+هل تعاني من ألم "تجمّد الدماغ"؟ صداع تناول المثلجات يكشف الكثير عن أسرار صحتك
+31 مايو/ أيار 2026
+دراسة: ملايين المصابات بسرطان الثدي يمكنهن تجنب العلاج الكيميائي بأمان
+30 مايو/ أيار 2026
+كيف يساعد الذكاء الاصطناعي في تحسين الرعاية الصحية؟
+30 مايو/ أيار 2026
+لعبة "كول أوف ديوتي" الجديدة تثير جدلاً بسبب سيناريو حرب كورية
+29 مايو/ أيار 2026
+هل اكتشف الأطباء نوعاً جديداً من السكري؟
+29 مايو/ أيار 2026
+ضربة حظ: كيف غيّر صيدلي بريطاني مغمور طريقة إشعال النار؟
+29 مايو/ أيار 2026
+يمكننا الآن تتبع هلع الحيوانات من الفضاء، ما أهمية ذلك؟
+28 مايو/ أيار 2026
+صفحة
+1
+من
+40
+1
+2
+3
+4
+5
+6
+7
+40
+التالي
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/862b/live/d549a1d0-631d-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eecf/live/b0aa7260-632b-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f26/live/c5c8af30-649e-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6737/live/f32f8a80-5c0f-11f1-aae8-d363cc0732c4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7eb1/live/1dd34a10-63db-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0cd4/live/a614c130-6280-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=5&amp;p=arabic.topics.clmj3d7282gt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Aclmj3d7282gt]&amp;x2=[responsive]&amp;x3=[news-arabic]&amp;x4=[ar]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%D8%B5%D8%AD%D8%A9%2520%D9%88%D8%B9%D9%84%D9%88%D9%85]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8fd/live/5e6c7880-59d1-11f1-a86d-8bf9558fa476.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cc2/live/1887d2f0-60f3-11f1-a1a9-f9b22d7f0b50.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/73ce/live/2b922290-552e-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7ae/live/a7c6a1e0-5f49-11f1-ae51-c396b5163a64.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a4e/live/c552ef50-5d11-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/74e5/live/3dd765e0-5b6f-11f1-a914-b7de1b16af02.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f20/live/f834f940-626b-11f1-803e-eb6c61688af4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a44/live/9db98780-64c6-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e076/live/99d3f190-6355-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8452/live/b30d8f20-5dda-11f1-a574-05510226f57f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ce39/live/69c45e90-5bf8-11f1-8562-ff394aaf13b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a10/live/bdc24d30-62bb-11f1-b9eb-fd3d123f797c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0590/live/92342bc0-5e60-11f1-89a3-d1f559421220.png.webp
+  ... and 5 more

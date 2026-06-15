@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/somali/bbc_somali_radio/w1730n32rn094zl
+TITLE      : 10/06/2026 GMT - Dunida Iyo Maanta - Somali - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:45
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (103 words, 11 lines)
+MEDIA      : 3 images
+────────────────────────────────────────────────────────────
+
+Dunida Iyo Maanta, 10/06/2026 GMT
+Barnaamij aan ku eegno wararkii ugu dambeeyay ee caalamka iyo Soomaalida.
+Barnaamijyada Idaacadda
+Listen Next, Dunida Iyo Maanta, 16:59, 11 Juunyo 2026, Muddada 1,00,00
+Barnaamij aan ku eegno wararkii ugu dambeeyay ee caalamka iyo Soomaalida.
+Dhageyso, Idaacadda Subaxnimo, 07:00, 11 Juunyo 2026, Muddada 29,00
+Barnaamijka aroornimo ee soo bandhiga wararka gogoldhaca u ah maalinta iyo cayaaraha.
+Dhageyso, Dunida Iyo Maanta, 16:59, 10 Juunyo 2026, Muddada 1,00,00
+Barnaamij aan ku eegno wararkii ugu dambeeyay ee caalamka iyo Soomaalida.
+Dhageyso, Idaacadda Subaxnimo, 07:00, 10 Juunyo 2026, Muddada 29,00
+Barnaamijka aroornimo ee soo bandhiga wararka gogoldhaca u ah maalinta iyo cayaaraha.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/256x256/p0gwv4vp.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.bbc_somali_radio.w1730n32rn094zl.page&amp;x1=[urn%3Abbc%3Apips%3Aw1730n32rn094zl]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[player-episode]&amp;x8=[simorgh-nojs]&amp;x9=[Dunida%2520Iyo%2520Maanta%2520-%2520BBC%2520News%2520Somali]

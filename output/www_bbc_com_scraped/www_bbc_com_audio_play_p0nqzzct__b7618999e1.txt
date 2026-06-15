@@ -1,0 +1,31 @@
+URL        : https://www.bbc.com/audio/play/p0nqzzct
+TITLE      : BBC Audio | Football Daily | Memories of Mexico '86
+SCRAPED    : 2026-06-11T15:26:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (206 words, 12 lines)
+MEDIA      : 2 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Football Daily
+Memories of Mexico '86
+9 June 2026
+54 minutes
+Available for 28 days
+Mark Chapman is joined by the Guardian's Jonathan Wilson to look back and reminisce on the magic of Mexico '86. The pair reflect on everything from the size of the goals, to Denmark's iconic kit and how Alex Ferguson led a Scotland side marred by tragedy. Scotland striker Graeme Sharp speaks both about the death of their manager Jock Stein, and how Scotland were drawn into the tournament's first 'Group of Death'. Jono Vernon-Powell, an England fan who witnessed Maradona's iconic 'Hand of God' in person, joins the pod to discuss that unforgettable match. Mark speaks to commentator Barry Davies about his commentary of Maradona's iconic 'Goal of the Century' too. And finally, Argentinian football writer Marcela Mora y Araujo joins the pod to discuss the Argentinian perspective of Maradona and their tournament win.
+Timecodes:
+01:35 Mark & Jonathan reflect on goal sizes & shouting "Josimar!" on the school playground
+08:14 Scotland's Group of Death & the loss of Jock Stein
+22:02 Jono Vernon-Powell speaks about following England in Mexico
+30:04 Barry Davies on Maradona & his iconic goals
+39:30 Marcela Mora y Araujo on the Argentinian perspective of Mexico '86
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr8m1r.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqzzgx.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

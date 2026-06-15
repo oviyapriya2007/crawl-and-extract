@@ -1,0 +1,59 @@
+URL        : https://www.bbc.com/reel/video/p0lsvc5q/watch
+TITLE      : Rare footage of the WW2 Nazi Hindenburg airship crash
+SCRAPED    : 2026-06-11T15:00:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (332 words, 21 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+This video has expired.
+SoFi Stadium's 360-degree double-sided infinity screen with immersive tech is redefining the fan experience.
+Julian Koski of New Age Alpha says he is not worried about rising inflation as 'these events don't last long'.
+This Los Angeles venue uses cutting-edge technology to bring the World Cup experience to life.
+Mackenzie Peterson at AdvisorShares says the OpenAI IPO shows continued 'hunger and desire' around AI.
+The stunning artifact displays the luxurious lifestyle of Roman nobility but exposes hidden inequality.
+Darius Dale at 42 Macro says investors have largely moved on from the Iran war as the key driver of the markets.
+Deep-sea trawling shaped the economy and daily life in Hull, England, with thousands relying on the industry.
+While three grown-up tiger cubs take a leisurely bath, their mother must find food for the entire family.
+Watch two rhinoceroses involved in a game of 'kiss and chase'.
+The mudskipper is a small fish that can leap with a flick of its tail.
+The critically endangered Gobi bear undertake arduous journeys of up to 100 miles to find water.
+Katty Kay and Nilay Patel on whether negative public opinion will actually do anything to slow the spread of AI.
+Moving beyond diesel to local energy has given Rwanda a buffer against rising global energy prices.
+Cecilia Bartoli has spent 40 years at the pinnacle of classical music, a feat few artists ever achieve.
+Tech Now visits FIFA HQ in Zurich to find out how AI-powered balls and smart tracking are transforming football.
+Dan Ives at Wedbush Securities expects SpaceX to become the flagship foundation of the space sector.
+Matt Orton at Raymond James says he is optimistic about the US economy due to strong earnings growth.
+'Off-Map Destination' winner Wolfgat offers a menu made from hyper-local and foraged ingredients.
+Debbie Hippensteel at River Wealth Advisors says it is still a 'very headline-driven market.'
+East Africa urged to unite and collaborate on infrastructure in response to the global energy price volatility.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr03fp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kr32ny.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n6kkz4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jx5sh2.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp1dd.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kttmll.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k4xxl9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0j2fhvd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jg5n89.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npnmx4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l7ym7b.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lvdt0p.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

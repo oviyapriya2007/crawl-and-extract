@@ -1,0 +1,152 @@
+URL        : https://www.bbc.com/sport/american-football
+TITLE      : NFL scores, schedule &amp; news - American Football – BBC Sport
+SCRAPED    : 2026-06-11T15:45:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (465 words, 117 lines)
+MEDIA      : 75 images
+────────────────────────────────────────────────────────────
+
+American Football
+Mahomes to become NFL's first $500m player
+Patrick Mahomes is called a "generational talent and elite human being" by Kansas City Chiefs boss Clark Hunt.
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted7 days ago
+- Attribution
+- Posted1 June
+- Attribution
+- Posted27 May
+- Attribution
+- Posted20 May
+- Attribution
+- Posted15 May
+- Attribution
+- Posted13 May
+- Attribution
+- Posted10 May
+- Attribution
+- Posted27 April
+- Attribution
+- Posted26 April
+- Attribution
+- Posted25 April
+More NFL news
+All 32 first-round picks from the 2026 NFL Draft
+This year's NFL Draft is under way and you can check all 32 of the first-round picks here.
+- Attribution
+- Posted24 April
+- Attribution
+- Posted29 April
+- Attribution
+- Posted25 April
+- Attribution
+- Posted24 April
+- Attribution
+- Posted2 April
+- Attribution
+- Posted24 April
+- Attribution
+- Posted20 March
+Test your Super Bowl knowledge
+Can you name every team in the NFL in 10 minutes?
+Are you a NFL know-it-all or do you need to go back to college? Test your knowledge in our latest quiz.
+- Attribution
+- Posted7 September 2025
+- Attribution
+- Posted2 February
+- Attribution
+- Posted11 February
+- Attribution
+- Posted2 February
+- Attribution
+- Posted11 February
+Must-read NFL
+Why British coach is 'game-changer' for Super Bowl winners & NFL
+With Aden Durde having become the first overseas coach to win the Super Bowl, what does it mean for the NFL and the international game?
+- Attribution
+- Posted10 February
+- Attribution
+- Posted9 February
+- Attribution
+- Posted6 February
+- Attribution
+- Posted29 January
+- Attribution
+- Posted30 January
+- Attribution
+- Posted8 January
+The best NFL video
+Seahawks claim dominant Super Bowl victory over Patriots. Video
+The Seattle Seahawks deliver a dominant defensive display to beat the New England Patriots 29-13 and claim their second Super Bowl victory.
+- Attribution
+- Posted9 February
+- Attribution
+- Posted9 February
+- Attribution
+- Posted26 January
+- Attribution
+- Posted26 January
+- Attribution
+- Posted21 January
+- Attribution
+- Posted19 January
+- Attribution
+- Posted19 January
+More to explore
+- AttributionBBC World Service
+- Available for over a year
+- Attribution
+- Posted11 March
+- Attribution
+- Posted25 February
+- Attribution
+- Posted18 February
+- Attribution
+- Posted9 February
+NFL explained
+Why do Super Bowl winners get rings and not medals?
+BBC Sport's Ask Me Anything team explains why Super Bowl winners are given rings and where the tradition comes from.
+- Attribution
+- Posted7 February
+- Attribution
+- Posted8 February
+- Attribution
+- Posted24 January 2020
+- Attribution
+- Posted30 September 2025
+- Attribution
+- Posted21 January 2021
+- Attribution
+- Posted7 October 2025
+- AttributionBBC World Service
+- Available for over a year
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/400xn/p0myr91f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bfee/live/57dbb9d0-3f74-11f1-93d0-3f93b443b6a9.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0mzxgxt.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0mzw5rv.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0c71/live/ac753a50-05fb-11f1-b7e1-afb6d0884c18.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/97be/live/e32e1aa0-03a6-11f1-bf93-b525d4ae6a21.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/e552/live/e1dab170-e13b-11ee-8bf3-195418ba9285.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/12f1/live/bbb18f90-2e0b-11f1-934f-036468834728.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b81d/live/aa070a80-fab8-11f0-b5f7-49f0357294ff.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b842/live/32ae86b0-05a4-11f1-b5e2-dd58fc65f0f6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/05c9/live/fc53fd50-51d6-11f1-8d79-4731acfb89e0.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0mxhc2w.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5285/live/34d9f580-5993-11f1-94b0-e11ce8aa9a15.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3f16/live/eab07d20-124e-11f1-8b22-397efaf8a324.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/48dd/live/6aa0fb80-2498-11f1-b275-834ea325556b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c3e1/live/de16a210-056f-11f1-9c47-91e6146aabf2.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/305c/live/1a6c5890-f512-11f0-b5f7-49f0357294ff.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0mztwqt.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0c3e/live/f4a55120-1c12-11f1-afca-230ed0368666.jpg
+  https://ichef.bbci.co.uk/ace/standard/320/cpsprodpb/b4d2/live/183e2f80-e13c-11ee-9410-0f893255c2a0.png
+  ... and 55 more

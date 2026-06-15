@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/news/articles/c0q2q4y09elo
+TITLE      : Ebola figures appear to offer hope as case numbers drop in DR Congo but it's not that simple
+SCRAPED    : 2026-06-11T15:51:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (666 words, 26 lines)
+MEDIA      : 8 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Fall in official Ebola numbers appears to be good news but it's not that simple
+The latest Ebola figures from the Democratic Republic of Congo appear to offer some hope after the number of cases was dramatically scaled back.
+At one point the authorities were talking of more than 1,000 suspected cases and nearly 250 suspected deaths.
+They are now reporting around 380 confirmed cases in DR Congo, including 60 deaths, plus another 15 confirmed cases and one death in neighbouring Uganda.
+However, the key difference is that the authorities are now talking about confirmed, rather than suspected, cases as before.
+So it would be a mistake to assume that the fall in numbers means the outbreak is suddenly less dangerous.
+The decline reflects better data, as laboratories were able to rule out many patients who had fever but were suffering from other conditions such as malaria which is common in DR Congo.
+The director general of the World Health Organization (WHO) Dr Tedros Adhanom Ghebreyesus has said the outbreak had a "big head start" but response teams are now "catching up".
+However, one of the biggest concerns remains contact tracing. Only about 45% of people in direct contact with an Ebola patient are currently being followed up, partly because the epicentre of the latest outbreak is in an area hit by conflict.
+The WHO says at least 90% of contacts must be traced to bring an outbreak under control.
+Another challenge is mistrust among some communities. An Ebola burial team was reportedly attacked this week in South Kivu province, forcing responders to abandon a coffin and raising fears of further transmission.
+Traditional burial practices often involve washing and touching the body, and funerals typically draw large crowds - all high risk for Ebola, which is spread from one person to another by contact with infected bodily fluids.
+Tedros said building trust with communities was critical to bringing the outbreak under control.
+The Ebola outbreak is concentrated in three provinces of eastern DR Congo, an area roughly the size of the United Kingdom, much of it rural, remote and difficult to reach.
+It is also unfolding in one of the most volatile regions in Africa, with many armed groups operating.
+The latest outbreak is caused by the Bundibugyo species of Ebola, which has only occurred twice before. Because it is much rarer than other types of Ebola, there is no vaccine or proven treatment, although various teams are trying to develop them.
+Speaking on the BBC's Today programme, Tedros said that earlier this year he had urged foreign ministers planning to increase defence spending not to forget about the "invisible enemy".
+He said the Covid pandemic had resulted in around 20 million deaths - far more than any recent conflict.
+However, he stressed that he did not expect Ebola to spread worldwide because the virus is not airborne, unlike coronavirus.
+The WHO assesses the risk from Ebola as very high within DR Congo - this is the 17th outbreak in the country where it was first discovered 50 years ago - high in the region, but low globally.
+On Friday, US Centers for Disease Control and Prevention said its model scenarios showed that without strong public health intervention the current outbreak could become as large - or even larger - than the outbreak in West Africa in 2014-16.
+Separately, the US said it would provide an additional $38m (£28m) for Ebola "response efforts", bringing the total direct funding to more than $200m.
+Earlier this week British government officials said they had ruled out introducing temperature checks at UK airports for flights arriving from affected regions because of their limited effectiveness.
+More than 12,000 passengers were screened at five UK airports during the 2014 outbreak in West Africa, but these failed to pick up the only case, that of nurse Pauline Cafferkey.
+Go to BBCAfrica.com for more news from the African continent.
+Follow us on Twitter @BBCAfrica, on Facebook at BBC Africa or on Instagram at bbcafrica
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0a19/live/7c722dc0-089d-11ef-b9d8-4f52aebe147d.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2390/live/7cb1e7d0-6502-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d49f/live/4d102e40-64aa-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c1aa/live/4ee14ea0-60e2-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f48d/live/11b64750-657a-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/4780/live/7e53fff0-640e-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b1ca/live/c564de30-63f7-11f1-9fbd-913ed6f5d268.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

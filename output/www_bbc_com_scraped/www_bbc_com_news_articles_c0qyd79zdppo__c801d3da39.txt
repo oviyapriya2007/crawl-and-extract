@@ -1,0 +1,40 @@
+URL        : https://www.bbc.com/news/articles/c0qyd79zdppo
+TITLE      : History of Wolverhampton's Banks's brewery to be preserved
+SCRAPED    : 2026-06-11T14:59:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (285 words, 14 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Brewery's 150-year history in city preserved
+The history of one of the West Midlands' most important businesses is being preserved for future generations.
+Wolverhampton City Archives is applying for funding to create a full professional catalogue of items from Banks's Brewery.
+Beer was first brewed in Newbridge in 1874, before the Park Brewery opened in the city the following year.
+Among the items is a 1924 letter from a customer who credited Banks's beer with curing his indigestion, "making practically a new man of me" before ordering another cask.
+The collection is from the late 19th Century through to the early 21st Century and shows how the brewery operated.
+The archive includes framed certificates, film and VHS tapes and a small number of working brewery items, including a cask racking chalkboard and fermentation marking board.
+The archive has not been fully catalogued and is therefore largely inaccessible to the public.
+It is hoped the collection will be discovered and used by researchers, local and family historians, former employees, community groups and the wider public.
+City archivist Heidi McIntosh said: "At a time when this history is still within living memory, preserving and sharing these records is vital".
+"It preserves an irreplaceable record of a globally recognised Wolverhampton industry and contributes to understanding the social, cultural and industrial history of 20th Century Britain."
+The project will also address basic conservation needs, including treatment of any mould-affected material.
+City of Wolverhampton councillor Jeszemma Howl added: "By cataloguing and opening up this collection, Wolverhampton City Archives will ensure its long-term preservation so it can be explored by current and future generations".
+"It will help keep the city's brewing history alive for Wulfrunians, and for people around the world."
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9d2b/live/c16cd7e0-64da-11f1-aa53-952ce05f4e6c.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ace2/live/124c67b0-64c8-11f1-be64-d7903260be26.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c3da/live/5951c8b0-64bb-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/33ba/live/0d7404a0-64c8-11f1-be64-d7903260be26.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dd8d/live/3aa30df0-64c7-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/63cf/live/58510870-64e5-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvr4k.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/33ce/live/fc1bf740-64b7-11f1-8e1d-bbbb1017d210.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

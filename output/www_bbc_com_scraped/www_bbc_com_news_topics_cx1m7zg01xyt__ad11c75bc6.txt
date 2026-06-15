@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cx1m7zg01xyt
+TITLE      : United States - BBC News
+SCRAPED    : 2026-06-11T15:32:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (303 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+United States18 mins ago'Mum was killing me': England's Rice on World Cup heat - and his sunburnThe Arsenal midfielder admits he was a touch pink in pre-tournament photos as players try to adjust to scorching conditions.18 mins ago53 mins agoHow will the weather affect the start of the World Cup?Simon King looks at the risk to players and fans posed by extreme heat and thunderstorms at the tournament.53 mins ago1 hr agoUS and Iran exchange strikes across Middle East for second day in a rowIran says it responded to US strikes by targeting American assets in Kuwait, Jordan and Bahrain, which reported damage to its capital city overnight.1 hr ago2 hrs agoThree Indian sailors killed in US strike on oil tankerThe US military had attacked the Palau-flagged tanker on Wednesday after accusing it of not complying with directions.2 hrs ago4 hrs agoKnicks fans go wild as New York team makes biggest comeback in NBA Finals historyWednesday's result means the team are now just one win away from a famous Finals win.4 hrs ago7 hrs agoKnicks owner clashes with Mamdani over tight security, cancelling NBA Finals watch partyMamdani rejected Dolan's complaints, saying the city had approved the requested number of watch party attendees. 7 hrs ago10 hrs agoWhat we learned from Bill Gates' deposition on EpsteinThe billionaire testified to Congress about his relationship with the late convicted sex offender.10 hrs ago10 hrs agoWatch: Historic US-Canada border library gets new Quebec-only entranceAfter more than a century of sharing the main entrance, Canadians were barred from using the library's US-side door by the Trump administration in 2025.10 hrs ago12 hrs agoTrump says US will hit Iran 'hard' again todayThe US president warns Iran "will have to pay the price" for taking too long to agree a deal, after Tehran vows retaliation to any attacks.12 hrs ago12345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/1c48/live/21f9eb60-6572-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/23a5/live/e91a0d90-656f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8047/live/5b330cc0-6574-11f1-8424-e7da9f0754bf.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8520/live/8080bfc0-6526-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/54c4/live/bec37aa0-655a-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/14e1/live/dee5cd20-654f-11f1-a6c4-5b723c32aa98.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cd5b/live/b65765c0-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/bc34/live/e75b39d0-655f-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/9b63/live/fac76750-6505-11f1-96e1-83394d865b23.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

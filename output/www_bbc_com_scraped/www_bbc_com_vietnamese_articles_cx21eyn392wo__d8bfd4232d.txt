@@ -1,0 +1,30 @@
+URL        : https://www.bbc.com/vietnamese/articles/cx21eyn392wo
+TITLE      : Trung Quốc xây đảo ở Biển Đông: Việt Nam bị ngăn cách? - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (185 words, 7 lines)
+MEDIA      : 9 images
+────────────────────────────────────────────────────────────
+
+Trung Quốc xây đảo nhân tạo lớn nhất ở Biển Đông: Việt Nam bị ngăn cách với Hoàng Sa?
+Trung Quốc xây đảo nhân tạo lớn nhất ở Biển Đông: Việt Nam bị ngăn cách với Hoàng Sa?
+Được đăng
+Trung Quốc đang bồi đắp và xây dựng với quy mô chưa từng thấy ở Đá Hải Sâm thuộc quần đảo Hoàng Sa.
+Các nhà quan sát nói với BBC News Tiếng Việt rằng Đá Hải Sâm đang trở thành thực thể nổi lớn nhất ở Biển Đông, vượt qua Đá Vành Khăn ở quần đảo Trường Sa.
+Trước khi Bắc Kinh bắt đầu xây dựng, Đá Hải Sâm chìm dưới nước, chỉ có một doi cát rất nhỏ bên cạnh. Song từ tháng 9/2025, các tàu nạo vét của Trung Quốc xuất hiện và sau đó, một hòn đảo nhân tạo "đột ngột mọc ra".
+Theo các chuyên gia, nhiều khả năng Đá Hải Sâm sẽ trở thành căn cứ chủ chốt mới của Trung Quốc ở phía tây quần đảo Hoàng Sa, thậm chí là trung tâm cho toàn bộ khu vực này.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8550/live/84d41d90-5f42-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b7ea/live/5a9a0a20-421f-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee35/live/2c0a8a70-5f40-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.articles.cx21eyn392wo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acx21eyn392wo]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Trung%2520Qu%E1%BB%91c%2520x%C3%A2y%2520%C4%91%E1%BA%A3o%2520%E1%BB%9F%2520Bi%E1%BB%83n%2520%C4%90%C3%B4ng%3A%2520Vi%E1%BB%87t%2520Nam%2520b%E1%BB%8B%2520ng%C4%83n%2520c%C3%A1ch%3F]&amp;x11=[2026-05-19T08%3A32%3A13.488Z]&amp;x12=[2026-05-19T08%3A32%3A13.488Z]&amp;x13=[South%2BChina%2BSea%2Bdispute]&amp;x14=[3c705018-0847-4676-8453-8fdaf9603bf3]&amp;x17=[South%2BChina%2BSea%2Bdispute]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/b3c1/live/90d99f60-4b89-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7eea/live/c5071280-4455-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d408/live/94056a30-64bf-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a8b/live/a80cfbc0-598d-11f1-89a3-d1f559421220.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

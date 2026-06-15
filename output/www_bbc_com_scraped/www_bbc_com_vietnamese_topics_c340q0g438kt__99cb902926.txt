@@ -1,0 +1,110 @@
+URL        : https://www.bbc.com/vietnamese/topics/c340q0g438kt
+TITLE      : Philippines - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:53:51
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (529 words, 75 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Philippines
+Philippines yêu cầu Trung Quốc dỡ cấu trúc nổi tại bãi cạn Scarborough
+10 tháng 6 năm 2026
+Ông Tô Lâm thăm Philippines: Biển Đông, nâng cao quan hệ và gì nữa?
+2 tháng 6 năm 2026
+Ông Tô Lâm trả lời độc quyền Reuters: Quan hệ tốt đẹp với Trung Quốc hỗ trợ hòa bình khu vực
+1 tháng 6 năm 2026
+Philippines điều máy bay đuổi các 'nhà khảo sát' Trung Quốc tại Đá Hoài Ân
+20 tháng 5 năm 2026
+Súng nổ trong tòa nhà Thượng viện Philippines
+13 tháng 5 năm 2026
+Biển Đông: Trung Quốc phong tỏa lối vào bãi cạn Scarborough
+17 tháng 4 năm 2026
+Philippines cáo buộc Trung Quốc đổ xyanua gần Trường Sa
+14 tháng 4 năm 2026
+Mỹ, Úc, Philippines tập trận chung tại Biển Đông lần thứ hai trong năm, có gì đáng chú ý?
+13 tháng 4 năm 2026
+Lao động châu Á băn khoăn liệu việc làm ở Vùng Vịnh có đáng mạo hiểm không
+2 tháng 4 năm 2026
+Cẩm nang lừa tình: kịch bản tội phạm dẫn dụ nạn nhân trong một tuần
+2 tháng 1 năm 2026
+Alice Guo: Nữ thị trưởng 'gián điệp Trung Quốc' bị Philippines tuyên án chung thân
+20 tháng 11 năm 2025
+Biển Đông: Philippines muốn hoàn tất Bộ quy tắc ứng xử khi giữ vai trò chủ tịch ASEAN
+17 tháng 11 năm 2025
+Trung Quốc tiến hành chiến tranh thông tin nhắm vào lợi ích Mỹ tại Philippines
+9 tháng 10 năm 2025
+Động đất hàng chục người chết ở Philippines: Chuyện gì đã xảy ra?
+1 tháng 10 năm 2025
+Cuộc cách mạng Gen Z ở châu Á cho thấy mạng xã hội là con dao hai lưỡi
+25 tháng 9 năm 2025
+Phẫn nộ vì tham nhũng và 'con ông cháu cha' trong lúc lũ lụt làm tê liệt Philippines
+18 tháng 9 năm 2025
+Trung Quốc đang có kế hoạch 'gây bất ổn' gì ở bãi cạn Scarborough trên Biển Đông?
+17 tháng 9 năm 2025
+'Kế hoạch gây bất ổn' của Trung Quốc ở Biển Đông: Mỹ nói gì?
+14 tháng 9 năm 2025
+Manila: Máy bay chiến đấu Trung Quốc 'chặn' máy bay Philippines trên bãi cạn Scarborough
+14 tháng 8 năm 2025
+Philippines 'quan ngại về hành động 'nguy hiểm' của Trung Quốc' sau vụ va chạm tại bãi cạn Scarborough
+12 tháng 8 năm 2025
+Biển Đông: tình hình nóng lên khi Mỹ xây dựng cơ sở sửa tàu gần Bãi Cỏ Mây
+17 tháng 7 năm 2025
+Đảo Thị Tứ: Hòn đảo Hy Vọng nơi Philippines đối đầu Trung Quốc ở Biển Đông
+21 tháng 5 năm 2025
+Tranh chấp Đá Hoài Ân - 'điểm nóng mới' ở Biển Đông
+8 tháng 5 năm 2025
+Trung Quốc hung hăng ở Biển Đông, Mỹ tái cam kết với Philippines
+30 tháng 3 năm 2025
+Page
+1
+của
+6
+1
+2
+3
+4
+5
+6
+Xem Tiếp
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e33c/live/aadfd600-9378-11f0-9cf6-cbf3e73ce2b9.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.c340q0g438kt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac340q0g438kt]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Philippines]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a1ec/live/dbdd32c0-5411-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6356/live/3090de70-7768-11f0-8071-1788c7e8ae0e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f3f/live/17b801d0-e6cb-11f0-aae2-2191c0e48a3b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd09/live/9f75b000-5e2f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac2f/live/8e54c830-4ec9-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb4f/live/b5b19800-2be7-11f0-8f57-b7237f6a66e6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea91/live/eb3ab350-942c-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c42/live/ddd6b750-995d-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5a36/live/b7f30e00-a400-11f0-928c-71dbb8619e94.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/731d/live/55bb2240-36f9-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aabc/live/54dbd040-7903-11f0-a20f-3b86f375586a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f53/live/d1fecb60-3608-11f0-8947-7d6241f9fce9.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b03/live/61c18c60-3a13-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09e4/live/e87ff700-62d2-11f0-b1b9-2b94c1f6d9f3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9da/live/a54515f0-c39f-11f0-ae46-bd64331f0fd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0d80/live/67ceb240-0d41-11f0-ac9f-c37d6fd89579.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a30/live/58ff5b10-28f3-11f1-a95f-75471ca6e71e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/239e/live/01bd8570-64b2-11f1-8e1d-bbbb1017d210.jpg.webp
+  ... and 5 more

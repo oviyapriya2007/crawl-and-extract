@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/afaanoromoo/bbc_afaanoromoo_radio/programmes/w13xttnw
+TITLE      : 10/06/2026 GMT - Oduu BBC Afaan Oromoo - Afaan Oromoo - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:13
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (88 words, 11 lines)
+MEDIA      : 3 images
+────────────────────────────────────────────────────────────
+
+Oduu BBC Afaan Oromoo, 10/06/2026 GMT
+Sagantaa Oduu fi Dhimmota Wayitaawoo daqiiqaa 20
+Dhaggeeffadhaa
+Kan ittaanu caqasi, Oduu BBC Afaan Oromoo, 20:49, 11 Waxabajjii 2026, Turtii 19,43
+Sagantaa Oduu fi Dhimmota Wayitaawoo daqiiqaa 20
+Dhaggeeffadhaa, Oduu BBC Afaan Oromoo, 20:49, 10 Waxabajjii 2026, Turtii 19,43
+Sagantaa Oduu fi Dhimmota Wayitaawoo daqiiqaa 20
+Dhaggeeffadhaa, Oduu BBC Afaan Oromoo, 20:49, 9 Waxabajjii 2026, Turtii 19,43
+Sagantaa Oduu fi Dhimmota Wayitaawoo daqiiqaa 20
+Dhaggeeffadhaa, Oduu BBC Afaan Oromoo, 20:49, 8 Waxabajjii 2026, Turtii 19,43
+Sagantaa Oduu fi Dhimmota Wayitaawoo daqiiqaa 20
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.bbc_afaanoromoo_radio.programmes.w13xttnw.page&amp;x1=[urn%3Abbc%3Apips%3Aw13xttnw]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[player-episode]&amp;x8=[simorgh-nojs]&amp;x9=[Oduu%2520BBC%2520Afaan%2520Oromoo%2520-%2520BBC%2520News%2520Afaan%2520Oromoo]
+  https://ichef.bbci.co.uk/images/ic/256x256/p0ndbfrs.png.webp

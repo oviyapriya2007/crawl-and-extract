@@ -1,0 +1,55 @@
+URL        : https://www.bbc.com/sport/football/articles/cn0plqlkl51o
+TITLE      : World Cup 2026: Play BBC Sport's new predictor game - BBC Sport
+SCRAPED    : 2026-06-11T15:45:07
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (299 words, 20 lines)
+MEDIA      : 38 images
+────────────────────────────────────────────────────────────
+
+Play BBC Sport's new World Cup predictor game
+- Published
+Forty-eight teams, 104 matches - and you can predict them all across the BBC Sport website and app.
+A new predictor game is being introduced to cover this year's World Cup, allowing users to pick what they think will be the result from every match.
+The new game also features streaks, so make sure to check in each day and make your predictions.
+(UK users only)
+Players will also have the chance to enter a prize draw to win an official World Cup football signed by members of the BBC World Cup team.
+Here is all you need to know about BBC Sport's World Cup predictor.
+How to play
+Make your selections, or click 'How to Play' to be guided through how it works.
+For every match, you either choose a winner or a draw.
+Once your prediction has been submitted you are unable to change it, so be sure to pick carefully.
+After that, wait for the results to roll in and see how you have done.
+Every consecutive round you play adds one to your streak, but if you miss a round your streak resets to zero.
+How you can win a signed ball
+There are three official World Cup footballs to give away in our prize draws, signed by ex-France defender Gael Clichy, presenter Kelly Cates, and former England internationals Alan Shearer, Micah Richards, Joe Hart, Wayne Rooney, Ellen White and Steph Houghton.
+Once you play the predictor, you will get a chance to enter the draw by filling in a form.
+The first draw will run during the group stage, the second includes the last 32 and last 16, and the third for predicting the quarter-finals, semi-finals and final.
+Related topics
+- Published4 days ago
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1890/live/daffe870-5f51-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f862/live/1a2c1450-4a0e-11f1-b55d-0f258dce1735.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/d530/live/49ba3640-5524-11f1-89a3-d1f559421220.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6577/live/c283d270-6564-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/887a/live/55ee57f0-64f3-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/f609/live/c7d77a30-635a-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2b0f/live/82c50b10-64d1-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7e8d/live/d3e24fd0-6571-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9aec/live/402041e0-64da-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4220/live/49b04160-61ec-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4496/live/f06abc90-640f-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9a58/live/9e148260-640e-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/99f9/live/53c4f0b0-5f3f-11f1-8b8c-6d33e1d5abb6.jpg
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2a3a/live/08bfb220-6409-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/a2f5/live/c5b9bdb0-5f51-11f1-b682-cf91850925ea.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ef7/live/fe5209c0-64ba-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aca3/live/12771800-6506-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ec23/live/6345f2d0-60bd-11f1-8b8c-6d33e1d5abb6.jpg
+  ... and 18 more

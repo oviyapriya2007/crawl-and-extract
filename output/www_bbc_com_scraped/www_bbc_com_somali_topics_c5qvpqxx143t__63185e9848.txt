@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/somali/topics/c5qvpqxx143t
+TITLE      : Britain - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:28
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (449 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Somali
+U gudub qaybta macluumaadka
+War
+Daawo
+Dhageyso
+Qaybaha
+War
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Siyaasad
+Soomaali
+Haween
+Ciyaaro
+Saynis iyo Caafimaad
+Fan iyo Dhaqan
+Britain
+Afar jeer ayaan isku dayay inaan rag shukaansado, dhammaantood waxay ahaayeen khaa'imiin
+7 Juunyo 2026
+Waa tuma kalkaalisada ku soo biirtay qoyska boqortooyada UK?
+7 Juunyo 2026
+Tiknoolajiyadda cusub ee ay isla samaynayaan Ingiriiska, Maraykanka iyo Australia si loo ilaaliyo xarkaha internetka ee badda hoos mara
+30 Maajo 2026
+Ninkii dadka tahriibin jiray ee ay BBC kashiftay oo la xiray
+20 Maajo 2026
+Faadumo: Waxay yaraanteedii ka baxsatay 'oday qallafsan' oo lagu dari lahaa haddana waa marwada koowaad ee madaxweynaha
+18 Maajo 2026
+BBC ayaa daaha ka qaaday tahriibiye tiir-dhexaad u ah shabakad ka dambeysa inta badan dadka doomaha yaryar ku soo gala Ingiriiska.
+13 Maajo 2026
+Waa kuma 19 jir-ka asalkiisu Soomaaliga yahay ee ku guuleystay doorashada golayaasha deegaanka UK
+12 Maajo 2026
+Suuragal ma tahay in Starmer xilka banneeyo kaddib doorashadii xisbigiisa lagaga sarreeyey?
+9 Maajo 2026
+Wax ka ogow Tuulada Soomaalida ee UK ee aadka loo booqan jiray 1904
+8 Maajo 2026
+Addoonsiga casriga ah oo ku badanaya wadammo ay ka mid yihiin Ingiriiska iyo Eritrea
+6 Maajo 2026
+Beerka xoolaha oo la cuno ma daweyn karaa cudurada beerka ee ku dhaca bini'aadamka?
+3 Maajo 2026
+Mataano ay dhalashadoodu daqiiqado u dhaxeysay - balse labo aabbe oo kala duwan leh
+2 Maajo 2026
+11 nuuc oo kansar ah oo ku faafaya dhallinyarada - saynisyahanno
+30 Abriil 2026
+Qofkii geystay weerarkii lagu qaaday Yuhuudda London oo la sheegay inuu "ku dhashay Soomaaliya"
+30 Abriil 2026
+TikToker 81-jir ah oo adduunka caan ka ah
+19 Abriil 2026
+Waa maxay sababta Jarmalku u raadinayo shaqaale muhaajiriin ah iyo halka uu ka helayo
+28 Maarso 2026
+Trump oo ugu baaqay UK iyo dalal kale inay maraakiib dagaal usoo diraan Marinka Hormuz
+15 Maarso 2026
+Si dhab ah ayaan tababarka u qaataa balse Ramadaanka ayaa ka muhiimsan
+5 Maarso 2026
+Dowladda Ingiriiska oo ka fikiraysa in Andrew laga saaro nidaamka boqortooyada
+21 Febraayo 2026
+Maxay tahay sababta loo xiray boqorka Ingiriiska walaalkiisa Andrew Mountbatten-Windsor?
+19 Febraayo 2026
+Hillary Clinton oo wareysi ay BBC siisay uga hadashay Trump iyo feylashii fadeexadda ee Epstein
+17 Febraayo 2026
+Wax ka ogow sababta uu shaqada ugu tagay madaxii DP World ee Imaaraadka xilli cadaadis xooggan ay shirkadu wajahayso
+14 Febraayo 2026
+BBC-da oo daaha ka rogtay shabakado rag ah oo si qarsoodi ah u duuba haween ismoog
+11 Febraayo 2026
+"Guul la'aan iyo timahii oo kusii bixi doona" Man United ma waxaa ku habsatay cuqubo?
+11 Febraayo 2026
+Bog
+1
+of
+35
+1
+2
+3
+4
+5
+6
+7
+35
+Bogga Xiga
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c87c/live/56ae2e30-48a7-11f1-bd52-e755d604ece4.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb39/live/d6514290-1fd9-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/83e8/live/ee2cd010-453a-11f1-a613-4794dd5170f2.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.topics.c5qvpqxx143t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac5qvpqxx143t]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Britain]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b41f/live/fe6fbb60-627f-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2a11/live/f94416d0-0e8e-11f1-a4e4-ddad1524d202.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30a8/live/bf94f440-4aa7-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ba7/live/c2d870e0-4490-11f1-98b6-dfa1f5691177.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b44/live/f6937f10-4eb3-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b376/live/3985a9b0-454f-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aab7/live/927d7660-6269-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e46c/live/0ff09800-4ebc-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a3d/live/34d9b290-015b-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f19d/live/6e92a6e0-3a77-11f1-a60d-fbe629a6a3c1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/535e/live/0db71ce0-0b8b-11f1-b7e1-afb6d0884c18.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0891/live/b13d4110-5c1b-11f1-92d1-ab2daf594570.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca87/live/1fad7530-4b59-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6cd8/live/a794f740-183f-11f1-b048-c9424b2cf5fd.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb77/live/7cc0fc40-5399-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79b2/live/c41b73a0-444d-11f1-bd52-e755d604ece4.jpg.webp
+  ... and 5 more

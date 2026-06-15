@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cywd23g0gmvt
+TITLE      : Exams - BBC News
+SCRAPED    : 2026-06-11T14:55:41
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (272 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Exams4 days agoWhy pupils are getting custom school leavers' shirts made for their last dayIn between studying for GCSE exams, many students spend hours designing personalised leavers' shirts.4 days ago6 days agoA-level exam 'monitored' after pupils left 'in tears'England's exam regulator Ofqual says it is "closely monitoring" the marking of an A-level maths paper which students and parents say felt "unfair".6 days ago6 days agoSmart tech could make exam cheating 'harder to detect'The growing use of smart technology could make cheating in exams harder to detect, the head of England's exams regulator has warned.6 days ago6 days agoPupils hit by strikes 'should get exam allowances'Teenagers sitting A-levels and GCSEs have missed out on face-to-face teaching, an MP says.6 days ago6 days agoA-level maths exam marking to be watched closely by regulator after students say paper was 'unfair'More than 20,000 people sign a petition calling for a review of a paper they say was significantly more challenging than any past exam.6 days ago7 days agoExams watchdog warns of rise in high-tech cheatingOfqual chief says invigilators are being trained to detect devices like smart glasses and hidden earpieces.7 days ago29 May 2026How do students de-stress during exam season?From surrounding yourself with friends to escaping campus, here are ways to stay calm in exam season.29 May 202628 May 2026Hacking claims, mismatched answer-sheets: Controversies rock school exam in IndiaStudents blame the CBSE's newly-launched digital evaluation system used for marking this year's Grade 12 exams.28 May 202626 May 2026Some A-level papers voided for students after exams leaked onlineThose affected will have to resit, or will get a mark based on their performance in other assignments.26 May 202612345...36
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6517/live/ee741cc0-60da-11f1-82ca-1380a42b6773.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/159d/live/9837e800-5a45-11f1-8d7c-61e7f5f32f93.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2698/live/6ad41db0-60d6-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/aec2/live/e0b2f420-60fe-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c131/live/054233f0-60c3-11f1-ba0c-494087e54831.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/10a5/live/2a0f6030-5b2e-11f1-adc4-274fecea7050.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/22c2/live/37f3bcb0-5ff6-11f1-ad9b-05856a050d95.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fda6/live/2aadfb70-5910-11f1-8d34-d7341b720fc6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/2ad0/live/4ce9f840-5b4c-11f1-a62b-2f41c7c3a318.png.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

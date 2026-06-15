@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/news/topics/cmj34zmwxe3t
+TITLE      : New York - BBC News
+SCRAPED    : 2026-06-11T15:34:52
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (271 words, 1 lines)
+MEDIA      : 9 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+New York2 days agoWatch: Is the US ready to host the 2026 World Cup?The BBC’s Nada Tawfik reports on readiness concerns in the New York-New Jersey region, where eight matches will take place.2 days ago5 days agoWhy are some people calling Elmo a 'traitor'? Some New York Knicks fans are mad at Elmo.5 days ago6 days agoPainting bought for $100 in US charity shop sells for £190,000Art teacher Helene Plotkin bought the work in White Plans, New York in 1966, unaware it was by Scottish Colourist FCB Cadell.6 days ago29 May 2026US prosecutor denies launching criminal investigation into E Jean CarrollThe top federal prosecutor in Chicago has denied media reports that his office opened an investigation into E Jean Carroll.29 May 202628 May 2026Google worker charged with using internal data to make $1.2m on betsThe longtime Google employee was charged in New York for allegedly breaking insider trading laws.28 May 202628 May 2026Why Fifa is being investigated over World Cup ticket pricesNew York and New Jersey are looking into the association after fans have reportedly been "misled" over ticket sales and seat locations.28 May 202626 May 2026US marks Memorial Day with wreaths, bagpipes and salutesIn ceremonies across the nation, the Americans who died while serving in the US military are remembered.26 May 202622 May 2026Residents wade through flood waters and submerged cars in New York CityMayor Zohran Mamdani said the intense rainfall, which flooded some homes, had overwhelmed the city's sewer system.22 May 202621 May 2026Watch: 'Everybody back up!' Moment car explodes in NYCViral footage circulating online shows flames and thick black smoke enveloping the street in New York.21 May 202612345...42
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/65a0/live/542dc800-644a-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/8828/live/b985f630-61c2-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/393c/live/7188c480-5a78-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/129b/live/5fa94d50-5868-11f1-be4e-d7a885f34348.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b4a3/live/31405280-55fa-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c8d1/live/cb10f450-54f6-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e39e/live/f4ac3830-5a8a-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7c5a/live/1bc4f3c0-5a28-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c9b5/live/8cd592a0-60da-11f1-82ca-1380a42b6773.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

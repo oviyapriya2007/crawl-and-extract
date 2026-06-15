@@ -1,0 +1,51 @@
+URL        : https://www.bbc.com/audio/series/p02nrsln
+TITLE      : BBC Audio | Football Daily
+SCRAPED    : 2026-06-11T15:49:07
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (192 words, 23 lines)
+MEDIA      : 11 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Football Daily
+Your daily World Cup 2026 podcast. Get the latest World Cup news, expert analysis, match previews and reviews, team news, reaction and interviews.
+Episodes (384 available)
+Mark Chapman, Rachel Corsie, Steph Houghton and Chris Sutton preview the World Cup.
+1 hr 2 mins
+Mark Chapman reflects on Mexico '86, Maradona's 'Hand of God' & the 'Goal of the Century'.
+54 mins
+Will Bellingham start for England? And should Scotland go for goals v Haiti?
+58 mins
+Three fans reflect on being at USA '94 and the limited fanfare it received.
+36 mins
+England and Scotland acclimatise to conditions in the US ahead of the World Cup.
+28 mins
+Three England fans reflect on Russia 2018 capturing the hearts and minds of the nation.
+45 mins
+Katie Smith is joined by Fran Kirby & Vicki Sparks reacting to England's defeat in Spain.
+15 mins
+John Murray, Ian Dennis & Ali Bruce-Ball answer questions ahead of the FIFA World Cup.
+54 mins
+We team up with BBC political podcasts to look at what’s going on off the pitch.
+29 mins
+Kelly Cates is joined by Pat Nevin and Roddy Forsyth
+1 hr
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqzzgx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqvjfk.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0np2n9z.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq3tgx.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqbkx9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m6ztjd.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr8m1r.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnlqt1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqfjtv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqkddh.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

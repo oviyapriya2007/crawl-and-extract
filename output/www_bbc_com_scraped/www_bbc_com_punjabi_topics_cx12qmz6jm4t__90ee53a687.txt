@@ -1,0 +1,182 @@
+URL        : https://www.bbc.com/punjabi/topics/cx12qmz6jm4t
+TITLE      : ਵੀਡੀਓ - BBC News ਪੰਜਾਬੀ
+SCRAPED    : 2026-06-11T15:19:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (522 words, 147 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+ਪੰਜਾਬੀ
+ਸਮੱਗਰੀ 'ਤੇ ਜਾਓ
+ਖ਼ਬਰਾਂ
+ਮੌਜੂਦਾ ਪੇਜ,
+ਵੇਖੋ
+ਸੈਕਸ਼ਨਜ਼
+ਖ਼ਬਰਾਂ
+ਪਾਠਕਾਂ ਦੀ ਪਸੰਦ
+ਭਾਰਤ
+ਕੌਮਾਂਤਰੀ
+ਮੌਜੂਦਾ ਪੇਜ,
+ਵੀਡੀਓ
+ਵੀਡੀਓ
+3:43
+ਵੀਡੀਓ,
+ਪੰਜਾਬ ਦੀ ਮਹਿਕਪ੍ਰੀਤ ਕੌਰ ਜਿਸ ਨੇ ਭਾਰਤੀ ਹਵਾਈ ਫੌਜ ਦੇ ਟੈਸਟ ਵਿੱਚ ਟਾਪ ਕੀਤਾ
+, Duration 3,43
+6 ਜੂਨ 2026
+0:51
+ਵੀਡੀਓ,
+ਈਰਾਨੀ ਡਰੋਨ ਵੱਲੋਂ ਕੁਵੈਤ ਦੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਹਵਾਈ ਅੱਡੇ 'ਤੇ ਕੀਤੇ ਗਏ ਹਮਲੇ ਦੇ ਪਲ ਕੈਮਰੇ ਵਿੱਚ ਕੈਦ ਹੋ ਗਏ
+, Duration 0,51
+4 ਜੂਨ 2026
+1:16
+ਵੀਡੀਓ,
+ਪੰਜਾਬ ਸਥਾਨਕ ਚੋਣਾਂ: ਜੇਤੂ ਉਮੀਦਵਾਰਾਂ ਨੇ ਇੰਝ ਮਨਾਇਆ ਜਸ਼ਨ
+, Duration 1,16
+29 ਮਈ 2026
+3:29
+ਵੀਡੀਓ,
+ਅੰਮ੍ਰਿਤਸਰ ‘ਚ ਏਐੱਸਆਈ ਦੇ ਕਤਲ ਬਾਰੇ ਹੁਣ ਤੱਕ ਕੀ-ਕੀ ਪਤਾ ਹੈ
+, Duration 3,29
+24 ਮਈ 2026
+0:40
+ਵੀਡੀਓ,
+ਸਾਊਥ ਕੋਰੀਆ ਨੇ ਕੇ-ਪੌਪ ਵਾਲਾ ਰੋਬੋਟ ਥੀਮ ਪਾਰਕ ਖੋਲ੍ਹਿਆ
+, Duration 0,40
+22 ਮਈ 2026
+0:51
+ਵੀਡੀਓ,
+ਹਥਨੀ ਦੇ ਜੌੜੇ ਬੱਚੇ ਕਿਵੇਂ ਹਨ ਖ਼ਾਸ
+, Duration 0,51
+22 ਮਈ 2026
+0:45
+ਵੀਡੀਓ,
+ਇੱਥੇ ਵਾਹਨਾਂ ਉੱਤੇ ਕਿਉਂ ਚਲਾਇਆ ਗਿਆ ਬੁਲਡੋਜ਼ਰ
+, Duration 0,45
+18 ਮਈ 2026
+1:32
+ਵੀਡੀਓ,
+ਹੁਸ਼ਿਆਰਪੁਰ 'ਚ ਕਥਿਤ ਪੁਲਿਸ ਐਨਕਾਊਂਟਰ ਵਿੱਚ ਇੱਕ ਕੈਦੀ ਦੀ ਮੌਤ
+, Duration 1,32
+16 ਮਈ 2026
+0:37
+ਵੀਡੀਓ,
+ਜਦੋਂ ਰੋਬੋਟ ਬਣਿਆ ਬੋਧ ਭਿਕਸ਼ੂ
+, Duration 0,37
+16 ਮਈ 2026
+0:59
+ਵੀਡੀਓ,
+ਆਈਪੀਐੱਲ ਦੇ ਮੈਚਾਂ ਵਿੱਚ ਬੱਲੇਬਾਜ਼ਾਂ ਦੇ ਬੈਟ ਕਿਉਂ ਚੈੱਕ ਕੀਤੇ ਜਾਂਦੇ ਹਨ?
+, Duration 0,59
+16 ਮਈ 2026
+0:46
+ਵੀਡੀਓ,
+35 ਕਿੱਲੋ ਦਾ ਬੈੱਡ ਚੁੱਕ ਕੇ ਕਿਉਂ ਦੌੜ ਲਾ ਰਹੇ ਇਹ ਲੋਕ
+, Duration 0,46
+13 ਮਈ 2026
+1:32
+ਵੀਡੀਓ,
+ਬ੍ਰੈਸਟ ਕੈਂਸਰ ਦੇ ਕਾਰਨ ਤੇ ਇਸਦੇ ਲੱਛਣ ਕੀ ਹਨ
+, Duration 1,32
+13 ਮਈ 2026
+1:40
+ਵੀਡੀਓ,
+ਕੀ ਚਿਕਨ ਦੇ ਪੰਜੇ ਖਾਣੇ ਚਾਹੀਦੇ ਹਨ?
+, Duration 1,40
+13 ਮਈ 2026
+0:43
+ਵੀਡੀਓ,
+ਖਰਗੋਸ਼ ਦੀ ਖੁੱਡ ਵਿੱਚ ਫਸੇ ਪਾਲਤੂ ਜਾਨਵਰ ਨੂੰ ਜਦੋਂ ਦੋ ਦਿਨ ਬਾਅਦ ਕੱਢਿਆ ਗਿਆ
+, Duration 0,43
+13 ਮਈ 2026
+4:26
+ਵੀਡੀਓ,
+ਜਲੰਧਰ ਦੇ 61 ਸਾਲ ਦੇ ਨਰਿੰਦਰ ਕੌਰ ਨੇ 77 ਫ਼ੀਸਦ ਅੰਕਾਂ ਨਾਲ ਪਾਸ ਕੀਤੀ 10ਵੀਂ ਦੀ ਪ੍ਰੀਖਿਆ, 'ਬੱਚੇ ਕੋਈ-ਕੋਈ ਹੀ ਮਾਪਿਆਂ ਦੇ ਸੁਪਨੇ ਪੂਰੇ ਕਰਦੇ'
+, Duration 4,26
+13 ਮਈ 2026
+3:15
+ਵੀਡੀਓ,
+ਪਹਿਲਗਾਮ ਹਮਲੇ ਵੇਲੇ ਸੈਲਾਨੀਆਂ ਨੂੰ ਬਚਾਉਣ ਵਾਲੇ ਆਦਿਲ ਦੇ ਪਰਿਵਾਰ ਦਾ ਕੀ ਹਾਲ ਹੈ
+, Duration 3,15
+7 ਮਈ 2026
+10:35
+ਵੀਡੀਓ,
+ਪੰਜਾਬ ਦੇ ਹੁਸ਼ਿਆਰਪਰ ਦੀਆਂ ਦੋ ਭੈਣਾਂ ਕਿਵੇਂ ਵਿਦੇਸ਼ ਵਿੱਚ ਛੋਟੀ ਉਮਰੇ ਸਿਆਸਤ ਵਿੱਚ ਉਤਰੀਆਂ
+, Duration 10,35
+30 ਅਪ੍ਰੈਲ 2026
+4:17
+ਵੀਡੀਓ,
+ਪਹਿਲਗਾਮ ਹਮਲੇ ਵਿੱਚ ਮਾਰੇ ਗਏ ਵਿਨੈ ਨਰਵਾਲ ਨੂੰ ਯਾਦ ਕਰਦਾ ਪਰਿਵਾਰ, 'ਪੀੜ ਘੱਟ ਨਹੀਂ ਰਹੀ'
+, Duration 4,17
+20 ਅਪ੍ਰੈਲ 2026
+1:13
+ਵੀਡੀਓ,
+ਆਈਪੀਐਲ: ਪੰਜਾਬ ਕਿੰਗਜ਼ ਦੀ ਚੌਥੀ ਜਿੱਤ, ਟੇਬਲ 'ਚ ਟੌਪ 'ਤੇ ਪਹੁੰਚੀ ਟੀਮ
+, Duration 1,13
+17 ਅਪ੍ਰੈਲ 2026
+3:12
+ਵੀਡੀਓ,
+ਨਵਜੋਤ ਕੌਰ ਸਿੱਧੂ ਨੇ ਨਵੀਂ ਪਾਰਟੀ ਅਤੇ ਨਵਜੋਤ ਸਿੰਘ ਸਿੱਧੂ ਦੀ ਰਣਨੀਤੀ ਬਾਰੇ ਕੀ ਦੱਸਿਆ
+, Duration 3,12
+8 ਅਪ੍ਰੈਲ 2026
+6:59
+ਵੀਡੀਓ,
+ਧੁਰੰਧਰ 2: ਚੌਧਰੀ ਅਸਲਮ ਦੀ ਪਤਨੀ ਨੂੰ ਕੀ ਹੈ ਸ਼ਿਕਾਇਤ
+, Duration 6,59
+5 ਅਪ੍ਰੈਲ 2026
+4:13
+ਵੀਡੀਓ,
+ਯੂਪੀਐੱਸਸੀ ਦੀ ਸੀਡੀਐੱਸ-2 ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਟੌਪ ਕਰਨ ਵਾਲੇ ਪਠਾਨਕੋਟ ਵਾਸੀ ਜਸਨੂਰ ਸਿੰਘ ਦੀ ਕਹਾਣੀ
+, Duration 4,13
+5 ਅਪ੍ਰੈਲ 2026
+2:45
+ਵੀਡੀਓ,
+ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਪੰਜਾਬ ਭਾਜਪਾ ਦੇ ਦਫ਼ਤਰ ਬਾਹਰ ਹੋਏ ਧਮਾਕੇ ਬਾਰੇ ਪੁਲਿਸ ਨੇ ਕੀ-ਕੀ ਦੱਸਿਆ ਹੈ
+, Duration 2,45
+1 ਅਪ੍ਰੈਲ 2026
+3:03
+ਵੀਡੀਓ,
+ਜੰਮੂ-ਕਸ਼ਮੀਰ ਦੇ ਲੋਕ ਈਰਾਨ ਦੀ ਮਦਦ ਲਈ ਪੈਸੇ ਦੇ ਨਾਲ-ਨਾਲ ਗਹਿਣੇ ਕਿਉਂ ਦਾਨ 'ਚ ਦੇ ਰਹੇ ਹਨ
+, Duration 3,03
+25 ਮਾਰਚ 2026
+Page
+1
+ਦਾ
+20
+1
+2
+3
+4
+5
+6
+7
+20
+ਅੱਗੇ
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4ca4/live/af36d320-49da-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e930/live/b217cd10-61c2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e7f/live/747c9e70-54f9-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb6b/live/73ed99a0-4ebe-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6cbb/live/ed782e50-30bb-11f1-91cd-f726ad0e41e7.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a6d/live/1f287210-575f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/946d/live/a505f710-335e-11f1-9d5c-8ba507d7dbde.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca8f/live/5175c7d0-3a64-11f1-879d-1b2f5c3919b8.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79d3/live/1e88d6b0-2dde-11f1-ae65-97b179e2f0f5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9db/live/645a3030-44a9-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e04/live/f9f864d0-4f8b-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/49c0/live/7cd076f0-30fa-11f1-85f0-7fe7dd4a9b2b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1ca/live/3e429850-513e-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89ba/live/43c89190-4eae-11f1-b55d-0f258dce1735.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8034/live/95a9ad90-52a6-11f1-9ab8-af14435162fc.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e4a/live/621c5e60-4f8f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=73&amp;p=punjabi.topics.cx12qmz6jm4t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acx12qmz6jm4t]&amp;x2=[responsive]&amp;x3=[news-punjabi]&amp;x4=[pa]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E0%A8%B5%E0%A9%80%E0%A8%A1%E0%A9%80%E0%A8%93]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/72df/live/94942460-4ec0-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0126/live/02a50ff0-2851-11f1-937e-1d8f354c3b9a.png.webp
+  ... and 5 more

@@ -1,0 +1,42 @@
+URL        : https://www.bbc.com/reel/video/p0fk7sw6/watch
+TITLE      : How to make the perfect Victoria Sponge cake
+SCRAPED    : 2026-06-11T15:22:26
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (92 words, 4 lines)
+MEDIA      : 35 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+How to make the perfect Victoria Sponge cake
+The Victoria Sponge is a two-layer cake filled with jam and cream that was a 19th-Century favourite of Queen Victoria. The American chef, author and food stylist Claire Ptak uses brown sugar instead of white because it not only yields a moister cake, but as Patk explains, "works so well" with fruits such as its hero ingredient: strawberries. Ptak also believes that the cake is a "really good example" of her melding of English and Californian styles.
+Video by Camelia Sadeghzadeh
+Cinematography: Enclave Films
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq8gql.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq39v8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l4bkvt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n63mzn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n4dx0v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqpk4z.png.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr5jl4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqsrv3.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr3h49.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gs9x3v.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hgf174.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npzr2l.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npljrg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0jmn58d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hcdr30.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmk925.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fswd8x.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0g6wcls.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmd535.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqp4zk.png.webp
+  ... and 15 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,39 @@
+URL        : https://www.bbc.com/travel/destinations/north-america
+TITLE      : BBC Travel | Destinations | North America
+SCRAPED    : 2026-06-11T15:26:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (811 words, 1 lines)
+MEDIA      : 21 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+DestinationsAfricaAntarcticaAsiaAustralia and PacificCaribbean & BermudaCentral AmericaEuropeMiddle EastNorth AmericaSouth AmericaMore The US' 113-mile 'floating' highwayStretching 113 miles into the open ocean, this engineering marvel linked the far-flung Florida Keys to the mainland and forever changed Florida.29 May 2023TravelThe first autism-friendly US cityHolidays can be stressful for neurodiverse people, but Mesa, Arizona, is becoming more inclusive so that everyone can enjoy the benefits of travel – not just the neurotypical.30 May 2023TravelThe US' 113-mile 'floating' highwayStretching 113 miles into the open ocean, this engineering marvel linked the far-flung Florida Keys to the mainland and forever changed Florida.29 May 2023TravelThe first autism-friendly US cityHolidays can be stressful for neurodiverse people, but Mesa, Arizona, is becoming more inclusive so that everyone can enjoy the benefits of travel – not just the neurotypical.30 May 2023TravelSweet tea peach pie from GeorgiaNew book 50 Pies: 50 States celebrates pies across America, including Georgia's famous fresh peach pie in a flaky crust, topped with a crunchy, buttery, brown sugar pecan crumble.13 Jun 2023TravelThe street that epitomises New YorkTravellers may go to Central Park or Times Square to see New York City, but there's no better place to feel the city's DNA and understand how it started than here.22 Mar 2023TravelThe best of Boston's Seaport DistrictThe director of Boston's renowned Institute of Contemporary Art shares her picks for the best ways to explore Boston's fastest-growing neighbourhood.Sweet tea peach pie from GeorgiaNew book 50 Pies: 50 States celebrates pies across America, including Georgia's famous fresh peach pie in a flaky crust, topped with a crunchy, buttery, brown sugar pecan crumble.13 Jun 2023TravelThe street that epitomises New YorkTravellers may go to Central Park or Times Square to see New York City, but there's no better place to feel the city's DNA and understand how it started than here.22 Mar 2023TravelMore North America destinationsQueer Eye's chef on his favourite meals from around the worldCelebrity chef Antoni Porowski dishes on "one of the best bites I've ever had in my life" and shares why he always looks for a grandma when he travels. More travellers are choosing painful, extreme adventures. What's the appeal?Forget relaxing on holiday - more travellers are opting for physically punishing adventures in some of the world’s toughest places.How an enslaved, shipwrecked African became the US's first great explorerNearly 500 years ago, a Moroccan man travelled thousands of miles from Florida to the Pacific Coast, becoming the first known outsider to see the American West.Americans are rethinking the 'big summer getaway'. Where are they going?Rising costs, fuel volatility and global uncertainty aren't stopping Americans from travelling this summer – but they are changing what feels worth the money.The end of the passive wellness retreatThe new generation of hotel spas is selling treatments that promise better sleep, lower stress and longer, healthier lives.Six families, six very different summer tripsFamily summer travel is evolving. We spoke to six families around the world to learn where they're going this year, what they're spending and how they made their plans.More travel29 Apr 2026Springfield: The Ozarks' city that gave Route 66 its nameChicago and Santa Monica might be Route 66's iconic endpoints, but Springfield is where the legendary name was born.29 Apr 202626 Apr 2026What it's like to drive Route 66 in an EVAs Route 66 turns 100, a growing charger network is making the Mother Road drivable by EV. But does the classic American road trip still feel the same without petrol?26 Apr 202621 Apr 2026The Route 66 story you haven't been toldAs the Mother Road celebrates its centenary, Indigenous voices are revealing overlooked histories and creating new ways for travellers to experience the road.21 Apr 202620 Apr 2026How Tarzan Brown conquered the Boston MarathonHe broke records and inspired the name Heartbreak Hill in one of the world's most famous marathons. Now, more than 50 years after his death, travellers can learn about his legacy.20 Apr 202616 Apr 2026Meet the 98-year-old 'Angel of Route 66'Angel Delgadillo still welcomes travellers to Seligman, Arizona – the town he fought to save when the "Mother Road" was forgotten.16 Apr 202610 Apr 2026Six of the world's most stunning diving spotsFrom Fiji's kaleidoscopic reefs to shark-packed passes in French Polynesia, these destinations offer some of the most unforgettable underwater experiences.10 Apr 20267 Apr 2026Why some travellers are rethinking trips to the USThis was supposed to be a big year for US tourism. But long wait times at airports and rising anti-American sentiment are causing some travellers to reconsider their plans.7 Apr 20266 Apr 2026Which country can claim steak?From Japan to Argentina to the US, nations around the world have put their own stamp on the mouthwatering meat – making beef a destination in itself.6 Apr 20263 Apr 2026The US beach town with surprisingly European vibesThe striking all-white architecture of Alys Beach may conjure Europe and the Caribbean, but its walkable streets and luminous Gulf beaches are pure Florida.3 Apr 2026...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nfrm34.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0nbq0ld.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nbw1lg.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0nm705f.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fq8cym.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nbcrxn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ft8xpr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmn0fd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnlqc9.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/raw/p0ngw54x.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nchn2x.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/raw/p0ncyf2t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fq4pwf.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nh13f8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ngf2bt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nm4rbn.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0f9wkch.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nq026s.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0fss4ml.jpg.webp
+  ... and 1 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

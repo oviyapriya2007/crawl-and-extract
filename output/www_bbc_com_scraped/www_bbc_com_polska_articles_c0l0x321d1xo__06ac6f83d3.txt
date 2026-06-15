@@ -1,0 +1,71 @@
+URL        : https://www.bbc.com/polska/articles/c0l0x321d1xo
+TITLE      : W jaki sposób BBC wzmacnia zaufanie i przejrzystość w wiadomościach online? - BBC News Polska
+SCRAPED    : 2026-06-11T15:16:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (861 words, 46 lines)
+MEDIA      : 7 images, 2 pdfs
+────────────────────────────────────────────────────────────
+
+W jaki sposób BBC wzmacnia zaufanie i przejrzystość w wiadomościach online?
+BBC jest uznawane przez odbiorców w Wielkiej Brytanii i na całym świecie za godne zaufania źródło informacji. Nasza strona internetowa, podobnie jak nasze serwisy radiowe i telewizyjne, dąży do zapewnienia rzetelnego, bezstronnego, niezależnego i uczciwego dziennikarstwa.
+Nasze wartości redakcyjne są następujące: „Zaufanie, jakim odbiorcy obdarzają nasze treści, jest fundamentem wszystkiego, co robimy. Jesteśmy niezależni, bezstronni i szczerzy. Zobowiązujemy się do osiągania najwyższych standardów ścisłości i uczciwości oraz staramy się unikać wszelkich informacji mogących wprowadzać w błąd lub dezorientować.”
+"Nasze zaangażowanie w bezstronność leży u podstaw tego zaufania. We wszystkich naszych treściach staramy się odzwierciedlać pełne spektrum opinii oraz analizować istotne fakty rzetelnie i z otwartym umysłem."
+Wiemy, że rozpoznawanie wiarygodnego dziennikarstwa online bywa skomplikowane, a odbiorcy chcą lepiej rozumieć, jak powstają materiały BBC.
+Dlatego staramy się wytłumaczyć, jaki rodzaj informacji czytasz lub przeglądasz na naszej stronie, kto ją przygotował, skąd pochodzi i w jaki sposób została opracowana. Pomaga to odbiorcom samodzielnie ocenić, dlaczego można zaufać BBC News.
+Dbamy też, by wskaźniki wiarygodności dziennikarskiej były „zrozumiałe dla maszyn”, co pozwala wyszukiwarkom i platformom społecznościowym łatwiej identyfikować rzetelne źródła informacji.
+- Najlepsze praktyki
+- Doświadczenie dziennikarskie
+- Rodzaj materiału
+- Źródła i referencje
+- Metodologia
+Najlepsze praktyki
+BBC od dawna posiada Wytyczne redakcyjne obowiązujące wszystkie treści i określające standardy pracy naszych dziennikarzy.
+Aby ułatwić wgląd w to, jak stosujemy te zasady w redakcji, przedstawiamy kluczowe fragmenty:
+Misja: Misją BBC jest działanie w interesie publicznym – obsługa wszystkich odbiorców poprzez dostarczanie bezstronnych, wysokiej jakości i wyróżniających się treści, które informują, edukują i bawią. Szczegóły w Statucie BBC.
+Struktura własnościowa, finansowanie i dotacje: Jesteśmy niezależni od zewnętrznych wpływów i omów, które mogłyby podważyć naszą integralność redakcyjną. Odbiorcy muszą mieć pewność, że nasze decyzje nie są determinowane interesami politycznymi, komercyjnymi ani osobistymi. Więcej o finansowaniu BBC News w sekcji Niezależność BBC Statutu BBC.
+Data założenia: BBC powstało 18 października 1922 r. Przeczytaj więcej o historii BBC.
+Polityka etyczna: Wytyczne redakcyjne BBC określają wartości i praktyki, których muszą przestrzegać nasze redakcje.
+Polityka różnorodności: Zobacz zobowiązanie BBC News do różnorodności w Statucie BBC.
+Raport o różnorodności zespołu: Dowiedz się, jak BBC News zwiększa różnorodność w raporcie Raport różnorodności.
+Sprostowania: BBC dba o ścisłość informacji. Materiały muszą być gruntownie zbadane, oparte na solidnych dowodach, dokładnie sprawdzone i przedstawione jasno oraz zwięźle. Musimy być szczerzy i transparentni w kwestii tego, czego nie wiemy, oraz unikać nieuzasadnionych spekulacji. Dane, fakty i cytaty, których nie da się potwierdzić, muszą być jasno przypisane.
+Gdy popełniamy błąd, otwarcie to przyznajemy i wyciągamy wnioski.
+Jeśli artykuł po publikacji zostanie poprawiony z powodu nieścisłości, dodajemy notkę na końcu tekstu z informacją o korekcie i datą zmiany. Drobne błędy (np. literówki) korygujemy bez notki.
+O ile treść nie została wyraźnie udostępniona tylko na określony czas, zakłada się, że materiały opublikowane online staną się częścią trwałego, ogólnodostępnego archiwum i zazwyczaj nie będą usuwane. Wyjątkowe okoliczności mogą obejmować przyczyny prawne, zagrożenie dla bezpieczeństwa osobistego lub poważne naruszenie standardów redakcyjnych, którego nie można naprawić inaczej niż poprzez usunięcie materiału.
+Weryfikacja faktów/standardy przeglądu: Polityka dotycząca dokładności i weryfikacji została opisana w Wytycznych Redakcyjnych dotyczących Ścisłości.
+Źródła anonimowe: Polityka i wytyczne BBC dotyczące korzystania z anonimowych źródeł są określone w Wytycznych Redakcyjnych.
+Możliwość oceny: Procedura składania skarg została opisana w Procedurze Skarg BBC.
+Zarząd: Poznaj zespół kierowniczy działu wiadomości – Rada Nadzorcza BBC News.
+Dziennikarstwo
+Artykuły BBC News oparte na autorskim reportażu są opatrzone podpisami. Dotyczy to zwłaszcza tekstów przygotowanych przez dziennikarzy-specjalistów.
+Ogólne wiadomości, tworzone z różnych źródeł (agencje, materiały zebrane przez BBC, audycje BBC) lub przez wielu pracowników w ciągu dnia, nie zawsze zawierają podpis.
+RODZAJ MATERIAŁU
+BBC News odróżnia relacje faktograficzne od materiałów opiniotwórczych. Posługujemy się sześcioma etykietami:
+- Wiadomości – dziennikarstwo oparte na faktach, obserwowanych i zweryfikowanych bezpośrednio przez reportera lub potwierdzonych przez wiarygodne źródła.
+- Analiza – treść bazująca głównie na wiedzy specjalistycznej autora (dziennikarza BBC lub eksperta zewnętrznego), by pomóc zrozumieć złożone kwestie i trendy.
+- Pytamy odbiorców – materiały służące przede wszystkim do uzyskania bezpośrednich odpowiedzi od odbiorców.
+- Wyjaśnienia – treści oferujące faktograficzne objaśnienie przyczyn lub kontekstu doniesień.
+- Opinia – BBC News jest bezstronne i nie formułuje własnych opinii, lecz okazjonalnie publikuje poglądy ekspertów zewnętrznych, by przedstawić wnioski wynikające z interpretacji faktów i danych autora.
+- Krytyka – materiały oparte na krytycznej ocenie wydarzenia lub dzieła zawierający pierwszoosobową opinię.
+ŹRÓDŁA I REFERENCJE
+Nasze materiały muszą być – stosownie do tematu – dobrze udokumentowane, oparte na solidnych dowodach, w pełni uzasadnione i przedstawione w sposób jasny i przejrzysty. Staramy się być szczerzy i transparentni w kwestii niepewnych danych i unikać spekulacji.
+Gdy BBC News opiera się na jednym źródle w kluczowym aspekcie materiału, podajemy to źródło, jeśli to możliwe. Często linkujemy do oficjalnych raportów, statystyk i innych źródeł informacji, abyś sam mógł ocenić dane, na których się opieramy.
+W razie potrzeby zamieszczamy także odnośniki do zewnętrznych stron, które zawierają dodatkowe informacje, materiały badawcze lub opinie ekspertów.
+METODOLOGIA
+W przypadku pogłębionych materiałów – np. śledztw dziennikarskich czy projektów opartych na danych – pomagamy zrozumieć, jak powstały, prezentując dane źródłowe oraz ujawniając wszelkie zastrzeżenia, założenia i zastosowane podejścia metodologiczne, takie jak projekt badania, wielkość próby, reprezentatywność, margines błędu, sposób zbierania danych, zasięg geograficzny oraz ramy czasowe.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=135&amp;p=polska.articles.c0l0x321d1xo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac0l0x321d1xo]&amp;x2=[responsive]&amp;x3=[news-polska]&amp;x4=[pl]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[W%2520jaki%2520spos%C3%B3b%2520BBC%2520wzmacnia%2520zaufanie%2520i%2520przejrzysto%C5%9B%C4%87%2520w%2520wiadomo%C5%9Bciach%2520online%3F]&amp;x11=[2025-04-22T15%3A13%3A28.885Z]&amp;x12=[2025-04-22T15%3A13%3A28.885Z]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/14b8/live/f819e550-641a-11f1-9216-c3eba4acaf31.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d544/live/a230b0b0-6366-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7f5c/live/8168fc40-630a-11f1-b5dc-7713897a5310.png.webp
+
+[PDFS]
+  https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/577829/57964_CM_9365_Charter_Accessible.pdf
+  https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/577829/57964_CM_9365_Charter_Accessible.pdf

@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/somali/articles/cx2w7eplw2lo
+TITLE      : Garsoore Cumar Cartan oo lagu soo dhoweeyay Muqdisho kadib diidmadii Maraykanka - BBC News Somali
+SCRAPED    : 2026-06-11T15:10:22
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (473 words, 17 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+Garsoore Cumar Cartan oo lagu soo dhoweeyay Muqdisho kadib diidmadii Maraykanka
+Garsoore Cumar Cartan ayaa saaka gaaray magaalada Muqdisho, waxaana garoonka diyaaradaha Aadan Cadde si diiran ugu soo dhaweeyay mas'uuliyiin ka tirsan dowladda, wakiilo ka socday xiriirka Soomaaliyeed ee kubada cagta, garsoorayaal Soomaaliyeed, iyo qeybaha bulshada rayidka ah.
+Sidoo kale waxaa garoonka ku sugnaa dhowr qof oo reer Muqdisho ah oo ku soo dhaweeyay Cartan markii uu soo degay.
+Gelinka dambe ee maanta ayaa la filayaa in shacabka ku dhaqan caasimadda ay soo qaban qaabiyaan munaasabad ballaaran oo ka dhici doonta garoonka Muqdisho Stadium. Cumar Cartan ayaa lagu wadaa in uu ka soo qeyb galo xafladaasi oo uu daawado ciyaar rasmi ah oo u dhaxeysa Heegan iyo Dekadaha.
+Soo laabashada Cartan ayaa timid kadib markii loo diiday inuu galo dalka Mareykanka, iyadoo Cartan loo doortay inuu dhex dhexaadiyo ciyaaraha Koobka Adduunka. Cartan ayaa weli ah garsooraha kaliya ee Soomaaliyeed ee taariikhda loo doortay in uu dhex dhexaadiyo Koobka Adduunka ee FIFA.
+Xiriirka kubbada cagta Soomaaliya ayaa sheegay in aysan helin sharaxaad rasmi ah oo la xiriirta sababta Cartan loogu diiday galitaanka Maraykanka, ayna kala shaqaynayaan FIFA iyo masuuliyiinta xiriirka la leh arrintan si ay u fahmaan waxa sababta u ahaa dhacdada.
+Afhayeenka FIFA ayaa sheegay ururka ''in aysan faragashan nidaamka socdaalka dalka martigaliyaha ah oo ay kamid tahay go'aanada fiisaha ayna kusoo wargaliyeen masuuliyiinta in xaalada Cartan aan wax laga beddeli karin wakhtigan la joogo''.
+Cartan ayaan sidoo kale awoodin inuu dhexdhexaadiyo ciyaaraha ka dhacaya Mexico iyo Canada.
+Madaxa garsoorayaasha ciyaata FIFA, Pierluigi Collina ayaa ka sameeyay xarun tababar Miami oo loogu talagalay ilaa 140 garsoore iyo kaaliyaal garsoore oo ka qayb galaya tartanka.
+Warbixinada qotada dheer iyo wararka BBC Somali oo toos kuugu imanaaya WhatsApp.
+Halkaan kaga soo biir
+Dhamaadka xayeysiinta
+Garsoorayaashan ayaa laga doonayaa inay ku nagaadaan goobta tababarka sababo la xiriira farsami iyo ammaan, sidaas darteed Cartann suurtagal uma aha inuu dhexdhexaadiyo ciyaaraha Mexico iyo Canada isaga oo aan lug soo dhigin Maraykanka.
+Laanta difaaca xuduuda iyo kastamyada Maraykanka ayaa sheegtay iyaga oo aan soo qaadan magaciisa in muwaadin Soomaaliyeed oo tagay garoonka caalamiga ah ee Miami isaga oo ka yimid Istanbul, Sabtidii aan la oggolaan sabab la xiriirta arrimo baaritaan.
+Laanta kama aysan bixin wax sharaxaad ah, laakiin garsooraha ayaa maray baaritaan siyaada ah kahor intaa aan loo diiday galitaanka Maraykanka. Maamulka Trump ayaa sannadkii ayno soo dhaafnay kusoo rogay xayiraad socdaalka ah ilaa 12 dal oo ay Soomaaliya kamid tahay.
+Dad badan oo magac ku leh caalamka ayaa ka hadlay kiiska garsoore Cumar Cartan ee Maraykanku ugu diiday dalkiisa, iyaga oo aad u dhaliilay in garsooraha Sooaaliga laga hor istaago hammigiisii ahaa inuu markiisii ugu horaysay dhexdhexaadiyo ciyaar kamid ah kubbada cagta adduunka.
+Garsoore Cumar Cabduqaadir Cartan ayaa loo magacaabay garsoorihii ugu wanaagsanaa Raga ee Afrika (CAF) 2025, waxaana uu haystay fiise sharci ah, sida ay warbaahintu sheegtay.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1fa6/live/05d14bc0-63bc-11f1-9549-836c3124798a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a5cd/live/237b7360-6553-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c8d2/live/d4a96480-646d-11f1-86da-b90bfa29aab1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6a5e/live/1db18200-651f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1c3c/live/7f657ff0-635e-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2c56/live/ac32fe40-648f-11f1-a551-3d2205a6170e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/171f/live/72434860-64e0-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c933/live/330e86a0-ecae-11f0-ae8e-9b7561ed1466.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.cx2w7eplw2lo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acx2w7eplw2lo]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Garsoore%2520Cumar%2520Cartan%2520oo%2520lagu%2520soo%2520dhoweeyay%2520Muqdisho%2520kadib%2520diidmadii%2520Maraykanka]&amp;x11=[2026-06-10T01%3A34%3A09.772Z]&amp;x12=[2026-06-10T01%3A34%3A09.772Z]&amp;x13=[Sport~Somalia]&amp;x14=[4063f80f-cccc-44c8-9449-5ca44e4c8592~c4baf2ae-4576-40ad-a041-be4498e4c6fa]&amp;x17=[Sport~Somalia]

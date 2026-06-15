@@ -1,0 +1,145 @@
+URL        : https://www.bbc.com/portuguese/topics/c5qvpqj1dy4t
+TITLE      : Meio Ambiente - BBC News Brasil
+SCRAPED    : 2026-06-11T15:37:55
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (503 words, 110 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Meio Ambiente
+O polêmico resort que filha de Trump quer construir em ilha paradisíaca de país europeu
+8 junho 2026
+'As manhãs e as noites não existem mais': como é viver em um dos lugares mais quentes e úmidos do planeta
+7 junho 2026
+2:50
+Vídeo,
+Um 'super El Niño' está chegando?
+, Duration 2,50
+2 junho 2026
+O experimento na Holanda que transformou santuário de animais em campo de extermínio
+1 junho 2026
+Chapa com Michelle no lugar de Flávio 'ganharia muita adesão', diz ex-ministro de Bolsonaro
+20 maio 2026
+8:27
+Vídeo,
+A primeira 'guerra civil' entre chimpanzés registrada por cientistas
+, Duration 8,27
+20 maio 2026
+O risco de um super El Niño aumentou?
+19 maio 2026
+8:18
+Áudio,
+Em áudio | O paradoxo da Noruega, país que ganha bilhões com aumento do petróleo mas o consome cada vez menos
+, Duration 8,18
+19 maio 2026
+5:39
+Áudio,
+Em áudio | Por que alguns ursos polares estão 'mais gordos e saudáveis' apesar do derretimento do gelo marinho?
+, Duration 5,39
+18 maio 2026
+3:00
+Vídeo,
+Brasileiras descobrem nova espécie de ser vivo em lugar surpreendente — e o que isso tem a ver com ETs
+, Duration 3,00
+12 maio 2026
+A origem do megatsunami no Alasca que acaba de ser registrado como o 2º maior da história
+7 maio 2026
+Por que região mais rica do Canadá está se rebelando e quer se separar do país?
+6 maio 2026
+O paradoxo da Noruega, país que ganha bilhões com aumento do petróleo mas o consome cada vez menos
+1 maio 2026
+Como suas roupas velhas podem ir parar neste deserto no Chile
+25 abril 2026
+O 'Super El Niño' está chegando?
+21 abril 2026
+2:58
+Vídeo,
+O mamífero entre os mais raros do mundo que só pode ser encontrado em ilha brasileira
+, Duration 2,58
+20 abril 2026
+Por que governo da Colômbia vai sacrificar 80 hipopótamos de Pablo Escobar
+14 abril 2026
+1:48
+Vídeo,
+A 'mini-influencer' do Amazonas que quer ser 'presidente do mundo'
+, Duration 1,48
+13 abril 2026
+2:45
+Vídeo,
+A nova espécie de 'fungo zumbi' descoberta em Minas Gerais
+, Duration 2,45
+10 abril 2026
+Por que animais 'sem carisma' correm mais risco de extinção
+31 março 2026
+Clima da Terra está 'mais instável' do que nunca e El Niño pode levar a novos recordes de temperatura, adverte agência da ONU
+23 março 2026
+Deputado que tenta barrar uso de satélite em fiscalização ambiental recebeu doações de fazendeiro punido pelo Ibama
+23 março 2026
+As espetaculares imagens que mostram criaturas e corais únicos no Caribe
+18 março 2026
+Como a água se tornou arma de guerra na luta dos EUA e Israel contra o Irã
+15 março 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e381/live/7f46b4c0-1e3b-11f1-b7fb-092a0008fe58.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a98d/live/230a6320-536d-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa15/live/e8e21ee0-556f-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3642/live/5902acb0-487f-11f1-b133-d51692f10715.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d374/live/b286ba40-5d8a-11f1-9eb5-ab3a963c44d3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e40/live/a02398e0-39b4-11f1-8897-e7b75af1cf66.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0334/live/8821bf30-528f-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4dc1/live/efbe9ca0-537d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/350f/live/df2c2c10-1cad-11f1-801d-ed3cff6bf876.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9541/live/9add7f00-24af-11f1-b9ce-1bcfaaf103e3.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/43fc/live/c89565a0-4da6-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aab8/live/5db64fd0-2487-11f1-a673-e3b236a15253.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c36/live/612ec760-2c1f-11f1-bf24-3b8f64554ce8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/165e/live/0f6831b0-b059-11f0-b20a-936c1d71916e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6cc7/live/9301b230-038d-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.c5qvpqj1dy4t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac5qvpqj1dy4t]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Meio%2520Ambiente]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3725/live/dae4f860-377b-11f1-b240-033d26910a5c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dabc/live/f6f97280-60eb-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1687/live/38ff6930-48b1-11f1-90e6-350a323e11ac.jpg.webp
+  ... and 5 more

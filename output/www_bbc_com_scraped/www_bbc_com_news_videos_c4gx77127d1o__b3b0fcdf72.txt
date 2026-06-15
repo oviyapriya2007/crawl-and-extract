@@ -1,0 +1,59 @@
+URL        : https://www.bbc.com/news/videos/c4gx77127d1o
+TITLE      : Mission to get 100 women to walk on the moon without leaving earth
+SCRAPED    : 2026-06-11T15:01:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (348 words, 21 lines)
+MEDIA      : 41 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Read more here.
+Amie Donaghey paid £700 for an internet insurance policy which turned out to be bogus.
+The project uses GPS 'backpacks' to track the hedgehogs as they become an increasingly rare sight.
+What do an Irish language rap group, Sporty Spice and the King of Pop have in common?
+Elise Conroy raised the alarm after the attack outside the house in Carryduff on Wednesday morning.
+Luke Wilson has spent almost £10,000 on buying, preserving and restoring his two old buses.
+Why are there no elections in Northern Ireland this year?
+Police had initially treated the 21-year-old's death as a suicide before charging a man with murder.
+Mel McQuitty found a unique beetle during a "after-work survey" on Benone Strand
+There was a nail-biting sprint finish to the 2026 Belfast City Marathon, with the winner pipping his nearest rival to the post by one second.
+The BBC News NI team gives their best advice ahead of Sunday's marathon
+Over two years, Stephen Nolan has been allowed unprecedented access to a team of officers.
+The Canadian crooner joked the population "doubles" nine months after he performs in a city.
+The bill means all deaf people under 25 and their families will be given free sign language classes.
+Eleven new Padel clubs have opened their doors across Northern Ireland in the last year, clubs are running socials to help players meet people and get coached.
+More than 7,000 student rooms have been built in Belfast over the past decade
+The BBC spoke to Boston marathon runner, Ajay Haridasse, who was helped over the finish line by two strangers.
+On the 85th anniversary of the Blitz and ahead of a new play about it, BBC News NI talks to 93-year-old Reggie who lived through it.
+Liz Kimmins acknowledged the decision was taken against a difficult funding backdrop for the public transport company.
+Farmers say they are being hit on several fronts, with the price of fuel and fertiliser all facing a hike.
+The remains of two adults, a young child and six babies were found during a dig in 2018.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f146/live/74ed3c60-2338-11ef-baa7-25d483663b8e.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ac7c/live/05f88cc0-3820-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/a52a/live/dce00ff0-50f4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/core/website/assets/static/news/images/metadata/poster-1024x576.5f404a8b8b.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/cde0/live/70549b60-471e-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/eb3a/live/e7643390-4a0d-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/00e2/live/7b4fbd00-55de-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/ab99/live/71b1fd20-3ffa-11f1-a269-2b0eab1d0b0e.png.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/0e12/live/e536adf0-4a49-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/fac4/live/1cc635a0-4578-11f1-86ec-5992fe9627d8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/e225/live/7bcaf0d0-5f3c-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/6f87/live/0048f880-4321-11f1-89cc-ff708b4a3776.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a4c/live/1e2c2570-34e9-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/f48d/live/09476830-3ff8-11f1-afbb-e15d65961cef.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/c8bc/live/1ed32f10-63f5-11f1-abe1-f36e5ae3bba8.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/7a2b/live/cb031580-64f8-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/b8fc/live/09f1c4c0-43e4-11f1-ab33-71d613cbf6ef.jpg.webp
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/dc29/live/d40af940-647b-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/news/480/cpsprodpb/d24f/live/519aadc0-4932-11f1-a36a-6bbcbd5b2296.jpg.webp
+  ... and 21 more
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

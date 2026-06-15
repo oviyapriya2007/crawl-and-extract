@@ -1,0 +1,124 @@
+URL        : https://www.bbc.com/portuguese/topics/cz74k71p8ynt
+TITLE      : Sociedade - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (511 words, 89 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Sociedade
+Diabetes tipo 5: a nova categoria da doença, que divide cientistas e médicos
+10 junho 2026
+Como medicina veterinária e ciência do comportamento animal ajudam consultora a decifrar 'enigmas felinos'
+8 junho 2026
+As pessoas traumatizadas por divórcios repentinos: 'Você pensa que está segura, e então tudo é arrancado debaixo dos seus pés'
+8 junho 2026
+Os megabanquetes 'patrióticos' no centro de disputa entre direita e esquerda na França
+6 junho 2026
+Jovens no Brasil são mais ou menos conservadores do que os mais velhos? O que pesquisa descobriu sobre a geração Z
+4 junho 2026
+Musculação realmente pode ajudar a viver mais?
+3 junho 2026
+'Achava que minha família tinha resistido a Hitler, até descobrir que meu bisavô era nazista'
+30 maio 2026
+Como meu irmão foi de ator liberal em Hollywood a 'messias' da machosfera
+30 maio 2026
+O 'vendedor de venenos' que forneceu substâncias tóxicas para pessoas em todo o mundo
+29 maio 2026
+'Hipersexualização dos seios traz ansiedade para mulheres': o que uma socióloga descobriu ao estudar o tema
+26 maio 2026
+Por que jovens (em sua maioria homens) são atraídos por apostas nos mercados de previsão?
+26 maio 2026
+O legado controverso de Margaret Sanger, 'mãe' do controle de natalidade que mudou planejamento familiar no mundo
+24 maio 2026
+'Saía de casa pensando que podia ser atacado por uma feminista': como jovem escapou da machosfera
+22 maio 2026
+A primeira vitória de João Cândido contra a Marinha na Justiça, 115 anos após a Revolta da Chibata
+21 maio 2026
+9:30
+Áudio,
+Em áudio | Por que a popularidade de Freud e da psicanálise cresce em épocas de crise e autoritarismo como agora
+, Duration 9,30
+21 maio 2026
+Waldirene, a 1ª mulher trans a passar por cirurgia de redesignação sexual no Brasil, morre aos 80 anos
+20 maio 2026
+Por que o governo da Índia pediu aos seus cidadãos que não comprem ouro durante um ano
+16 maio 2026
+O fenômeno Carla Madeira, que domina as redes e divide leitores com seus livros: 'Literatura não é manual'
+12 maio 2026
+Como suspensão da Ypê pela Anvisa virou tema de disputa política nas redes
+11 maio 2026
+Safo, a poeta da ilha de Lesbos cuja visão sobre amor e sexo atravessou 2,6 mil anos
+10 maio 2026
+Anna Jarvis, a mulher que inventou o Dia das Mães e depois se arrependeu
+10 maio 2026
+A relação entre Ciro Nogueira e Daniel Vorcaro, e como o senador aparece no caso Master: 'grande amigo de vida'
+7 maio 2026
+'Um remédio me deixou viciada em compras. Vendi minha casa para pagar dívidas'
+7 maio 2026
+A época em que as pessoas precisavam se desculpar por demonstrar alegria — e como isso mudou ao longo dos séculos
+6 maio 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6a1/live/d97460c0-45c6-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2d3/live/7e0bda20-5a9c-11f1-9626-f75d5d5577d2.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cb8/live/7d011020-620b-11f1-87d0-7f96f72af267.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6da9/live/913ab820-4618-11f1-b0bc-1f5a59b5b6a6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7571/live/5fdf8ec0-630c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cz74k71p8ynt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acz74k71p8ynt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Sociedade]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a302/live/a731b5d0-6002-11f1-932e-d972ba5bcb91.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2868/live/03fcc7a0-4a46-11f1-987f-67d7398c79db.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67d2/live/38648570-5b4c-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e370/live/11ce8d10-541d-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c2b/live/9546d9a0-5502-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23f0/live/6fbaea60-4f98-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b7e4/live/4c6a9ab0-c591-11f0-9e84-fdb789616838.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7818/live/d5889c30-6405-11f1-9079-0f9adc5d3034.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6109/live/992d7e60-4d1a-11f1-bf87-1deb36d47c25.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/761c/live/422c92b0-552e-11f1-9e1e-29cb974f260a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/103b/live/36d46c10-5f1c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ddee/live/52e501a0-49ee-11f1-9921-0be54b6c608a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f83/live/4cb3e3c0-a86e-11ed-8ea9-2fc069dc092c.jpg.webp
+  ... and 5 more

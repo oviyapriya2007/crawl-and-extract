@@ -1,0 +1,85 @@
+URL        : https://www.bbc.com/mundo/articles/c1423m4m482o
+TITLE      : Qué supone para Cuba la retirada de las principales multinacionales hoteleras que operaban en el país - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:24
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (1327 words, 52 lines)
+MEDIA      : 19 images
+────────────────────────────────────────────────────────────
+
+Qué supone para Cuba la retirada de las principales multinacionales hoteleras que operaban en el país
+- Autor, Atahualpa Amerise
+- Título del autor, BBC News Mundo
+- Fecha de publicación
+- Tiempo de lectura: 6 min
+La retirada parcial de las principales cadenas hoteleras extranjeras supone un nuevo revés para Cuba, que atraviesa una de las peores crisis de su historia reciente.
+La española Meliá anunció este miércoles el cese inmediato de operaciones en 15 de sus 34 hoteles, en específico los vinculados a Gaviota, la cadena turística controlada por el conglomerado militar cubano Gaesa.
+Poco antes, Iberostar renunció a 12 de los 16 establecimientos que operaba en Cuba, mientras la canadiense Blue Diamond informó de que abandonaba todas sus operaciones "con efecto inmediato".
+A ellas se sumó Archipelago International, el mayor grupo hotelero privado del sudeste asiático, que retiró su marca Aston de varios hoteles, entre ellos algunos de los más modernos y lujosos de La Habana.
+La salida de estas empresas se produjo tras una nueva vuelta de tuerca del gobierno de Donald Trump sobre la economía cubana.
+El presidente estadounidense firmó el 1 de mayo una orden ejecutiva que contempla sanciones contra personas y compañías que mantengan vínculos económicos con Gaesa.
+La medida impuso un ultimátum para que las empresas extranjeras pusieran fin a sus operaciones con el holding cubano antes del 5 de junio.
+Lejos de señalar exclusivamente a EE.UU., las hoteleras han atribuido la retirada a una combinación de factores, desde sus preocupaciones legales hasta el deterioro de las condiciones operativas y la crisis energética que vive la isla.
+Su marcha, en todo caso, complica aún más el futuro de un sector considerado clave para la captación de divisas y, en extensión, la supervivencia de la economía cubana.
+Cómo funciona el modelo turístico cubano
+A diferencia de lo que ocurre en muchos otros destinos turísticos, en Cuba los hoteles suelen ser propiedad de empresas estatales como Gaviota.
+"Los hoteles siguen siendo de Gaesa, pero se cede la administración mediante un contrato a una empresa extranjera", explica a BBC Mundo el economista Pavel Vidal.
+Las cadenas extranjeras aportan la marca, los sistemas de reservas, la promoción internacional, los acuerdos con turoperadores y buena parte de los estándares de gestión y calidad que hasta hace poco atraían a Cuba a millones de huéspedes de Europa, Canadá y otros mercados.
+"A partir de eso se define qué participación va a tener en los beneficios que obtenga el hotel", señala, por su parte, el economista Ricardo Torres.
+Este es el modelo principal, aunque también existen empresas mixtas entre el Estado cubano y compañías foráneas para desarrollar, gestionar y explotar instalaciones turísticas.
+También se planteó recientemente un modelo de leasing en el que la empresa extranjera alquila la instalación y dispone de mayor autonomía operativa.
+La retirada de las cadenas extranjeras no significa que los hoteles vayan a cerrar automáticamente, ya que pueden seguir siendo operados por empresas estatales cubanas.
+En todo caso, la cuestión no es solo quién administrará estos establecimientos, sino quién será capaz de llenarlos.
+En un país cuyas aproximadamente 80.000 habitaciones hoteleras eran gestionadas en gran parte por operadores extranjeros, la pérdida de las redes comerciales que aportaban Meliá, Iberostar, Blue Diamond o Archipelago puede suponer un golpe muy duro.
+El golpe a un sector casi hundido
+La salida de las principales hoteleras extranjeras llega en plena debacle del sector turístico de Cuba, que nunca logró regresar a los niveles previos a la pandemia de 2020, cuando solían llegar al país entre 4 y 5 millones de visitantes anuales.
+Cuba recibió apenas 328.608 turistas internacionales entre enero y abril de 2026, un 55,8% menos que en el mismo período del año anterior, según datos de la Oficina Nacional de Estadística e Información (ONEI).
+La caída se aceleró especialmente a partir de febrero al agravarse la crisis energética y de abastecimiento que afecta a la isla, con apagones diarios de varias horas y extrema escasez de combustible.
+Esto ha afectado a mercados clave como Canadá o España —importantes emisores de turistas— al suspenderse gran parte de las rutas aéreas hacia Cuba por las dificultades de las aerolíneas para repostar combustible en los aeropuertos de la isla.
+Los apagones prolongados, la escasez energética y el deterioro de los servicios básicos también han erosionado el atractivo del destino, que últimamente ofrecía playas vacías, hoteles semidesiertos y escasas opciones de ocio.
+En ese contexto, los economistas consultados consideran que la salida de Meliá, Iberostar, Blue Diamond y otras cadenas supone un nuevo golpe para un sector que ya estaba gravemente debilitado.
+"Los pocos visitantes que todavía podían ir ahora se lo van a pensar dos veces. La empresa extranjera siempre daba una determinada garantía de calidad a la operación de un hotel y ahora esa garantía desaparece", apunta Ricardo Torres.
+En plena debacle turística, los pocos clientes de los hoteles a partir de ahora podrían ser en buena parte residentes en Cuba (desde cubanos con ingresos del exterior hasta diplomáticos extranjeros) o cubano-estadounidenses que visitan a sus familiares.
+Aunque estos últimos suelen alojarse en viviendas particulares, también acostumbran a vacacionar con sus parientes en hoteles de Varadero o alguno de los cayos.
+Lo que revela sobre la economía cubana
+El nuevo golpe al turismo pone de relieve la creciente dificultad del país para mantener vínculos con inversores, proveedores y empresas extranjeras en pleno endurecimiento de las sanciones de EE.UU., que aplica a la isla un embargo comercial desde hace más de seis décadas.
+De hecho, este jueves las autoridades cubanas anunciaron que se suspenderán los pagos electrónicos de Visa y Mastercard a partir del 6 de junio, citando las sanciones impuestas por Washington.
+La mayoría de las cadenas hoteleras que han abandonado Cuba operaban establecimientos vinculados a Gaviota, la rama turística de Gaesa, el opaco conglomerado militar que domina amplias áreas de la economía cubana.
+Las nuevas medidas de Washington buscan precisamente aislar a ese grupo empresarial, obligando a compañías extranjeras a romper relaciones con él o exponerse a sanciones.
+"Esto está llevando no solo a las hoteleras, sino a prácticamente todo lo que quedaba de inversión extranjera en Cuba —incluso proveedores, bancos y navieras— a retirarse", afirma.
+El economista va más allá y sostiene que las sanciones no solo buscan presionar al gobierno cubano, sino también desplazar a las empresas españolas y canadienses ante un eventual cambio de régimen o una transformación profunda del sistema.
+"Se está abriendo el camino, dejando la economía disponible para que, en una negociación con Estados Unidos, entren los capitales estadounidenses", opina.
+Autoridades de Washington y La Habana se han reunido en las últimas semanas para debatir asuntos relativos al futuro de la isla, aunque se desconoce el contenido específico de las conversaciones.
+Vidal considera, sin embargo, que la ofensiva sobre Gaesa "puede implicar una reconfiguración de la geografía de los capitales internacionales, en los cuales se va a ir insertando Cuba", agrega.
+La salida de las multinacionales turísticas deja, además, a las autoridades cubanas frente a un problema práctico: qué hacer con una enorme red hotelera construida durante años de expansión turística cuando el número de visitantes se ha reducido al mínimo.
+Una opción, según Ricardo Torres, sería concentrar a los escasos visitantes en menos instalaciones: "¿Para qué vas a tener tantos hoteles abiertos si no tienes visitantes?", se pregunta.
+Otro reto es preservar las instalaciones, que tienen elevados costos fijos de mantenimiento, electricidad y personal, difíciles de asumir para el Estado cubano.
+"Si esta situación se prolonga en el tiempo, las instalaciones inevitablemente van a sufrir, porque los recursos para mantenerlas simplemente no están ahí", sentencia Torres.
+Haz clic aquí para leer más historias de BBC News Mundo.
+Suscríbete aquí a nuestro nuevo newsletter para recibir cada viernes una selección de nuestro mejor contenido de la semana.
+También puedes seguirnos en YouTube, Instagram, TikTok, X, Facebook y en nuestro nuevo canal de WhatsApp.
+Y recuerda que puedes recibir notificaciones en nuestra app. Descarga la última versión y actívalas.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e53a/live/e26c5150-5fa8-11f1-af92-19e0296632ef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e193/live/e3914bf0-5f3d-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7ac7/live/b0f352a0-6425-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0ad8/live/3a258860-28a1-11f1-ad4b-057060695e9a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4864/live/e0ac5f00-5f3e-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0945/live/c7b2f8d0-6437-11f1-a936-d75187a800c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/52ed/live/79fc9e30-5fa4-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.articles.c1423m4m482o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac1423m4m482o]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Qu%C3%A9%2520supone%2520para%2520Cuba%2520la%2520retirada%2520de%2520las%2520principales%2520multinacionales%2520hoteleras%2520que%2520operaban%2520en%2520el%2520pa%C3%ADs]&amp;x11=[2026-06-04T12%3A33%3A46.620Z]&amp;x12=[2026-06-04T12%3A33%3A46.620Z]&amp;x13=[Travel%2B%26%2Bleisure%2Bindustry~United%2BStates~Cuba~Industry~Raul%2BCastro~Tourism~Economics~Latin%2BAmerica~Economic%2Bsector]&amp;x14=[20c1dc62-185a-46ca-b549-2f8aa162abc0~82857f8e-8134-462a-bb32-b7b14f4eab75~86c93ac6-c8a1-4fd6-a66b-4ed18af8a5e4~8910f0f2-10e7-47b8-bc56-ef60027efa3c~9d729996-638d-4c39-ad40-3f06d0bad869~ae43b7ed-1477-4bcc-8a84-d6d75919cbbc~ca170ae3-99c1-48db-9b67-2866f85e7342~e0d04166-b92f-468e-9e68-d5f9330e6ae7~e95462f4-0a35-4a8f-83b1-2baf4a03895a]&amp;x17=[Travel%2B%26%2Bleisure%2Bindustry~United%2BStates~Cuba~Industry~Raul%2BCastro~Tourism~Economics~Latin%2BAmerica~Economic%2Bsector]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3963/live/a7c4ec50-2f5d-11f0-b26b-ab62c890638b.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/e4ae/live/b36d8c80-6448-11f1-b85d-d958efe4702d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/567f/live/c6d80680-6455-11f1-9d09-9d4366ff92f4.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/18cf/live/01863050-5fa5-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2a3b/live/c7d15fa0-641e-11f1-b421-199136196dd5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c09f/live/692c9090-60c8-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/648e/live/a8b653b0-6418-11f1-b8c4-d17e7970dcab.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp

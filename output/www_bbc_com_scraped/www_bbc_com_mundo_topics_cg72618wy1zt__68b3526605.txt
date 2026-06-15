@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/cg72618wy1zt
+TITLE      : Irán - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (604 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Irán
+Estados Unidos e Irán intercambian ataques en Medio Oriente por segundo día consecutivo
+1 hora
+"Vamos a golpearles con fuerza de nuevo": Trump amenaza a Teherán después de que EE.UU. e Irán intercambiaran nuevos ataques
+10 junio 2026
+Trump y Netanyahu querían reconfigurar Medio Oriente, pero el riesgo ahora es una crisis permanente
+10 junio 2026
+Cómo los recientes ataques de Irán contra Israel indican que Teherán se siente cada vez más fuerte
+9 junio 2026
+Irán e Israel anuncian que detendrán sus ataques tras intercambiar fuego por primera vez desde el cese el fuego en abril
+8 junio 2026
+Marjane Satrapi falleció "de tristeza": ¿realmente se puede morir de pena por la pérdida de un ser querido?
+5 junio 2026
+"A los 10 años me preparé para ser presa política": Marjane Satrapi, la autora que con 'Persepolis' mostró a través de una niña la transformación de Irán con la revolución islámica
+4 junio 2026
+Por qué a India le interesa contar con Venezuela como proveedor clave de petróleo
+4 junio 2026
+Muere "de tristeza" a los 56 años Marjane Satrapi, la novelista gráfica y cineasta franco-iraní de "Persépolis"
+4 junio 2026
+"Estás completamente loco": la tensa llamada telefónica entre Trump y Netanyahu que complica las conversaciones con Irán
+3 junio 2026
+Los miles de marineros estresados y exhaustos tras más de 3 meses atrapados por el bloqueo del estrecho de Ormuz
+3 junio 2026
+Al menos un muerto y decenas de heridos en un ataque con drones de Irán contra el aeropuerto de Kuwait
+3 junio 2026
+"Trump necesita que la guerra termine, pero Irán no se lo va a poner fácil"
+2 junio 2026
+Trump asegura que Israel y Hezbolá han aceptado un alto el fuego parcial, aunque continúan los enfrentamientos en el sur de Líbano
+2 junio 2026
+Las imágenes de satélite que muestran que los ataques de Irán a instalaciones militares de EE.UU. son mucho más extensos de lo que se reconoce
+1 junio 2026
+EE.UU. e Irán están cerca de alcanzar un acuerdo para extender el alto el fuego, según el vicepresidente JD Vance
+29 mayo 2026
+Irán asegura que atacó una base militar de EE.UU. en respuesta a la nueva ofensiva de Washington en el sur de la nación islámica
+28 mayo 2026
+¿Cómo se convirtió el expresidente iraní Ahmadineyad en uno de los misterios más extraños de la guerra en Irán?
+27 mayo 2026
+EE.UU. ataca objetivos en el sur de Irán y Teherán lo califica de una "grave violación" del alto el fuego que "no se quedará sin respuesta"
+26 mayo 2026
+Por qué las ideas de un gran estratega de las Guerras Napoleónicas siguen vigentes para entender el actual conflicto en Irán
+24 mayo 2026
+Trump anuncia que tiene un acuerdo "prácticamente negociado" con Irán que incluiría la apertura del estrecho de Ormuz
+23 mayo 2026
+El desafío de Irán a EE.UU. al ampliar el área del estrecho de Ormuz que considera bajo su control militar
+22 mayo 2026
+Quién es Monica Witt, la exmilitar de EE.UU. acusada de espiar para Irán y por quien el FBI ofrece una recompensa
+21 mayo 2026
+"Esta puede ser la última vez que escuches mi voz": el aumento de las ejecuciones políticas en Irán desde el inicio de la guerra
+20 mayo 2026
+Página
+1
+de
+30
+1
+2
+3
+4
+5
+6
+7
+30
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/619c/live/ab411af0-56eb-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b138/live/6fba9b00-5042-11f1-acce-79302838e29f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/127b/live/d754c2e0-64c4-11f1-8f51-b550443b533b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19b3/live/828ab740-5f99-11f1-9327-116d48c78d42.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33d5/live/efac3be0-5e9b-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f303/live/c19387b0-506b-11f1-b25f-935f2b5ef09e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc55/live/deef5950-656b-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3d8/live/1c753b30-5dfd-11f1-9fb6-d5bc09c65e12.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b09a/live/27a91db0-6054-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b85b/live/486a9970-5a82-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/124d/live/77014400-590b-11f1-af83-83e7141dcf5b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4b8/live/300df750-605e-11f1-81e3-cdc6a1afe024.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc16/live/21234ca0-589c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cg72618wy1zt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acg72618wy1zt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ir%C3%A1n]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08db/live/a5895d30-5db6-11f1-8b6d-5b89cbb85786.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f25/live/e8f162b0-5ab5-11f1-8f60-593796f4e07d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e83f/live/9cb0d640-5aa3-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b80/live/08cc1690-5555-11f1-b427-e5f9d829c03e.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a491/live/735a50d0-52d0-11f1-a138-8bc30d70ab4d.jpg.webp
+  ... and 5 more

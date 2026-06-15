@@ -1,0 +1,93 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cr50y5436x9t
+TITLE      : Kubbaa miilaa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:15
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (203 words, 65 lines)
+MEDIA      : 14 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Kubbaa miilaa
+Waancaa Addunyaa 2026 – Taphaa fi Qabxii
+Isin hin darbiin: Sagantaa taphaa, galchii fi wantoota haaraa kallattiin argadhaa
+Kallattiin hordofaa
+Isin hin darbiin
+Murteessitootni Afrikaa Waancaa Addunyaa 2026 akka taphachiisan filaman eenyu fa'i?
+10 Waxabajjii 2026
+Miira waldorgomuu seenaa kubbaa miilaa jijjiire
+7 Waxabajjii 2026
+Gareen Biyyaalessaa Iraan viizaa US argate
+6 Waxabajjii 2026
+Taphattoota ciccimoo Afrikaa torba kan Waancaa Addunyaa 2026 irratti akkaan eegaman
+6 Waxabajjii 2026
+Waancaa Addunyaa 2026 waan beekuu qabdan
+5 Waxabajjii 2026
+Shakiiraan baniinsa Waancaa Addunyaa irratti weellisuuf, garuu Waakaa.. Waakaa.. miti
+5 Waxabajjii 2026
+Seerota haaraa Waancaa Addunyaa: Rukuttaa koornaa, karra eegaan yeroo gubuufi afaan haguuganii dubbachuu
+5 Waxabajjii 2026
+Jaalallee haaraa Lamiin Yamaal baafate eenyu?
+4 Waxabajjii 2026
+Maanchister Yuunaayitid Paawondii miliyoona 35niin Edersan mallattessisuuf waliigale
+3 Waxabajjii 2026
+0:40
+Viidiyoo,
+Waa'ee 'Kubbaa AI' Waancaa Addunyaaf qophaa'ee kana beektuu?
+, Turtii 0,40
+2 Waxabajjii 2026
+Arsenaal Kuruuppiifi Roojars mallatteessisuuf adamsuu eegale
+2 Waxabajjii 2026
+Penaalitii onnee deggartoota Arsenaal cabsitee PSG'tti seenaa horte
+31 Caamsaa 2026
+Page
+1
+Keessaa
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cr50y5436x9t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acr50y5436x9t]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Kubbaa%2520miilaa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/abc2/live/b4c69f50-5fd3-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d60f/live/839ae810-5e83-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/216d/live/0416a5b0-6096-11f1-ac54-c9096a426cd4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba77/live/147a86a0-6178-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bea4/live/df3f4350-569f-11f1-82a8-f7509e7dd289.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1510/live/48f184b0-63ee-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e124/live/cd8aeaa0-5c6d-11f1-97bf-b32da8e5f462.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f448/live/e4c93e20-609a-11f1-a625-459074d61b7b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/722e/live/7c734560-6116-11f1-a513-a3dcd8289ad8.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68f7/live/0ac749f0-5ecf-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/224/cpsprodpb/0460/live/26959400-6287-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/397e/live/5e1f1c70-5e5e-11f1-ab70-0bc47e9bde03.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9212/live/20136200-6099-11f1-8b8c-6d33e1d5abb6.jpg.webp

@@ -1,0 +1,126 @@
+URL        : https://www.bbc.com/mundo/topics/cdr5610xd1pt
+TITLE      : Arquitectura - BBC News Mundo
+SCRAPED    : 2026-06-11T14:57:16
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (578 words, 91 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Arquitectura
+El "arquitecto de Dios": así imaginó Gaudí la Sagrada Familia, la iglesia más alta del mundo y una maravilla de la ingeniería
+9 junio 2026
+Bishkek, la moderna capital de Kirguistán que está demoliendo su imponente arquitectura soviética
+7 junio 2026
+"México Moderno": 8 espectaculares casas que muestran la riqueza arquitectónica del país
+9 mayo 2026
+236 muertos en la discoteca: BBC Mundo reconstruye en Santo Domingo la tragedia del Jet Set y la batalla de las familias un año después
+8 mayo 2026
+Cómo es el mejor aeropuerto del mundo (y cuál es el secreto para que sea un paraíso para los viajeros)
+25 abril 2026
+El castillo de 250 habitaciones de la familia Vanderbilt que nos cuenta cómo fue la Edad Dorada de EE.UU.
+28 marzo 2026
+7 edificios emblemáticos del chileno Smiljan Radić, ganador del premio Pritzker, el "Nobel de la arquitectura"
+12 marzo 2026
+6 espectaculares museos que se inauguran este año y que buscan replicar el "efecto Bilbao"
+7 marzo 2026
+10 de las casas construidas en árboles más espectaculares del mundo (y una de ellas se encuentra en México)
+5 febrero 2026
+Por qué los fabricantes de automóviles de lujo están construyendo ostentosos rascacielos
+20 enero 2026
+Victoria regia, la asombrosa planta sudamericana que transformó los espacios en los que vivimos (y sigue inspirando revoluciones)
+6 diciembre 2025
+10 de los edificios más emblemáticos de Frank Gehry, el titán de la arquitectura que murió a los 96 años
+5 diciembre 2025
+Arquitectura de las remesas: cómo el dinero que llega de EE.UU. está transformando los pueblos y ciudades de Guatemala
+5 diciembre 2025
+Cómo el bambú (o guadua), usado durante milenios en Sudamérica, está revolucionando la construcción antisísmica
+15 noviembre 2025
+Cómo es el edificio creado para combatir la soledad que ganó uno de los premios de arquitectura más prestigiosos del mundo
+18 octubre 2025
+"Somos un rancho, pero de primer mundo": el modelo que hizo que el municipio mexicano de San Pedro Garza García sea uno de los más ricos de América Latina
+26 septiembre 2025
+Cómo es el centenario edificio de Londres que guarda 400.000 lingotes de oro, incluyendo numerosos que pertenecen a Venezuela y están en disputa con Reino Unido
+20 septiembre 2025
+Tatiana Bilbao: "La arquitectura puede ser una plataforma para enaltecer la vida, pero también para oprimirla"
+2 septiembre 2025
+La fascinante historia de Benidorm, el pueblo de pescadores que terminó convertido en la ciudad española con más rascacielos
+22 agosto 2025
+6 datos del icónico hotel Waldorf Astoria, símbolo de Nueva York y de la recuperación de EE.UU. tras la Gran Depresión
+10 agosto 2025
+Quién fue Carlos Raúl Villanueva, el arquitecto venezolano al que el artista estadounidense Alexander Calder apodó "el diablo"
+25 julio 2025
+Cómo es Usonia, el pueblo utópico creado por Frank Lloyd Wright, el "mejor arquitecto estadounidense de la historia"
+19 julio 2025
+La polémica en Serbia por la construcción de un Hotel Trump en un lugar bombardeado por la OTAN en 1999
+5 julio 2025
+El fin del sueño de la ciudad futurista inspirada en Wakanda que el cantante Akon quería construir en Senegal
+4 julio 2025
+Página
+1
+de
+7
+1
+2
+3
+4
+5
+6
+7
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfc4/live/032b88b0-0e60-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a81/live/9494c0e0-9224-11f0-84c8-99de564f0440.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1db2/live/421e3f40-5911-11f0-960d-e9f1088a89fe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c70/live/6837ca80-1527-11f0-9788-bba7d4af71bc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1abb/live/f17113b0-1e2c-11f1-a76e-b1f08d59c0bf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f7d/live/eb697100-3efd-11f1-af30-35b7ea1ea972.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb50/live/232f44d0-89bd-11f0-98cc-8182b2586301.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0503/live/32e689f0-51e7-11f0-85dd-ebc41db58600.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/75da/live/5f53aa60-ebd7-11f0-a422-4ba8a094a8fa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c3a8/live/f09e4d40-119d-11f1-96f2-d5f5dc62d44c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8013/live/4e5ec910-6eeb-11f0-89ea-4d6f9851f623.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/384b/live/0121e4b0-5acd-11f1-824c-2d27d300392d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2792/live/c754b9d0-bfc0-11f0-8456-eff94716b162.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4aa4/live/15b74c10-47a7-11f0-84b6-6bf0f66205f1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bece/live/663f9670-fd36-11f0-9972-d3f265c101c6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc1b/live/7e4190f0-3aaf-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c25/live/95b791c0-7f67-11f0-9b45-d97edf6817de.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c16/live/d344ee10-9a70-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4dd0/live/38ea9720-ceeb-11f0-9ef0-c96e4dfe5484.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0810/live/0cd320d0-d238-11f0-a915-2dc837921b92.jpg.webp
+  ... and 5 more

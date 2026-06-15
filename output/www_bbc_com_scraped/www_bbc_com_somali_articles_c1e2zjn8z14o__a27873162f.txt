@@ -1,0 +1,50 @@
+URL        : https://www.bbc.com/somali/articles/c1e2zjn8z14o
+TITLE      : Sacuudiga oo adeegyo casri ah kusoo kordhiyay Xajka sanadkan - BBC News Somali
+SCRAPED    : 2026-06-11T15:09:18
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (592 words, 16 lines)
+MEDIA      : 20 images
+────────────────────────────────────────────────────────────
+
+Sacuudiga oo adeegyo casri ah kusoo kordhiyay Xajka sanadkan
+Khadka Tareenka ee Sacuudi Carabiya ayaa ballaariyay awoodda Waddada Xawaaraha Sare ee Xarameynka ilaa in ka badan 2.21 milyan oo kuraas ah xilliga Xajka 2026 iyadoo Boqortooyada ay kor u qaadayso adeegyada gaadiidka isaga kala goosha Makkah iyo Madinah, sida ay dhowaan werisay Wakaaladda Wararka Sacuudiga.
+Kororkan ayaa ka dhigan in ka badan 210,000 kursi oo dheeraad ah marka la barbar dhigo sanadkii hore, oo ay weheliso 5,308 safar oo la qorsheeyay - ballaarinta qiyaastii 11 boqolkiiba si loo daboolo baahida xujeyda ee sii kordheysa.
+Howlaha gaadiidka xajka ayaa billowday shalay oo ay ahayd 5-ta bisha May, iyadoo laga duuli doono garoonka diyaaradaha ee King Abdulaziz International Airport ee magaalada Jiddah, kuna sii jeeda magaalada Makkah, taasi oo muujineysa in si rasmi ah uu u billowday adeegga tareennada ee xilliga xajka.
+SAR waxa ay sheegtay in shabakaddu ay geyn doonto ilaa 35 tareen oo awood u leh in ay kus ocdaan xawaare ilaa 300 kph inta u dhaxaysa 453-km. Safarka Maka iyo Madiina wuxuu qaadanayaa qiyaastii laba saacadood, iyadoo shan saldhig oo isku xira labada magaalo ee barakeysan loo sii marayo Jiddah.
+Kobcinta awoodda tareennada waxay la socotaa Istaraatijiyadda Gaadiidka Qaranka iyo Saadka ee Sacuudi Carabiya iyo himilooyinka ballaaran ee Hiigsiga 2030 ee Sacuudiga si kor loogu qaado dhaqdhaqaaqa iyo horumarinta adeegyada xujeyda inta lagu guda jiro Xajka, sida ay sheegtay dowladda.
+Markii ugu horreysay ee loo furay dadweynaha si ay u shaqeeyaan Oktoobar 2018, jidka tareenka ee Haramain wuxuu isku xiraa magaalooyinka barakeysan ee Makkah iyo Madinah, isagoo joogsada Jeddah, King Abdulaziz International Airport, iyo King Abdullah Economic City ee Rabigh.
+Waxa ay tareennada shaqeeyaan sanadka oo dhan, iyaga oo dejiyay rakaabka caadiga ah, dalxiisayaasha, iyo xujaajta.
+Ogow qodobbadan ka hor inta aadan Xajka u tagin Sacuudiga
+Wasaaradda arrimaha gudaha Sacuudiga ayaa ku dhawaaqday qodobbada Xajka ee laga doonayo xujeyda. Ujeedka qodobbadan ayey wasaaraddu ku sheegtay in ay tahay badqabka xujeyda iyo in ay si fudud oo deggan u gutaan waajiboodkooda Xajka.
+Wakaaladda wararka Sacuudiga ayaa sharraxday qodobbada iyadoo sheegtay in ay ka kooban yihiin ilaa iyo shan qodob:
+- Qodobka koowaad waa soo galitaanka Sacuudiga. Dadka fiisaha cumarada haysta ayaa ugu dambeyn loo ogol yahay in ay dalka soo galaan 13kii April.
+- Qodobka labaad ayaa ahaa in dadka fiisaha cumarada haysta ay wadanka uga baxaan ugu dambeyn 29-ka April. Labada qodob waxay muujinayaan in dadka fiisooyinka cumrada haysta ay dalka ku soo galaan ugana baxaan bisha April inta aysan dhammaan.
+- Qodobka saddexaada ayaa ka hadlayay dadka haysta deganaashaha dalka. Wixii ka dambeeyay 23kii bishii April dadkaas iskama gali karaan magaalada Makkah. Hadii aysan haysan ogolaashaha lagama maarmaanka ah waa loo diidayaa in ay galaan iyadoo lagu celinayo halkii ay markii hore ka yimaadeen. Balse waxaa jira in dadka qaar qodobkan fasaxyo. Dadka ka reeban qodobka saddexaad waxaa ka mid ah dadka haysta aqoonsiga deganaashaha magaalada Makkah, kuwa haysta ogolaashaha shaqo ee goobaha barakeysan iyo dadka soo qaata fiisaha xajka.
+- Qodobka afaraad ayaa qeexaya fiisooyinka cumrada ay soo saarto 'Nusuk' in la joojiyay 29-kii April ilaa iyo 10-ka June ee sanadkan. Qodobkan xitaa wuxuu quseeya muwaadiniinta Sacuudiga, kuwa deganaashaha haysta, muwaadiniinta dalalka kale ee Khaliijka iyo cid kasta oo haysata fiiso kale.
+- Qodobka shannaad ee ugu dambeeya ayaa ka hadlay sida lagu galayo Makkah. Shaqsiyaadka haysta fiisooyinka xajka ayaa loo ogol yahay in ay galaan magaalda Makkah. Wasaarada waxay ku adkeysay dhammaan dadka in ay si buuxda u raacaan qeynuunadan Xajka si loo xaqiijiyo badqabka iyo ammaanka xujeyda. Cidii jabisa qeynuunadan waxay la kulmeysaa ciqaab dhinaca sharciga ah.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/d684/live/c6a5d6b0-4c5e-11f1-8823-efe9fd112af6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6a5e/live/1db18200-651f-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c933/live/330e86a0-ecae-11f0-ae8e-9b7561ed1466.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c94d/live/ff643640-5b68-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/8361/production/_113133633_a3f9b2e3-6189-40e2-b9ac-47fb1a834a03.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/5ac6/live/ed982d80-5038-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/4d60/live/f5616770-6eb6-11f0-89ea-4d6f9851f623.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=83&amp;p=somali.articles.c1e2zjn8z14o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac1e2zjn8z14o]&amp;x2=[responsive]&amp;x3=[news-somali]&amp;x4=[so]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[Sacuudiga%2520oo%2520adeegyo%2520casri%2520ah%2520kusoo%2520kordhiyay%2520Xajka%2520sanadkan]&amp;x11=[2026-05-05T08%3A48%3A32.144Z]&amp;x12=[2026-05-05T08%3A48%3A32.144Z]&amp;x13=[Islam~Muslims~Hajj~Mecca~Saudi%2BArabia~Religion]&amp;x14=[1b3d2a47-78c9-4fc9-aeb6-746063169674~5098b057-41c4-48dd-b8a8-56673822a206~7bfd5e62-b01e-42c2-8740-9ec60232b313~7f19780a-f398-4802-bdfe-7eefcd3d3f46~dd4fa30e-dec8-479a-8881-b480af10392c~fbcd47f3-d67a-4b69-b15c-d4b6c270adbf]&amp;x17=[Islam~Muslims~Hajj~Mecca~Saudi%2BArabia~Religion]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/b7a3/live/9d726f00-5a97-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ee91/live/0a58a4a0-eeb8-11f0-8504-e9bc6f30dfc4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b68e/live/c45bb960-485d-11f1-9db4-19df36ab272c.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/171f/live/72434860-64e0-11f1-8e1d-bbbb1017d210.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c0ab/live/160a4940-f2e9-11f0-b385-5f48925de19a.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/a5cd/live/237b7360-6553-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/add3/live/e91bfa00-460d-11f1-bb43-9bd603ff2e0c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/ed85/live/bc540b70-62a0-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/cfb3/live/56b0a960-485e-11f1-9db4-19df36ab272c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/dbf6/live/7171dc10-6537-11f1-8e1d-bbbb1017d210.jpg.webp

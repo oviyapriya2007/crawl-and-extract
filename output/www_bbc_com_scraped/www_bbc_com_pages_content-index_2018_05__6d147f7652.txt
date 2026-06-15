@@ -1,0 +1,160 @@
+URL        : https://www.bbc.com/pages/content-index/2018/05
+TITLE      : BBC.com Content Index for May 2018
+SCRAPED    : 2026-06-11T15:46:58
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (241 words, 145 lines)
+MEDIA      : 1 iframes
+────────────────────────────────────────────────────────────
+
+Skip to content
+British Broadcasting Corporation
+Register
+Sign In
+Home
+News
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Sport
+Audio
+Video
+Live
+Home
+News
+US & Canada
+UK
+UK Politics
+England
+N. Ireland
+N. Ireland Politics
+Scotland
+Scotland Politics
+Wales
+Wales Politics
+Africa
+Asia
+China
+India
+Australia
+Europe
+Latin America
+Middle East
+In Pictures
+BBC InDepth
+BBC Verify
+Football 2026
+Business
+World of Business
+Technology of Business
+NYSE Opening Bell
+Technology
+Artificial Intelligence
+Intelligence Revolution
+AI v the Mind
+Tech Now
+Health
+Culture
+Film & TV
+Music
+Art & Design
+Style
+Books
+Entertainment News
+Arts
+Arts in Motion
+Travel
+Destinations
+Africa
+Antarctica
+Asia
+Australia and Pacific
+Caribbean & Bermuda
+Central America
+Europe
+Middle East
+North America
+South America
+World’s Table
+Culture & Experiences
+Adventures
+The SpeciaList
+Earth
+Science
+Natural Wonders
+Climate Solutions
+Sustainable Business
+Green Living
+Sport
+Audio
+Podcast Categories
+Radio
+Audio FAQs
+Video
+BBC Maestro
+Discover the World
+Live
+Live News
+Live Sport
+Site search
+Home
+News
+Sport
+Football 2026
+Business
+Technology
+Health
+Culture
+Arts
+Travel
+Earth
+Audio
+Video
+Live
+Weather
+Newsletters
+May 2018
+2018
+May
+1 May
+2 May
+3 May
+4 May
+5 May
+6 May
+7 May
+8 May
+9 May
+10 May
+11 May
+12 May
+13 May
+14 May
+15 May
+16 May
+17 May
+18 May
+19 May
+20 May
+21 May
+22 May
+23 May
+24 May
+25 May
+26 May
+27 May
+28 May
+29 May
+30 May
+31 May
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

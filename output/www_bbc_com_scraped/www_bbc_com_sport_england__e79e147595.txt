@@ -1,0 +1,152 @@
+URL        : https://www.bbc.com/sport/england
+TITLE      : England - BBC Sport
+SCRAPED    : 2026-06-11T15:45:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (478 words, 117 lines)
+MEDIA      : 60 images
+────────────────────────────────────────────────────────────
+
+England Sport
+Wolves sack Edwards after seven months
+Wolves sack head coach Rob Edwards just seven months after appointing him.
+- Attribution
+- Posted40 minutes ago
+- Attribution
+- Posted8 hours ago
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted1 hour ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted21 hours ago
+England impress to beat Costa Rica in final World Cup warm-up
+- AttributionEngland Men
+- AttributionEngland Men
+- AttributionEngland Men
+- AttributionEngland Men
+- AttributionEngland Men
+Best of BBC Local content
+- Attribution
+- Posted2 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted23 hours ago
+- Attribution
+- Posted22 hours ago
+More from the EFL
+- Attribution
+- Posted17 hours ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+More top stories
+Everton told to pay Burnley £35m over PSR breach
+Everton are told they must pay Burnley £35m for the impact of a breach of the Premier League's financial rules.
+- Attribution
+- Posted19 hours ago
+- Attribution
+- Posted21 hours ago
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted23 hours ago
+- Attribution
+- Posted20 hours ago
+- Attribution
+- Posted23 hours ago
+- Attribution
+- Posted1 day ago
+Lord's pitch rated 'unsatisfactory' by ICC
+The Lord's pitch for the first Test between England and New Zealand is rated "unsatisfactory", with the historic venue given one demerit point.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted1 day ago
+Audio and video
+Raducanu blitzes Blinkova in Queen's opening match. Video, 00:05:28
+British number one Emma Raducanu wins her opening game of the grass-court season 6-0 6-3 against Russia's Anna Blinkova, to advance to the second round of Queen's.
+- Attribution
+- Posted1 day ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted4 days ago
+Features and analysis
+'In emergency, break glass' - England seek stability in Root
+BBC cricket correspondent Stephan Shemilt explains why England turned to Joe Root to replace Ben Stokes as interim Test captain.
+- Attribution
+- Posted16 hours ago
+- Attribution
+- Posted2 days ago
+- Attribution
+- Posted3 days ago
+- Attribution
+- Posted6 days ago
+- Attribution
+- Posted5 days ago
+- Attribution
+- Posted3 June
+- Attribution
+- Posted2 June
+Watch and listen
+- AttributionBBC Radio 5 Live
+- AttributionBBC Radio Oxford
+- Available for over a year
+- AttributionBBC Radio Bristol
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cd26/live/6ec9c120-6524-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b6d1/live/fdcdcd50-64b4-11f1-a758-750f2ac1a6ce.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/be30/live/079f5570-6342-11f1-81a3-11c500fa26e7.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8402/live/9c05e510-64bb-11f1-8f51-b550443b533b.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4c6b/live/d887e490-6428-11f1-a614-bb0f90cd931c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3224/live/a36d5270-64f2-11f1-bd2c-31771051a1f5.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f768/live/f3650ea0-6400-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7f5e/live/a92078a0-6443-11f1-b2d1-a5b179e0f0d4.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0421/live/9ef0bce0-64a3-11f1-9c89-85486d952f7c.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4515/live/3ebf2710-64e1-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/03e1/live/76ae4e30-64e1-11f1-bac9-d90357f227c3.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e7d6/live/1957c8c0-6346-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/feb6/live/bb43b510-626d-11f1-b682-cf91850925ea.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/92bc/live/1f220800-6419-11f1-b8c4-d17e7970dcab.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b076/live/b66d7d60-e131-11ee-9410-0f893255c2a0.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6b79/live/244f8880-626f-11f1-89a3-d1f559421220.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bfe6/live/2c6282b0-6036-11f1-9792-c579e9d62a5f.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8753/live/5b7e8e70-63e4-11f1-8e1d-bbbb1017d210.jpg
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9b4a/live/29f8d010-6333-11f1-8546-8f19e4fe30f4.png
+  https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae2b/live/886ca3d0-64b7-11f1-bedc-d9888df33c20.jpg
+  ... and 40 more

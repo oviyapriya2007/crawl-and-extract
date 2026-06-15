@@ -1,0 +1,110 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/c8y94yq51pdt
+TITLE      : Ruusiyaa - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:20:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (311 words, 75 lines)
+MEDIA      : 23 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Ruusiyaa
+Yuukireen dirooniidhaan St Piitersibarg haleelte, Raashiyaan 'waan takkaa tahee hin beeknedha' jette
+IJOO
+7 Waxabajjii 2026
+Vilaadmiir Puutin gaaffii Zeleniskiin qaamaan wal arginee mari'anna jedheef deebii kenne
+6 Waxabajjii 2026
+Vilaadmiir Puutin waliin fuulaa fuulatti wal argee mari'achuun barbaada- Zeleniskii
+5 Waxabajjii 2026
+Iraan humna waraanaa ishee daran cimuu yoo himtu, Israa'el mootummaan Iraan hundeen raafame jette
+Xiyyaarri Raashiyaa Su-34M Afrikaa gale, eenyutu harkaa qaba?
+2 Waxabajjii 2026
+Raashiyaan bu'uuraalee misoomaa fi dimokiraasii keenya haleeluuf cimsitee hojjechaa jirti- UK
+27 Caamsaa 2026
+Biyyoota addunyaa bal'ina lafaa fi baayyina uummataan gurguddoo ta'an 7 kunneen beektuu?
+5 Caamsaa 2026
+Raashiyaa fi Yukireen Ayyaana Faasikaa sababeeffachuun dhukaasa dhaabuuf waliigalan
+10 Ebla 2026
+Zimbaabiween lammiileenshee 15 waraana Raashiyaan ajjeefamuu ibsite
+26 Bitooteessa 2026
+Denmaark yoo US Giriinlaand kan weerartu ta'e dirree xiyyaaraa achi jiru barbadeessuuf karoorfatte
+20 Bitooteessa 2026
+MM Abiy pirezidantii Raashiyaa Puutin waliin dhimmoota waloorratti mariyachuu himan
+16 Bitooteessa 2026
+US dhimma Iraaniif Raashiyaa fi Chaayinaa Mana Maree Nageenyaatti himatte
+13 Bitooteessa 2026
+Waraana Iraan irraa biyyootni waa buufatan eenyu? Kanneen miidhaman hoo?
+13 Bitooteessa 2026
+Raashiyaan waraana Iraanirraa karaa dippilomasii fi diinagdee buufachuu feeti
+12 Bitooteessa 2026
+Iraan fi Israa'el maaliif akkanaan diina waliif ta'an?
+28 Guraandhala 2026
+Boombii nuklaraa yaaliif dhukaasuun akkamiin gaggeeffama? Biyyoota kam fa'aatu yaalii gaggeesse?
+26 Guraandhala 2026
+MM Abiy godinalee Wallaggaatti misooma garagaraa daawatan
+Gaanaa fi Keeniyaan lammii Raashiyaa viidiyoo dubartoota saalqunnamtii waliin raawwatu dhoksaan waraabee interneetiirratti baase adamsaa jiru
+17 Guraandhala 2026
+Summiin raachaa mormituun Puutin, Aleeksii Naavaalnii, ittiin ajjeefame maali?
+17 Guraandhala 2026
+Meeshaaleen waraanaa ammaayyaa waraana Yukireen akkamiin jijjiiraa jiru?
+16 Guraandhala 2026
+Awurooppaan qabsoof qophaawuu qabdi- MM UK Kiir Istaarmar
+15 Guraandhala 2026
+Page
+1
+Keessaa
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9f2/live/9f268240-09f3-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3146/live/722b1ae0-1cb2-11f1-9ab1-b9f56adefedf.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8dce/live/009280a0-1eae-11f1-bf16-4b50505ae39d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4df1/live/c3257f90-3462-11f1-879d-1b2f5c3919b8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e14/live/d3ae00f0-2137-11f1-9423-efef9a372d61.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fc2/live/a4c47040-0a98-11f1-9640-7f85e4d0c189.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b28/live/06172180-6052-11f1-9e88-654a746d9a45.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a6e/live/d52d0df0-6100-11f1-ae0d-afcc10479766.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8cd4/live/71507f60-0cb9-11f1-b2bd-6154c58a2dc8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/61cb/live/fa5becf0-14c4-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5a2c/live/0841b470-02a1-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.c8y94yq51pdt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac8y94yq51pdt]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ruusiyaa]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7ee/live/fb6c5350-1e0b-11f1-9120-a910fc22c6ac.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0118/live/10a379f0-5954-11f1-a6fa-11d400c73a39.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3765/live/7b1688b0-47f5-11f1-a5a5-9ff681d5bd63.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f76/live/a0190770-0d47-11f1-b7e1-afb6d0884c18.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02ff/live/21ad2c90-5dbf-11f1-ae8d-59e8183471b2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3d0b/live/d71297d0-5e84-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36D1/production/_127933041__63970643_bbc-news-world-service-logo-nc.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/34e6/live/19c17180-2926-11f1-934f-036468834728.jpg.webp
+  ... and 3 more

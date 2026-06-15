@@ -1,0 +1,127 @@
+URL        : https://www.bbc.com/mundo/topics/cr50y73dd0pt
+TITLE      : Salud de la mujer - BBC News Mundo
+SCRAPED    : 2026-06-11T14:58:03
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (588 words, 92 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Mundo
+Ir al contenido
+Noticias
+Video
+Audio
+Secciones
+Noticias
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+América Latina
+Internacional
+Mundial 2026
+EE.UU.
+Economía
+Ciencia
+Salud
+Cultura
+Tecnología
+Hay Festival
+Centroamérica Cuenta
+Salud de la mujer
+Marjane Satrapi falleció "de tristeza": ¿realmente se puede morir de pena por la pérdida de un ser querido?
+5 junio 2026
+"Es como si la muerte viniera a buscarnos cada mes": la pesadilla de vivir con el trastorno disfórico premenstrual
+30 mayo 2026
+La revolucionaria técnica que ayuda a encontrar "espermatozoides ocultos" y ofrece esperanza a hombres con infertilidad
+7 mayo 2026
+"Somos nosotros contra el mundo": las futuras madres cubanas que se preparan para dar a luz en un país sumido en la oscuridad
+25 marzo 2026
+Kraamzorg, el sistema neerlandés único en el mundo para ayudar a las madres primerizas
+10 marzo 2026
+"Pasé de sentirme sola las 24 horas, a nunca más sentirme así": las mujeres que cuando envejecen eligen vivir solo con otras mujeres
+8 marzo 2026
+El segundo embarazo cambia de forma única el cerebro de las mujeres, según un nuevo estudio
+25 febrero 2026
+"Te dicen que eres afortunada, pero yo lo sufría": cómo tener los senos grandes puede afectar a tu salud
+13 febrero 2026
+"Salas de la furia": cómo son los espacios cada vez más populares para liberar la ira y aliviar el estrés
+23 enero 2026
+Madre primeriza en Gaza: "Ella es una luz en una tierra sumida en la oscuridad"
+17 agosto 2025
+"Me volví adicta a las compras. Este problema debe tomarse más en serio": qué es la oniomanía y cómo las redes sociales la impulsan cada vez más
+1 agosto 2025
+El ginecólogo en Ucrania que recorre el frente de guerra para ayudar a las mujeres
+28 julio 2025
+Por qué tenemos que hablar sobre la menstruación, los senos y las lesiones en el deporte femenino
+27 julio 2025
+Por qué las mujeres suelen orinar con más frecuencia que los hombres si sus vejigas son similares en tamaño
+10 julio 2025
+La sorprendente movilidad del útero y por qué es clave para el aparato reproductivo femenino
+29 junio 2025
+Bill Gates asegura que dará la mayor parte de su fortuna de US$200.000 millones a África
+2 junio 2025
+Jeannie Rice, la "excepcional" maratonista de 77 años que la ciencia estudia para entender cómo envejecer mejor
+5 mayo 2025
+Cómo cambia la menopausia la vida sexual de las mujeres (y qué hacer para mantener el placer)
+16 abril 2025
+Muere Tatiana Andia, la profesora colombiana con cáncer terminal que eligió no someterse a tratamientos agresivos
+27 febrero 2025
+"Pagué millones de dólares por rellenos en la cara a un médico que me engañó y ahora parezco una gárgola"
+14 enero 2025
+La doble vida de Dominique Pelicot, condenado a 20 años de prisión por drogar a su esposa Gisèle para que decenas de hombres la violaran
+20 diciembre 2024
+Nuevo apellido y sin fotos del pasado: cómo Gisèle Pelicot eliminó todo rastro de su marido, el hombre que la drogó para que otros la violaran
+19 diciembre 2024
+"Tuve que tener sexo por dinero embarazada de 9 meses": Bélgica se convierte en el primer país en darles a las trabajadoras sexuales derechos laborales
+30 noviembre 2024
+El fraude de la clínica de fertilidad "milagrosa" donde convencen a mujeres de que están embarazadas y les inventan partos
+26 noviembre 2024
+Página
+1
+de
+18
+1
+2
+3
+4
+5
+6
+7
+18
+Siguiente
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cc3b/live/ac746a00-4cfe-11f0-aaab-4f9656e5835c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c05/live/593febc0-bec9-11ef-9dc0-e7f8e9894bb7.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c13a/live/5295c1c0-0917-11f1-a882-79e5fd8f6638.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/269d/live/2e372f90-782f-11f0-b168-c9a98df080e4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f4c/live/260f9ba0-aeb7-11ef-827b-c1c69c9a7f3b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/759e/live/37143c40-1469-11f0-90d3-7d5441ca7ed3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8765/live/385cd760-4a00-11f1-a9e7-0f8f590f205b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ab0/live/3873fdc0-18bc-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/848a/live/2a3bb700-ba19-11ef-a2ca-e99d0c9a24e3.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2db1/live/c9bd8ed0-5913-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8bd6/live/847f0820-6c70-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e84f/live/895c38e0-ab5f-11ef-861a-81f2e161564b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3602/live/4beafdf0-5be7-11f0-9584-0dcfb55e8671.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/254e/live/6381e030-6106-11f1-9134-bfd933b9750c.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=62&amp;p=mundo.topics.cr50y73dd0pt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acr50y73dd0pt]&amp;x2=[responsive]&amp;x3=[news-mundo]&amp;x4=[es]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Salud%2520de%2520la%2520mujer]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/51ed/live/bd4571f0-5cac-11ef-9343-6567f0fdf111.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4705/live/febf3ce0-f2df-11f0-b06f-65c69dbcfe8f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69a1/live/96e3d7f0-5b24-11f0-960d-e9f1088a89fe.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a84/live/ed72a970-2735-11f0-afbf-ddff77f40225.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f2d2/live/dcb34060-ce82-11ef-a1d0-d3fa5ec0efcf.jpg.webp
+  ... and 5 more

@@ -1,0 +1,102 @@
+URL        : https://www.bbc.com/vietnamese/topics/c1gdqd7d767t
+TITLE      : Nepal - BBC News Tiếng Việt
+SCRAPED    : 2026-06-11T15:54:34
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (431 words, 67 lines)
+MEDIA      : 22 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Tiếng Việt
+Bỏ qua để xem nội dung
+Tin chính
+Xem
+Mục
+Tin chính
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Việt Nam
+Thế giới
+Kinh tế
+Thể thao
+Nepal
+Sống sót 6 ngày trên Everest nhờ ăn socola và ‘nhai băng’
+7 tháng 6 năm 2026
+Nam rapper chính thức tuyên thệ nhậm chức Thủ tướng Nepal
+27 tháng 3 năm 2026
+Đảng của rapper 35 tuổi Balendra Shah thắng cử ở Nepal
+13 tháng 3 năm 2026
+Biểu tình Gen Z ở Nepal: BBC phát hiện lệnh bắn đạn thật của cảnh sát
+27 tháng 2 năm 2026
+Bùng phát virus Nipah tại Ấn Độ, các sân bay châu Á siết chặt giám sát
+28 tháng 1 năm 2026
+Cuộc cách mạng Gen Z ở châu Á cho thấy mạng xã hội là con dao hai lưỡi
+25 tháng 9 năm 2025
+Nhiều người trẻ bị bắn chết vì biểu tình chống tham nhũng ở Nepal
+16 tháng 9 năm 2025
+Bất ổn ở Nepal làm tăng thêm lo lắng cho Ấn Độ ở Nam Á
+12 tháng 9 năm 2025
+Biểu tình hàng chục người chết ở Nepal: Chuyện gì đang xảy ra?
+10 tháng 9 năm 2025
+Vì sao ngày càng khó nhìn thấy dãy Himalaya hùng vĩ?
+20 tháng 5 năm 2025
+'Họ nói tôi đã bị nguyền rủa': Bệnh nhân phong vượt qua sự kỳ thị
+26 tháng 1 năm 2025
+Người phụ nữ chinh phục Everest nhiều nhất thế giới và trốn thoát bạo hành hôn nhân
+29 tháng 7 năm 2024
+Nepal yêu cầu Nga 'ngăn công dân họ' làm lính đánh thuê ở chiến trường Ukraine
+9 tháng 12 năm 2023
+Hàng ngàn người Nepal màn trời chiếu đất trong giá lạnh sau động đất
+5 tháng 11 năm 2023
+1:56
+Video,
+Nhà leo núi khuyết tật Hari Budha Magar: 'Chỉ có bầu trời là giới hạn'
+, Thời lượng 1,56
+30 tháng 4 năm 2023
+4:49
+Video,
+Sự hồi sinh của loài hổ ở Nepal
+, Thời lượng 4,49
+31 tháng 7 năm 2022
+Trung Quốc ‘xâm phạm biên giới với Nepal’
+8 tháng 2 năm 2022
+Ấn Độ ngừng xuất khẩu vaccine, Nepal rơi vào khủng hoảng Covid
+12 tháng 5 năm 2021
+Machhapuchhare, đỉnh núi cấm linh thiêng trên dãy Himalaya
+14 tháng 3 năm 2021
+2:17
+Video,
+Nhóm leo núi Nepal chinh phục đỉnh K2 cao thứ nhì thế giới
+, Thời lượng 2,17
+22 tháng 1 năm 2021
+Lụt lội ở châu Á cũng có yếu tố chính trị
+16 tháng 7 năm 2019
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17af/live/4f397450-fb56-11f0-80ad-435009e66207.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17456/production/_107881359_gettyimages-1155285804.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3377/live/176feca0-d98a-11ef-a37f-eba91255dc3d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d2e/live/58a32b30-1e88-11f1-b048-c9424b2cf5fd.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=97&amp;p=vietnamese.topics.c1gdqd7d767t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1gdqd7d767t]&amp;x2=[responsive]&amp;x3=[news-vietnamese]&amp;x4=[vi]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Nepal]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c199/live/66166050-7bdf-11ee-a503-4588075e3427.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e47/live/84548670-1258-11f1-b048-c9424b2cf5fd.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/952a/live/713c4470-9671-11ee-8df3-1d2983d8814f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9106/production/_123162173_2c8ad457-3384-4cce-b940-d46ca1c5ff1a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/128f/live/c31a5da0-8dfe-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c42/live/ddd6b750-995d-11f0-928c-71dbb8619e94.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/48DB/production/_126115681_p0cq7vkc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/398f/live/d3490a50-3205-11f0-8519-3b5a01ebe413.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/15A89/production/_116631788_p094tjqd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/16804/production/_118446129_chaiteerawatgetsthecovid-19vaccineatthemalikabotahealthpostinthekankasundariareainjumladistrict_unicef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9cd/live/ba699920-4cbc-11ef-8f0f-0577398c3339.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/baff/live/f1bc2020-9237-11f0-b391-6936825093bd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2913/production/_129551501_p0fkmy7t.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6fb/live/e1c9dfe0-5fe1-11f1-a292-23ac7fbac375.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/24cb/live/c6d716c0-29aa-11f1-8fb4-0b615b172a31.jpg.webp
+  ... and 2 more

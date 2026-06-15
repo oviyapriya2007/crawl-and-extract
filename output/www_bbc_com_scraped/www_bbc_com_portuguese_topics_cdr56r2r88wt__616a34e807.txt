@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/portuguese/topics/cdr56r2r88wt
+TITLE      : Estados Unidos - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:05
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (551 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Estados Unidos
+'Eu amo a inflação', diz Trump, enquanto preços nos EUA sobem no ritmo mais acelerado em 3 anos
+Há 17 minutos
+EUA e Irã trocam ataques pelo 2º dia seguido em meio a frágil cessar-fogo
+Há 1 hora
+Substituições em 10 segundos e cartão vermelho por cobrir a boca em discussão: as novas regras da Copa do Mundo de 2026
+10 junho 2026
+Copa do Mundo 2026: confira a tabela de jogos, resultados e classificação
+10 junho 2026
+Análise: Trump e Netanyahu queriam remodelar o Oriente Médio – agora correm o risco de uma crise permanente
+10 junho 2026
+Tren de Aragua: como facção venezuelana na mira de Trump age no Norte do Brasil
+10 junho 2026
+EUA lançam ataques contra o Irã em retaliação à derrubada de helicóptero militar
+10 junho 2026
+Irã acusa EUA de suspenderem de última hora ingressos para torcedores do país na Copa do Mundo
+9 junho 2026
+Por que 'o melhor árbitro da África' foi barrado nos EUA e ficará fora da Copa do Mundo: 'Fui interrogado por 11 horas'
+9 junho 2026
+Como Trump tenta influenciar eleições em outros países — e por que seu apoio nem sempre tem o resultado esperado
+8 junho 2026
+'Já basta': o temor de Trump de que nova troca de ataques entre Israel e Irã atrapalhe negociações entre EUA e iranianos para fim da guerra
+8 junho 2026
+Por que Xi Jinping visita a Coreia do Norte — e o que está em jogo na disputa com a Rússia
+8 junho 2026
+Vistos de última hora e mudança de centro de treinamento: a trajetória do Irã rumo à Copa do Mundo
+7 junho 2026
+A operação secreta que tirou 13 kg de urânio enriquecido da Venezuela e levou aos EUA
+7 junho 2026
+Como a Copa do Mundo de futebol expõe a relação tensa entre seus três países-sede
+7 junho 2026
+O que representa para Cuba a saída das principais multinacionais hoteleiras que operavam no país
+6 junho 2026
+Por que classificar PCC e CV como terroristas pode fortalecer facções, segundo especialista dos EUA
+5 junho 2026
+EUA oficializam classificação do PCC e CV como terroristas: a linha do tempo da decisão
+5 junho 2026
+James Handy, ator de Jumanji, é morto a facadas aos 81 anos nos EUA, e enteado é suspeito de assassinato
+5 junho 2026
+'Pix americano'? O que é o Zelle, sistema de pagamentos citado por Eduardo Bolsonaro para negociação entre Brasil e EUA
+4 junho 2026
+'Completamente louco': a tensa ligação telefônica entre Trump e Netanyahu que complica negociações com o Irã
+4 junho 2026
+Ainda não está claro se intervenções de Trump vão ajudar ou atrapalhar Flávio Bolsonaro, diz New York Times
+4 junho 2026
+Câmara dos EUA aprova resolução que limita poderes de Trump: os avanços na tentativa de encerrar as guerras no Irã e no Líbano
+3 junho 2026
+EUA ameaçam taxar Brasil por trabalho forçado na pecuária e governo Lula diz que pode adotar reciprocidade
+3 junho 2026
+Página
+1
+de
+40
+1
+2
+3
+4
+5
+6
+7
+40
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/815a/live/47cce250-64d4-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e53a/live/e26c5150-5fa8-11f1-af92-19e0296632ef.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/179d/live/5435d1a0-6105-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9757/live/80b94b40-5f9c-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d97c/live/67efab60-6026-11f1-95b8-61705f259545.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fba/live/32abefd0-64f5-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b849/live/7ed8f890-6107-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a252/live/2bd36d00-6563-11f1-8e1d-bbbb1017d210.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c3c/live/7f657ff0-635e-11f1-8b15-6100cfbc3083.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1bb1/live/32112360-5f37-11f1-b027-7de5029274c2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c67/live/15750f70-5594-11f1-ae6c-1b75cc68e68c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19b3/live/828ab740-5f99-11f1-9327-116d48c78d42.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d65c/live/1bb30f40-6435-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ee3/live/19d6fc10-6410-11f1-9216-c3eba4acaf31.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cdr56r2r88wt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acdr56r2r88wt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Estados%2520Unidos]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b019/live/70078760-6039-11f1-9ce7-1953d6a1a733.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ef46/live/11506fd0-63e9-11f1-bb83-f9b0320ac35b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d23/live/cc2ec380-5aa0-11f1-9626-f75d5d5577d2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e5b/live/8a96ff00-60b3-11f1-b682-cf91850925ea.jpg.webp
+  ... and 5 more

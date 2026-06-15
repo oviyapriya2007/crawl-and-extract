@@ -1,0 +1,28 @@
+URL        : https://www.bbc.com/culture/tags/art-history
+TITLE      : BBC
+SCRAPED    : 2026-06-11T15:12:39
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (350 words, 1 lines)
+MEDIA      : 10 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Art history21 May 2026Whistler would hate his 1871 painting's successAt first overlooked, Whistler's 1871 painting of his mother rose to fame over decades to become considered a national masterpiece, a maternal figurehead and a diverse meme.21 May 20267 May 2026The controversy over Picasso's most shocking workLes Demoiselles d'Avignon was met with horror, then revered. A century later, the piece was reinterpreted by US artist Henry Taylor, and Picasso's masterwork remains contentious – why?7 May 20265 May 2026The artworks that inspired eight Met Gala looksFrom Heidi Klum as a veiled Vestal virgin to singer Ciara as a gold-encrusted bust of Nefertiti, here is the art behind the fashion at the Met Gala.5 May 20269 Apr 2026Why this 16th-Century painting isn't what it seemsOverpainted images found hidden inside Raphael's mysterious Portrait of a Young Woman with a Unicorn show how the image of the ideal woman has been carefully controlled by men.9 Apr 202626 Mar 2026These artworks are by women - men got the creditFor centuries, The Triumph of Bacchus was misattributed then hidden – now it is at the centre of a major exhibition. Here are five groundbreaking artworks wrongly attributed to men.26 Mar 202617 Mar 2026Has pop icon Keith Haring been 'sanitised'?From shop rails to gallery walls, the late New York artist's distinctive humanoid figures are ubiquitous these days – but some worry his work's real meaning is being lost.17 Mar 20263 Mar 2026The tragedy hidden in a 19th-Century paintingHow the devastating meaning of The Meeting on the Turret Stairs is unlocked by a medieval Danish ballad – and why the painting can only be viewed for two hours every week.3 Mar 202623 Feb 2026The darkness behind LS Lowry's famous city scenesIn 1957, the painter showed the BBC how he built up his pictures of industrial urban life from his imagination, and described the loneliness that informed them.23 Feb 202618 Feb 2026Why critics scorned Beryl Cook's 'saucy' paintingsBeryl Cook's paintings were loved by the British public but derided by the art establishment. One hundred years after her birth, a new exhibition argues for a reassessment of her work.18 Feb 2026...
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njg0j0.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n46l6q.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n8r1qj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0njqjck.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n70d3j.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n2b9rv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0n1tmw4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nc9mwv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmc4fc.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

@@ -1,0 +1,121 @@
+URL        : https://www.bbc.com/portuguese/topics/cr50y5808vdt
+TITLE      : Irã - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:19
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (498 words, 86 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Brasil
+Vá para o conteúdo
+Notícias
+Assista
+Ouça
+Seções
+Notícias
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Eleições 2026
+Copa do Mundo 2026
+Brasil
+Internacional
+Economia
+Saúde
+Ciência
+Tecnologia
+Irã
+EUA e Irã trocam ataques pelo 2º dia seguido em meio a frágil cessar-fogo
+Há 1 hora
+Análise: Trump e Netanyahu queriam remodelar o Oriente Médio – agora correm o risco de uma crise permanente
+10 junho 2026
+EUA lançam ataques contra o Irã em retaliação à derrubada de helicóptero militar
+10 junho 2026
+Novos ataques do Irã revelam mudança na estratégia de guerra?
+8 junho 2026
+'Já basta': o temor de Trump de que nova troca de ataques entre Israel e Irã atrapalhe negociações entre EUA e iranianos para fim da guerra
+8 junho 2026
+Israel contraria Trump e ataca Irã após bombardeios iranianos com mísseis ao país
+7 junho 2026
+Marjane Satrapi faleceu 'de tristeza': é possível morrer pela perda da pessoa amada?
+6 junho 2026
+'Aos 10 anos, me preparava para ser prisioneira política': Marjane Satrapi, a autora que retratou transformação do Irã sob a Revolução Islâmica
+5 junho 2026
+'Completamente louco': a tensa ligação telefônica entre Trump e Netanyahu que complica negociações com o Irã
+4 junho 2026
+Marjane Satrapi, a voz iraniana no exílio que transformou 'Persépolis' em literatura universal
+4 junho 2026
+Câmara dos EUA aprova resolução que limita poderes de Trump: os avanços na tentativa de encerrar as guerras no Irã e no Líbano
+3 junho 2026
+Presos pelo bloqueio do estreito de Ormuz há quase 100 dias: 'Só existe uma saída'
+3 junho 2026
+Análise: Trump precisa que a guerra termine, mas o Irã não desiste
+1 junho 2026
+Irã danificou 20 instalações militares americanas desde o início da guerra, revelam imagens de satélite
+1 junho 2026
+EUA dizem ter atacado radares iranianos, e Kuwait relata ataques com mísseis e drones
+1 junho 2026
+Israel toma castelo estratégico no Líbano enquanto expande ofensiva terrestre
+31 maio 2026
+Como Ahmadinejad, ex-presidente do Irã, virou um dos maiores mistérios da guerra?
+28 maio 2026
+EUA atacam Irã pela 2ª vez em três dias em meio a frágil cessar-fogo
+28 maio 2026
+Como a guerra no Irã afeta o real e outras moedas locais: veja quem são os ganhadores e os perdedores com o conflito
+27 maio 2026
+EUA atacam alvos no sul do Irã e Israel lança nova onda de bombardeios no Líbano
+25 maio 2026
+Trump diz que acordo com Irã foi 'amplamente negociado', incluindo a reabertura do Estreito de Ormuz
+23 maio 2026
+Por que o canal do Panamá é o grande beneficiário da crise no estreito de Ormuz
+19 maio 2026
+Por que um veterano das Guerras Napoleônicas tem sido invocado para compreender a Guerra do Irã
+18 maio 2026
+'Tempo está se esgotando': a nova ameaça de Trump ao Irã em meio às negociações paralisadas
+18 maio 2026
+Página
+1
+de
+29
+1
+2
+3
+4
+5
+6
+7
+29
+Próxima
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22ea/live/21fd5600-5cdb-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9d3/live/8cf16e30-4ef6-11f1-85df-7fe19d922bf1.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.topics.cr50y5808vdt.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acr50y5808vdt]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-BR]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[Ir%C3%A3]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1194/live/dcfc1a30-630d-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19b3/live/828ab740-5f99-11f1-9327-116d48c78d42.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/254e/live/6381e030-6106-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2be5/live/410aaf40-55ef-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c2b/live/f0c509b0-62df-11f1-94a4-b7ad853fbddd.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4b8/live/300df750-605e-11f1-81e3-cdc6a1afe024.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d73c/live/71dba6b0-5e6e-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/baba/live/f58411f0-5284-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b309/live/8431d0d0-6429-11f1-a614-bb0f90cd931c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33ce/live/947b1c50-6012-11f1-8252-657841956bfc.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08db/live/a5895d30-5db6-11f1-8b6d-5b89cbb85786.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7430/live/da26d190-56c1-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9613/live/fbc0c820-6368-11f1-9bf0-971f02746a64.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d2c1/live/fd6bc8a0-5d8c-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99fb/live/5a9b9af0-5a40-11f1-a295-ab4de21b4525.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bf56/live/0d795d00-58ad-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/72a6/live/92d19bf0-5daa-11f1-b682-cf91850925ea.png.webp
+  ... and 5 more

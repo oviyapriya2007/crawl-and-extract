@@ -1,0 +1,33 @@
+URL        : https://quotes.toscrape.com/tag/failure/page/1
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:42
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (42 words, 24 lines)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Viewing tag:
+failure
+“I have not failed. I've just found 10,000 ways that won't work.”
+by
+Thomas A. Edison
+(about)
+Tags:
+edison
+failure
+inspirational
+paraphrased
+Top Ten tags
+love
+inspirational
+life
+humor
+books
+reading
+friendship
+friends
+truth
+simile

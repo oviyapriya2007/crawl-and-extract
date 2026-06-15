@@ -1,0 +1,34 @@
+URL        : https://www.bbc.com/future-planet/green-living
+TITLE      : BBC Earth | Green Living
+SCRAPED    : 2026-06-11T15:29:32
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (454 words, 1 lines)
+MEDIA      : 16 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+Green LivingThis machine turns carbon dioxide into fuelResearchers have found a way to take carbon dioxide and turn it into syngas, creating carbon-neutral energy.See morePersonal EffectsFur is back in fashion - and even more divisiveIt's having a moment with celebrities and Gen Z. But wearing any kind of fur, from vintage to faux, poses some difficult questions. Could a new plant-based variety be the way forward?Ten key items in our wardrobe is enough - here's whyThe dopamine-spiking effects of ultra-fast fashion are far outweighed by the wellbeing rewards of a capsule wardrobe, according to these less-is-more experts.WatchCan these 3D-printed sea walls protect marine wildlife?One team is on a mission to create 3D printed sea walls with environmental benefits.Green livingSustainable giving: Giving fashion from upcycled scrapsWant to gift sustainably, dress stylishly, and help the planet? Scraps might be the answer. Green livingHow to live a zero-waste life in a wasteful worldLiving a zero-waste life is great for the environment and your wallet. How does it work?Green livingThe luxury cars going electricLara Lewington visits car manufacturer Bentley to find out how it is making the shift to electric.Green livingIn search of the world's finest Arabica coffeeThis Jamaican coffee is so special that Japan has dedicated a holiday to it.Green livingHow to stay healthy like the DutchThe Dutch are known for being a nation of cyclists, does it make them healthier?Green livingMore storiesWhat you can do to reduce carbon emissionsTaylor Swift claims she offsets her travel carbon footprint - how does that work?Sustainable travel destinations for 2024Colombia's Indigenous bird guardiansThe batteries built from cottonGreen GetawaysThe remote village drawing stargazers from around the worldIn the Moon-like landscape of Hanle, the jet-black skies reveal otherworldly starry skies that lure travellers from far and wide. But can locals preserve the natural darkness?The US neighbourhood where cars are bannedIn Tempe, Arizona, Culdesac is reimagining US cities for people, not cars – and inviting travellers to explore its plazas, paseos and Mediterranean-inspired design.A day in Europe's most relaxed capital cityIn Oslo's Vulkan district, sustainability, style and everyday ease come together in a way that's making the Norwegian capital feel like Europe's most liveable city break.Monaco's neighbourhood rising out of the seaBuilt on reclaimed land, Monaco's new Mareterra district blends cutting-edge sustainability with scenic sea views, offering a fresh way to explore the principality.How a smiling animal put an island on the mapFamous for its adorable quokkas, Rottnest Island has become a global favourite. But beyond the selfies lies a rich, complex story of culture, conservation and community.The Pacific islands that don't want to be HawaiiThe Cook Islands is proving that sustainable tourism isn't just possible – it's essential. Here's how this South Pacific nation is preserving their paradise for generations for come.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gy2dq9.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/1024xn/p0lx72xy.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kyzgcp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gcbn4w.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0frjj4d.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0gl155w.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lbnbq4.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0ljr9f5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0kz1drt.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0hxy2c1.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l2j0p5.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0l64b44.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0k4hgzv.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0lzs4tr.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0grs2sc.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

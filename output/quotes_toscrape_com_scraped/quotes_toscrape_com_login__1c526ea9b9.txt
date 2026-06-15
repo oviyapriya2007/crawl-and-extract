@@ -1,0 +1,13 @@
+URL        : https://quotes.toscrape.com/login
+TITLE      : Quotes to Scrape
+SCRAPED    : 2026-06-11T13:39:43
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : minimal (6 words)
+MEDIA      : none
+────────────────────────────────────────────────────────────
+
+Quotes to Scrape
+Login
+Username
+Password

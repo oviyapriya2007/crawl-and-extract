@@ -1,0 +1,120 @@
+URL        : https://www.bbc.com/zhongwen/topics/c1ez1k4k579t/simp
+TITLE      : 娱乐 - BBC News 中文
+SCRAPED    : 2026-06-11T15:11:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (92 words, 85 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+中文
+跳过此内容
+繁
+主页
+观看
+分类
+主页
+国际
+中国
+香港
+台湾
+英国
+财经
+国际
+中国
+香港
+台湾
+英国
+财经
+娱乐
+《火影忍者》：美国总统特朗普使用动漫角色引发日本舆论反弹
+4 小时前
+一部描绘潮汕华侨的中国电影《给阿嬷的情书》为何大卖
+9 小时前
+《叹春风》与中国“男色经济”：女性欲望如何变成一门生意？
+9 小时前
+中国整治爆红微短剧中的软色情、暴力和拜金内容
+2026年6月5日
+“飞去高雄看演唱会比上班快”：亚洲追星族如何改造高雄？
+2026年6月3日
+《007：黎明曙光》游戏新作揭示詹士邦脆弱一面
+2026年5月25日
+2026欧洲歌唱大赛：保加利亚夺冠，英国垫底
+2026年5月17日
+林志玲担任台湾“文策院”董事为何引发激辩？
+2026年5月14日
+大卫·艾登堡爵士百岁：BBC纪录片宗师如何塑造了“绿色好莱坞”
+2026年5月11日
+“她是亚洲人，我们不考虑她”菲律宾百老汇瑰宝丽娅·萨隆加的打拼经历
+2026年5月6日
+美国歌手“小甜甜”布兰妮在加州被控酒驾
+2026年5月1日
+4:55
+视频,
+《穿Prada的恶魔2》歧视亚裔争议发酵 台港观众怎么看？
+, 节目全长 4,55
+2026年5月1日
+《穿Prada的恶魔2》陷种族歧视争议：亚洲首映受关注，有专家称这是能影响一代人的“严肃问题”
+2026年4月29日
+《迈克尔・杰克逊》：注定引起争议的话题电影
+2026年4月21日
+香港歌手张敬轩任保安局导师并为过去言行道歉：为何引起公众两极反应
+2026年4月15日
+中国爆发式增长的团播潮背后：情感诈骗、主播收入和隐秘活动
+2026年4月13日
+BBC采访了为伊朗制作病毒式乐高风AI影片的男子，专家称这是强力政治宣传手段
+2026年4月13日
+韩团BTS让数百万人认识K-pop，但如今却夹在韩国与世界之间
+2026年4月9日
+高压水枪洗地、清理泳池和割草：为甚么数百万人正在玩干着琐碎工作的英国网游？
+2026年4月6日
+街头服饰与露脐上衣如何让世界杯时尚推向新高度
+2026年4月5日
+“保姆车”和“流量明星”：中国影视监管当局为何要打击“撕番位”？
+2026年3月25日
+《Kpop猎魔女团》：奥斯卡最佳动画片如何俘获全球影迷的心？
+2026年3月16日
+国安审查下，飞到台湾看电影的香港人
+2026年3月5日
+《烈爱对决》：亚洲的耽美文化蔓延到西方了吗？
+2026年2月27日
+Page
+1
+的
+10
+1
+2
+3
+4
+5
+6
+7
+10
+后页
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9686/live/1d5caa50-44a9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2833/live/fd04f2d0-43a9-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/96c2/live/f9a86b80-20e5-11f1-9120-a910fc22c6ac.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a4f/live/50e5f220-5195-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac1d/live/4b8ca2d0-4f72-11f1-9dd1-9b55cd8ee275.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2bc5/live/13e64cf0-07d3-11f1-b5e2-dd58fc65f0f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b1f/live/05718cd0-10ec-11f1-801d-ed3cff6bf876.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=38&amp;p=zhongwen.topics.c1ez1k4k579t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Ac1ez1k4k579t]&amp;x2=[responsive]&amp;x3=[news-zhongwen]&amp;x4=[zh-hans]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[%E5%A8%B1%E4%B9%90]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9621/live/745b6a00-4d26-11f1-b55d-0f258dce1735.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/845c/live/5af632e0-3d48-11f1-8606-05fe34b06e1b.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5115/live/db707b90-6496-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d3b/live/ee03e000-2759-11f1-a797-4bd7869bf0d1.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f2c0/live/dc9b1bc0-2dd6-11f1-a79a-77e93010d956.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5bae/live/1ac76100-3896-11f1-a836-373ce269a87a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0783/live/5ba96c00-5f23-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d9b/live/262a2000-6550-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e6c/live/8300ca40-2c57-11f1-a79a-77e93010d956.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ce3/live/d4b0b4e0-3675-11f1-9d5c-8ba507d7dbde.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bba6/live/74362050-4476-11f1-b545-b533bcf4cad2.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ecf6/live/32bc89e0-64ae-11f1-9c89-85486d952f7c.jpg.webp
+  ... and 5 more

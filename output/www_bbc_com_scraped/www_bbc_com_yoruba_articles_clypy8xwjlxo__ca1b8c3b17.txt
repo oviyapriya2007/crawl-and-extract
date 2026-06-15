@@ -1,0 +1,59 @@
+URL        : https://www.bbc.com/yoruba/articles/clypy8xwjlxo
+TITLE      : Èyí lohun tí òfin sọ nípa àwọn tó bá ń gbé ìròyìn ẹlẹ́jẹ̀ pé jàndùkú wọ ìlú àti ìjìyà tó wà fún un - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:11
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (644 words, 24 lines)
+MEDIA      : 30 images
+────────────────────────────────────────────────────────────
+
+Èyí lohun tí òfin sọ nípa àwọn tó bá ń gbé ìròyìn ẹlẹ́jẹ̀ pé jàndùkú wọ ìlú àti ìjìyà tó wà fún un
+Lati igba ti iṣẹlẹ ijinigbe awọn akẹkọọ ati olukọ ijọba ibilẹ Oriire, nipinlẹ Oyo ti waye, ogunlọgọ ọmọ Naijiria kaakiri agbaye lo ti bẹrẹ si n fi erongba wọn lede lori iṣẹlẹ naa.
+Bi awọn kan ṣe n gbadura ki Eledua tu awọn eeyan naa silẹ lawọn mii n fi epe ranṣẹ si ijọba apapọ, bẹẹ ni ọpọ awọn mii n ṣe ifẹhonuhan.
+Fun ọpọ eeyan, bi awọn ọmọde to wa ni akata awọn agbesunmọmi ninu igbo yoo ṣe gba itusilẹ lo jẹ wọn logun bo tilẹ jẹ pe ero wọn ṣọtọtọ.
+Amọ ṣa, o ṣeni laanu pe bi awọn eeyan ṣe n gbadura ti wọn si n gbogun ti ijọba ko doola awọn eeyan naa lawọn mii n lo iṣẹlẹ ọhun lati mọọmọ da ibẹrubojo silẹ laarin ilu.
+Irufẹ awọn eeyan bẹẹ lawọn to n gbe iroyin ẹlẹjẹ kiri pe awọn agbesunmọmi ti wọ oniruru ilu nilẹ Yoruba amọ ti ko si ri bẹẹ.
+Ọlọpaa tilẹ mu ọdọkunrin kan to ṣe fidio pe awọn Fulani agbenipa ti wọn ilu amọ to pada jẹwọ ni agọ ọlọpaa pe ko ri bẹẹ ṣugbọn oun ṣe fidio ọhun ki ọpọ eeyan le tẹle oun lori ayelujara.
+Awọn ipinlẹ ti awọn eeyan ti gbe iroyin ẹlẹjẹ pe agbesunmọmi wọ ilu
+Ipinlẹ Eko
+Lagbegbe Ibeju-Lekki lawọn araalu ti ke gbajare sita pe awọn ri awọn janduku an wọn n ya wọ ilu, koda, wọn mu awọn ọdọkunrin kan pẹlu. Amọ ninu atẹjade ileeṣẹ ọlọpaa ipinlẹ naa kọ, wọn ni ko si ootọ kankan ninu iroyin ọhun, ki araalu ma si naani rẹ.
+Ipinlẹ Oyo
+Nipinlẹ Oyo, ọlọpaa fi ṣikun ofin gbe eeyan meji lori pe wọn gbe iroyin ofege pe awọn janduku agbebọn ti ya wọ ilu Lamini lagbegbe ijọba ibilẹ Ido. Ọlọpaa ni oju opo WhatsApp lawọn eeyan naa ti n pin iroyin ọhun eyii to fa ibẹru laarin awọn eeyan.
+Ipinlẹ Osun
+L'Osun, ọpọ awọn obi lo ya wọ awọn ile ẹkọ kan niluu Osogbo lẹyin ti wọn gbọ pe awọn janduku ti wọ ilu. Amọ nigba ti ileeṣẹ ọlọpaa ati gomina Ademola Adeleke yoo sọrọ, wọn ni ko si ohun to jọ bẹẹ.
+Ipinlẹ Ondo
+Bo ṣe ri nipinlẹ Osun naa lo ri nipinlẹ Ondo nigba ti ọpọ awọn obi ya wọ ile ẹkọ awọn obinrin, Fiwasaye to wa lagbegbe Alagbaka lati lọ mu awọn ọmọ wọn kuro nibẹ. Ọrọ naa le to bẹẹ titi ti kọmiṣọna fun eto ẹkọ, Ọjọgbọn Igbekele Ajibefun fi lọ sile ẹkọ ọhun lati sọ fun awọn obi pe ko si ohun to jọ bẹẹ rara.
+Ki ni ofin sọ nipa awọn to n mọọmọ pin irufẹ iroyin ẹlẹjẹ kiri
+BBC Yoruba kan si amofin kan, Olusegun Kofoworola, o ni abala kọkandinlọgọta ofin Naijiria ti sọrọ lori ọrọ yii.
+Gẹgẹ bo ṣe sọ, ofin naa sọ pe "Ẹnikẹni to ba kọ tabi polongo ọrọ, ahesọ tabi iroyin to le da ibẹru si aarin ilu to si mọ pe irọ ni ọrọ ọhun yoo jẹbi, o si le fi ẹwọn ọdun mẹta jura."
+Amofin naa sọ pe yatọ si ofin ijọba apapọ yii, ọpọ awọn ijọba ipinlẹ naa ni wọn ti gba ofin ọhun wọle ni ipinlẹ wọn.
+Gẹgẹ bo ṣe sọ, ẹṣẹ ni labẹ ofin lati maa pin iroyin ẹlẹjẹ to le da ipaya silẹ ti irufẹ ẹni bẹẹ si mọ pe irọ ni iroyin ọhun.
+Koforowola sọ pe "Iwa ọdaran ni… ẹwọn ọdun mẹta ni ẹni naa yoo ṣe."
+O fi kun pe ofin iwa ọdaran ori ayelujara naa fidi rẹ mulẹ pe irufẹ nnkan bẹẹ le sọ eeyan di ero ẹwọn, to fi mọ pipa irọ fun ọlọpaa lasiko iwadii.
+Amofin Kofoworola pa ri ọrọ rẹ pe ki awọn araalu maa ṣe iwadii wọn daadaa ki wọn to maa pin oniruru iroyin kiri ori ayelujara.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/3f66/live/eface7b0-60d6-11f1-a287-e3696ffd679c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/6169/live/a6127f30-655d-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.clypy8xwjlxo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Aclypy8xwjlxo]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%C3%88y%C3%AD%2520lohun%2520t%C3%AD%2520%C3%B2fin%2520s%E1%BB%8D%2520n%C3%ADpa%2520%C3%A0w%E1%BB%8Dn%2520t%C3%B3%2520b%C3%A1%2520%C5%84%2520gb%C3%A9%2520%C3%ACr%C3%B2y%C3%ACn%2520%E1%BA%B9l%E1%BA%B9%CC%81j%E1%BA%B9%CC%80%2520p%C3%A9%2520j%C3%A0nd%C3%B9k%C3%BA%2520w%E1%BB%8D%2520%C3%ACl%C3%BA%2520%C3%A0ti%2520%C3%ACj%C3%ACy%C3%A0%2520t%C3%B3%2520w%C3%A0%2520f%C3%BAn%2520un]&amp;x11=[2026-06-06T10%3A17%3A50.313Z]&amp;x12=[2026-06-06T10%3A17%3A50.313Z]&amp;x13=[National%2Bsecurity~Law%2Band%2Border]&amp;x14=[b46d0167-5dc3-417e-8c4b-a73e2c81f3a0~d94f45db-bb47-4e7b-b1a2-5bc3e6afd0aa]&amp;x17=[National%2Bsecurity~Law%2Band%2Border]
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8914/live/68a63d40-58eb-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/cc26/live/cebf0640-655f-11f1-b1db-af71d47507d6.png.webp
+  ... and 10 more

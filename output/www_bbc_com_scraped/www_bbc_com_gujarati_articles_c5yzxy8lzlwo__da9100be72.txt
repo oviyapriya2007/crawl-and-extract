@@ -1,0 +1,33 @@
+URL        : https://www.bbc.com/gujarati/articles/c5yzxy8lzlwo
+TITLE      : Monsoon : ચોમાસું કઈ તારીખની આસપાસ ગુજરાત પહોંચશે, ચોમાસા પહેલાં વરસાદ વધશે? - BBC News ગુજરાતી
+SCRAPED    : 2026-06-11T15:49:40
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (175 words, 12 lines)
+MEDIA      : 7 images
+────────────────────────────────────────────────────────────
+
+ગુજરાત : કયા જિલ્લાઓમાં ચોમાસા પહેલાં વરસાદ વધવાની શક્યતા છે, ચોમાસું ક્યારે પહોંચશે?
+ગુજરાતમાં મોટાભાગના વિસ્તારોમાં ગરમી યથાવત છે ત્યારે દક્ષિણ ગુજરાતના કેટલાક જિલ્લાઓના વિસ્તારોમાં બફારાથી ત્રસ્ત લોકોને છૂટાછવાયા વરસાદને કારણે આંશિક રાહત મળી છે.
+હવામાન વિભાગ અનુસાર, છેલ્લા 24 કલાકમાં દક્ષિણ ગુજરાત વિસ્તારમાં છૂટાંછવાયાં સ્થળોએ વરસાદ નોંધાયો હતો.
+પણ તે સિવાયના મોટા ભાગના વિસ્તારોમાં વાતાવરણ સૂકું જોવા મળ્યું હતું.
+જો કે, ચોમાસાની રાહ જોઈ રહેલા ગુજરાતમાં મહત્તમ તાપમાનમાં કોઈ મોટો ફેરફાર થયો ન હતો.
+ચોમાસાની સ્થિતિ તરફ નજર કરીએ તો ચોમાસું હાલ મહારાષ્ટ્ર સુધી જ પહોંચ્યું છે. તો ક્યાંક ને ક્યાંક ચોમાસાની ગતિ ધીમી પડી હોય તેવું પણ લાગી રહ્યું છે.
+હાલ કયાં રાજ્યોમાં ચોમાસું પહોંચ્યું છે? ઝડપથી આગળ વધતાં ચોમાસાની ગતિ ધીમી પડી છે? અને ગુજરાત પહોંચતા ચોમાસાને કેટલી વાર લાગશે?
+આ બધા સવાલો વચ્ચે હવામાન વિભાગે પોતાના તાજેતરના બુલેટિનમાં ભારતમાં ચોમાસાની આગેકૂચ અંગેની માહિતી અને રાજ્યમાં આગામી દિવસોમાં વરસાદ પડવાની સંભાવના અંગે આગાહી કરી છે.
+કયા જિલ્લાઓમાં ચોમાસા પહેલાં વરસાદ વધવાની શક્યતા છે, ચોમાસું ગુજરાત ક્યારે પહોંચશે? જુઓ આ વીડિયોમાં.
+વીડિયો: દીપક ચુડાસમા
+ઍડિટ : અવધ જાની
+બીબીસી માટે કલેક્ટિવ ન્યૂઝરૂમનું પ્રકાશન
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4687/live/6a47ee70-6564-11f1-8546-8f19e4fe30f4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d06/live/2b98c250-64d1-11f1-8546-8f19e4fe30f4.png.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=50&amp;p=gujarati.articles.c5yzxy8lzlwo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac5yzxy8lzlwo]&amp;x2=[responsive]&amp;x3=[news-gujarati]&amp;x4=[gu]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[Monsoon%2520%3A%2520%E0%AA%9A%E0%AB%8B%E0%AA%AE%E0%AA%BE%E0%AA%B8%E0%AB%81%E0%AA%82%2520%E0%AA%95%E0%AA%88%2520%E0%AA%A4%E0%AA%BE%E0%AA%B0%E0%AB%80%E0%AA%96%E0%AA%A8%E0%AB%80%2520%E0%AA%86%E0%AA%B8%E0%AA%AA%E0%AA%BE%E0%AA%B8%2520%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4%2520%E0%AA%AA%E0%AA%B9%E0%AB%8B%E0%AA%82%E0%AA%9A%E0%AA%B6%E0%AB%87%2C%2520%E0%AA%9A%E0%AB%8B%E0%AA%AE%E0%AA%BE%E0%AA%B8%E0%AA%BE%2520%E0%AA%AA%E0%AA%B9%E0%AB%87%E0%AA%B2%E0%AA%BE%E0%AA%82%2520%E0%AA%B5%E0%AA%B0%E0%AA%B8%E0%AA%BE%E0%AA%A6%2520%E0%AA%B5%E0%AA%A7%E0%AA%B6%E0%AB%87%3F]&amp;x11=[2026-06-11T07%3A30%3A54.670Z]&amp;x12=[2026-06-11T07%3A30%3A54.670Z]&amp;x13=[Environment~Monsoon~Severe%2Bweather~Effects%2Bof%2Bglobal%2Bwarming~Climate%2Bchange]&amp;x14=[0f37fb35-7f9e-4e49-b189-9d7f1d6fb11f~87822184-803f-421f-8037-13dec3dd235c~9b16a6c2-7c16-42b7-bff7-6549579622e8~9c8f5747-3e72-45a7-94c5-d105ebefbc66~e6369e45-f838-49cc-b5ac-857ed182e549]&amp;x17=[Environment~Monsoon~Severe%2Bweather~Effects%2Bof%2Bglobal%2Bwarming~Climate%2Bchange]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4da1/live/9fed3ab0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ebb/live/d9fc5d10-64e1-11f1-a1ac-711fb29896f6.png.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4da1/live/9fed3ab0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp

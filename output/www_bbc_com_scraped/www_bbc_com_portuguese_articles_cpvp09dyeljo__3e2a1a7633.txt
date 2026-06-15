@@ -1,0 +1,27 @@
+URL        : https://www.bbc.com/portuguese/articles/cpvp09dyeljo
+TITLE      : A primeira 'guerra civil' entre chimpanzés registrada por cientistas - BBC News Brasil
+SCRAPED    : 2026-06-11T15:39:01
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (188 words, 7 lines)
+MEDIA      : 6 images
+────────────────────────────────────────────────────────────
+
+A primeira 'guerra civil' entre chimpanzés registrada por cientistas
+Uma pesquisa publicada recentemente trouxe detalhes da primeira 'guerra civil' entre primatas já registrada por cientistas. O conflito aconteceu em Ngogo, em Uganda.
+Tudo começou em 2015, quando um grupo com mais de 200 chimpanzés passou por um processo de polarização que levou à formação de dois grupos. Um deles ocupou a região central do território, enquanto o outro se estabeleceu na parte oeste de Ngogo.
+Durante algum tempo, os chimpanzés ainda interagiam normalmente: mantinham relações sexuais e até saíam juntos para caçar. Mas algo mudou ao longo dos anos e, em 2018, os cientistas constataram que os grupos estavam completamente separados.
+Entre 2018 e 2024, foram registrados 24 ataques, que resultaram na morte de mais de 20 chimpanzés, incluindo filhotes.
+O grupo é acompanhado há três décadas por cientistas que, por meio de dados de GPS, observações em campo e análises genéticas, conseguiram identificar como o comportamento dos animais se modificou ao longo do tempo. O estudo deu origem a uma pesquisa publicada no periódico Science.
+Nesse vídeo, o repórter André Biernath explica os principais achados do estudo.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a857/live/ab962cb0-5e26-11f1-8fc0-bf318edac38a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d14/live/c226a120-640d-11f1-b639-cdbeabf73caa.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=33&amp;p=portuguese.articles.cpvp09dyeljo.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Acpvp09dyeljo]&amp;x2=[responsive]&amp;x3=[news-portuguese]&amp;x4=[pt-br]&amp;x7=[article-sfv]&amp;x8=[simorgh-nojs]&amp;x9=[A%2520primeira%2520&#x27;guerra%2520civil&#x27;%2520entre%2520chimpanz%C3%A9s%2520registrada%2520por%2520cientistas]&amp;x11=[2026-05-20T13%3A01%3A17.778Z]&amp;x12=[2026-05-20T13%3A01%3A17.778Z]&amp;x13=[Environment~Science~Nature~Animal~Africa~Biology]&amp;x14=[0f37fb35-7f9e-4e49-b189-9d7f1d6fb11f~0f469e6a-d4a6-46f2-b727-2bd039cb6b53~12e69b92-a7ba-4463-84e0-be107b9805d0~14745d1f-885d-4b9f-b28a-24540e7beb15~d2c2ba68-f9ad-4185-a6d1-7f6437256735~e6628cd5-c2d2-421f-a04d-7de92a105ba1]&amp;x17=[Environment~Science~Nature~Animal~Africa~Biology]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99dc/live/247e6c00-5e22-11f1-b682-cf91850925ea.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1

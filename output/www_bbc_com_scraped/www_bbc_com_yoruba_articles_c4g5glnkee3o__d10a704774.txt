@@ -1,0 +1,57 @@
+URL        : https://www.bbc.com/yoruba/articles/c4g5glnkee3o
+TITLE      : Àwọn ẹgbẹ́ òṣèlú jànkàn tó lè má kópa nínú ètò ìdìbò ọdún 2027 - BBC News Yorùbá
+SCRAPED    : 2026-06-11T15:52:08
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (568 words, 22 lines)
+MEDIA      : 30 images
+────────────────────────────────────────────────────────────
+
+Àwọn ẹgbẹ́ òṣèlú jànkàn tó lè má kópa nínú ètò ìdìbò ọdún 2027
+O tun ti n rugbo bọ lagbo oṣelu Naijiria bayii lẹyin ti ajọ eleto idibo, INEC, sọ pe oun ko ni yẹ alakalẹ bi idibo gbogbogbo ọdun 2027 yoo ṣe waye.
+Eyii ko ṣẹyin awọn oniruru ipẹjọ to n waye lẹyin alakalẹ INEC naa.
+Rogbodiyan naa ko ṣẹyin boya ajọ INEC lagbara lati fun awọn ẹgbẹ oṣelu ni gbedeke lati ṣeto idibo abẹnu wọn yatọ si ohun to wa ninu atunto ofin eto dibo ọdun 2026.
+Ọrọ yii ti yọri si igbẹjọ ati idajọ to tako ara wọn, eyii to ti n mu ki awọn ẹgbẹ oṣelu kan kọminu lori ipo wọn lẹyin ti eto idibo abẹnu wọn waye lẹyin gbedeke ti INEC kede ṣaaju.
+Idajọ keji to tako ara wọn
+Rogbodiyan naa abẹrẹ lẹyin ti ẹgbẹ oṣelu Youth Party lọ sile ẹjọ pe INEC kọja aye rẹ labẹ ofin lẹyin to kede gbedeke ọjọ ti awọn ẹgbẹ oṣelu gbọdọ ṣe eto idibo abẹnu wọn.
+Ninu alaye rẹ, o ni abala 29, 31, 32, 82 ati 84 atunto ofin eto idibo ti ọdun 2026 ti kede gbedeke ọjọ ti awọn ẹgbẹ oṣelu ni lati ṣe eto idibo abẹnu, nitori naa, INEC ko lagbara lati yi i pada.
+Ninu idajọ rẹ, adajọ M.G. Umar gba ohun ti YP sọ wọle.
+Adajọ naa sọ pe INEC ko lagbara labẹ ofin lati kede tabi sọ ọjọ pato, tabi ko fun awọn ẹgbẹ oṣelu ni gbedeke ọjọ ti wọn gbọdọ ṣe eto idibo abẹnu wọn.
+Ile ẹjọ ọhun wa wọgile atunto ti INEC ṣe si asiko ti awọn ẹgbẹ oṣelu gbọdọ pari gbogbo eto idibo abẹnu wọn.
+Amọ ṣa, idajọ mii to waye lẹyin ẹjọ YP tun ti sọ pe INEC lagbara lati ṣe ohun to ṣe ṣaaju gẹgẹ bii agbara ti ofin to da silẹ fun un.
+Ọrọ ti da idarudapọ silẹ lọkan awọn araalu ti wọn n woye boya o yẹ ki awọn adajọ maa ta ko ara wọn ninu idajọ ti wọn n gbe kalẹ.
+Ki ni yoo ṣẹlẹ si awọn ẹgbẹ to ṣeto idibo abẹnu lẹyin ọgbọn ọjọ oṣu Karun un?
+Ọpọ eeyan lo ti n woye ohun ti yoo ṣẹlẹ si awọn ẹgbẹ oṣelu to ti ṣeto idibo abẹnu wọn lẹyin ọgbọn ọjọ oṣu Karun un, ọdun 2026.
+Idajọ ti YP gba n tumọ si pe awọn ẹgbẹ oṣelu yoo ni lati gbọkan le gbedeke to wa ninu iwe ofin eto idibo Naijiria dipo gbedeke ti INEC fun wọn.
+To n tumọ si pe ireti ṣi wa fun awọn ẹgbẹ ti wọn ṣeto idibo abẹnu wọn lẹyin gbedeke INEC, iyẹn to jẹ lẹyin ọgbọn ọjọ, oṣu Karun un, ọdun 2026.
+Amọ ṣa, ti ile ẹjọ kotẹmilọrun ti INEC wa bayii ba sọ pe aṣẹ INEC ni yoo leke, o n tumọ si pe oniruru igbẹjọ lo si ṣeeṣe ko waye lori ọrọ naa.
+Wayi o, awọn onimọ ti sọ pe, oniruru igbẹjọ wọnyii le ṣakoba fun eto ti INEC ti ṣe silẹ fun idibo ọdun 2027.
+Awọn ẹgbẹ oṣelu ti ọrọ yii le ṣakoba fun
+Akọkọ ninu awọn ẹgbẹ oṣelu yii ni African Democratic Congress (ADC) ti igbimọ rẹ sọ pe wọn gbọdọ tun eto idibo abẹnu wọn ṣe.
+Ọrọ yii yọ awọn ẹgbẹ oṣelu nla-nla bii All Progressives Congress (APC), Peoples Democratic Party (PDP), ati Nigeria Democratic Congress (NDC) silẹ latari pe wọn tete ṣe eto idibo abẹnu wọn ṣaaju gbedeke INEC ọhun.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=107&amp;p=yoruba.articles.c4g5glnkee3o.page&amp;x1=[urn%3Abbc%3Aoptimo%3Aasset%3Ac4g5glnkee3o]&amp;x2=[responsive]&amp;x3=[news-yoruba]&amp;x4=[yo]&amp;x7=[article]&amp;x8=[simorgh-nojs]&amp;x9=[%C3%80w%E1%BB%8Dn%2520%E1%BA%B9gb%E1%BA%B9%CC%81%2520%C3%B2%E1%B9%A3%C3%A8l%C3%BA%2520j%C3%A0nk%C3%A0n%2520t%C3%B3%2520l%C3%A8%2520m%C3%A1%2520k%C3%B3pa%2520n%C3%ADn%C3%BA%2520%C3%A8t%C3%B2%2520%C3%ACd%C3%ACb%C3%B2%2520%E1%BB%8Dd%C3%BAn%25202027]&amp;x11=[2026-06-06T12%3A16%3A23.362Z]&amp;x12=[2026-06-06T12%3A16%3A23.362Z]&amp;x13=[Nigeria%2BIndependent%2BNational%2BElectoral%2BCommission~Nigeria~Politics~Nigeria%2Bpolitics~Nigeria%2Bgeneral%2Belection%2B2027~All%2BProgressives%2BCongress~PDP%2B(People&#x27;s%2BDemocratic%2BParty)]&amp;x14=[0b1223da-775d-47cd-a4fc-81e71e84c62a~3d5d5e30-dd50-4041-96d5-c970b20005b9~75612fa6-147c-4a43-97fa-fcf70d9cced3~7d65828a-85c1-41f4-96cf-c758da75e401~83c38ad2-ec76-4dce-a796-0a6203fc2cb3~95ef5951-ee2e-44a8-a085-30b8864691e8~ec967b16-2b0d-49bb-8395-a4d68079a257]&amp;x17=[Nigeria%2BIndependent%2BNational%2BElectoral%2BCommission~Nigeria~Politics~Nigeria%2Bpolitics~Nigeria%2Bgeneral%2Belection%2B2027~All%2BProgressives%2BCongress~PDP%2B(People&#x27;s%2BDemocratic%2BParty)]
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/ca53/live/4dde76b0-60b8-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/47b8/live/98cbc550-6492-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/207f/live/eca482f0-6566-11f1-a1f9-afd6f3de9cfa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4453/live/a0567b00-54d7-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2d02/live/26f2fee0-61da-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/14e2/live/6f67a430-59b2-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/24fd/live/0173e020-5e4d-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/467c/live/c1fd27b0-5f4d-11f1-ae51-c396b5163a64.png.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3418/live/3ce2b640-5a6a-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/255f/live/b3b34040-5fe3-11f1-89a3-d1f559421220.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/811d/live/c4157f50-601c-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/0f07/live/b0c2a4e0-5f73-11f1-bb1e-872b6e9ba8be.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/fe27/live/3a19cb70-6e0b-11f0-af20-030418be2ca5.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/2c53/live/a2ab5d80-617a-11f1-8ac1-371ebc895245.jpg.webp
+  https://sb.scorecardresearch.com/p?c1=2&c2=17986528&cv=2.0&cj=1
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/69e3/live/bda76e80-6184-11f1-b682-cf91850925ea.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/175e/live/36734970-6102-11f1-8b8c-6d33e1d5abb6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/12ec/live/e1902060-6190-11f1-b927-d7e60ed16f70.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/f8e4/live/2ac34460-552f-11f1-89a3-d1f559421220.png.webp
+  ... and 10 more

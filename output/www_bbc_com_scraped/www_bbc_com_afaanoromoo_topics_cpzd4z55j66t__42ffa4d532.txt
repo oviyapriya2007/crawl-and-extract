@@ -1,0 +1,117 @@
+URL        : https://www.bbc.com/afaanoromoo/topics/cpzd4z55j66t
+TITLE      : ABBUT (Adda Bilisa Baasaa Uummata Tigraay) - BBC News Afaan Oromoo
+SCRAPED    : 2026-06-11T15:19:56
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (364 words, 82 lines)
+MEDIA      : 25 images
+────────────────────────────────────────────────────────────
+
+BBC News,
+Afaan Oromoo
+Qabiyyeetti darbi
+Oduu
+Daawwadhaa
+Dhaggeeffadhaa
+Kutaawwan
+Oduu
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+Itoophiyaa
+Ispoortii
+Siyaasa
+Dubartoota
+Baha Jidduugalaa
+Jajjaboo
+ABBUT (Adda Bilisa Baasaa Uummata Tigraay)
+Itoophiyaan filannoo gaggeessaa jirti, garuu kan filatu hunda miti
+31 Caamsaa 2026
+Waraanamoo araara? Wantota afur mootummaafi TPLF gidduutti uumamuu malan
+25 Caamsaa 2026
+Gareen 'warreen fonqolcha mootummaan aangoo qabatan baasnee Maqalee galla' jedhu eenyu?
+19 Caamsaa 2026
+Hogganaan Pireesii Bulchiinsa Yeroo Tigiraay hidhamuu BBC'n mirkaneesse
+12 Caamsaa 2026
+Wal himannaa Itoophiyaafi Sudaan booda Ameerikaan waamicha taasiste
+10 Caamsaa 2026
+'Pirezidantii lama Tigraayitti' - TPLF si'achi maal godha? Mootummaan maa callise?
+9 Caamsaa 2026
+Aangoon Bulchiinsa Yeroo Tigraay ''humnaan fudhatamaa'' jira - L/T Taaddasaa
+8 Caamsaa 2026
+TPLF himata mootummaa federaalaa 'naannicha gooluuf waraana Sudaan waliin tumsaa jira' jedhuuf deebii kenne
+7 Caamsaa 2026
+Manni Maree Tigraay diigamee ture Dabratsiyooniin Pirezidantii gochuun muude
+5 Caamsaa 2026
+Itoophiyaan himannaa Sudaan dirooniin Itoophiyaarraa ka'e Kaartuum haleele jechuun dhiheessite kuffiiste
+5 Caamsaa 2026
+Waraanni Kaaba Itoophiyaatti yoo ka'e wantoota ijoo shan mudachuu malan
+2 Caamsaa 2026
+Jeneraal Taaddeseen "aangoo hin dabarsu taanaan dogoggora ta'a" -TPLF
+29 Ebla 2026
+Walqaayitiifi Humaraatti dhalattoonni Tigraay 'hayyama qondaalotaa malee akka hin sochoone' godhamaa jiru -HRW
+23 Ebla 2026
+TPLF bulchiinsa yeroo diiguuf murteessuu hordofee jiraattonni naannoo Tigraay maal jedhan?
+21 Ebla 2026
+TPLF bulchiinsa yeroo Tigraay Jen. Taaddasaan durfamu diiguun kaabinee waraanaan dura tureen akka bakka buusu ibse
+20 Ebla 2026
+TPLF aangoo MM Abiy naaf kenne akka hin fudhanne naan jedhe -Jen. Taaddasaa Warradaa
+15 Ebla 2026
+Aangoon Taaddasee dheereffamuun "seera-qabeessa" ta'uu Waajirri Ministira Muummee BBCf ibse
+10 Ebla 2026
+TPLF MM Abiy muudama L/J Taaddasee dheeressuu morme, maal akeeka?
+10 Ebla 2026
+MM Abiy aangoo Pirezidantii Bulchiinsa Yeroo Tigraay waggaa tokkoon dheeressan
+8 Ebla 2026
+Naannoo Badhaadhinni kaadhimamaa hin dhiyeessine Tigraayitti filannoon gaggeeffamaa?
+27 Bitooteessa 2026
+MM Abiy waa'ee TPLF fi Ertiraa Afaan Tigriffaan maal dubbatan?
+4 Bitooteessa 2026
+Agarsiisa waraana Itoophiyaa tibbanaa Ertiraan 'dubbii barbaacha' jette
+24 Guraandhala 2026
+UN muddama Itoophiyaa naannoo Tigraayitti mudate irratti ibsa kenne
+10 Guraandhala 2026
+Wal-himannaan Itoophiyaafi Ertiraa maaliif amma hammaate, garamitti deemaa jira?
+10 Guraandhala 2026
+Page
+1
+Keessaa
+33
+1
+2
+3
+4
+5
+6
+7
+33
+Itti aanee
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/70f5/live/c2e7ada0-068b-11f1-8eb8-1bf61d08e521.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01ab/live/5f7fdcc0-17c4-11f1-b5c9-a3843f1c2b83.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e86/live/7f465590-5cc3-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e349/live/ea09ddb0-05e9-11f1-a6a9-c501fa988ff8.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a646/live/dde774b0-34e3-11f1-bce2-613d63bea84f.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f953/live/f649c900-486a-11f1-ba51-89e146a2916a.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da53/live/24fc7c30-4374-11f1-ac78-2112837ce2aa.jpg.webp
+  https://a1.api.bbc.co.uk/hit.xiti?s=598342&amp;s2=2&amp;p=afaanoromoo.topics.cpzd4z55j66t.page&amp;x1=[urn%3Abbc%3Atipo%3Atopic%3Acpzd4z55j66t]&amp;x2=[responsive]&amp;x3=[news-afaanoromoo]&amp;x4=[om]&amp;x7=[index-category]&amp;x8=[simorgh-nojs]&amp;x9=[ABBUT%2520(Adda%2520Bilisa%2520Baasaa%2520Uummata%2520Tigraay)]
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a5aa/live/53a7d280-29db-11f1-934f-036468834728.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/661e/live/2b1c1600-34b2-11f1-a676-6ff4dfb1e8ec.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21fe/live/7019bfa0-5811-11f1-be4f-892ca05ec266.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/623a/live/d7d92b10-3ee6-11f1-a821-9161fbfb806d.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3fa/live/2e1ae930-3264-11f1-bdf9-bf5479a63eec.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7f1/live/92d37530-3c83-11f1-bf72-ffe86372cd37.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/24de/live/ba4d78e0-487c-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d33d/live/d8945370-45e6-11f1-a64b-e7e3818c6ea1.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a3e/live/480e3ac0-4aee-11f1-ac78-2112837ce2aa.png.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1fc9/live/6fa171e0-4b59-11f1-9e16-8fa53578ee88.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8350/live/c38e07d0-4c3c-11f1-ac78-2112837ce2aa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5eb2/live/90cac3f0-3d33-11f1-8606-05fe34b06e1b.png.webp
+  ... and 5 more

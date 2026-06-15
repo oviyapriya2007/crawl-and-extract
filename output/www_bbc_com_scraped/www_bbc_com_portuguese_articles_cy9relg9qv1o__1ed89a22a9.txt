@@ -1,0 +1,73 @@
+URL        : https://www.bbc.com/portuguese/articles/cy9relg9qv1o
+TITLE      : Marjane Satrapi: é possível morrer de tristeza após uma perda? - BBC News Brasil
+SCRAPED    : 2026-06-11T15:38:17
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : good (834 words, 38 lines)
+MEDIA      : 31 images
+────────────────────────────────────────────────────────────
+
+Marjane Satrapi faleceu 'de tristeza': é possível morrer pela perda da pessoa amada?
+- Author, BBC News Mundo
+- Published
+- Tempo de leitura: 5 min
+É possível morrer de tristeza?
+É o que muitos têm se perguntado após a morte, aos 56 anos, de Marjane Satrapi, autora, diretora, ilustradora e ativista franco-iraniana conhecida principalmente pela série de graphic novels Persépolis.
+Publicada em 2000, a obra que conquistou o mundo narra a história da jovem Marjane durante e após a Revolução Iraniana, também conhecida como Revolução Islâmica.
+Oito anos depois, a adaptação para o cinema, codirigida pela própria Satrapi, foi indicada ao Oscar de Melhor Filme de Animação.
+Embora não tenham sido divulgadas oficialmente as causas médicas da morte de Satrapi, familiares e pessoas próximas a atribuíram à "tristeza" que ela sofreu após a perda do marido.
+"Marjane Satrapi morreu de tristeza pouco mais de um ano após a morte de Mattias Ripa, seu marido e o amor de sua vida", disse a família em comunicado enviado nesta quinta-feira (5/6) à agência AFP.
+Recentemente, a autora havia publicado uma série de mensagens emocionadas no Instagram em que escrevia: "Perdi o amor da minha vida."
+Ripa morreu em abril de 2025, aos 53 anos. Na ocasião, Satrapi publicou uma nota no jornal Le Figaro anunciando o falecimento.
+"Marjane Satrapi anuncia com profunda tristeza o falecimento de Mattias Ripa, o homem e o amor de sua vida, que nos deixou aos 53 anos após 31 anos de uma vida maravilhosa juntos", escreveu.
+Mas o luto por alguém amado pode ser tão intenso a ponto de nos levar à morte por causas naturais?
+Um estudo publicado em 2014 na revista JAMA Internal Medicine descobriu que, embora raro, o número de pessoas que sofreram infarto ou AVC no mês posterior à morte de alguém querido era o dobro comparado a um grupo que não estava em luto.
+No grupo de enlutados, formado por 30.447 pessoas, 50 sofreram alguma das condições mencionadas, o que representa 0,16%. No grupo sem luto, apenas 0,08%.
+Sunil Shah, um dos autores do estudo e professor da Universidade de Londres, disse à BBC: "Costumamos usar a expressão 'coração partido' para nos referir à dor de perder alguém amado. Nosso estudo mostra que o luto pode ter um efeito direto na saúde do coração."
+Coração atordoado
+Algumas pessoas falam em "síndrome do coração partido", conhecida mais formalmente como cardiomiopatia induzida por estresse ou cardiomiopatia de Takotsubo.
+"É uma condição temporária na qual o músculo cardíaco enfraquece de repente ou fica atordoado. O ventrículo esquerdo, uma das cavidades do coração, muda de forma", explica a British Heart Foundation, fundação britânica de saúde cardiovascular.
+O nome científico, cardiomiopatia de Takotsubo, vem da palavra japonesa que designa um tipo de armadilha de fundo arredondado e gargalo estreito usada para capturar polvos.
+O estresse súbito faz com que o ventrículo esquerdo do coração, responsável por bombear o sangue, assuma essa forma.
+A anomalia pode ser desencadeada por um abalo emocional.
+"Cerca de três quartos das pessoas diagnosticadas com cardiomiopatia de Takotsubo passaram por estresse emocional ou físico significativo antes de adoecer", diz a fundação. Esse estresse pode estar relacionado ao luto, mas também a qualquer outro problema.
+Há casos documentados de pessoas que sofreram a condição após serem assustadas em uma brincadeira por colegas ou em decorrência do estresse de falar diante de um grande público.
+Especula-se que a liberação repentina de hormônios — em particular a adrenalina — cause o atordoamento do músculo cardíaco.
+Ataque do coração
+Essa situação é diferente do infarto, em que o coração para devido à interrupção do fluxo sanguíneo, geralmente por causa de artérias obstruídas.
+"A maior parte dos infartos ocorre devido a bloqueios e coágulos sanguíneos que se formam nas artérias coronárias, que levam sangue ao coração", explica um artigo sobre a síndrome do coração partido publicado pela Universidade Johns Hopkins.
+A maioria dos pacientes com cardiomiopatia "tem artérias coronárias bastante normais e não apresenta bloqueios graves ou coágulos", diz a instituição em seu site.
+Muitas pessoas simplesmente se recuperam. O estresse passa e o coração volta à forma normal.
+Mas, em outros pacientes, como idosos ou pessoas com problemas cardíacos preexistentes, a mudança no formato do coração pode levar a um desfecho fatal.
+Morrer de amor?
+Há também evidências de maior risco de morte após a internação de um dos membros do casal, segundo estudo publicado em 2006 no New England Journal of Medicine.
+Outros estudos publicados em 2011 sugerem que as chances de morte do parceiro sobrevivente aumentam nos seis meses seguintes à morte do companheiro.
+Especialistas apontam que um casamento em que os cônjuges se apoiam mutuamente atua como um alívio contra o estresse. Os parceiros também cuidam um do outro e incentivam hábitos saudáveis: lembram-se de tomar os medicamentos, por exemplo, e verificam se o outro não está bebendo demais.
+Cardiomiopatia de Takotsubo é o nome correto da doença cardíaca que pode ter afetado Satrapi, mas "coração partido" explica melhor o que aconteceu.
+*Com colaboração de Stephen Evans.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/254e/live/6381e030-6106-11f1-9134-bfd933b9750c.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/c5e9/live/e4826490-6320-11f1-b1db-af71d47507d6.png.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/fd40/live/5f277f60-6109-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/558b/live/8cc28120-644e-11f1-b1db-af71d47507d6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/4821/live/a5d1ecd0-64e6-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/1d6b/live/cd34e140-6506-11f1-96e1-83394d865b23.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/54f5/live/321ac910-4e5c-11f1-bd52-e755d604ece4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9c7d/live/e97f3c00-5df0-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4f9b/live/41cffbc0-610b-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/6939/live/d6210660-64db-11f1-8d75-d716e06d6f5d.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/7469/live/e28b14d0-6446-11f1-b2d1-a5b179e0f0d4.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3ff2/live/891682f0-5883-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/269c/live/5754b970-55c3-11f1-99e4-4d92e48ba181.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/2f87/live/f6c3d280-626a-11f1-8b8c-6d33e1d5abb6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/3848/live/88350730-554f-11f1-b682-cf91850925ea.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/1518/live/61c1f480-64e7-11f1-a1ac-711fb29896f6.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/400/cpsprodpb/bb81/live/61990410-6408-11f1-a17d-bf3062638caa.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8b2e/live/82c0b660-587d-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a217/live/c032b170-5548-11f1-89a3-d1f559421220.jpg.webp
+  https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a857/live/ab962cb0-5e26-11f1-8fc0-bf318edac38a.jpg.webp
+  ... and 11 more

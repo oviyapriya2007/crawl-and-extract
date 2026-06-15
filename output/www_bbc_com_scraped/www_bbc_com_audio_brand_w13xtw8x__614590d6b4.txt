@@ -1,0 +1,52 @@
+URL        : https://www.bbc.com/audio/brand/w13xtw8x
+TITLE      : BBC Audio | More than the Score
+SCRAPED    : 2026-06-11T15:46:16
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : medium (188 words, 23 lines)
+MEDIA      : 12 images, 1 iframes
+────────────────────────────────────────────────────────────
+
+More than the Score
+More than the Score brings you more than the men’s football World Cup - the new teams, standout stars and fandoms shaping the tournament in ways the stats don’t show.
+Episodes (194 available)
+Bafana Bafana captain, Ronwen Williams, on opening the tournament at the Estadio Azteca
+23 mins
+The United States, Canada and Mexico will co-host the biggest ever World Cup
+24 mins
+World Cup 2026: After years of near-misses, Uzbekistan will make their debut
+26 mins
+Morocco and Senegal are among the ten nations hoping to win a first Fifa men’s World Cup
+47 mins
+Messi, Ronaldo, Mbappé and Yamal prepare to compete at the biggest men's World Cup ever
+32 mins
+Kei Kamara went from child refugee to a 20-year professional football career
+26 mins
+How cameraman Jordan Cowan is turning ice skating into a social media phenomenon
+25 mins
+Jalen Brunson inspires the New York Knicks to basketball's biggest stage
+24 mins
+India will take part in the Unity Cup - an invitational four-nation tournament in London
+23 mins
+How hard is it to be a football VAR official?
+23 mins
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/480x270/p0m0crwl.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnd43t.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnj0qz.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nnvcmx.jpg.webp
+  https://static.files.bbci.co.uk/bbcdotcom/web/20260609-143108-fe43574f32-web-3.9.0-5/grey-placeholder.png
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqxdn8.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0npp9tj.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nmt3p0.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqqysp.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr418x.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nqchln.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/480x270/p0nr6b9j.jpg.webp
+
+[IFRAMES]
+  https://a4621041136.cdn.optimizely.com/client_storage/a4621041136.html

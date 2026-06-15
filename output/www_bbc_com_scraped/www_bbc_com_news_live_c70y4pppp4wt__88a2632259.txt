@@ -1,0 +1,38 @@
+URL        : https://www.bbc.com/news/live/c70y4pppp4wt?post=asset:71c6753c-8e25-4dbb-8c30-e06302a6a496
+TITLE      : Belfast knife attack latest: Northern Ireland secretary warns of 'sense of fear' among ethnic minorities - follow live - BBC News
+SCRAPED    : 2026-06-11T15:37:23
+FETCH VIA  : Crawl4AI
+TEXT VIA   : trafilatura
+QUALITY    : low (44 words, 3 lines)
+MEDIA      : 24 images
+────────────────────────────────────────────────────────────
+
+Twelve police officers injured in second night of disorderpublished at 08:14 BSTpublished at 12:44
+More from Northern Ireland Secretary Hilary Benn, who says twelve police officers were injured during a second night of disorder.
+He also says 16 arrests were made during the unrest.
+
+────────────────────────────────────────────────────────────
+MEDIA REFERENCES
+────────────────────────────────────────────────────────────
+[IMAGES]
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr4px6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a79f/live/79ccd560-6567-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr494n.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/ba5438d4-c47b-4e89-8d2d-0dc7a09324cd.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr86dt.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/285b/live/48058280-64a8-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/e828e8bd-18b4-43c7-81a1-b22d6a23b5f3.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/b2bb0e7d-93ae-4bdb-a643-6a3f7f07bb4c.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr5dxz.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/2c6dcd43-e378-4542-ad5c-bc1d721cd6b1.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr718f.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/af42/live/67de6cb0-655d-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5ac6/live/452eec60-6578-11f1-b1db-af71d47507d6.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8307/live/1a9d05c0-64c1-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/24bf6610-3edf-446d-b2a2-47ba6b36f96d.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/29ac/live/bc101f80-645f-11f1-8546-8f19e4fe30f4.jpg
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/36578a05-c1a4-4401-84f1-af9e5e7e1328.jpg.webp
+  https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/vivo/live/images/2026/6/11/7fa62cd8-86be-4015-ae78-6e9be0894446.jpg.webp
+  https://ichef.bbci.co.uk/images/ic/400xn/p0nr3kb3.jpg
+  https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d9a8/live/e9efbd70-6509-11f1-b1db-af71d47507d6.jpg
+  ... and 4 more
